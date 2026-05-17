@@ -7,7 +7,12 @@
       "courseId": null,
       "enabled": true,
       "createdAt": "2026-05-17T16:42:08.004Z",
-      "updatedAt": "2026-05-17T16:42:08.004Z"
+      "updatedAt": "2026-05-17T17:15:42.975Z",
+      "description": "Desenvolver animação multimédia e Criar níveis e ambientes",
+      "subjects": [
+        "Desenvolver animação multimédia",
+        "Criar níveis e ambientes"
+      ]
     },
     {
       "jid": "120363407086801381@g.us",
