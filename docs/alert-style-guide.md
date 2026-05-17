@@ -23,7 +23,7 @@ EFA - Amanhã, 18/05/2026, há VC0 - UFCD 3933 - Administração de bases de dad
 
 ## 30 minutos antes
 
-O alerta de 30 minutos inclui sempre o link Meet do curso.
+O alerta de 30 minutos inclui sempre o link Meet do curso, exceto eventos `AS`, que seguem a regra propria de prazo final.
 
 ```text
 EFA - Daqui a 30 min: VC0 - UFCD 3933 - Administração de bases de dados para programadores às 13:00.
@@ -47,6 +47,7 @@ EFA - Já passaram 24h do final da aula VC2 - UFCD 10795 - Segurança no desenvo
 ## AS
 
 Eventos `AS` sao prazos finais, nao aulas. A mensagem deve ser imperativa e clara.
+Nao exigir link Meet em eventos `AS`.
 
 ```text
 EFA - Acabou o prazo de AS - UFCD 10795 - Segurança no desenvolvimento de software. Tem de estar tudo feito HOJE.
