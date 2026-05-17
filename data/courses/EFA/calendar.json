@@ -9,11 +9,11 @@
         "120363402446203704@g.us"
       ],
       "title": "VC0 - 3933",
-      "startsAt": "2026-05-18T12:00:00.000Z",
-      "message": "Lembrete: VC0 - 3933 em 18/05/26, 13:00.",
+      "startsAt": "2026-05-18T11:00:00.000Z",
+      "message": "Lembrete: VC0 - 3933 em 18/05/26 12:00.",
       "status": "active",
       "createdAt": "2026-05-18T12:00:00.000Z",
-      "updatedAt": "2026-05-17T16:42:08.040Z",
+      "updatedAt": "2026-05-17T17:08:31.471Z",
       "metadata": {
         "migratedFrom": "lume-hub",
         "originalGroupJid": "120363402446203704@g.us",
@@ -26,13 +26,13 @@
       "alerts": [
         {
           "alertId": "job-evt-496d8253-c341-45a8-9ddc-a83092622727-efa-day-before-20h",
-          "sendAt": "2026-05-17T20:00:00.000Z",
+          "sendAt": "2026-05-17T19:00:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "EFA - Amanhã, 18/05/2026, há VC0 - UFCD 3933 - Administração de bases de dados para programadores às 13:00.",
+          "text": "EFA - Amanhã, 18/05/2026, há VC0 - UFCD 3933 - Administração de bases de dados para programadores às 12:00.",
           "rule": "20:00 no dia anterior",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -45,13 +45,13 @@
         },
         {
           "alertId": "job-evt-496d8253-c341-45a8-9ddc-a83092622727-efa-30-min-before",
-          "sendAt": "2026-05-18T11:30:00.000Z",
+          "sendAt": "2026-05-18T10:30:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "EFA - Daqui a 30 min: VC0 - UFCD 3933 - Administração de bases de dados para programadores às 13:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
+          "text": "EFA - Daqui a 30 min: VC0 - UFCD 3933 - Administração de bases de dados para programadores às 12:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",

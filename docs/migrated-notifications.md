@@ -17,8 +17,8 @@ Relatorio gerado a partir dos calendarios JSON atuais da Lume Agenda.
 
 | Envio | Estado | Calendario | Evento | Data do evento | Regra | Destino | Alert ID |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-05-17T20:00:00.000Z | pending | data/courses/EFA/calendar.json | VC0 - 3933 | 2026-05-18T12:00:00.000Z | 20:00 no dia anterior | 120363402446203704@g.us | job-evt-496d8253-c341-45a8-9ddc-a83092622727-efa-day-before-20h |
-| 2026-05-18T11:30:00.000Z | pending | data/courses/EFA/calendar.json | VC0 - 3933 | 2026-05-18T12:00:00.000Z | 30 min antes | 120363402446203704@g.us | job-evt-496d8253-c341-45a8-9ddc-a83092622727-efa-30-min-before |
+| 2026-05-17T19:00:00.000Z | pending | data/courses/EFA/calendar.json | VC0 - 3933 | 2026-05-18T11:00:00.000Z | 20:00 no dia anterior | 120363402446203704@g.us | job-evt-496d8253-c341-45a8-9ddc-a83092622727-efa-day-before-20h |
+| 2026-05-18T10:30:00.000Z | pending | data/courses/EFA/calendar.json | VC0 - 3933 | 2026-05-18T11:00:00.000Z | 30 min antes | 120363402446203704@g.us | job-evt-496d8253-c341-45a8-9ddc-a83092622727-efa-30-min-before |
 | 2026-05-18T19:00:00.000Z | pending | data/courses/EFA/calendar.json | VC2 - 10791 | 2026-05-19T16:00:00.000Z | 20:00 no dia anterior | 120363402446203704@g.us | job-evt-cd18c142-02ec-4740-b772-ae8e1a167bb7-efa-day-before-20h |
 | 2026-05-19T15:30:00.000Z | pending | data/courses/EFA/calendar.json | VC2 - 10791 | 2026-05-19T16:00:00.000Z | 30 min antes | 120363402446203704@g.us | job-evt-cd18c142-02ec-4740-b772-ae8e1a167bb7-efa-30-min-before |
 | 2026-05-20T16:00:00.000Z | pending | data/courses/CET/calendar.json | VC0 UC00602 | 2026-05-20T20:00:00.000Z | 17:00 no proprio dia | 120363407086801381@g.us | job-evt-adc84433-2ebe-42f7-967d-05ec588f240a-cet-same-day-17h |
