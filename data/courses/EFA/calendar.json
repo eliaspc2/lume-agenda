@@ -1119,11 +1119,11 @@
         "120363402446203704@g.us"
       ],
       "title": "VC2 - 10791",
-      "startsAt": "2026-05-19T17:00:00.000Z",
-      "message": "Lembrete: VC2 - 10791 em 19/05/26, 18:00.",
+      "startsAt": "2026-05-19T16:00:00.000Z",
+      "message": "Lembrete: VC2 - 10791 em 19/05/26 17:00.",
       "status": "active",
       "createdAt": "2026-05-19T17:00:00.000Z",
-      "updatedAt": "2026-05-17T16:42:08.041Z",
+      "updatedAt": "2026-05-17T16:54:51.745Z",
       "metadata": {
         "migratedFrom": "lume-hub",
         "originalGroupJid": "120363402446203704@g.us",
@@ -1136,13 +1136,13 @@
       "alerts": [
         {
           "alertId": "job-evt-cd18c142-02ec-4740-b772-ae8e1a167bb7-efa-day-before-20h",
-          "sendAt": "2026-05-18T20:00:00.000Z",
+          "sendAt": "2026-05-18T19:00:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Amanha, 19/05/2026, temos VC2 - 10791 as 18:00.",
+          "text": "Amanha, 19/05/2026, temos VC2 - 10791 as 17:00.",
           "rule": "20:00 no dia anterior",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1155,7 +1155,7 @@
         },
         {
           "alertId": "job-evt-cd18c142-02ec-4740-b772-ae8e1a167bb7-efa-30-min-before",
-          "sendAt": "2026-05-19T16:30:00.000Z",
+          "sendAt": "2026-05-19T15:30:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
@@ -1174,7 +1174,7 @@
         },
         {
           "alertId": "job-evt-cd18c142-02ec-4740-b772-ae8e1a167bb7-efa-24h-after",
-          "sendAt": "2026-05-20T17:00:00.000Z",
+          "sendAt": "2026-05-20T16:00:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
@@ -1201,11 +1201,11 @@
         "120363402446203704@g.us"
       ],
       "title": "VC2 - 10795",
-      "startsAt": "2026-05-22T11:00:00.000Z",
-      "message": "Lembrete: VC2 - 10795 em 22/05/26, 12:00.",
+      "startsAt": "2026-05-22T10:00:00.000Z",
+      "message": "Lembrete: VC2 - 10795 em 22/05/26 11:00.",
       "status": "active",
       "createdAt": "2026-05-22T11:00:00.000Z",
-      "updatedAt": "2026-05-17T16:42:08.042Z",
+      "updatedAt": "2026-05-17T16:54:51.745Z",
       "metadata": {
         "migratedFrom": "lume-hub",
         "originalGroupJid": "120363402446203704@g.us",
@@ -1218,13 +1218,13 @@
       "alerts": [
         {
           "alertId": "job-evt-2803920c-a993-410b-9fb3-aa4041b883a4-efa-day-before-20h",
-          "sendAt": "2026-05-21T20:00:00.000Z",
+          "sendAt": "2026-05-21T19:00:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Amanha, 22/05/2026, temos VC2 - 10795 as 12:00.",
+          "text": "Amanha, 22/05/2026, temos VC2 - 10795 as 11:00.",
           "rule": "20:00 no dia anterior",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1237,7 +1237,7 @@
         },
         {
           "alertId": "job-evt-2803920c-a993-410b-9fb3-aa4041b883a4-efa-30-min-before",
-          "sendAt": "2026-05-22T10:30:00.000Z",
+          "sendAt": "2026-05-22T09:30:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
@@ -1256,7 +1256,7 @@
         },
         {
           "alertId": "job-evt-2803920c-a993-410b-9fb3-aa4041b883a4-efa-24h-after",
-          "sendAt": "2026-05-23T11:00:00.000Z",
+          "sendAt": "2026-05-23T10:00:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
@@ -1283,11 +1283,11 @@
         "120363402446203704@g.us"
       ],
       "title": "VC2 - 10789",
-      "startsAt": "2026-05-22T12:00:00.000Z",
-      "message": "Lembrete: VC2 - 10789 em 22/05/26, 13:00.",
+      "startsAt": "2026-05-22T11:00:00.000Z",
+      "message": "Lembrete: VC2 - 10789 em 22/05/26 12:00.",
       "status": "active",
       "createdAt": "2026-05-22T12:00:00.000Z",
-      "updatedAt": "2026-05-17T16:42:08.042Z",
+      "updatedAt": "2026-05-17T16:54:51.745Z",
       "metadata": {
         "migratedFrom": "lume-hub",
         "originalGroupJid": "120363402446203704@g.us",
@@ -1300,13 +1300,13 @@
       "alerts": [
         {
           "alertId": "job-evt-e5c0b501-0aec-4cf1-8998-d1c5bbce7e92-efa-day-before-20h",
-          "sendAt": "2026-05-21T20:00:00.000Z",
+          "sendAt": "2026-05-21T19:00:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Amanha, 22/05/2026, temos VC2 - 10789 as 13:00.",
+          "text": "Amanha, 22/05/2026, temos VC2 - 10789 as 12:00.",
           "rule": "20:00 no dia anterior",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1319,7 +1319,7 @@
         },
         {
           "alertId": "job-evt-e5c0b501-0aec-4cf1-8998-d1c5bbce7e92-efa-30-min-before",
-          "sendAt": "2026-05-22T11:30:00.000Z",
+          "sendAt": "2026-05-22T10:30:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
@@ -1338,7 +1338,7 @@
         },
         {
           "alertId": "job-evt-e5c0b501-0aec-4cf1-8998-d1c5bbce7e92-efa-24h-after",
-          "sendAt": "2026-05-23T12:00:00.000Z",
+          "sendAt": "2026-05-23T11:00:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
