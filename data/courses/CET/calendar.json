@@ -32,7 +32,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Hoje, 22/04/2026, temos VC5 — UC01477 Aplicar metodos estatisticos as 20:00.",
+          "text": "CET - Hoje, 22/04/2026, há VC5 - UC 01477 - Aplicar métodos estatísticos às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -51,7 +51,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos VC5 — UC01477 Aplicar metodos estatisticos.",
+          "text": "CET - Daqui a 30 min: VC5 - UC 01477 - Aplicar métodos estatísticos às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -70,7 +70,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Ja passou {{hours_since_event}} hora(s) desde VC5 — UC01477 Aplicar metodos estatisticos. O periodo de teste esta a fechar.",
+          "text": "CET - Já passou 1 dia desde VC5 - UC 01477 - Aplicar métodos estatísticos. Confirma se ficou tudo tratado.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -114,7 +114,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Hoje, 23/04/2026, temos VC3 — UC00631 Planear e instalar a infraestrutura de redes locais as 21:00.",
+          "text": "CET - Hoje, 23/04/2026, há VC3 - UC 00631 - Planear e instalar a infraestrutura de redes locais às 21:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -133,7 +133,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos VC3 — UC00631 Planear e instalar a infraestrutura de redes locais.",
+          "text": "CET - Daqui a 30 min: VC3 - UC 00631 - Planear e instalar a infraestrutura de redes locais às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -152,7 +152,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Ja passou {{hours_since_event}} hora(s) desde VC3 — UC00631 Planear e instalar a infraestrutura de redes locais. O periodo de teste esta a fechar.",
+          "text": "CET - Já passou 1 dia desde VC3 - UC 00631 - Planear e instalar a infraestrutura de redes locais. Confirma se ficou tudo tratado.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -196,7 +196,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Hoje, 27/04/2026, temos VC5 — UC00599 Interagir em ingles nas atividades do setor da informatica as 20:00.",
+          "text": "CET - Hoje, 27/04/2026, há VC5 - UC 00599 - Inglês na informática às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -215,7 +215,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos VC5 — UC00599 Interagir em ingles nas atividades do setor da informatica.",
+          "text": "CET - Daqui a 30 min: VC5 - UC 00599 - Inglês na informática às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -234,7 +234,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Ja passou {{hours_since_event}} hora(s) desde VC5 — UC00599 Interagir em ingles nas atividades do setor da informatica. O periodo de teste esta a fechar.",
+          "text": "CET - Já passou 1 dia desde VC5 - UC 00599 - Inglês na informática. Confirma se ficou tudo tratado.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -278,7 +278,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Hoje, 27/04/2026, temos VC1 — UC00606 Desenvolver programas em linguagem estruturada as 21:00.",
+          "text": "CET - Hoje, 27/04/2026, há VC1 - UC 00606 - Desenvolver programas em linguagem estruturada às 21:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -297,7 +297,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos VC1 — UC00606 Desenvolver programas em linguagem estruturada.",
+          "text": "CET - Daqui a 30 min: VC1 - UC 00606 - Desenvolver programas em linguagem estruturada às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -316,7 +316,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Ja passou {{hours_since_event}} hora(s) desde VC1 — UC00606 Desenvolver programas em linguagem estruturada. O periodo de teste esta a fechar.",
+          "text": "CET - Já passou 1 dia desde VC1 - UC 00606 - Desenvolver programas em linguagem estruturada. Confirma se ficou tudo tratado.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -360,7 +360,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Hoje, 30/04/2026, temos CV4 — UC00631 Planear e instalar a infraestrutura de redes locais as 21:00.",
+          "text": "CET - Hoje, 30/04/2026, há CV4 - UC 00631 - Planear e instalar a infraestrutura de redes locais às 21:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -379,7 +379,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos CV4 — UC00631 Planear e instalar a infraestrutura de redes locais.",
+          "text": "CET - Daqui a 30 min: CV4 - UC 00631 - Planear e instalar a infraestrutura de redes locais às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -398,7 +398,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Ja passou {{hours_since_event}} hora(s) desde CV4 — UC00631 Planear e instalar a infraestrutura de redes locais. O periodo de teste esta a fechar.",
+          "text": "CET - Já passou 1 dia desde CV4 - UC 00631 - Planear e instalar a infraestrutura de redes locais. Confirma se ficou tudo tratado.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -442,7 +442,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Hoje, 04/05/2026, temos VC6 UC00599 as 20:00.",
+          "text": "CET - Hoje, 04/05/2026, há VC6 - UC 00599 - Inglês na informática às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -461,7 +461,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos VC6 UC00599.",
+          "text": "CET - Daqui a 30 min: VC6 - UC 00599 - Inglês na informática às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -480,7 +480,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Ja passou {{hours_since_event}} hora(s) desde VC6 UC00599. O periodo de teste esta a fechar.",
+          "text": "CET - Já passou 1 dia desde VC6 - UC 00599 - Inglês na informática. Confirma se ficou tudo tratado.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -524,7 +524,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Hoje, 05/05/2026, temos VC0 UC01478 as 20:00.",
+          "text": "CET - Hoje, 05/05/2026, há VC0 - UC 01478 - Configurar redes de computadores às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -543,7 +543,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos VC0 UC01478.",
+          "text": "CET - Daqui a 30 min: VC0 - UC 01478 - Configurar redes de computadores às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -562,7 +562,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Ja passou {{hours_since_event}} hora(s) desde VC0 UC01478. O periodo de teste esta a fechar.",
+          "text": "CET - Já passou 1 dia desde VC0 - UC 01478 - Configurar redes de computadores. Confirma se ficou tudo tratado.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -606,7 +606,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Hoje, 07/05/2026, temos VC5 UC00631 as 21:00.",
+          "text": "CET - Hoje, 07/05/2026, há VC5 - UC 00631 - Planear e instalar a infraestrutura de redes locais às 21:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -625,7 +625,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos VC5 UC00631.",
+          "text": "CET - Daqui a 30 min: VC5 - UC 00631 - Planear e instalar a infraestrutura de redes locais às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -644,7 +644,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Ja passou {{hours_since_event}} hora(s) desde VC5 UC00631. O periodo de teste esta a fechar.",
+          "text": "CET - Já passou 1 dia desde VC5 - UC 00631 - Planear e instalar a infraestrutura de redes locais. Confirma se ficou tudo tratado.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -688,7 +688,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Hoje, 13/05/2026, temos VC0 UC00245 as 20:00.",
+          "text": "CET - Hoje, 13/05/2026, há VC0 - UC 00245 - Desenvolver algoritmos às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -707,7 +707,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos VC0 UC00245.",
+          "text": "CET - Daqui a 30 min: VC0 - UC 00245 - Desenvolver algoritmos às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -726,7 +726,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Ja passou {{hours_since_event}} hora(s) desde VC0 UC00245. O periodo de teste esta a fechar.",
+          "text": "CET - Já passou 1 dia desde VC0 - UC 00245 - Desenvolver algoritmos. Confirma se ficou tudo tratado.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -770,7 +770,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Hoje, 14/05/2026, temos VC1 UC01478 as 20:00.",
+          "text": "CET - Hoje, 14/05/2026, há VC1 - UC 01478 - Configurar redes de computadores às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -789,7 +789,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos VC1 UC01478.",
+          "text": "CET - Daqui a 30 min: VC1 - UC 01478 - Configurar redes de computadores às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -808,7 +808,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Ja passou {{hours_since_event}} hora(s) desde VC1 UC01478. O periodo de teste esta a fechar.",
+          "text": "CET - Já passou 1 dia desde VC1 - UC 01478 - Configurar redes de computadores. Confirma se ficou tudo tratado.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -852,7 +852,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Hoje, 14/05/2026, temos VC6 UC00631 as 21:00.",
+          "text": "CET - Hoje, 14/05/2026, há VC6 - UC 00631 - Planear e instalar a infraestrutura de redes locais às 21:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -871,7 +871,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos VC6 UC00631.",
+          "text": "CET - Daqui a 30 min: VC6 - UC 00631 - Planear e instalar a infraestrutura de redes locais às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -890,7 +890,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Ja passou {{hours_since_event}} hora(s) desde VC6 UC00631. O periodo de teste esta a fechar.",
+          "text": "CET - Já passou 1 dia desde VC6 - UC 00631 - Planear e instalar a infraestrutura de redes locais. Confirma se ficou tudo tratado.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -934,7 +934,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Hoje, 20/05/2026, temos VC1 UC00245 as 20:00.",
+          "text": "CET - Hoje, 20/05/2026, há VC1 - UC 00245 - Desenvolver algoritmos às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -953,7 +953,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos VC1 UC00245.",
+          "text": "CET - Daqui a 30 min: VC1 - UC 00245 - Desenvolver algoritmos às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -972,7 +972,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Ja passou {{hours_since_event}} hora(s) desde VC1 UC00245. O periodo de teste esta a fechar.",
+          "text": "CET - Já passou 1 dia desde VC1 - UC 00245 - Desenvolver algoritmos. Confirma se ficou tudo tratado.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1016,7 +1016,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Hoje, 20/05/2026, temos VC0 UC00602 as 21:00.",
+          "text": "CET - Hoje, 20/05/2026, há VC0 - UC 00602 - Modelar bases de dados relacionais às 21:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1035,7 +1035,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos VC0 UC00602.",
+          "text": "CET - Daqui a 30 min: VC0 - UC 00602 - Modelar bases de dados relacionais às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1054,7 +1054,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Ja passou {{hours_since_event}} hora(s) desde VC0 UC00602. O periodo de teste esta a fechar.",
+          "text": "CET - Já passou 1 dia desde VC0 - UC 00602 - Modelar bases de dados relacionais. Confirma se ficou tudo tratado.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1098,7 +1098,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Hoje, 21/05/2026, temos VC2 UC01478 as 20:00.",
+          "text": "CET - Hoje, 21/05/2026, há VC2 - UC 01478 - Configurar redes de computadores às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1117,7 +1117,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos VC2 UC01478.",
+          "text": "CET - Daqui a 30 min: VC2 - UC 01478 - Configurar redes de computadores às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1136,7 +1136,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Ja passou {{hours_since_event}} hora(s) desde VC2 UC01478. O periodo de teste esta a fechar.",
+          "text": "CET - Já passou 1 dia desde VC2 - UC 01478 - Configurar redes de computadores. Confirma se ficou tudo tratado.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1180,7 +1180,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Hoje, 27/05/2026, temos VC2 UC00245 as 20:00.",
+          "text": "CET - Hoje, 27/05/2026, há VC2 - UC 00245 - Desenvolver algoritmos às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1199,7 +1199,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos VC2 UC00245.",
+          "text": "CET - Daqui a 30 min: VC2 - UC 00245 - Desenvolver algoritmos às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1218,7 +1218,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Ja passou {{hours_since_event}} hora(s) desde VC2 UC00245. O periodo de teste esta a fechar.",
+          "text": "CET - Já passou 1 dia desde VC2 - UC 00245 - Desenvolver algoritmos. Confirma se ficou tudo tratado.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1262,7 +1262,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Hoje, 27/05/2026, temos VC1 UC00602 as 21:00.",
+          "text": "CET - Hoje, 27/05/2026, há VC1 - UC 00602 - Modelar bases de dados relacionais às 21:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1281,7 +1281,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos VC1 UC00602.",
+          "text": "CET - Daqui a 30 min: VC1 - UC 00602 - Modelar bases de dados relacionais às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1300,7 +1300,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Ja passou {{hours_since_event}} hora(s) desde VC1 UC00602. O periodo de teste esta a fechar.",
+          "text": "CET - Já passou 1 dia desde VC1 - UC 00602 - Modelar bases de dados relacionais. Confirma se ficou tudo tratado.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1344,7 +1344,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Hoje, 28/05/2026, temos VC3 UC01478 as 20:00.",
+          "text": "CET - Hoje, 28/05/2026, há VC3 - UC 01478 - Configurar redes de computadores às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1363,7 +1363,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos VC3 UC01478.",
+          "text": "CET - Daqui a 30 min: VC3 - UC 01478 - Configurar redes de computadores às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1382,7 +1382,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Ja passou {{hours_since_event}} hora(s) desde VC3 UC01478. O periodo de teste esta a fechar.",
+          "text": "CET - Já passou 1 dia desde VC3 - UC 01478 - Configurar redes de computadores. Confirma se ficou tudo tratado.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",

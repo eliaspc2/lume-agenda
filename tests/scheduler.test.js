@@ -96,10 +96,91 @@ test('course calendar sends default EFA alert to enabled course groups', async (
 
     assert.equal(result.sent, 1);
     assert.equal(gateway.sent[0].chatJid, '120363efa@g.us');
-    assert.equal(gateway.sent[0].text, 'Lembrete EFA');
+    assert.equal(gateway.sent[0].text, 'EFA - Amanhã, 20/05/2026, há Aula EFA às 10:00.');
 
     const stored = await calendarStore.readCourseCalendar('EFA');
     assert.equal(stored.events[0].alerts[0].status, 'sent');
+  } finally {
+    await rm(root, { recursive: true, force: true });
+  }
+});
+
+test('scheduler expires stale alerts instead of sending old messages on startup', async () => {
+  const root = await mkdtemp(join(tmpdir(), 'lume-agenda-stale-'));
+  try {
+    await mkdir(join(root, 'data', 'groups'), { recursive: true });
+    await writeFile(join(root, 'data', 'groups', 'groups.json'), JSON.stringify({ schemaVersion: 1, groups: [] }), 'utf8');
+
+    const paths = resolvePaths(root);
+    const groupStore = new GroupStore(paths);
+    await groupStore.addGroup({ jid: '120363@g.us', name: 'Turma' });
+
+    const calendarStore = new CalendarStore(paths);
+    await calendarStore.addEvent({
+      groupJid: '120363@g.us',
+      title: 'Aula antiga',
+      startsAt: '2026-05-20T10:00:00+01:00',
+      message: 'Lembrete antigo',
+      alerts: '30m',
+    });
+
+    const gateway = new MockWhatsAppGateway();
+    const scheduler = new AlertScheduler({
+      calendarStore,
+      whatsappGateway: gateway,
+      logger: silentLogger(),
+      maxAlertLatenessMinutes: 60,
+    });
+    const result = await scheduler.tick(new Date('2026-05-20T11:00:01+01:00'));
+
+    assert.equal(result.sent, 0);
+    assert.equal(result.failed, 1);
+    assert.equal(gateway.sent.length, 0);
+
+    const stored = await calendarStore.readCalendar('120363@g.us');
+    assert.equal(stored.events[0].alerts[0].status, 'failed');
+    assert.equal(stored.events[0].alerts[0].error, 'stale_alert_expired');
+  } finally {
+    await rm(root, { recursive: true, force: true });
+  }
+});
+
+test('calendar store prunes only events older than retention window', async () => {
+  const root = await mkdtemp(join(tmpdir(), 'lume-agenda-prune-'));
+  try {
+    await mkdir(join(root, 'data', 'groups'), { recursive: true });
+    await writeFile(join(root, 'data', 'groups', 'groups.json'), JSON.stringify({ schemaVersion: 1, groups: [] }), 'utf8');
+
+    const paths = resolvePaths(root);
+    const groupStore = new GroupStore(paths);
+    await groupStore.addGroup({ jid: '120363@g.us', name: 'Turma' });
+
+    const calendarStore = new CalendarStore(paths);
+    await calendarStore.addEvent({
+      groupJid: '120363@g.us',
+      title: 'Aula muito antiga',
+      startsAt: '2026-05-01T10:00:00+01:00',
+      message: 'Antiga',
+      alerts: '30m',
+    });
+    await calendarStore.addEvent({
+      groupJid: '120363@g.us',
+      title: 'Aula recente',
+      startsAt: '2026-05-15T10:00:00+01:00',
+      message: 'Recente',
+      alerts: '30m',
+    });
+
+    const result = await calendarStore.prunePastEvents({
+      olderThanDays: 7,
+      now: new Date('2026-05-17T12:00:00+01:00'),
+    });
+
+    assert.equal(result.removed, 1);
+
+    const stored = await calendarStore.readCalendar('120363@g.us');
+    assert.equal(stored.events.length, 1);
+    assert.equal(stored.events[0].title, 'Aula recente');
   } finally {
     await rm(root, { recursive: true, force: true });
   }

@@ -1,6 +1,10 @@
 {
   "timeZone": "Europe/Lisbon",
   "tickIntervalMs": 60000,
+  "scheduler": {
+    "maxAlertLatenessMinutes": 180,
+    "pastEventRetentionDays": 7
+  },
   "whatsapp": {
     "enabled": true,
     "authDir": "data/runtime/whatsapp-auth"

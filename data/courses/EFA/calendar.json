@@ -32,7 +32,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Amanha, 22/04/2026, temos VC7 — UFCD3935 Programacao em C# as 16:00.",
+          "text": "EFA - Amanhã, 22/04/2026, há VC7 - UFCD 3935 - Programação em C# às 16:00.",
           "rule": "20:00 no dia anterior",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -51,7 +51,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos VC7 — UFCD3935 Programacao em C#.",
+          "text": "EFA - Daqui a 30 min: VC7 - UFCD 3935 - Programação em C# às 16:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -70,7 +70,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Ja passou {{hours_since_event}} hora(s) desde VC7 — UFCD3935 Programacao em C#. O periodo de teste esta a fechar.",
+          "text": "EFA - Já passou 1 dia desde VC7 - UFCD 3935 - Programação em C#. Confirma se ficou tudo tratado.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -114,7 +114,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Amanha, 24/04/2026, temos AS - UFCD3935 as 23:59.",
+          "text": "EFA - Amanhã, 24/04/2026, há AS - UFCD 3935 - Programação em C# às 23:59.",
           "rule": "20:00 no dia anterior",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -133,7 +133,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos AS - UFCD3935.",
+          "text": "EFA - Daqui a 30 min: AS - UFCD 3935 - Programação em C# às 23:59.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -152,7 +152,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Ja passou {{hours_since_event}} hora(s) desde AS - UFCD3935. O periodo de teste esta a fechar.",
+          "text": "EFA - Já passou 1 dia desde AS - UFCD 3935 - Programação em C#. Confirma se ficou tudo tratado.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -196,7 +196,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Amanha, 27/04/2026, temos VC5 — UFCD10794 Programacao avancada com Python as 12:00.",
+          "text": "EFA - Amanhã, 27/04/2026, há VC5 - UFCD 10794 - Programação avançada com Python às 12:00.",
           "rule": "20:00 no dia anterior",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -215,7 +215,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos VC5 — UFCD10794 Programacao avancada com Python.",
+          "text": "EFA - Daqui a 30 min: VC5 - UFCD 10794 - Programação avançada com Python às 12:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -234,7 +234,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Ja passou {{hours_since_event}} hora(s) desde VC5 — UFCD10794 Programacao avancada com Python. O periodo de teste esta a fechar.",
+          "text": "EFA - Já passou 1 dia desde VC5 - UFCD 10794 - Programação avançada com Python. Confirma se ficou tudo tratado.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -278,7 +278,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Amanha, 27/04/2026, temos VC3 — UFCD10788 Fundamentos da linguagem SQL as 14:00.",
+          "text": "EFA - Amanhã, 27/04/2026, há VC3 - UFCD 10788 - Fundamentos da linguagem SQL às 14:00.",
           "rule": "20:00 no dia anterior",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -297,7 +297,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos VC3 — UFCD10788 Fundamentos da linguagem SQL.",
+          "text": "EFA - Daqui a 30 min: VC3 - UFCD 10788 - Fundamentos da linguagem SQL às 14:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -316,7 +316,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Ja passou {{hours_since_event}} hora(s) desde VC3 — UFCD10788 Fundamentos da linguagem SQL. O periodo de teste esta a fechar.",
+          "text": "EFA - Já passou 1 dia desde VC3 - UFCD 10788 - Fundamentos da linguagem SQL. Confirma se ficou tudo tratado.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -360,7 +360,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Amanha, 28/04/2026, temos VC6 — UFCD0816 Programacao de sistemas distribuidos - JAVA as 17:00.",
+          "text": "EFA - Amanhã, 28/04/2026, há VC6 - UFCD 0816 - Programação de sistemas distribuídos - JAVA às 17:00.",
           "rule": "20:00 no dia anterior",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -379,7 +379,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos VC6 — UFCD0816 Programacao de sistemas distribuidos - JAVA.",
+          "text": "EFA - Daqui a 30 min: VC6 - UFCD 0816 - Programação de sistemas distribuídos - JAVA às 17:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -398,7 +398,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Ja passou {{hours_since_event}} hora(s) desde VC6 — UFCD0816 Programacao de sistemas distribuidos - JAVA. O periodo de teste esta a fechar.",
+          "text": "EFA - Já passou 1 dia desde VC6 - UFCD 0816 - Programação de sistemas distribuídos - JAVA. Confirma se ficou tudo tratado.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -442,7 +442,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Amanha, 29/04/2026, temos PRA as 09:00.",
+          "text": "EFA - Amanhã, 29/04/2026, há PRA às 09:00.",
           "rule": "20:00 no dia anterior",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -461,7 +461,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos PRA.",
+          "text": "EFA - Daqui a 30 min: PRA às 09:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -480,7 +480,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Ja passou {{hours_since_event}} hora(s) desde PRA. O periodo de teste esta a fechar.",
+          "text": "EFA - Já passou 1 dia desde PRA. Confirma se ficou tudo tratado.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -524,7 +524,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Amanha, 29/04/2026, temos AS - UFCD10794 as 23:59.",
+          "text": "EFA - Amanhã, 29/04/2026, há AS - UFCD 10794 - Programação avançada com Python às 23:59.",
           "rule": "20:00 no dia anterior",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -543,7 +543,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos AS - UFCD10794.",
+          "text": "EFA - Daqui a 30 min: AS - UFCD 10794 - Programação avançada com Python às 23:59.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -562,7 +562,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Ja passou {{hours_since_event}} hora(s) desde AS - UFCD10794. O periodo de teste esta a fechar.",
+          "text": "EFA - Já passou 1 dia desde AS - UFCD 10794 - Programação avançada com Python. Confirma se ficou tudo tratado.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -606,7 +606,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Amanha, 30/04/2026, temos AS - UFCD0816 as 23:59.",
+          "text": "EFA - Amanhã, 30/04/2026, há AS - UFCD 0816 - Programação de sistemas distribuídos - JAVA às 23:59.",
           "rule": "20:00 no dia anterior",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -625,7 +625,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos AS - UFCD0816.",
+          "text": "EFA - Daqui a 30 min: AS - UFCD 0816 - Programação de sistemas distribuídos - JAVA às 23:59.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -644,7 +644,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Ja passou {{hours_since_event}} hora(s) desde AS - UFCD0816. O periodo de teste esta a fechar.",
+          "text": "EFA - Já passou 1 dia desde AS - UFCD 0816 - Programação de sistemas distribuídos - JAVA. Confirma se ficou tudo tratado.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -688,7 +688,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Amanha, 30/04/2026, temos AS - UFCD0810 as 23:59.",
+          "text": "EFA - Amanhã, 30/04/2026, há AS - UFCD 0810 - Programação em C/C++ - avançada às 23:59.",
           "rule": "20:00 no dia anterior",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -707,7 +707,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos AS - UFCD0810.",
+          "text": "EFA - Daqui a 30 min: AS - UFCD 0810 - Programação em C/C++ - avançada às 23:59.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -726,7 +726,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Ja passou {{hours_since_event}} hora(s) desde AS - UFCD0810. O periodo de teste esta a fechar.",
+          "text": "EFA - Já passou 1 dia desde AS - UFCD 0810 - Programação em C/C++ - avançada. Confirma se ficou tudo tratado.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -770,7 +770,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Amanha, 12/05/2026, temos VC0 - 10792 as 17:00.",
+          "text": "EFA - Amanhã, 12/05/2026, há VC0 - UFCD 10792 - Programação ASP.Net Core MVC às 17:00.",
           "rule": "20:00 no dia anterior",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -789,7 +789,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos VC0 - 10792.",
+          "text": "EFA - Daqui a 30 min: VC0 - UFCD 10792 - Programação ASP.Net Core MVC às 17:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -833,7 +833,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Amanha, 12/05/2026, temos VC1 - 10791 as 18:00.",
+          "text": "EFA - Amanhã, 12/05/2026, há VC1 - UFCD 10791 - Desenvolvimento de aplicações web em JAVA às 18:00.",
           "rule": "20:00 no dia anterior",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -852,7 +852,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos VC1 - 10791.",
+          "text": "EFA - Daqui a 30 min: VC1 - UFCD 10791 - Desenvolvimento de aplicações web em JAVA às 18:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -871,7 +871,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Ja passou {{hours_since_event}} hora(s) desde VC1 - 10791. O periodo de teste esta a fechar.",
+          "text": "EFA - Já passou 1 dia desde VC1 - UFCD 10791 - Desenvolvimento de aplicações web em JAVA. Confirma se ficou tudo tratado.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -915,7 +915,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Amanha, 15/05/2026, temos VC1 - 10795 as 12:00.",
+          "text": "EFA - Amanhã, 15/05/2026, há VC1 - UFCD 10795 - Segurança no desenvolvimento de software às 12:00.",
           "rule": "20:00 no dia anterior",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -934,7 +934,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos VC1 - 10795.",
+          "text": "EFA - Daqui a 30 min: VC1 - UFCD 10795 - Segurança no desenvolvimento de software às 12:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -953,7 +953,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Ja passou {{hours_since_event}} hora(s) desde VC1 - 10795. O periodo de teste esta a fechar.",
+          "text": "EFA - Já passou 1 dia desde VC1 - UFCD 10795 - Segurança no desenvolvimento de software. Confirma se ficou tudo tratado.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -997,7 +997,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Amanha, 15/05/2026, temos VC1 - 10789 as 13:00.",
+          "text": "EFA - Amanhã, 15/05/2026, há VC1 - UFCD 10789 - Metodologias de desenvolvimento de software às 13:00.",
           "rule": "20:00 no dia anterior",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1016,7 +1016,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos VC1 - 10789.",
+          "text": "EFA - Daqui a 30 min: VC1 - UFCD 10789 - Metodologias de desenvolvimento de software às 13:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1035,7 +1035,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Ja passou {{hours_since_event}} hora(s) desde VC1 - 10789. O periodo de teste esta a fechar.",
+          "text": "EFA - Já passou 1 dia desde VC1 - UFCD 10789 - Metodologias de desenvolvimento de software. Confirma se ficou tudo tratado.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1079,7 +1079,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Amanha, 18/05/2026, temos VC0 - 3933 as 13:00.",
+          "text": "EFA - Amanhã, 18/05/2026, há VC0 - UFCD 3933 - Administração de bases de dados para programadores às 13:00.",
           "rule": "20:00 no dia anterior",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1098,7 +1098,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos VC0 - 3933.",
+          "text": "EFA - Daqui a 30 min: VC0 - UFCD 3933 - Administração de bases de dados para programadores às 13:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1142,7 +1142,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Amanha, 19/05/2026, temos VC2 - 10791 as 17:00.",
+          "text": "EFA - Amanhã, 19/05/2026, há VC2 - UFCD 10791 - Desenvolvimento de aplicações web em JAVA às 17:00.",
           "rule": "20:00 no dia anterior",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1161,7 +1161,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos VC2 - 10791.",
+          "text": "EFA - Daqui a 30 min: VC2 - UFCD 10791 - Desenvolvimento de aplicações web em JAVA às 17:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1180,7 +1180,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Ja passou {{hours_since_event}} hora(s) desde VC2 - 10791. O periodo de teste esta a fechar.",
+          "text": "EFA - Já passou 1 dia desde VC2 - UFCD 10791 - Desenvolvimento de aplicações web em JAVA. Confirma se ficou tudo tratado.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1224,7 +1224,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Amanha, 22/05/2026, temos VC2 - 10795 as 11:00.",
+          "text": "EFA - Amanhã, 22/05/2026, há VC2 - UFCD 10795 - Segurança no desenvolvimento de software às 11:00.",
           "rule": "20:00 no dia anterior",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1243,7 +1243,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos VC2 - 10795.",
+          "text": "EFA - Daqui a 30 min: VC2 - UFCD 10795 - Segurança no desenvolvimento de software às 11:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1262,7 +1262,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Ja passou {{hours_since_event}} hora(s) desde VC2 - 10795. O periodo de teste esta a fechar.",
+          "text": "EFA - Já passou 1 dia desde VC2 - UFCD 10795 - Segurança no desenvolvimento de software. Confirma se ficou tudo tratado.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1306,7 +1306,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Amanha, 22/05/2026, temos VC2 - 10789 as 12:00.",
+          "text": "EFA - Amanhã, 22/05/2026, há VC2 - UFCD 10789 - Metodologias de desenvolvimento de software às 12:00.",
           "rule": "20:00 no dia anterior",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1325,7 +1325,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos VC2 - 10789.",
+          "text": "EFA - Daqui a 30 min: VC2 - UFCD 10789 - Metodologias de desenvolvimento de software às 12:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1344,7 +1344,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Ja passou {{hours_since_event}} hora(s) desde VC2 - 10789. O periodo de teste esta a fechar.",
+          "text": "EFA - Já passou 1 dia desde VC2 - UFCD 10789 - Metodologias de desenvolvimento de software. Confirma se ficou tudo tratado.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1388,7 +1388,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Amanha, 25/05/2026, temos VC1 - 3933 as 13:00.",
+          "text": "EFA - Amanhã, 25/05/2026, há VC1 - UFCD 3933 - Administração de bases de dados para programadores às 13:00.",
           "rule": "20:00 no dia anterior",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1407,7 +1407,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos VC1 - 3933.",
+          "text": "EFA - Daqui a 30 min: VC1 - UFCD 3933 - Administração de bases de dados para programadores às 13:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1426,7 +1426,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Ja passou {{hours_since_event}} hora(s) desde VC1 - 3933. O periodo de teste esta a fechar.",
+          "text": "EFA - Já passou 1 dia desde VC1 - UFCD 3933 - Administração de bases de dados para programadores. Confirma se ficou tudo tratado.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1470,7 +1470,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Amanha, 25/05/2026, temos VC0 - 10790 as 18:00.",
+          "text": "EFA - Amanhã, 25/05/2026, há VC0 - UFCD 10790 - Projeto de programação às 18:00.",
           "rule": "20:00 no dia anterior",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1489,7 +1489,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos VC0 - 10790.",
+          "text": "EFA - Daqui a 30 min: VC0 - UFCD 10790 - Projeto de programação às 18:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1533,7 +1533,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Amanha, 26/05/2026, temos VC1 - 10792 as 17:00.",
+          "text": "EFA - Amanhã, 26/05/2026, há VC1 - UFCD 10792 - Programação ASP.Net Core MVC às 17:00.",
           "rule": "20:00 no dia anterior",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1552,7 +1552,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos VC1 - 10792.",
+          "text": "EFA - Daqui a 30 min: VC1 - UFCD 10792 - Programação ASP.Net Core MVC às 17:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1571,7 +1571,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Ja passou {{hours_since_event}} hora(s) desde VC1 - 10792. O periodo de teste esta a fechar.",
+          "text": "EFA - Já passou 1 dia desde VC1 - UFCD 10792 - Programação ASP.Net Core MVC. Confirma se ficou tudo tratado.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1615,7 +1615,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Amanha, 26/05/2026, temos VC3 - 10791 as 18:00.",
+          "text": "EFA - Amanhã, 26/05/2026, há VC3 - UFCD 10791 - Desenvolvimento de aplicações web em JAVA às 18:00.",
           "rule": "20:00 no dia anterior",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1634,7 +1634,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos VC3 - 10791.",
+          "text": "EFA - Daqui a 30 min: VC3 - UFCD 10791 - Desenvolvimento de aplicações web em JAVA às 18:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1653,7 +1653,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Ja passou {{hours_since_event}} hora(s) desde VC3 - 10791. O periodo de teste esta a fechar.",
+          "text": "EFA - Já passou 1 dia desde VC3 - UFCD 10791 - Desenvolvimento de aplicações web em JAVA. Confirma se ficou tudo tratado.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1697,7 +1697,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Amanha, 27/05/2026, temos PRA as 10:00.",
+          "text": "EFA - Amanhã, 27/05/2026, há PRA às 10:00.",
           "rule": "20:00 no dia anterior",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1716,7 +1716,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos PRA.",
+          "text": "EFA - Daqui a 30 min: PRA às 10:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1760,7 +1760,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Amanha, 29/05/2026, temos VC3 - 10795 as 13:00.",
+          "text": "EFA - Amanhã, 29/05/2026, há VC3 - UFCD 10795 - Segurança no desenvolvimento de software às 13:00.",
           "rule": "20:00 no dia anterior",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1779,7 +1779,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos VC3 - 10795.",
+          "text": "EFA - Daqui a 30 min: VC3 - UFCD 10795 - Segurança no desenvolvimento de software às 13:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1798,7 +1798,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Ja passou {{hours_since_event}} hora(s) desde VC3 - 10795. O periodo de teste esta a fechar.",
+          "text": "EFA - Já passou 1 dia desde VC3 - UFCD 10795 - Segurança no desenvolvimento de software. Confirma se ficou tudo tratado.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1842,7 +1842,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Amanha, 29/05/2026, temos VC3 - 10789 as 14:00.",
+          "text": "EFA - Amanhã, 29/05/2026, há VC3 - UFCD 10789 - Metodologias de desenvolvimento de software às 14:00.",
           "rule": "20:00 no dia anterior",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1861,7 +1861,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Daqui a 30 min temos VC3 - 10789.",
+          "text": "EFA - Daqui a 30 min: VC3 - UFCD 10789 - Metodologias de desenvolvimento de software às 14:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1880,7 +1880,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Ja passou {{hours_since_event}} hora(s) desde VC3 - 10789. O periodo de teste esta a fechar.",
+          "text": "EFA - Já passou 1 dia desde VC3 - UFCD 10789 - Metodologias de desenvolvimento de software. Confirma se ficou tudo tratado.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1924,7 +1924,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Agora e a hora de AS - 10795. Hoje tem de estar tudo entregue.",
+          "text": "EFA - AS - UFCD 10795 - Segurança no desenvolvimento de software em 31/05/2026 às 19:00.",
           "rule": "Na hora do AS",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1968,7 +1968,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "Agora e a hora de AS - 10789. Hoje tem de estar tudo entregue.",
+          "text": "EFA - AS - UFCD 10789 - Metodologias de desenvolvimento de software em 31/05/2026 às 20:00.",
           "rule": "Na hora do AS",
           "metadata": {
             "migratedFrom": "lume-hub",

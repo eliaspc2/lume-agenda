@@ -20,7 +20,12 @@ export async function createApp({ rootPath = process.cwd(), gateway = null, logg
     (config.settings.whatsapp.enabled
       ? new BaileysGateway({ authDir: config.settings.whatsapp.authDir, logger })
       : new MockWhatsAppGateway());
-  const scheduler = new AlertScheduler({ calendarStore, whatsappGateway, logger });
+  const scheduler = new AlertScheduler({
+    calendarStore,
+    whatsappGateway,
+    logger,
+    maxAlertLatenessMinutes: config.settings.scheduler?.maxAlertLatenessMinutes,
+  });
   const responder = new AssistantResponder({ config, groupStore, calendarStore });
 
   return {

@@ -11,6 +11,8 @@
     "start": "node ./src/runtime/main.js",
     "cli": "node ./src/cli/main.js",
     "migrate:lumehub": "node ./scripts/migrate-from-lumehub.js",
+    "report:notifications": "node ./scripts/list-notifications.js",
+    "standardize:alerts": "node ./scripts/standardize-course-alerts.js",
     "test": "node --test ./tests/*.test.js"
   },
   "dependencies": {

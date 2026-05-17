@@ -1,0 +1,105 @@
+import { readJson } from '../storage/json-store.js';
+
+const DEFAULT_COURSE_UNITS = {
+  schemaVersion: 1,
+  courses: {},
+};
+
+const UNIT_CODE_PATTERN = /\b(?:UC|UFCD)?\s*(\d{4,5})\b/iu;
+
+export async function loadCourseUnits(paths) {
+  return readJson(`${paths.courseRoot}/course-units.json`, DEFAULT_COURSE_UNITS);
+}
+
+export function buildStandardAlertText({ courseId, event, alert, courseUnits }) {
+  const course = courseUnits.courses?.[courseId] ?? {};
+  const startsAt = new Date(event.startsAt);
+  const eventLabel = buildEventLabel({ courseId, title: event.title, course });
+  const date = formatDate(startsAt);
+  const time = formatTime(startsAt);
+
+  if (isDayBeforeAlert(alert)) {
+    return `${courseId} - Amanhã, ${date}, há ${eventLabel} às ${time}.`;
+  }
+
+  if (isSameDayAlert(alert)) {
+    return `${courseId} - Hoje, ${date}, há ${eventLabel} às ${time}.`;
+  }
+
+  if (isThirtyMinuteAlert(alert)) {
+    const linkLine = course.meetUrl ? `\nLink: ${course.meetUrl}` : '';
+    return `${courseId} - Daqui a 30 min: ${eventLabel} às ${time}.${linkLine}`;
+  }
+
+  if (isDayAfterAlert(alert)) {
+    return `${courseId} - Já passou 1 dia desde ${eventLabel}. Confirma se ficou tudo tratado.`;
+  }
+
+  return `${courseId} - ${eventLabel} em ${date} às ${time}.`;
+}
+
+export function buildEventLabel({ courseId, title, course }) {
+  const unit = parseUnitToken(title);
+  const code = unit?.code ?? null;
+  const designation = code ? course.units?.[code] : null;
+  if (!code || !designation) {
+    return title;
+  }
+
+  const prefix = courseId === 'EFA' ? 'UFCD' : 'UC';
+  const session = title
+    .slice(0, unit.index)
+    .replace(/\s*[-–—]\s*$/u, '')
+    .trim();
+  const sessionPrefix = session ? `${session} - ` : '';
+  return `${sessionPrefix}${prefix} ${code} - ${designation}`;
+}
+
+export function extractUnitCode(title) {
+  return parseUnitToken(title)?.code ?? null;
+}
+
+export function parseUnitToken(title) {
+  const match = UNIT_CODE_PATTERN.exec(title);
+  if (!match) {
+    return null;
+  }
+
+  return {
+    code: match[1],
+    index: match.index,
+  };
+}
+
+export function isDayBeforeAlert(alert) {
+  return /dia anterior|1 dia\(s\) antes|24h antes/iu.test(alert.rule ?? '');
+}
+
+export function isThirtyMinuteAlert(alert) {
+  return /30\s*min/iu.test(alert.rule ?? '');
+}
+
+export function isSameDayAlert(alert) {
+  return /pr[oó]prio dia|same-day/iu.test(alert.rule ?? '');
+}
+
+export function isDayAfterAlert(alert) {
+  return /24h depois|1 dia depois/iu.test(alert.rule ?? '');
+}
+
+function formatDate(value) {
+  return value.toLocaleDateString('pt-PT', {
+    timeZone: 'Europe/Lisbon',
+    day: '2-digit',
+    month: '2-digit',
+    year: 'numeric',
+  });
+}
+
+function formatTime(value) {
+  return value.toLocaleTimeString('pt-PT', {
+    timeZone: 'Europe/Lisbon',
+    hour: '2-digit',
+    minute: '2-digit',
+  });
+}

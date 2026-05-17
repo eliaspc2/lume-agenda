@@ -1,0 +1,100 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+
+import { buildStandardAlertText } from '../src/calendar/alert-text.js';
+
+const courseUnits = {
+  courses: {
+    EFA: {
+      meetUrl: 'https://meet.google.com/zww-omaj-ihr?pli=1',
+      units: {
+        10795: 'Segurança no desenvolvimento de software',
+      },
+    },
+    CET: {
+      meetUrl: 'https://meet.google.com/aep-ejqq-rbz',
+      units: {
+        '00602': 'Modelar bases de dados relacionais',
+      },
+    },
+  },
+};
+
+test('standard EFA alerts include unit designation and Meet link for 30 min alert', () => {
+  const event = {
+    title: 'VC2 - 10795',
+    startsAt: '2026-05-22T10:00:00.000Z',
+  };
+
+  assert.equal(
+    buildStandardAlertText({
+      courseId: 'EFA',
+      event,
+      alert: { rule: '20:00 no dia anterior' },
+      courseUnits,
+    }),
+    'EFA - Amanhã, 22/05/2026, há VC2 - UFCD 10795 - Segurança no desenvolvimento de software às 11:00.',
+  );
+  assert.equal(
+    buildStandardAlertText({
+      courseId: 'EFA',
+      event,
+      alert: { rule: '30 min antes' },
+      courseUnits,
+    }),
+    'EFA - Daqui a 30 min: VC2 - UFCD 10795 - Segurança no desenvolvimento de software às 11:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1',
+  );
+  assert.equal(
+    buildStandardAlertText({
+      courseId: 'EFA',
+      event,
+      alert: { rule: '24h depois' },
+      courseUnits,
+    }),
+    'EFA - Já passou 1 dia desde VC2 - UFCD 10795 - Segurança no desenvolvimento de software. Confirma se ficou tudo tratado.',
+  );
+});
+
+test('standard CET alerts preserve leading zero UC codes', () => {
+  const event = {
+    title: 'VC0 UC00602',
+    startsAt: '2026-05-20T20:00:00.000Z',
+  };
+
+  assert.equal(
+    buildStandardAlertText({
+      courseId: 'CET',
+      event,
+      alert: { rule: '30 min antes' },
+      courseUnits,
+    }),
+    'CET - Daqui a 30 min: VC0 - UC 00602 - Modelar bases de dados relacionais às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz',
+  );
+});
+
+test('standard CET alerts avoid duplicating existing long titles', () => {
+  const event = {
+    title: 'CV4 — UC00631 Planear e instalar a infraestrutura de redes locais',
+    startsAt: '2026-04-30T20:00:00.000Z',
+  };
+  const units = {
+    courses: {
+      CET: {
+        meetUrl: 'https://meet.google.com/aep-ejqq-rbz',
+        units: {
+          '00631': 'Planear e instalar a infraestrutura de redes locais',
+        },
+      },
+    },
+  };
+
+  assert.equal(
+    buildStandardAlertText({
+      courseId: 'CET',
+      event,
+      alert: { rule: '17:00 no proprio dia' },
+      courseUnits: units,
+    }),
+    'CET - Hoje, 30/04/2026, há CV4 - UC 00631 - Planear e instalar a infraestrutura de redes locais às 21:00.',
+  );
+});

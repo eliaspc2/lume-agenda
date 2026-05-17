@@ -1,8 +1,9 @@
 export class AlertScheduler {
-  constructor({ calendarStore, whatsappGateway, logger = console }) {
+  constructor({ calendarStore, whatsappGateway, logger = console, maxAlertLatenessMinutes = 180 }) {
     this.calendarStore = calendarStore;
     this.whatsappGateway = whatsappGateway;
     this.logger = logger;
+    this.maxAlertLatenessMs = maxAlertLatenessMinutes * 60 * 1000;
     this.running = false;
   }
 
@@ -19,20 +20,24 @@ export class AlertScheduler {
       const dueAlerts = await this.calendarStore.dueAlerts(now);
 
       for (const { group, event, alert } of dueAlerts) {
+        const ownerId = event.courseId ?? group.jid;
+        const ownerType = event.courseId ? 'course' : 'group';
+
         try {
+          if (this.isStale(alert, now)) {
+            throw new Error('stale_alert_expired');
+          }
+
           const result = await this.whatsappGateway.sendText({
             chatJid: group.jid,
             text: alert.text || event.message,
             idempotencyKey: `${alert.alertId}:${group.jid}`,
           });
-          await this.calendarStore.markAlertSent(group.jid, event.eventId, alert.alertId, {
-            ...result,
-            courseId: event.courseId ?? null,
-          }, now);
+          await this.calendarStore.markAlertSent(ownerId, event.eventId, alert.alertId, result, now, ownerType);
           sent += 1;
           this.logger.info?.('[scheduler] sent', { groupJid: group.jid, eventId: event.eventId, alertId: alert.alertId });
         } catch (error) {
-          await this.calendarStore.markAlertFailed(group.jid, event.eventId, alert.alertId, error, now);
+          await this.calendarStore.markAlertFailed(ownerId, event.eventId, alert.alertId, error, now, ownerType);
           failed += 1;
           this.logger.error?.('[scheduler] failed', { groupJid: group.jid, eventId: event.eventId, alertId: alert.alertId, error });
         }
@@ -42,5 +47,9 @@ export class AlertScheduler {
     } finally {
       this.running = false;
     }
+  }
+
+  isStale(alert, now) {
+    return now.getTime() - Date.parse(alert.sendAt) > this.maxAlertLatenessMs;
   }
 }

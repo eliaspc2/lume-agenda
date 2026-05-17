@@ -3,6 +3,7 @@ import { randomUUID } from 'node:crypto';
 import { courseCalendarPath, groupCalendarPath } from '../config/paths.js';
 import { buildDefaultAlertMessage } from '../assistant/response-style.js';
 import { readJson, writeJson } from '../storage/json-store.js';
+import { buildStandardAlertText, loadCourseUnits } from './alert-text.js';
 import { buildAlertSendAt, buildPolicyAlertSendAt, ensureValidDate, parseAlertTokens } from './time.js';
 
 const EMPTY_CALENDAR = {
@@ -61,6 +62,20 @@ export class CalendarStore {
         rule: token,
       })),
     };
+
+    if (input.courseId) {
+      const courseUnits = await loadCourseUnits(this.paths);
+      event.alerts = event.alerts.map((alert) => ({
+        ...alert,
+        text: buildStandardAlertText({ courseId: input.courseId, event, alert, courseUnits }),
+      }));
+      event.message = buildStandardAlertText({
+        courseId: input.courseId,
+        event,
+        alert: { rule: 'evento' },
+        courseUnits,
+      });
+    }
 
     calendar.events.push(event);
     calendar.events.sort((left, right) => left.startsAt.localeCompare(right.startsAt));
@@ -125,24 +140,60 @@ export class CalendarStore {
     return due;
   }
 
-  async markAlertSent(groupJid, eventId, alertId, result, now = new Date()) {
-    return this.updateAlert(result.courseId ?? groupJid, eventId, alertId, (alert) => ({
+  async prunePastEvents({ olderThanDays = 7, now = new Date() } = {}) {
+    const cutoff = now.getTime() - olderThanDays * 24 * 60 * 60 * 1000;
+    const result = {
+      removed: 0,
+      calendars: [],
+    };
+
+    const groups = await this.readGroups();
+    for (const group of groups.groups) {
+      const removed = await this.pruneCalendar({
+        ownerId: group.jid,
+        ownerType: 'group',
+        cutoff,
+      });
+      if (removed > 0) {
+        result.calendars.push({ ownerType: 'group', ownerId: group.jid, removed });
+        result.removed += removed;
+      }
+    }
+
+    const courses = await this.readCourses();
+    for (const course of courses.courses) {
+      const removed = await this.pruneCalendar({
+        ownerId: course.courseId,
+        ownerType: 'course',
+        cutoff,
+      });
+      if (removed > 0) {
+        result.calendars.push({ ownerType: 'course', ownerId: course.courseId, removed });
+        result.removed += removed;
+      }
+    }
+
+    return result;
+  }
+
+  async markAlertSent(ownerId, eventId, alertId, result, now = new Date(), ownerType = 'group') {
+    return this.updateAlert(ownerId, eventId, alertId, (alert) => ({
       ...alert,
       status: 'sent',
       sentAt: now.toISOString(),
       failedAt: null,
       error: null,
       whatsAppMessageId: result.messageId ?? null,
-    }), result.courseId ? 'course' : 'group');
+    }), ownerType);
   }
 
-  async markAlertFailed(groupJid, eventId, alertId, error, now = new Date()) {
-    return this.updateAlert(groupJid, eventId, alertId, (alert) => ({
+  async markAlertFailed(ownerId, eventId, alertId, error, now = new Date(), ownerType = 'group') {
+    return this.updateAlert(ownerId, eventId, alertId, (alert) => ({
       ...alert,
       status: 'failed',
       failedAt: now.toISOString(),
       error: error instanceof Error ? error.message : String(error),
-    }));
+    }), ownerType);
   }
 
   async nextEventsForGroup(groupJid, now = new Date(), limit = 5) {
@@ -198,6 +249,23 @@ export class CalendarStore {
       await this.writeCalendar(ownerId, calendar);
     }
     return event.alerts[index];
+  }
+
+  async pruneCalendar({ ownerId, ownerType, cutoff }) {
+    const calendar = ownerType === 'course' ? await this.readCourseCalendar(ownerId) : await this.readCalendar(ownerId);
+    const before = calendar.events.length;
+    calendar.events = calendar.events.filter((event) => Date.parse(event.startsAt) >= cutoff);
+    const removed = before - calendar.events.length;
+
+    if (removed > 0) {
+      if (ownerType === 'course') {
+        await this.writeCourseCalendar(ownerId, calendar);
+      } else {
+        await this.writeCalendar(ownerId, calendar);
+      }
+    }
+
+    return removed;
   }
 }
 
