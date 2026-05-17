@@ -1,0 +1,3 @@
+# One phone number or WhatsApp JID.
+# Example:
+# +351910000000

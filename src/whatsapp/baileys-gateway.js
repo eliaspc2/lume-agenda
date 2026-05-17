@@ -1,0 +1,169 @@
+import {
+  DisconnectReason,
+  fetchLatestBaileysVersion,
+  makeWASocket,
+  useMultiFileAuthState,
+} from '@whiskeysockets/baileys';
+import QRCode from 'qrcode';
+
+export class BaileysGateway {
+  constructor({ authDir, logger = console }) {
+    this.authDir = authDir;
+    this.logger = logger;
+    this.inboundListeners = new Set();
+    this.socket = null;
+    this.selfJids = [];
+    this.started = false;
+  }
+
+  async start() {
+    if (this.started) {
+      return;
+    }
+
+    this.started = true;
+    await this.connect();
+  }
+
+  async stop() {
+    this.started = false;
+    this.socket?.end?.();
+    this.socket = null;
+  }
+
+  async sendText(input) {
+    if (!this.socket) {
+      throw new Error('WhatsApp socket is not connected.');
+    }
+
+    const result = await this.socket.sendMessage(
+      input.chatJid,
+      { text: input.text },
+      input.messageId ? { messageId: input.messageId } : undefined,
+    );
+
+    return {
+      messageId: result?.key?.id ?? input.messageId ?? `wa_${Date.now()}`,
+      chatJid: input.chatJid,
+      acceptedAt: new Date().toISOString(),
+      idempotencyKey: input.idempotencyKey,
+    };
+  }
+
+  subscribeInbound(listener) {
+    this.inboundListeners.add(listener);
+    return () => this.inboundListeners.delete(listener);
+  }
+
+  async getSelfJids() {
+    return this.selfJids;
+  }
+
+  async connect() {
+    const { state, saveCreds } = await useMultiFileAuthState(this.authDir);
+    const { version } = await fetchLatestBaileysVersion();
+    const socket = makeWASocket({
+      auth: state,
+      version,
+      printQRInTerminal: false,
+      browser: ['Lume Agenda', 'Chrome', '1.0.0'],
+    });
+    this.socket = socket;
+
+    socket.ev.on('creds.update', saveCreds);
+    socket.ev.on('connection.update', async (update) => {
+      if (update.qr) {
+        this.logger.info(await QRCode.toString(update.qr, { type: 'terminal', small: true }));
+      }
+
+      if (update.connection === 'open') {
+        this.selfJids = [socket.user?.id, socket.user?.lid].filter(Boolean).map(normaliseJid);
+        this.logger.info('[whatsapp] open');
+      }
+
+      if (update.connection === 'close') {
+        const statusCode = update.lastDisconnect?.error?.output?.statusCode;
+        const shouldReconnect = this.started && statusCode !== DisconnectReason.loggedOut;
+        this.logger.warn('[whatsapp] closed', { statusCode, shouldReconnect });
+
+        if (shouldReconnect) {
+          setTimeout(() => {
+            if (this.started) {
+              void this.connect().catch((error) => this.logger.error('[whatsapp] reconnect failed', error));
+            }
+          }, 5000);
+        }
+      }
+    });
+
+    socket.ev.on('messages.upsert', ({ messages }) => {
+      for (const raw of messages) {
+        const normalized = normalizeInbound(raw);
+        if (!normalized || normalized.fromMe) {
+          continue;
+        }
+
+        for (const listener of this.inboundListeners) {
+          void listener(normalized);
+        }
+      }
+    });
+  }
+}
+
+function normalizeInbound(raw) {
+  const message = unwrapMessage(raw.message);
+  const text = message?.conversation ?? message?.extendedTextMessage?.text ?? imageOrVideoCaption(message);
+  const chatJid = raw.key?.remoteJid;
+  const messageId = raw.key?.id;
+
+  if (!chatJid || !messageId || !text) {
+    return null;
+  }
+
+  const isGroup = chatJid.endsWith('@g.us');
+  const contextInfo = message?.extendedTextMessage?.contextInfo
+    ?? message?.imageMessage?.contextInfo
+    ?? message?.videoMessage?.contextInfo
+    ?? {};
+
+  return {
+    messageId,
+    chatJid: normaliseJid(chatJid),
+    participantJid: normaliseJid(raw.key?.participant ?? chatJid),
+    groupJid: isGroup ? normaliseJid(chatJid) : undefined,
+    fromMe: raw.key?.fromMe === true,
+    text,
+    timestamp: new Date(Number(raw.messageTimestamp ?? Date.now() / 1000) * 1000).toISOString(),
+    pushName: raw.pushName,
+    mentionedJids: (contextInfo.mentionedJid ?? []).map(normaliseJid),
+    quotedMessageId: contextInfo.stanzaId,
+    quotedParticipantJid: contextInfo.participant ? normaliseJid(contextInfo.participant) : undefined,
+  };
+}
+
+function unwrapMessage(message) {
+  return message?.ephemeralMessage?.message
+    ?? message?.viewOnceMessage?.message
+    ?? message?.viewOnceMessageV2?.message
+    ?? message?.documentWithCaptionMessage?.message
+    ?? message;
+}
+
+function imageOrVideoCaption(message) {
+  return message?.imageMessage?.caption ?? message?.videoMessage?.caption ?? null;
+}
+
+export function normaliseJid(value) {
+  const trimmed = String(value ?? '').trim();
+  if (!trimmed) {
+    return '';
+  }
+
+  const at = trimmed.indexOf('@');
+  if (at < 0) {
+    return trimmed;
+  }
+
+  return `${trimmed.slice(0, at).replace(/:\d+$/u, '')}@${trimmed.slice(at + 1).toLowerCase()}`;
+}

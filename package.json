@@ -1,0 +1,25 @@
+{
+  "name": "lume-agenda",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "WhatsApp scheduling runtime managed by Codex.",
+  "bin": {
+    "lume-agenda": "./src/cli/main.js"
+  },
+  "scripts": {
+    "start": "node ./src/runtime/main.js",
+    "cli": "node ./src/cli/main.js",
+    "test": "node --test ./tests/*.test.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "7.0.0-rc.9",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "@types/node": "^24.12.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

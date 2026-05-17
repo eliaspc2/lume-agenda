@@ -1,0 +1,12 @@
+{
+  "timeZone": "Europe/Lisbon",
+  "tickIntervalMs": 60000,
+  "whatsapp": {
+    "enabled": true,
+    "authDir": "data/runtime/whatsapp-auth"
+  },
+  "assistant": {
+    "nameTags": ["@lume", "@lumehub"],
+    "maxGroupEvents": 5
+  }
+}
