@@ -34,6 +34,7 @@ export class GroupStore {
     const next = {
       jid: input.jid.trim(),
       name: input.name.trim(),
+      courseId: input.courseId?.trim().toUpperCase() || existing?.courseId || null,
       enabled: input.enabled ?? true,
       createdAt: existing?.createdAt ?? new Date().toISOString(),
       updatedAt: new Date().toISOString(),

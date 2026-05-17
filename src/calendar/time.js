@@ -12,6 +12,23 @@ export function buildAlertSendAt(eventAt, token) {
   return new Date(new Date(eventAt).getTime() - amount * multiplier).toISOString();
 }
 
+export function buildPolicyAlertSendAt(eventAt, policy) {
+  const eventDate = ensureValidDate(eventAt, 'eventAt');
+  const [hours, minutes] = String(policy.time ?? '09:00').split(':').map((part) => Number.parseInt(part, 10));
+  if (!Number.isInteger(hours) || !Number.isInteger(minutes)) {
+    throw new Error(`Invalid alert policy time: ${policy.time}`);
+  }
+
+  const sendAt = new Date(eventDate);
+  sendAt.setHours(hours, minutes, 0, 0);
+
+  if (policy.kind === 'previous_day_time') {
+    sendAt.setDate(sendAt.getDate() - 1);
+  }
+
+  return sendAt.toISOString();
+}
+
 export function parseAlertTokens(value) {
   return String(value ?? '24h,30m')
     .split(',')

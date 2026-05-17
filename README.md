@@ -53,7 +53,7 @@ npm run cli -- status
 Adicionar grupo:
 
 ```bash
-npm run cli -- group add --jid "120363xxx@g.us" --name "Turma A"
+npm run cli -- group add --jid "120363xxx@g.us" --name "Turma A" --course EFA
 ```
 
 Definir prompt do grupo:
@@ -67,6 +67,27 @@ Adicionar evento com alertas:
 ```bash
 npm run cli -- event add --group "120363xxx@g.us" --title "Aula" --at "2026-05-20T09:00:00+01:00" --message "Lembrete da aula." --alerts "24h,30m"
 ```
+
+Adicionar evento ao calendario principal do curso:
+
+```bash
+npm run cli -- event add --course EFA --title "Aula" --at "2026-05-20T09:00:00+01:00" --message "Lembrete da aula."
+```
+
+Regras-base ja configuradas:
+
+- `EFA`: alerta no dia anterior as 20:00
+- `CET`: alerta no proprio dia as 17:00
+
+Ver calendarios principais:
+
+```bash
+npm run cli -- course list
+```
+
+Comparacao de tamanho com o LumeHub:
+
+- ver [docs/size-comparison.md](docs/size-comparison.md)
 
 Executar um tick manual:
 

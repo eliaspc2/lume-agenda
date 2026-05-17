@@ -13,6 +13,7 @@ export function resolvePaths(rootPath = process.cwd()) {
     adminPhonePath: resolve(configRoot, 'admin-phone.txt'),
     groupsPath: resolve(dataRoot, 'groups', 'groups.json'),
     groupRoot: resolve(dataRoot, 'groups'),
+    courseRoot: resolve(dataRoot, 'courses'),
     runtimeRoot: resolve(dataRoot, 'runtime'),
   };
 }
@@ -27,6 +28,14 @@ export function groupPromptPath(paths, groupJid) {
 
 export function groupCalendarPath(paths, groupJid) {
   return resolve(groupDirectoryPath(paths, groupJid), 'calendar.json');
+}
+
+export function courseDirectoryPath(paths, courseId) {
+  return resolve(paths.courseRoot, String(courseId).trim().toUpperCase());
+}
+
+export function courseCalendarPath(paths, courseId) {
+  return resolve(courseDirectoryPath(paths, courseId), 'calendar.json');
 }
 
 export function safeGroupDirectoryName(groupJid) {

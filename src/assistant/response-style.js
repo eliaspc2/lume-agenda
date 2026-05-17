@@ -1,0 +1,55 @@
+import { readText } from '../storage/json-store.js';
+
+export async function loadResponseStyle(paths) {
+  return {
+    sourcePath: `${paths.configRoot}/response-style.md`,
+    content: await readText(`${paths.configRoot}/response-style.md`, DEFAULT_RESPONSE_STYLE),
+    rules: DEFAULT_RESPONSE_STYLE_RULES,
+  };
+}
+
+export function buildDefaultAlertMessage({ title, startsAt, groupName = null }) {
+  const when = formatPtDateTime(startsAt);
+  const target = groupName ? ` no grupo ${groupName}` : '';
+  return `Lembrete${target}: ${title} em ${when}.`;
+}
+
+export function buildNoEventsReply(groupName) {
+  return `Nao tenho proximos eventos registados para ${groupName}.`;
+}
+
+export function buildAdminStatusReply(groupCount) {
+  return `Lume Agenda ativo. Grupos configurados: ${groupCount}.`;
+}
+
+export function buildAdminFallbackReply() {
+  return 'Admin reconhecido. Posso consultar status, grupos e agenda. A gestao completa fica por Codex.';
+}
+
+export function formatEventLine(event) {
+  return `- ${formatPtDateTime(event.startsAt)}: ${event.title}`;
+}
+
+export function formatPtDateTime(value) {
+  return new Date(value).toLocaleString('pt-PT', {
+    dateStyle: 'short',
+    timeStyle: 'short',
+    timeZone: 'Europe/Lisbon',
+  });
+}
+
+const DEFAULT_RESPONSE_STYLE_RULES = {
+  language: 'pt-PT',
+  maxTone: 'curto_objetivo_humano',
+  agendaTone: 'clareza_precisao_utilidade',
+  groupHumor: 'leve_seguro_quando_nao_for_agenda',
+};
+
+const DEFAULT_RESPONSE_STYLE = [
+  'Responder em Portugues de Portugal.',
+  'Ser curto, objetivo e humano.',
+  'Em agenda, priorizar clareza, precisao e utilidade.',
+  'Em grupos, humor leve so fora de temas de calendario.',
+  'Nao inventar datas, horas, grupos, JIDs, permissoes ou eventos.',
+  'Alertas devem incluir sempre a data/hora do acontecimento.',
+].join('\n');

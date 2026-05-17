@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "courses": [
+    {
+      "courseId": "EFA",
+      "name": "Curso EFA",
+      "enabled": true,
+      "defaultAlertPolicy": {
+        "kind": "previous_day_time",
+        "time": "20:00",
+        "label": "Dia anterior as 20:00"
+      }
+    },
+    {
+      "courseId": "CET",
+      "name": "Curso CET",
+      "enabled": true,
+      "defaultAlertPolicy": {
+        "kind": "same_day_time",
+        "time": "17:00",
+        "label": "Proprio dia as 17:00"
+      }
+    }
+  ]
+}

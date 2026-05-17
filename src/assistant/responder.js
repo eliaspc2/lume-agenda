@@ -1,3 +1,10 @@
+import {
+  buildAdminFallbackReply,
+  buildAdminStatusReply,
+  buildNoEventsReply,
+  formatEventLine,
+} from './response-style.js';
+
 export class AssistantResponder {
   constructor({ config, groupStore, calendarStore }) {
     this.config = config;
@@ -18,7 +25,7 @@ export class AssistantResponder {
 
     if (text.includes('status')) {
       const groups = await this.groupStore.listGroups();
-      return `Lume Agenda ativo. Grupos configurados: ${groups.length}.`;
+      return buildAdminStatusReply(groups.length);
     }
 
     if (text.includes('grupos')) {
@@ -28,7 +35,7 @@ export class AssistantResponder {
         : 'Ainda nao ha grupos configurados.';
     }
 
-    return 'Admin reconhecido. Posso consultar status, grupos e agenda. A gestao completa fica por Codex.';
+    return buildAdminFallbackReply();
   }
 
   async buildGroupReply(message) {
@@ -43,20 +50,12 @@ export class AssistantResponder {
       this.config.settings.assistant.maxGroupEvents,
     );
     if (events.length === 0) {
-      return 'Nao tenho proximos eventos registados para este grupo.';
+      return buildNoEventsReply(group.name);
     }
 
     return [
       `Proximos eventos de ${group.name}:`,
-      ...events.map((event) => `- ${formatPtDate(event.startsAt)}: ${event.title}`),
+      ...events.map(formatEventLine),
     ].join('\n');
   }
-}
-
-function formatPtDate(value) {
-  return new Date(value).toLocaleString('pt-PT', {
-    dateStyle: 'short',
-    timeStyle: 'short',
-    timeZone: 'Europe/Lisbon',
-  });
 }

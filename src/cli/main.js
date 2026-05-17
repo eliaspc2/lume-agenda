@@ -37,6 +37,18 @@ async function run(command, subcommand, args, app) {
     return app.groupStore.addGroup({
       jid: requireArg(args, 'jid'),
       name: requireArg(args, 'name'),
+      courseId: args.course,
+    });
+  }
+
+  if (command === 'course' && subcommand === 'list') {
+    return app.courseStore.listCourses();
+  }
+
+  if (command === 'course' && subcommand === 'add') {
+    return app.courseStore.upsertCourse({
+      courseId: requireArg(args, 'id'),
+      name: requireArg(args, 'name'),
     });
   }
 
@@ -45,17 +57,30 @@ async function run(command, subcommand, args, app) {
   }
 
   if (command === 'event' && subcommand === 'add') {
-    await app.groupStore.requireGroup(requireArg(args, 'group'));
+    const groupJid = args.group;
+    const courseId = args.course;
+    if (!groupJid && !courseId) {
+      throw new Error('Missing --group or --course');
+    }
+    const course = courseId ? await app.courseStore.requireCourse(courseId) : null;
+    const group = groupJid ? await app.groupStore.requireGroup(groupJid) : null;
     return app.calendarStore.addEvent({
-      groupJid: requireArg(args, 'group'),
+      groupJid,
+      courseId: course?.courseId ?? null,
+      groupName: course?.name ?? group?.name ?? null,
       title: requireArg(args, 'title'),
       startsAt: requireArg(args, 'at'),
       message: args.message,
-      alerts: args.alerts ?? '24h,30m',
+      alerts: args.alerts,
+      defaultAlertPolicy: course && !args.alerts ? course.defaultAlertPolicy : null,
     });
   }
 
   if (command === 'event' && subcommand === 'list') {
+    if (args.course) {
+      return (await app.calendarStore.readCourseCalendar(args.course)).events;
+    }
+
     return app.calendarStore.listEvents(requireArg(args, 'group'));
   }
 
@@ -70,11 +95,15 @@ function help() {
   return {
     commands: [
       'status',
+      'course list',
+      'course add --id EFA --name <name>',
       'group list',
-      'group add --jid <jid> --name <name>',
+      'group add --jid <jid> --name <name> [--course EFA|CET]',
       'group prompt --jid <jid> --file <prompt.md>',
+      'event add --course EFA --title <title> --at <iso> --message <text>',
       'event add --group <jid> --title <title> --at <iso> --message <text> --alerts 24h,30m',
       'event list --group <jid>',
+      'event list --course EFA',
       'tick',
       'start: npm start',
     ],

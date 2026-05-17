@@ -1,8 +1,9 @@
 import { randomUUID } from 'node:crypto';
 
-import { groupCalendarPath } from '../config/paths.js';
+import { courseCalendarPath, groupCalendarPath } from '../config/paths.js';
+import { buildDefaultAlertMessage } from '../assistant/response-style.js';
 import { readJson, writeJson } from '../storage/json-store.js';
-import { buildAlertSendAt, ensureValidDate, parseAlertTokens } from './time.js';
+import { buildAlertSendAt, buildPolicyAlertSendAt, ensureValidDate, parseAlertTokens } from './time.js';
 
 const EMPTY_CALENDAR = {
   schemaVersion: 1,
@@ -24,13 +25,21 @@ export class CalendarStore {
 
   async addEvent(input) {
     ensureValidDate(input.startsAt, 'startsAt');
-    const calendar = await this.readCalendar(input.groupJid);
+    const calendar = input.courseId
+      ? await this.readCourseCalendar(input.courseId)
+      : await this.readCalendar(input.groupJid);
     const eventId = input.eventId ?? `event_${randomUUID()}`;
-    const message = input.message?.trim() || defaultMessage(input.title, input.startsAt);
-    const alertTokens = parseAlertTokens(input.alerts);
+    const message = input.message?.trim() || buildDefaultAlertMessage({
+      title: input.title,
+      startsAt: input.startsAt,
+      groupName: input.groupName ?? null,
+    });
+    const alertTokens = input.defaultAlertPolicy ? [] : parseAlertTokens(input.alerts);
     const event = {
       eventId,
-      groupJid: input.groupJid,
+      groupJid: input.groupJid ?? null,
+      courseId: input.courseId ?? null,
+      targetGroupJids: input.targetGroupJids ?? [],
       title: input.title.trim(),
       startsAt: new Date(input.startsAt).toISOString(),
       message,
@@ -38,7 +47,9 @@ export class CalendarStore {
       createdAt: new Date().toISOString(),
       updatedAt: new Date().toISOString(),
       metadata: input.metadata ?? {},
-      alerts: alertTokens.map((token) => ({
+      alerts: input.defaultAlertPolicy
+        ? [buildPolicyAlert(input.startsAt, input.defaultAlertPolicy, message)]
+        : alertTokens.map((token) => ({
         alertId: `alert_${randomUUID()}`,
         sendAt: buildAlertSendAt(input.startsAt, token),
         status: 'pending',
@@ -53,7 +64,11 @@ export class CalendarStore {
 
     calendar.events.push(event);
     calendar.events.sort((left, right) => left.startsAt.localeCompare(right.startsAt));
-    await this.writeCalendar(input.groupJid, calendar);
+    if (input.courseId) {
+      await this.writeCourseCalendar(input.courseId, calendar);
+    } else {
+      await this.writeCalendar(input.groupJid, calendar);
+    }
     return event;
   }
 
@@ -77,19 +92,48 @@ export class CalendarStore {
       }
     }
 
+    const courses = await this.readCourses();
+    for (const course of courses.courses) {
+      if (course.enabled === false) {
+        continue;
+      }
+
+      const calendar = await this.readCourseCalendar(course.courseId);
+      const targetGroups = groups.groups.filter((group) => group.enabled !== false && group.courseId === course.courseId);
+
+      for (const event of calendar.events) {
+        if (event.status !== 'active') {
+          continue;
+        }
+
+        const explicitTargets = new Set(event.targetGroupJids ?? []);
+        const eventTargets = explicitTargets.size > 0
+          ? targetGroups.filter((group) => explicitTargets.has(group.jid))
+          : targetGroups;
+
+        for (const alert of event.alerts) {
+          if (alert.status === 'pending' && Date.parse(alert.sendAt) <= now.getTime()) {
+            for (const group of eventTargets) {
+              due.push({ group, course, event, alert });
+            }
+          }
+        }
+      }
+    }
+
     due.sort((left, right) => left.alert.sendAt.localeCompare(right.alert.sendAt));
     return due;
   }
 
   async markAlertSent(groupJid, eventId, alertId, result, now = new Date()) {
-    return this.updateAlert(groupJid, eventId, alertId, (alert) => ({
+    return this.updateAlert(result.courseId ?? groupJid, eventId, alertId, (alert) => ({
       ...alert,
       status: 'sent',
       sentAt: now.toISOString(),
       failedAt: null,
       error: null,
       whatsAppMessageId: result.messageId ?? null,
-    }));
+    }), result.courseId ? 'course' : 'group');
   }
 
   async markAlertFailed(groupJid, eventId, alertId, error, now = new Date()) {
@@ -118,12 +162,24 @@ export class CalendarStore {
     await writeJson(groupCalendarPath(this.paths, groupJid), calendar);
   }
 
+  async readCourseCalendar(courseId) {
+    return readJson(courseCalendarPath(this.paths, courseId), EMPTY_CALENDAR);
+  }
+
+  async writeCourseCalendar(courseId, calendar) {
+    await writeJson(courseCalendarPath(this.paths, courseId), calendar);
+  }
+
   async readGroups() {
     return readJson(this.paths.groupsPath, { schemaVersion: 1, groups: [] });
   }
 
-  async updateAlert(groupJid, eventId, alertId, update) {
-    const calendar = await this.readCalendar(groupJid);
+  async readCourses() {
+    return readJson(`${this.paths.courseRoot}/courses.json`, { schemaVersion: 1, courses: [] });
+  }
+
+  async updateAlert(ownerId, eventId, alertId, update, ownerType = 'group') {
+    const calendar = ownerType === 'course' ? await this.readCourseCalendar(ownerId) : await this.readCalendar(ownerId);
     const event = calendar.events.find((candidate) => candidate.eventId === eventId);
     if (!event) {
       throw new Error(`Unknown event: ${eventId}`);
@@ -136,11 +192,25 @@ export class CalendarStore {
 
     event.alerts[index] = update(event.alerts[index]);
     event.updatedAt = new Date().toISOString();
-    await this.writeCalendar(groupJid, calendar);
+    if (ownerType === 'course') {
+      await this.writeCourseCalendar(ownerId, calendar);
+    } else {
+      await this.writeCalendar(ownerId, calendar);
+    }
     return event.alerts[index];
   }
 }
 
-function defaultMessage(title, startsAt) {
-  return `Lembrete: ${title} em ${new Date(startsAt).toLocaleString('pt-PT')}.`;
+function buildPolicyAlert(startsAt, policy, message) {
+  return {
+    alertId: `alert_${randomUUID()}`,
+    sendAt: buildPolicyAlertSendAt(startsAt, policy),
+    status: 'pending',
+    sentAt: null,
+    failedAt: null,
+    error: null,
+    whatsAppMessageId: null,
+    text: message,
+    rule: policy.label ?? `${policy.kind}:${policy.time}`,
+  };
 }

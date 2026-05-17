@@ -5,10 +5,20 @@ Source of truth lives under `data/`.
 Groups:
 
 ```text
+data/courses/courses.json
+data/courses/EFA/calendar.json
+data/courses/CET/calendar.json
 data/groups/groups.json
 data/groups/<group-jid>/prompt.md
 data/groups/<group-jid>/calendar.json
 ```
+
+For now there are two primary course calendars:
+
+- `EFA`
+- `CET`
+
+Groups can point to one course with `courseId`. Course events are sent to every enabled group assigned to that course unless explicit target groups are added later.
 
 Calendar file:
 

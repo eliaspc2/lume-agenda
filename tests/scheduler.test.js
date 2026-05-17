@@ -47,6 +47,64 @@ test('scheduler sends pending due alerts once', async () => {
   }
 });
 
+test('course calendar sends default EFA alert to enabled course groups', async () => {
+  const root = await mkdtemp(join(tmpdir(), 'lume-agenda-course-'));
+  try {
+    await mkdir(join(root, 'data', 'groups'), { recursive: true });
+    await mkdir(join(root, 'data', 'courses'), { recursive: true });
+    await writeFile(join(root, 'data', 'groups', 'groups.json'), JSON.stringify({ schemaVersion: 1, groups: [] }), 'utf8');
+    await writeFile(
+      join(root, 'data', 'courses', 'courses.json'),
+      JSON.stringify({
+        schemaVersion: 1,
+        courses: [
+          {
+            courseId: 'EFA',
+            name: 'Curso EFA',
+            enabled: true,
+            defaultAlertPolicy: {
+              kind: 'previous_day_time',
+              time: '20:00',
+              label: 'Dia anterior as 20:00',
+            },
+          },
+        ],
+      }),
+      'utf8',
+    );
+
+    const paths = resolvePaths(root);
+    const groupStore = new GroupStore(paths);
+    await groupStore.addGroup({ jid: '120363efa@g.us', name: 'EFA Grupo', courseId: 'EFA' });
+
+    const calendarStore = new CalendarStore(paths);
+    await calendarStore.addEvent({
+      courseId: 'EFA',
+      title: 'Aula EFA',
+      startsAt: '2026-05-20T10:00:00+01:00',
+      message: 'Lembrete EFA',
+      defaultAlertPolicy: {
+        kind: 'previous_day_time',
+        time: '20:00',
+        label: 'Dia anterior as 20:00',
+      },
+    });
+
+    const gateway = new MockWhatsAppGateway();
+    const scheduler = new AlertScheduler({ calendarStore, whatsappGateway: gateway, logger: silentLogger() });
+    const result = await scheduler.tick(new Date('2026-05-19T20:00:00+01:00'));
+
+    assert.equal(result.sent, 1);
+    assert.equal(gateway.sent[0].chatJid, '120363efa@g.us');
+    assert.equal(gateway.sent[0].text, 'Lembrete EFA');
+
+    const stored = await calendarStore.readCourseCalendar('EFA');
+    assert.equal(stored.events[0].alerts[0].status, 'sent');
+  } finally {
+    await rm(root, { recursive: true, force: true });
+  }
+});
+
 function silentLogger() {
   return {
     info() {},

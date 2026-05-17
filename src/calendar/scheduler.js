@@ -23,9 +23,12 @@ export class AlertScheduler {
           const result = await this.whatsappGateway.sendText({
             chatJid: group.jid,
             text: alert.text || event.message,
-            idempotencyKey: alert.alertId,
+            idempotencyKey: `${alert.alertId}:${group.jid}`,
           });
-          await this.calendarStore.markAlertSent(group.jid, event.eventId, alert.alertId, result, now);
+          await this.calendarStore.markAlertSent(group.jid, event.eventId, alert.alertId, {
+            ...result,
+            courseId: event.courseId ?? null,
+          }, now);
           sent += 1;
           this.logger.info?.('[scheduler] sent', { groupJid: group.jid, eventId: event.eventId, alertId: alert.alertId });
         } catch (error) {
