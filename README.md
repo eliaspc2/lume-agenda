@@ -89,6 +89,10 @@ Comparacao de tamanho com o LumeHub:
 
 - ver [docs/size-comparison.md](docs/size-comparison.md)
 
+Migração dos agendamentos do LumeHub:
+
+- ver [docs/lumehub-migration.md](docs/lumehub-migration.md)
+
 Executar um tick manual:
 
 ```bash

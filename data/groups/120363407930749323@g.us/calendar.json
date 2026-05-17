@@ -1,0 +1,597 @@
+{
+  "schemaVersion": 1,
+  "events": [
+    {
+      "eventId": "cb57ecfb-60dc-4fdd-a623-4ecdf505dce4",
+      "groupJid": "120363407930749323@g.us",
+      "courseId": null,
+      "targetGroupJids": [],
+      "title": "UC00524 — Desenvolver animação multimédia",
+      "startsAt": "2026-04-30T17:00:00.000Z",
+      "message": "Lembrete: UC00524 — Desenvolver animação multimédia em 30/04/26, 18:00.",
+      "status": "active",
+      "createdAt": "2026-04-30T17:00:00.000Z",
+      "updatedAt": "2026-05-17T16:42:08.069Z",
+      "metadata": {
+        "migratedFrom": "lume-hub",
+        "originalGroupJid": "120363407930749323@g.us",
+        "originalGroupLabel": "Animação Videojogos FMC 01",
+        "weekId": "2026-W18",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Importado do WA-notify. Disciplina legacy: UC00524. Mensagem legacy: Lembrete: amanhã começa UC00524 — Desenvolver animação multimédia. O evento vai ocorrer em 30/04/2026, às 18:00. Link: https://meet.google.com/shg-tecw-bvj",
+        "legacyImport": {
+          "source": "wa-notify",
+          "sourceFileName": "w18y2026.json",
+          "legacyWeekId": "w18y2026",
+          "legacyEventId": "cb57ecfb-60dc-4fdd-a623-4ecdf505dce4",
+          "sourceItemIds": [
+            "cb57ecfb-60dc-4fdd-a623-4ecdf505dce4"
+          ],
+          "sourceStatuses": [
+            "pending"
+          ],
+          "deleteAfterSend": true,
+          "discipline": "UC00524",
+          "messageSamples": [
+            "Lembrete: amanhã começa UC00524 — Desenvolver animação multimédia. O evento vai ocorrer em 30/04/2026, às 18:00. Link: https://meet.google.com/shg-tecw-bvj"
+          ]
+        }
+      },
+      "alerts": [
+        {
+          "alertId": "job-cb57ecfb-60dc-4fdd-a623-4ecdf505dce4-rule-cb57ecfb-60dc-4fdd-a623-4ecdf505dce4-fixed-1-18:00",
+          "sendAt": "2026-04-29T17:00:00.000Z",
+          "status": "sent",
+          "sentAt": "2026-04-29T17:00:53.430Z",
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Lembrete: amanhã começa UC00524 — Desenvolver animação multimédia. O evento vai ocorrer em 30/04/2026, às 18:00. Link: https://meet.google.com/shg-tecw-bvj",
+          "rule": "1 dia(s) antes as 18:00",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "waiting_confirmation",
+            "preparedAt": "2026-04-29T17:00:52.622Z",
+            "attempts": 1,
+            "ruleId": "rule-cb57ecfb-60dc-4fdd-a623-4ecdf505dce4-fixed-1-18:00",
+            "ruleType": "fixed_local_time"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-5567b0df-e2ed-4753-8f9f-fc7828403085",
+      "groupJid": "120363407930749323@g.us",
+      "courseId": null,
+      "targetGroupJids": [],
+      "title": "Sessao Animação Videojogos FMC 01",
+      "startsAt": "2026-05-01T17:30:00.000Z",
+      "message": "Lembrete: Sessao Animação Videojogos FMC 01 em 01/05/26, 18:30.",
+      "status": "active",
+      "createdAt": "2026-05-01T17:30:00.000Z",
+      "updatedAt": "2026-05-17T16:42:08.069Z",
+      "metadata": {
+        "migratedFrom": "lume-hub",
+        "originalGroupJid": "120363407930749323@g.us",
+        "originalGroupLabel": "Animação Videojogos FMC 01",
+        "weekId": "2026-W18",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": ""
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-5567b0df-e2ed-4753-8f9f-fc7828403085-rule-evt-5567b0df-e2ed-4753-8f9f-fc7828403085-before-1440",
+          "sendAt": "2026-04-30T17:30:00.000Z",
+          "status": "sent",
+          "sentAt": "2026-05-02T21:06:00.710Z",
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Daqui a 1440 min temos Sessao Animação Videojogos FMC 01.",
+          "rule": "24h antes",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "waiting_confirmation",
+            "preparedAt": "2026-05-02T21:05:57.179Z",
+            "attempts": 1,
+            "ruleId": "rule-evt-5567b0df-e2ed-4753-8f9f-fc7828403085-before-1440",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-5567b0df-e2ed-4753-8f9f-fc7828403085-rule-evt-5567b0df-e2ed-4753-8f9f-fc7828403085-before-30",
+          "sendAt": "2026-05-01T17:00:00.000Z",
+          "status": "sent",
+          "sentAt": "2026-05-02T21:06:01.980Z",
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Daqui a 30 min temos Sessao Animação Videojogos FMC 01.",
+          "rule": "30 min antes",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "waiting_confirmation",
+            "preparedAt": "2026-05-02T21:05:57.196Z",
+            "attempts": 1,
+            "ruleId": "rule-evt-5567b0df-e2ed-4753-8f9f-fc7828403085-before-30",
+            "ruleType": "relative_before_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "6be09d98-3887-453d-84da-0c24ba90673b",
+      "groupJid": "120363407930749323@g.us",
+      "courseId": null,
+      "targetGroupJids": [],
+      "title": "UC00524 — Desenvolver animação multimédia",
+      "startsAt": "2026-05-15T18:00:00.000Z",
+      "message": "Lembrete: UC00524 — Desenvolver animação multimédia em 15/05/26, 19:00.",
+      "status": "active",
+      "createdAt": "2026-05-15T18:00:00.000Z",
+      "updatedAt": "2026-05-17T16:42:08.070Z",
+      "metadata": {
+        "migratedFrom": "lume-hub",
+        "originalGroupJid": "120363407930749323@g.us",
+        "originalGroupLabel": "Animação Videojogos FMC 01",
+        "weekId": "2026-W20",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Importado do WA-notify. Disciplina legacy: UC00524. Mensagem legacy: Lembrete: amanhã começa UC00524 — Desenvolver animação multimédia. O evento vai ocorrer em 15/05/2026, às 19:00. Link: https://meet.google.com/shg-tecw-bvj",
+        "legacyImport": {
+          "source": "wa-notify",
+          "sourceFileName": "w20y2026.json",
+          "legacyWeekId": "w20y2026",
+          "legacyEventId": "6be09d98-3887-453d-84da-0c24ba90673b",
+          "sourceItemIds": [
+            "6be09d98-3887-453d-84da-0c24ba90673b"
+          ],
+          "sourceStatuses": [
+            "pending"
+          ],
+          "deleteAfterSend": true,
+          "discipline": "UC00524",
+          "messageSamples": [
+            "Lembrete: amanhã começa UC00524 — Desenvolver animação multimédia. O evento vai ocorrer em 15/05/2026, às 19:00. Link: https://meet.google.com/shg-tecw-bvj"
+          ]
+        }
+      },
+      "alerts": [
+        {
+          "alertId": "job-6be09d98-3887-453d-84da-0c24ba90673b-rule-6be09d98-3887-453d-84da-0c24ba90673b-fixed-1-19:00",
+          "sendAt": "2026-05-14T18:00:00.000Z",
+          "status": "sent",
+          "sentAt": "2026-05-14T18:00:27.406Z",
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Lembrete: amanhã começa UC00524 — Desenvolver animação multimédia. O evento vai ocorrer em 15/05/2026, às 19:00. Link: https://meet.google.com/shg-tecw-bvj",
+          "rule": "1 dia(s) antes as 19:00",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "waiting_confirmation",
+            "preparedAt": "2026-05-14T18:00:26.494Z",
+            "attempts": 1,
+            "ruleId": "rule-6be09d98-3887-453d-84da-0c24ba90673b-fixed-1-19:00",
+            "ruleType": "fixed_local_time"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "8c53f0af-a051-4e58-a76e-d25d380d6bf5",
+      "groupJid": "120363407930749323@g.us",
+      "courseId": null,
+      "targetGroupJids": [],
+      "title": "UC00524 — Desenvolver animação multimédia",
+      "startsAt": "2026-05-28T17:00:00.000Z",
+      "message": "Lembrete: UC00524 — Desenvolver animação multimédia em 28/05/26, 18:00.",
+      "status": "active",
+      "createdAt": "2026-05-28T17:00:00.000Z",
+      "updatedAt": "2026-05-17T16:42:08.070Z",
+      "metadata": {
+        "migratedFrom": "lume-hub",
+        "originalGroupJid": "120363407930749323@g.us",
+        "originalGroupLabel": "Animação Videojogos FMC 01",
+        "weekId": "2026-W22",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Importado do WA-notify. Disciplina legacy: UC00524. Mensagem legacy: Lembrete: amanhã começa UC00524 — Desenvolver animação multimédia. O evento vai ocorrer em 28/05/2026, às 18:00. Link: https://meet.google.com/shg-tecw-bvj",
+        "legacyImport": {
+          "source": "wa-notify",
+          "sourceFileName": "w22y2026.json",
+          "legacyWeekId": "w22y2026",
+          "legacyEventId": "8c53f0af-a051-4e58-a76e-d25d380d6bf5",
+          "sourceItemIds": [
+            "8c53f0af-a051-4e58-a76e-d25d380d6bf5"
+          ],
+          "sourceStatuses": [
+            "pending"
+          ],
+          "deleteAfterSend": true,
+          "discipline": "UC00524",
+          "messageSamples": [
+            "Lembrete: amanhã começa UC00524 — Desenvolver animação multimédia. O evento vai ocorrer em 28/05/2026, às 18:00. Link: https://meet.google.com/shg-tecw-bvj"
+          ]
+        }
+      },
+      "alerts": [
+        {
+          "alertId": "job-8c53f0af-a051-4e58-a76e-d25d380d6bf5-rule-8c53f0af-a051-4e58-a76e-d25d380d6bf5-fixed-1-18:00",
+          "sendAt": "2026-05-27T17:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Lembrete: amanhã começa UC00524 — Desenvolver animação multimédia. O evento vai ocorrer em 28/05/2026, às 18:00. Link: https://meet.google.com/shg-tecw-bvj",
+          "rule": "1 dia(s) antes as 18:00",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "rule-8c53f0af-a051-4e58-a76e-d25d380d6bf5-fixed-1-18:00",
+            "ruleType": "fixed_local_time"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "7514f3fe-462f-4a6d-8b13-5e0946ef128c",
+      "groupJid": "120363407930749323@g.us",
+      "courseId": null,
+      "targetGroupJids": [],
+      "title": "UC02155 — Criar níveis e ambientes (abertura)",
+      "startsAt": "2026-05-29T17:00:00.000Z",
+      "message": "Lembrete: UC02155 — Criar níveis e ambientes (abertura) em 29/05/26, 18:00.",
+      "status": "active",
+      "createdAt": "2026-05-29T17:00:00.000Z",
+      "updatedAt": "2026-05-17T16:42:08.071Z",
+      "metadata": {
+        "migratedFrom": "lume-hub",
+        "originalGroupJid": "120363407930749323@g.us",
+        "originalGroupLabel": "Animação Videojogos FMC 01",
+        "weekId": "2026-W22",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Importado do WA-notify. Disciplina legacy: UC02155. Mensagem legacy: Lembrete: amanhã começa a abertura de UC02155 — Criar níveis e ambientes. O evento vai ocorrer em 29/05/2026, às 18:00. Link: https://meet.google.com/shg-tecw-bvj",
+        "legacyImport": {
+          "source": "wa-notify",
+          "sourceFileName": "w22y2026.json",
+          "legacyWeekId": "w22y2026",
+          "legacyEventId": "7514f3fe-462f-4a6d-8b13-5e0946ef128c",
+          "sourceItemIds": [
+            "7514f3fe-462f-4a6d-8b13-5e0946ef128c"
+          ],
+          "sourceStatuses": [
+            "pending"
+          ],
+          "deleteAfterSend": true,
+          "discipline": "UC02155",
+          "messageSamples": [
+            "Lembrete: amanhã começa a abertura de UC02155 — Criar níveis e ambientes. O evento vai ocorrer em 29/05/2026, às 18:00. Link: https://meet.google.com/shg-tecw-bvj"
+          ]
+        }
+      },
+      "alerts": [
+        {
+          "alertId": "job-7514f3fe-462f-4a6d-8b13-5e0946ef128c-rule-7514f3fe-462f-4a6d-8b13-5e0946ef128c-fixed-1-18:00",
+          "sendAt": "2026-05-28T17:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Lembrete: amanhã começa a abertura de UC02155 — Criar níveis e ambientes. O evento vai ocorrer em 29/05/2026, às 18:00. Link: https://meet.google.com/shg-tecw-bvj",
+          "rule": "1 dia(s) antes as 18:00",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "rule-7514f3fe-462f-4a6d-8b13-5e0946ef128c-fixed-1-18:00",
+            "ruleType": "fixed_local_time"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "77ae2260-544c-46d7-8cc8-ce5ad06c7344",
+      "groupJid": "120363407930749323@g.us",
+      "courseId": null,
+      "targetGroupJids": [],
+      "title": "UC02155 — Criar níveis e ambientes",
+      "startsAt": "2026-06-08T17:00:00.000Z",
+      "message": "Lembrete: UC02155 — Criar níveis e ambientes em 08/06/26, 18:00.",
+      "status": "active",
+      "createdAt": "2026-06-08T17:00:00.000Z",
+      "updatedAt": "2026-05-17T16:42:08.071Z",
+      "metadata": {
+        "migratedFrom": "lume-hub",
+        "originalGroupJid": "120363407930749323@g.us",
+        "originalGroupLabel": "Animação Videojogos FMC 01",
+        "weekId": "2026-W24",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Importado do WA-notify. Disciplina legacy: UC02155. Mensagem legacy: Lembrete: amanhã começa UC02155 — Criar níveis e ambientes. O evento vai ocorrer em 08/06/2026, às 18:00. Link: https://meet.google.com/shg-tecw-bvj",
+        "legacyImport": {
+          "source": "wa-notify",
+          "sourceFileName": "w24y2026.json",
+          "legacyWeekId": "w24y2026",
+          "legacyEventId": "77ae2260-544c-46d7-8cc8-ce5ad06c7344",
+          "sourceItemIds": [
+            "77ae2260-544c-46d7-8cc8-ce5ad06c7344"
+          ],
+          "sourceStatuses": [
+            "pending"
+          ],
+          "deleteAfterSend": true,
+          "discipline": "UC02155",
+          "messageSamples": [
+            "Lembrete: amanhã começa UC02155 — Criar níveis e ambientes. O evento vai ocorrer em 08/06/2026, às 18:00. Link: https://meet.google.com/shg-tecw-bvj"
+          ]
+        }
+      },
+      "alerts": [
+        {
+          "alertId": "job-77ae2260-544c-46d7-8cc8-ce5ad06c7344-rule-77ae2260-544c-46d7-8cc8-ce5ad06c7344-fixed-1-18:00",
+          "sendAt": "2026-06-07T17:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Lembrete: amanhã começa UC02155 — Criar níveis e ambientes. O evento vai ocorrer em 08/06/2026, às 18:00. Link: https://meet.google.com/shg-tecw-bvj",
+          "rule": "1 dia(s) antes as 18:00",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "rule-77ae2260-544c-46d7-8cc8-ce5ad06c7344-fixed-1-18:00",
+            "ruleType": "fixed_local_time"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "243bc384-368d-44e4-b5af-d3b779d43801",
+      "groupJid": "120363407930749323@g.us",
+      "courseId": null,
+      "targetGroupJids": [],
+      "title": "UC02155 — Criar níveis e ambientes",
+      "startsAt": "2026-06-22T17:00:00.000Z",
+      "message": "Lembrete: UC02155 — Criar níveis e ambientes em 22/06/26, 18:00.",
+      "status": "active",
+      "createdAt": "2026-06-22T17:00:00.000Z",
+      "updatedAt": "2026-05-17T16:42:08.072Z",
+      "metadata": {
+        "migratedFrom": "lume-hub",
+        "originalGroupJid": "120363407930749323@g.us",
+        "originalGroupLabel": "Animação Videojogos FMC 01",
+        "weekId": "2026-W26",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Importado do WA-notify. Disciplina legacy: UC02155. Mensagem legacy: Lembrete: amanhã começa UC02155 — Criar níveis e ambientes. O evento vai ocorrer em 22/06/2026, às 18:00. Link: https://meet.google.com/shg-tecw-bvj",
+        "legacyImport": {
+          "source": "wa-notify",
+          "sourceFileName": "w26y2026.json",
+          "legacyWeekId": "w26y2026",
+          "legacyEventId": "243bc384-368d-44e4-b5af-d3b779d43801",
+          "sourceItemIds": [
+            "243bc384-368d-44e4-b5af-d3b779d43801"
+          ],
+          "sourceStatuses": [
+            "pending"
+          ],
+          "deleteAfterSend": true,
+          "discipline": "UC02155",
+          "messageSamples": [
+            "Lembrete: amanhã começa UC02155 — Criar níveis e ambientes. O evento vai ocorrer em 22/06/2026, às 18:00. Link: https://meet.google.com/shg-tecw-bvj"
+          ]
+        }
+      },
+      "alerts": [
+        {
+          "alertId": "job-243bc384-368d-44e4-b5af-d3b779d43801-rule-243bc384-368d-44e4-b5af-d3b779d43801-fixed-1-18:00",
+          "sendAt": "2026-06-21T17:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Lembrete: amanhã começa UC02155 — Criar níveis e ambientes. O evento vai ocorrer em 22/06/2026, às 18:00. Link: https://meet.google.com/shg-tecw-bvj",
+          "rule": "1 dia(s) antes as 18:00",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "rule-243bc384-368d-44e4-b5af-d3b779d43801-fixed-1-18:00",
+            "ruleType": "fixed_local_time"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "0c6a5de8-265d-4e67-8e87-ae9faa6ef7f4",
+      "groupJid": "120363407930749323@g.us",
+      "courseId": null,
+      "targetGroupJids": [],
+      "title": "UC02155 — Criar níveis e ambientes",
+      "startsAt": "2026-07-03T17:00:00.000Z",
+      "message": "Lembrete: UC02155 — Criar níveis e ambientes em 03/07/26, 18:00.",
+      "status": "active",
+      "createdAt": "2026-07-03T17:00:00.000Z",
+      "updatedAt": "2026-05-17T16:42:08.073Z",
+      "metadata": {
+        "migratedFrom": "lume-hub",
+        "originalGroupJid": "120363407930749323@g.us",
+        "originalGroupLabel": "Animação Videojogos FMC 01",
+        "weekId": "2026-W27",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Importado do WA-notify. Disciplina legacy: UC02155. Mensagem legacy: Lembrete: amanhã começa UC02155 — Criar níveis e ambientes. O evento vai ocorrer em 03/07/2026, às 18:00. Link: https://meet.google.com/shg-tecw-bvj",
+        "legacyImport": {
+          "source": "wa-notify",
+          "sourceFileName": "w27y2026.json",
+          "legacyWeekId": "w27y2026",
+          "legacyEventId": "0c6a5de8-265d-4e67-8e87-ae9faa6ef7f4",
+          "sourceItemIds": [
+            "0c6a5de8-265d-4e67-8e87-ae9faa6ef7f4"
+          ],
+          "sourceStatuses": [
+            "pending"
+          ],
+          "deleteAfterSend": true,
+          "discipline": "UC02155",
+          "messageSamples": [
+            "Lembrete: amanhã começa UC02155 — Criar níveis e ambientes. O evento vai ocorrer em 03/07/2026, às 18:00. Link: https://meet.google.com/shg-tecw-bvj"
+          ]
+        }
+      },
+      "alerts": [
+        {
+          "alertId": "job-0c6a5de8-265d-4e67-8e87-ae9faa6ef7f4-rule-0c6a5de8-265d-4e67-8e87-ae9faa6ef7f4-fixed-1-18:00",
+          "sendAt": "2026-07-02T17:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Lembrete: amanhã começa UC02155 — Criar níveis e ambientes. O evento vai ocorrer em 03/07/2026, às 18:00. Link: https://meet.google.com/shg-tecw-bvj",
+          "rule": "1 dia(s) antes as 18:00",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "rule-0c6a5de8-265d-4e67-8e87-ae9faa6ef7f4-fixed-1-18:00",
+            "ruleType": "fixed_local_time"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "b698a675-d24f-42ba-a4be-7870adca2ffd",
+      "groupJid": "120363407930749323@g.us",
+      "courseId": null,
+      "targetGroupJids": [],
+      "title": "UC02155 — Criar níveis e ambientes",
+      "startsAt": "2026-07-20T17:00:00.000Z",
+      "message": "Lembrete: UC02155 — Criar níveis e ambientes em 20/07/26, 18:00.",
+      "status": "active",
+      "createdAt": "2026-07-20T17:00:00.000Z",
+      "updatedAt": "2026-05-17T16:42:08.073Z",
+      "metadata": {
+        "migratedFrom": "lume-hub",
+        "originalGroupJid": "120363407930749323@g.us",
+        "originalGroupLabel": "Animação Videojogos FMC 01",
+        "weekId": "2026-W30",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Importado do WA-notify. Disciplina legacy: UC02155. Mensagem legacy: Lembrete: amanhã começa UC02155 — Criar níveis e ambientes. O evento vai ocorrer em 20/07/2026, às 18:00. Link: https://meet.google.com/shg-tecw-bvj",
+        "legacyImport": {
+          "source": "wa-notify",
+          "sourceFileName": "w30y2026.json",
+          "legacyWeekId": "w30y2026",
+          "legacyEventId": "b698a675-d24f-42ba-a4be-7870adca2ffd",
+          "sourceItemIds": [
+            "b698a675-d24f-42ba-a4be-7870adca2ffd"
+          ],
+          "sourceStatuses": [
+            "pending"
+          ],
+          "deleteAfterSend": true,
+          "discipline": "UC02155",
+          "messageSamples": [
+            "Lembrete: amanhã começa UC02155 — Criar níveis e ambientes. O evento vai ocorrer em 20/07/2026, às 18:00. Link: https://meet.google.com/shg-tecw-bvj"
+          ]
+        }
+      },
+      "alerts": [
+        {
+          "alertId": "job-b698a675-d24f-42ba-a4be-7870adca2ffd-rule-b698a675-d24f-42ba-a4be-7870adca2ffd-fixed-1-18:00",
+          "sendAt": "2026-07-19T17:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Lembrete: amanhã começa UC02155 — Criar níveis e ambientes. O evento vai ocorrer em 20/07/2026, às 18:00. Link: https://meet.google.com/shg-tecw-bvj",
+          "rule": "1 dia(s) antes as 18:00",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "rule-b698a675-d24f-42ba-a4be-7870adca2ffd-fixed-1-18:00",
+            "ruleType": "fixed_local_time"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "934de1c9-6671-4206-a6d3-bacd258f5314",
+      "groupJid": "120363407930749323@g.us",
+      "courseId": null,
+      "targetGroupJids": [],
+      "title": "UC02155 — Criar níveis e ambientes",
+      "startsAt": "2026-07-30T17:00:00.000Z",
+      "message": "Lembrete: UC02155 — Criar níveis e ambientes em 30/07/26, 18:00.",
+      "status": "active",
+      "createdAt": "2026-07-30T17:00:00.000Z",
+      "updatedAt": "2026-05-17T16:42:08.074Z",
+      "metadata": {
+        "migratedFrom": "lume-hub",
+        "originalGroupJid": "120363407930749323@g.us",
+        "originalGroupLabel": "Animação Videojogos FMC 01",
+        "weekId": "2026-W31",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Importado do WA-notify. Disciplina legacy: UC02155. Mensagem legacy: Lembrete: amanhã começa UC02155 — Criar níveis e ambientes. O evento vai ocorrer em 30/07/2026, às 18:00. Link: https://meet.google.com/shg-tecw-bvj",
+        "legacyImport": {
+          "source": "wa-notify",
+          "sourceFileName": "w31y2026.json",
+          "legacyWeekId": "w31y2026",
+          "legacyEventId": "934de1c9-6671-4206-a6d3-bacd258f5314",
+          "sourceItemIds": [
+            "934de1c9-6671-4206-a6d3-bacd258f5314"
+          ],
+          "sourceStatuses": [
+            "pending"
+          ],
+          "deleteAfterSend": true,
+          "discipline": "UC02155",
+          "messageSamples": [
+            "Lembrete: amanhã começa UC02155 — Criar níveis e ambientes. O evento vai ocorrer em 30/07/2026, às 18:00. Link: https://meet.google.com/shg-tecw-bvj"
+          ]
+        }
+      },
+      "alerts": [
+        {
+          "alertId": "job-934de1c9-6671-4206-a6d3-bacd258f5314-rule-934de1c9-6671-4206-a6d3-bacd258f5314-fixed-1-18:00",
+          "sendAt": "2026-07-29T17:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Lembrete: amanhã começa UC02155 — Criar níveis e ambientes. O evento vai ocorrer em 30/07/2026, às 18:00. Link: https://meet.google.com/shg-tecw-bvj",
+          "rule": "1 dia(s) antes as 18:00",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "rule-934de1c9-6671-4206-a6d3-bacd258f5314-fixed-1-18:00",
+            "ruleType": "fixed_local_time"
+          }
+        }
+      ]
+    }
+  ]
+}

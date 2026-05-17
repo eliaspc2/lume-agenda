@@ -1,4 +1,37 @@
 {
   "schemaVersion": 1,
-  "groups": []
+  "groups": [
+    {
+      "jid": "120363407930749323@g.us",
+      "name": "Animação Videojogos FMC 01",
+      "courseId": null,
+      "enabled": true,
+      "createdAt": "2026-05-17T16:42:08.004Z",
+      "updatedAt": "2026-05-17T16:42:08.004Z"
+    },
+    {
+      "jid": "120363407086801381@g.us",
+      "name": "CET Cibersegurança",
+      "courseId": "CET",
+      "enabled": true,
+      "createdAt": "2026-05-17T16:42:08.004Z",
+      "updatedAt": "2026-05-17T16:42:08.004Z"
+    },
+    {
+      "jid": "120363402446203704@g.us",
+      "name": "EFA Programador/a de Informática",
+      "courseId": "EFA",
+      "enabled": true,
+      "createdAt": "2026-05-17T16:42:08.004Z",
+      "updatedAt": "2026-05-17T16:42:08.004Z"
+    },
+    {
+      "jid": "120363046242336098@g.us",
+      "name": "Família GPC",
+      "courseId": null,
+      "enabled": true,
+      "createdAt": "2026-05-17T16:42:08.004Z",
+      "updatedAt": "2026-05-17T16:42:08.004Z"
+    }
+  ]
 }

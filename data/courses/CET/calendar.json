@@ -1,0 +1,1399 @@
+{
+  "schemaVersion": 1,
+  "events": [
+    {
+      "eventId": "4551935a-9325-44bd-9ab4-e7816b2d2c83",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC5 — UC01477 Aplicar metodos estatisticos",
+      "startsAt": "2026-04-22T19:00:00.000Z",
+      "message": "Lembrete: VC5 — UC01477 Aplicar metodos estatisticos em 22/04/26, 20:00.",
+      "status": "active",
+      "createdAt": "2026-04-22T19:00:00.000Z",
+      "updatedAt": "2026-05-17T16:42:08.051Z",
+      "metadata": {
+        "migratedFrom": "lume-hub",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W17",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Importado do WA-notify. Disciplina legacy: UC01477. Mensagem legacy: Lembrete: hoje, 22/04/2026, às 20:00, começa a VC5 — UC01477 (Aplicar metodos estatisticos)."
+      },
+      "alerts": [
+        {
+          "alertId": "job-4551935a-9325-44bd-9ab4-e7816b2d2c83-cet-same-day-17h",
+          "sendAt": "2026-04-22T16:00:00.000Z",
+          "status": "sent",
+          "sentAt": "2026-05-04T08:19:38.320Z",
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Hoje, 22/04/2026, temos VC5 — UC01477 Aplicar metodos estatisticos as 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "waiting_confirmation",
+            "preparedAt": "2026-05-04T08:19:21.719Z",
+            "attempts": 1,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-4551935a-9325-44bd-9ab4-e7816b2d2c83-cet-30-min-before",
+          "sendAt": "2026-04-22T18:30:00.000Z",
+          "status": "sent",
+          "sentAt": "2026-05-04T08:19:41.705Z",
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Daqui a 30 min temos VC5 — UC01477 Aplicar metodos estatisticos.",
+          "rule": "30 min antes",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "waiting_confirmation",
+            "preparedAt": "2026-05-04T08:19:21.738Z",
+            "attempts": 1,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-4551935a-9325-44bd-9ab4-e7816b2d2c83-cet-24h-after",
+          "sendAt": "2026-04-23T19:00:00.000Z",
+          "status": "sent",
+          "sentAt": "2026-05-04T08:19:50.103Z",
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Ja passou {{hours_since_event}} hora(s) desde VC5 — UC01477 Aplicar metodos estatisticos. O periodo de teste esta a fechar.",
+          "rule": "24h depois",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "waiting_confirmation",
+            "preparedAt": "2026-05-04T08:19:21.804Z",
+            "attempts": 1,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "418ca179-4d6a-43e8-a1dd-6f69d2c1aaf2",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC3 — UC00631 Planear e instalar a infraestrutura de redes locais",
+      "startsAt": "2026-04-23T20:00:00.000Z",
+      "message": "Lembrete: VC3 — UC00631 Planear e instalar a infraestrutura de redes locais em 23/04/26, 21:00.",
+      "status": "active",
+      "createdAt": "2026-04-23T20:00:00.000Z",
+      "updatedAt": "2026-05-17T16:42:08.052Z",
+      "metadata": {
+        "migratedFrom": "lume-hub",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W17",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Importado do WA-notify. Disciplina legacy: UC00631. Mensagem legacy: Lembrete: hoje, 23/04/2026, às 21:00, começa a VC3 — UC00631 (Planear e instalar a infraestrutura de redes locais)."
+      },
+      "alerts": [
+        {
+          "alertId": "job-418ca179-4d6a-43e8-a1dd-6f69d2c1aaf2-cet-same-day-17h",
+          "sendAt": "2026-04-23T16:00:00.000Z",
+          "status": "sent",
+          "sentAt": "2026-05-04T08:19:46.611Z",
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Hoje, 23/04/2026, temos VC3 — UC00631 Planear e instalar a infraestrutura de redes locais as 21:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "waiting_confirmation",
+            "preparedAt": "2026-05-04T08:19:21.785Z",
+            "attempts": 1,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-418ca179-4d6a-43e8-a1dd-6f69d2c1aaf2-cet-30-min-before",
+          "sendAt": "2026-04-23T19:30:00.000Z",
+          "status": "sent",
+          "sentAt": "2026-05-04T08:19:54.913Z",
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Daqui a 30 min temos VC3 — UC00631 Planear e instalar a infraestrutura de redes locais.",
+          "rule": "30 min antes",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "waiting_confirmation",
+            "preparedAt": "2026-05-04T08:19:21.853Z",
+            "attempts": 1,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-418ca179-4d6a-43e8-a1dd-6f69d2c1aaf2-cet-24h-after",
+          "sendAt": "2026-04-24T20:00:00.000Z",
+          "status": "sent",
+          "sentAt": "2026-05-04T08:19:57.864Z",
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Ja passou {{hours_since_event}} hora(s) desde VC3 — UC00631 Planear e instalar a infraestrutura de redes locais. O periodo de teste esta a fechar.",
+          "rule": "24h depois",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "waiting_confirmation",
+            "preparedAt": "2026-05-04T08:19:21.872Z",
+            "attempts": 1,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "49d49b91-9df5-4355-b59f-a0e5327253c1",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC5 — UC00599 Interagir em ingles nas atividades do setor da informatica",
+      "startsAt": "2026-04-27T19:00:00.000Z",
+      "message": "Lembrete: VC5 — UC00599 Interagir em ingles nas atividades do setor da informatica em 27/04/26, 20:00.",
+      "status": "active",
+      "createdAt": "2026-04-27T19:00:00.000Z",
+      "updatedAt": "2026-05-17T16:42:08.053Z",
+      "metadata": {
+        "migratedFrom": "lume-hub",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W18",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Importado do WA-notify. Disciplina legacy: UC00599. Mensagem legacy: Lembrete: hoje, 27/04/2026, às 20:00, começa a VC5 — UC00599 (Interagir em ingles nas atividades do setor da informatica)."
+      },
+      "alerts": [
+        {
+          "alertId": "job-49d49b91-9df5-4355-b59f-a0e5327253c1-cet-same-day-17h",
+          "sendAt": "2026-04-27T16:00:00.000Z",
+          "status": "sent",
+          "sentAt": "2026-05-04T08:20:15.576Z",
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Hoje, 27/04/2026, temos VC5 — UC00599 Interagir em ingles nas atividades do setor da informatica as 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "waiting_confirmation",
+            "preparedAt": "2026-05-04T08:19:22.086Z",
+            "attempts": 1,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-49d49b91-9df5-4355-b59f-a0e5327253c1-cet-30-min-before",
+          "sendAt": "2026-04-27T18:30:00.000Z",
+          "status": "sent",
+          "sentAt": "2026-05-04T08:20:20.189Z",
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Daqui a 30 min temos VC5 — UC00599 Interagir em ingles nas atividades do setor da informatica.",
+          "rule": "30 min antes",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "waiting_confirmation",
+            "preparedAt": "2026-05-04T08:19:22.132Z",
+            "attempts": 1,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-49d49b91-9df5-4355-b59f-a0e5327253c1-cet-24h-after",
+          "sendAt": "2026-04-28T19:00:00.000Z",
+          "status": "sent",
+          "sentAt": "2026-05-04T08:20:49.953Z",
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Ja passou {{hours_since_event}} hora(s) desde VC5 — UC00599 Interagir em ingles nas atividades do setor da informatica. O periodo de teste esta a fechar.",
+          "rule": "24h depois",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "waiting_confirmation",
+            "preparedAt": "2026-05-04T08:19:22.321Z",
+            "attempts": 2,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "a0f75a63-d8de-4861-ba6e-d5074b04cf20",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC1 — UC00606 Desenvolver programas em linguagem estruturada",
+      "startsAt": "2026-04-27T20:00:00.000Z",
+      "message": "Lembrete: VC1 — UC00606 Desenvolver programas em linguagem estruturada em 27/04/26, 21:00.",
+      "status": "active",
+      "createdAt": "2026-04-27T20:00:00.000Z",
+      "updatedAt": "2026-05-17T16:42:08.054Z",
+      "metadata": {
+        "migratedFrom": "lume-hub",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W18",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Importado do WA-notify. Disciplina legacy: UC00606. Mensagem legacy: Lembrete: hoje, 27/04/2026, às 21:00, começa a VC1 — UC00606 (Desenvolver programas em linguagem estruturada)."
+      },
+      "alerts": [
+        {
+          "alertId": "job-a0f75a63-d8de-4861-ba6e-d5074b04cf20-cet-same-day-17h",
+          "sendAt": "2026-04-27T16:00:00.000Z",
+          "status": "sent",
+          "sentAt": "2026-05-04T08:20:17.692Z",
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Hoje, 27/04/2026, temos VC1 — UC00606 Desenvolver programas em linguagem estruturada as 21:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "waiting_confirmation",
+            "preparedAt": "2026-05-04T08:19:22.111Z",
+            "attempts": 1,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-a0f75a63-d8de-4861-ba6e-d5074b04cf20-cet-30-min-before",
+          "sendAt": "2026-04-27T19:30:00.000Z",
+          "status": "sent",
+          "sentAt": "2026-05-04T08:20:30.124Z",
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Daqui a 30 min temos VC1 — UC00606 Desenvolver programas em linguagem estruturada.",
+          "rule": "30 min antes",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "waiting_confirmation",
+            "preparedAt": "2026-05-04T08:19:22.188Z",
+            "attempts": 2,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-a0f75a63-d8de-4861-ba6e-d5074b04cf20-cet-24h-after",
+          "sendAt": "2026-04-28T20:00:00.000Z",
+          "status": "sent",
+          "sentAt": "2026-05-04T08:20:56.268Z",
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Ja passou {{hours_since_event}} hora(s) desde VC1 — UC00606 Desenvolver programas em linguagem estruturada. O periodo de teste esta a fechar.",
+          "rule": "24h depois",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "waiting_confirmation",
+            "preparedAt": "2026-05-04T08:19:22.373Z",
+            "attempts": 2,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "294ee02f-c5f9-496b-a47d-45d3ff5c2e27",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "CV4 — UC00631 Planear e instalar a infraestrutura de redes locais",
+      "startsAt": "2026-04-30T20:00:00.000Z",
+      "message": "Lembrete: CV4 — UC00631 Planear e instalar a infraestrutura de redes locais em 30/04/26, 21:00.",
+      "status": "active",
+      "createdAt": "2026-04-30T20:00:00.000Z",
+      "updatedAt": "2026-05-17T16:42:08.055Z",
+      "metadata": {
+        "migratedFrom": "lume-hub",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W18",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Importado do WA-notify. Disciplina legacy: UC00631. Mensagem legacy: Lembrete: hoje, 30/04/2026, às 21:00, começa a CV4 — UC00631 (Planear e instalar a infraestrutura de redes locais)."
+      },
+      "alerts": [
+        {
+          "alertId": "job-294ee02f-c5f9-496b-a47d-45d3ff5c2e27-cet-same-day-17h",
+          "sendAt": "2026-04-30T16:00:00.000Z",
+          "status": "sent",
+          "sentAt": "2026-05-04T08:21:20.691Z",
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Hoje, 30/04/2026, temos CV4 — UC00631 Planear e instalar a infraestrutura de redes locais as 21:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "waiting_confirmation",
+            "preparedAt": "2026-05-04T08:19:22.589Z",
+            "attempts": 2,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-294ee02f-c5f9-496b-a47d-45d3ff5c2e27-cet-30-min-before",
+          "sendAt": "2026-04-30T19:30:00.000Z",
+          "status": "pending",
+          "sentAt": "2026-05-04T08:19:22.611Z",
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Daqui a 30 min temos CV4 — UC00631 Planear e instalar a infraestrutura de redes locais.",
+          "rule": "30 min antes",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "pending",
+            "preparedAt": "2026-05-04T08:19:22.611Z",
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-294ee02f-c5f9-496b-a47d-45d3ff5c2e27-cet-24h-after",
+          "sendAt": "2026-05-01T20:00:00.000Z",
+          "status": "sent",
+          "sentAt": "2026-05-04T08:21:38.591Z",
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Ja passou {{hours_since_event}} hora(s) desde CV4 — UC00631 Planear e instalar a infraestrutura de redes locais. O periodo de teste esta a fechar.",
+          "rule": "24h depois",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "waiting_confirmation",
+            "preparedAt": "2026-05-04T08:19:22.726Z",
+            "attempts": 3,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-90e466d7-e3b7-423a-8c31-980690924f60",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC6 UC00599",
+      "startsAt": "2026-05-04T19:00:00.000Z",
+      "message": "Lembrete: VC6 UC00599 em 04/05/26, 20:00.",
+      "status": "active",
+      "createdAt": "2026-05-04T19:00:00.000Z",
+      "updatedAt": "2026-05-17T16:42:08.058Z",
+      "metadata": {
+        "migratedFrom": "lume-hub",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W19",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": ""
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-90e466d7-e3b7-423a-8c31-980690924f60-cet-same-day-17h",
+          "sendAt": "2026-05-04T16:00:00.000Z",
+          "status": "sent",
+          "sentAt": "2026-05-04T16:00:31.130Z",
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Hoje, 04/05/2026, temos VC6 UC00599 as 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "waiting_confirmation",
+            "preparedAt": "2026-05-04T16:00:26.550Z",
+            "attempts": 1,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-90e466d7-e3b7-423a-8c31-980690924f60-cet-30-min-before",
+          "sendAt": "2026-05-04T18:30:00.000Z",
+          "status": "sent",
+          "sentAt": "2026-05-04T18:30:32.317Z",
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Daqui a 30 min temos VC6 UC00599.",
+          "rule": "30 min antes",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "waiting_confirmation",
+            "preparedAt": "2026-05-04T18:30:27.966Z",
+            "attempts": 1,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-90e466d7-e3b7-423a-8c31-980690924f60-cet-24h-after",
+          "sendAt": "2026-05-05T19:00:00.000Z",
+          "status": "sent",
+          "sentAt": "2026-05-05T19:00:45.042Z",
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Ja passou {{hours_since_event}} hora(s) desde VC6 UC00599. O periodo de teste esta a fechar.",
+          "rule": "24h depois",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "waiting_confirmation",
+            "preparedAt": "2026-05-05T19:00:39.542Z",
+            "attempts": 1,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-7a0be4c0-8e53-43d6-b2f5-49baf1750fe8",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC0 UC01478",
+      "startsAt": "2026-05-05T19:00:00.000Z",
+      "message": "Lembrete: VC0 UC01478 em 05/05/26, 20:00.",
+      "status": "active",
+      "createdAt": "2026-05-05T19:00:00.000Z",
+      "updatedAt": "2026-05-17T16:42:08.059Z",
+      "metadata": {
+        "migratedFrom": "lume-hub",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W19",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": ""
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-7a0be4c0-8e53-43d6-b2f5-49baf1750fe8-cet-same-day-17h",
+          "sendAt": "2026-05-05T16:00:00.000Z",
+          "status": "sent",
+          "sentAt": "2026-05-05T16:00:40.296Z",
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Hoje, 05/05/2026, temos VC0 UC01478 as 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "waiting_confirmation",
+            "preparedAt": "2026-05-05T16:00:36.763Z",
+            "attempts": 1,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-7a0be4c0-8e53-43d6-b2f5-49baf1750fe8-cet-30-min-before",
+          "sendAt": "2026-05-05T18:30:00.000Z",
+          "status": "sent",
+          "sentAt": "2026-05-05T18:30:42.349Z",
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Daqui a 30 min temos VC0 UC01478.",
+          "rule": "30 min antes",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "waiting_confirmation",
+            "preparedAt": "2026-05-05T18:30:38.065Z",
+            "attempts": 1,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-7a0be4c0-8e53-43d6-b2f5-49baf1750fe8-cet-24h-after",
+          "sendAt": "2026-05-06T19:00:00.000Z",
+          "status": "sent",
+          "sentAt": "2026-05-06T19:00:59.288Z",
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Ja passou {{hours_since_event}} hora(s) desde VC0 UC01478. O periodo de teste esta a fechar.",
+          "rule": "24h depois",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "waiting_confirmation",
+            "preparedAt": "2026-05-06T19:00:56.431Z",
+            "attempts": 1,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-28c14b33-5dca-4bff-b052-42a3485d740a",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC5 UC00631",
+      "startsAt": "2026-05-07T20:00:00.000Z",
+      "message": "Lembrete: VC5 UC00631 em 07/05/26, 21:00.",
+      "status": "active",
+      "createdAt": "2026-05-07T20:00:00.000Z",
+      "updatedAt": "2026-05-17T16:42:08.060Z",
+      "metadata": {
+        "migratedFrom": "lume-hub",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W19",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": ""
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-28c14b33-5dca-4bff-b052-42a3485d740a-cet-same-day-17h",
+          "sendAt": "2026-05-07T16:00:00.000Z",
+          "status": "sent",
+          "sentAt": "2026-05-07T16:00:12.239Z",
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Hoje, 07/05/2026, temos VC5 UC00631 as 21:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "waiting_confirmation",
+            "preparedAt": "2026-05-07T16:00:08.526Z",
+            "attempts": 1,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-28c14b33-5dca-4bff-b052-42a3485d740a-cet-30-min-before",
+          "sendAt": "2026-05-07T19:30:00.000Z",
+          "status": "sent",
+          "sentAt": "2026-05-07T19:30:12.476Z",
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Daqui a 30 min temos VC5 UC00631.",
+          "rule": "30 min antes",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "waiting_confirmation",
+            "preparedAt": "2026-05-07T19:30:10.156Z",
+            "attempts": 1,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-28c14b33-5dca-4bff-b052-42a3485d740a-cet-24h-after",
+          "sendAt": "2026-05-08T20:00:00.000Z",
+          "status": "sent",
+          "sentAt": "2026-05-08T20:00:10.130Z",
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Ja passou {{hours_since_event}} hora(s) desde VC5 UC00631. O periodo de teste esta a fechar.",
+          "rule": "24h depois",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "waiting_confirmation",
+            "preparedAt": "2026-05-08T20:00:04.767Z",
+            "attempts": 1,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-28357fc3-6561-440e-920a-1556b81e62ba",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC0 UC00245",
+      "startsAt": "2026-05-13T19:00:00.000Z",
+      "message": "Lembrete: VC0 UC00245 em 13/05/26, 20:00.",
+      "status": "active",
+      "createdAt": "2026-05-13T19:00:00.000Z",
+      "updatedAt": "2026-05-17T16:42:08.061Z",
+      "metadata": {
+        "migratedFrom": "lume-hub",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W20",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": ""
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-28357fc3-6561-440e-920a-1556b81e62ba-cet-same-day-17h",
+          "sendAt": "2026-05-13T16:00:00.000Z",
+          "status": "sent",
+          "sentAt": "2026-05-13T16:00:43.285Z",
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Hoje, 13/05/2026, temos VC0 UC00245 as 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "waiting_confirmation",
+            "preparedAt": "2026-05-13T16:00:35.260Z",
+            "attempts": 1,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-28357fc3-6561-440e-920a-1556b81e62ba-cet-30-min-before",
+          "sendAt": "2026-05-13T18:30:00.000Z",
+          "status": "sent",
+          "sentAt": "2026-05-13T18:30:40.574Z",
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Daqui a 30 min temos VC0 UC00245.",
+          "rule": "30 min antes",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "waiting_confirmation",
+            "preparedAt": "2026-05-13T18:30:35.906Z",
+            "attempts": 1,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-28357fc3-6561-440e-920a-1556b81e62ba-cet-24h-after",
+          "sendAt": "2026-05-14T19:00:00.000Z",
+          "status": "sent",
+          "sentAt": "2026-05-14T19:00:13.232Z",
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Ja passou {{hours_since_event}} hora(s) desde VC0 UC00245. O periodo de teste esta a fechar.",
+          "rule": "24h depois",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "waiting_confirmation",
+            "preparedAt": "2026-05-14T19:00:09.235Z",
+            "attempts": 1,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-e43d0812-14ff-44e3-9c8b-041e2ba03b8e",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC1 UC01478",
+      "startsAt": "2026-05-14T19:00:00.000Z",
+      "message": "Lembrete: VC1 UC01478 em 14/05/26, 20:00.",
+      "status": "active",
+      "createdAt": "2026-05-14T19:00:00.000Z",
+      "updatedAt": "2026-05-17T16:42:08.061Z",
+      "metadata": {
+        "migratedFrom": "lume-hub",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W20",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": ""
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-e43d0812-14ff-44e3-9c8b-041e2ba03b8e-cet-same-day-17h",
+          "sendAt": "2026-05-14T16:00:00.000Z",
+          "status": "sent",
+          "sentAt": "2026-05-14T16:00:34.324Z",
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Hoje, 14/05/2026, temos VC1 UC01478 as 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "waiting_confirmation",
+            "preparedAt": "2026-05-14T16:00:25.602Z",
+            "attempts": 1,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-e43d0812-14ff-44e3-9c8b-041e2ba03b8e-cet-30-min-before",
+          "sendAt": "2026-05-14T18:30:00.000Z",
+          "status": "sent",
+          "sentAt": "2026-05-14T18:30:35.164Z",
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Daqui a 30 min temos VC1 UC01478.",
+          "rule": "30 min antes",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "waiting_confirmation",
+            "preparedAt": "2026-05-14T18:30:26.861Z",
+            "attempts": 1,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-e43d0812-14ff-44e3-9c8b-041e2ba03b8e-cet-24h-after",
+          "sendAt": "2026-05-15T19:00:00.000Z",
+          "status": "sent",
+          "sentAt": "2026-05-15T19:00:08.631Z",
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Ja passou {{hours_since_event}} hora(s) desde VC1 UC01478. O periodo de teste esta a fechar.",
+          "rule": "24h depois",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "waiting_confirmation",
+            "preparedAt": "2026-05-15T19:00:02.382Z",
+            "attempts": 1,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-172152a3-dbb0-4684-a26c-7ea0d9ed209f",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC6 UC00631",
+      "startsAt": "2026-05-14T20:00:00.000Z",
+      "message": "Lembrete: VC6 UC00631 em 14/05/26, 21:00.",
+      "status": "active",
+      "createdAt": "2026-05-14T20:00:00.000Z",
+      "updatedAt": "2026-05-17T16:42:08.062Z",
+      "metadata": {
+        "migratedFrom": "lume-hub",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W20",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": ""
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-172152a3-dbb0-4684-a26c-7ea0d9ed209f-cet-same-day-17h",
+          "sendAt": "2026-05-14T16:00:00.000Z",
+          "status": "sent",
+          "sentAt": "2026-05-14T16:00:30.732Z",
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Hoje, 14/05/2026, temos VC6 UC00631 as 21:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "waiting_confirmation",
+            "preparedAt": "2026-05-14T16:00:25.572Z",
+            "attempts": 1,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-172152a3-dbb0-4684-a26c-7ea0d9ed209f-cet-30-min-before",
+          "sendAt": "2026-05-14T19:30:00.000Z",
+          "status": "sent",
+          "sentAt": "2026-05-14T19:30:12.352Z",
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Daqui a 30 min temos VC6 UC00631.",
+          "rule": "30 min antes",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "waiting_confirmation",
+            "preparedAt": "2026-05-14T19:30:09.580Z",
+            "attempts": 1,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-172152a3-dbb0-4684-a26c-7ea0d9ed209f-cet-24h-after",
+          "sendAt": "2026-05-15T20:00:00.000Z",
+          "status": "sent",
+          "sentAt": "2026-05-15T20:00:35.520Z",
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Ja passou {{hours_since_event}} hora(s) desde VC6 UC00631. O periodo de teste esta a fechar.",
+          "rule": "24h depois",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "waiting_confirmation",
+            "preparedAt": "2026-05-15T20:00:02.630Z",
+            "attempts": 1,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-29277dc1-9cc9-4a66-b936-68663f45e619",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC1 UC00245",
+      "startsAt": "2026-05-20T19:00:00.000Z",
+      "message": "Lembrete: VC1 UC00245 em 20/05/26, 20:00.",
+      "status": "active",
+      "createdAt": "2026-05-20T19:00:00.000Z",
+      "updatedAt": "2026-05-17T16:42:08.063Z",
+      "metadata": {
+        "migratedFrom": "lume-hub",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W21",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": ""
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-29277dc1-9cc9-4a66-b936-68663f45e619-cet-same-day-17h",
+          "sendAt": "2026-05-20T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Hoje, 20/05/2026, temos VC1 UC00245 as 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-29277dc1-9cc9-4a66-b936-68663f45e619-cet-30-min-before",
+          "sendAt": "2026-05-20T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Daqui a 30 min temos VC1 UC00245.",
+          "rule": "30 min antes",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-29277dc1-9cc9-4a66-b936-68663f45e619-cet-24h-after",
+          "sendAt": "2026-05-21T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Ja passou {{hours_since_event}} hora(s) desde VC1 UC00245. O periodo de teste esta a fechar.",
+          "rule": "24h depois",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-adc84433-2ebe-42f7-967d-05ec588f240a",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC0 UC00602",
+      "startsAt": "2026-05-20T20:00:00.000Z",
+      "message": "Lembrete: VC0 UC00602 em 20/05/26, 21:00.",
+      "status": "active",
+      "createdAt": "2026-05-20T20:00:00.000Z",
+      "updatedAt": "2026-05-17T16:42:08.064Z",
+      "metadata": {
+        "migratedFrom": "lume-hub",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W21",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": ""
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-adc84433-2ebe-42f7-967d-05ec588f240a-cet-same-day-17h",
+          "sendAt": "2026-05-20T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Hoje, 20/05/2026, temos VC0 UC00602 as 21:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-adc84433-2ebe-42f7-967d-05ec588f240a-cet-30-min-before",
+          "sendAt": "2026-05-20T19:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Daqui a 30 min temos VC0 UC00602.",
+          "rule": "30 min antes",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-adc84433-2ebe-42f7-967d-05ec588f240a-cet-24h-after",
+          "sendAt": "2026-05-21T20:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Ja passou {{hours_since_event}} hora(s) desde VC0 UC00602. O periodo de teste esta a fechar.",
+          "rule": "24h depois",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-f4207a84-c6de-453d-a6d6-e759b4a98727",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC2 UC01478",
+      "startsAt": "2026-05-21T19:00:00.000Z",
+      "message": "Lembrete: VC2 UC01478 em 21/05/26, 20:00.",
+      "status": "active",
+      "createdAt": "2026-05-21T19:00:00.000Z",
+      "updatedAt": "2026-05-17T16:42:08.065Z",
+      "metadata": {
+        "migratedFrom": "lume-hub",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W21",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": ""
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-f4207a84-c6de-453d-a6d6-e759b4a98727-cet-same-day-17h",
+          "sendAt": "2026-05-21T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Hoje, 21/05/2026, temos VC2 UC01478 as 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-f4207a84-c6de-453d-a6d6-e759b4a98727-cet-30-min-before",
+          "sendAt": "2026-05-21T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Daqui a 30 min temos VC2 UC01478.",
+          "rule": "30 min antes",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-f4207a84-c6de-453d-a6d6-e759b4a98727-cet-24h-after",
+          "sendAt": "2026-05-22T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Ja passou {{hours_since_event}} hora(s) desde VC2 UC01478. O periodo de teste esta a fechar.",
+          "rule": "24h depois",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-aa4327a5-931e-42fe-8e83-472585ddf1a9",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC2 UC00245",
+      "startsAt": "2026-05-27T19:00:00.000Z",
+      "message": "Lembrete: VC2 UC00245 em 27/05/26, 20:00.",
+      "status": "active",
+      "createdAt": "2026-05-27T19:00:00.000Z",
+      "updatedAt": "2026-05-17T16:42:08.065Z",
+      "metadata": {
+        "migratedFrom": "lume-hub",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W22",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": ""
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-aa4327a5-931e-42fe-8e83-472585ddf1a9-cet-same-day-17h",
+          "sendAt": "2026-05-27T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Hoje, 27/05/2026, temos VC2 UC00245 as 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-aa4327a5-931e-42fe-8e83-472585ddf1a9-cet-30-min-before",
+          "sendAt": "2026-05-27T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Daqui a 30 min temos VC2 UC00245.",
+          "rule": "30 min antes",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-aa4327a5-931e-42fe-8e83-472585ddf1a9-cet-24h-after",
+          "sendAt": "2026-05-28T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Ja passou {{hours_since_event}} hora(s) desde VC2 UC00245. O periodo de teste esta a fechar.",
+          "rule": "24h depois",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-e6a46cd0-090e-4ac3-bb34-1313581ba459",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC1 UC00602",
+      "startsAt": "2026-05-27T20:00:00.000Z",
+      "message": "Lembrete: VC1 UC00602 em 27/05/26, 21:00.",
+      "status": "active",
+      "createdAt": "2026-05-27T20:00:00.000Z",
+      "updatedAt": "2026-05-17T16:42:08.066Z",
+      "metadata": {
+        "migratedFrom": "lume-hub",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W22",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": ""
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-e6a46cd0-090e-4ac3-bb34-1313581ba459-cet-same-day-17h",
+          "sendAt": "2026-05-27T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Hoje, 27/05/2026, temos VC1 UC00602 as 21:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-e6a46cd0-090e-4ac3-bb34-1313581ba459-cet-30-min-before",
+          "sendAt": "2026-05-27T19:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Daqui a 30 min temos VC1 UC00602.",
+          "rule": "30 min antes",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-e6a46cd0-090e-4ac3-bb34-1313581ba459-cet-24h-after",
+          "sendAt": "2026-05-28T20:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Ja passou {{hours_since_event}} hora(s) desde VC1 UC00602. O periodo de teste esta a fechar.",
+          "rule": "24h depois",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-4dd66d8d-c0c5-452a-9881-744249f511e3",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC3 UC01478",
+      "startsAt": "2026-05-28T19:00:00.000Z",
+      "message": "Lembrete: VC3 UC01478 em 28/05/26, 20:00.",
+      "status": "active",
+      "createdAt": "2026-05-28T19:00:00.000Z",
+      "updatedAt": "2026-05-17T16:42:08.067Z",
+      "metadata": {
+        "migratedFrom": "lume-hub",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W22",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": ""
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-4dd66d8d-c0c5-452a-9881-744249f511e3-cet-same-day-17h",
+          "sendAt": "2026-05-28T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Hoje, 28/05/2026, temos VC3 UC01478 as 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-4dd66d8d-c0c5-452a-9881-744249f511e3-cet-30-min-before",
+          "sendAt": "2026-05-28T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Daqui a 30 min temos VC3 UC01478.",
+          "rule": "30 min antes",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-4dd66d8d-c0c5-452a-9881-744249f511e3-cet-24h-after",
+          "sendAt": "2026-05-29T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Ja passou {{hours_since_event}} hora(s) desde VC3 UC01478. O periodo de teste esta a fechar.",
+          "rule": "24h depois",
+          "metadata": {
+            "migratedFrom": "lume-hub",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    }
+  ]
+}
