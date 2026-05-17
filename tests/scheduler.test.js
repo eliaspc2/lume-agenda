@@ -186,6 +186,42 @@ test('calendar store prunes only events older than retention window', async () =
   }
 });
 
+test('next events for a course group include its course calendar', async () => {
+  const root = await mkdtemp(join(tmpdir(), 'lume-agenda-next-course-'));
+  try {
+    await mkdir(join(root, 'data', 'groups'), { recursive: true });
+    await mkdir(join(root, 'data', 'courses'), { recursive: true });
+    await writeFile(join(root, 'data', 'groups', 'groups.json'), JSON.stringify({ schemaVersion: 1, groups: [] }), 'utf8');
+    await writeFile(
+      join(root, 'data', 'courses', 'courses.json'),
+      JSON.stringify({
+        schemaVersion: 1,
+        courses: [{ courseId: 'EFA', name: 'Curso EFA', enabled: true }],
+      }),
+      'utf8',
+    );
+
+    const paths = resolvePaths(root);
+    const groupStore = new GroupStore(paths);
+    await groupStore.addGroup({ jid: '120363efa@g.us', name: 'EFA Grupo', courseId: 'EFA' });
+
+    const calendarStore = new CalendarStore(paths);
+    await calendarStore.addEvent({
+      courseId: 'EFA',
+      title: 'Aula EFA',
+      startsAt: '2026-05-20T10:00:00+01:00',
+      message: 'Lembrete EFA',
+      alerts: '30m',
+    });
+
+    const events = await calendarStore.nextEventsForGroup('120363efa@g.us', new Date('2026-05-19T10:00:00+01:00'));
+    assert.equal(events.length, 1);
+    assert.equal(events[0].title, 'Aula EFA');
+  } finally {
+    await rm(root, { recursive: true, force: true });
+  }
+});
+
 function silentLogger() {
   return {
     info() {},

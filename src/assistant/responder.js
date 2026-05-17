@@ -1,8 +1,10 @@
 import {
   buildAdminFallbackReply,
+  buildGeneralGroupReply,
   buildAdminStatusReply,
   buildNoEventsReply,
   formatEventLine,
+  isAgendaRequest,
 } from './response-style.js';
 
 export class AssistantResponder {
@@ -42,6 +44,10 @@ export class AssistantResponder {
     const group = await this.groupStore.findGroup(message.groupJid);
     if (!group || group.enabled === false) {
       return null;
+    }
+
+    if (!isAgendaRequest(message.text)) {
+      return buildGeneralGroupReply(group.name);
     }
 
     const events = await this.calendarStore.nextEventsForGroup(

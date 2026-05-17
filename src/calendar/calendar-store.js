@@ -199,8 +199,17 @@ export class CalendarStore {
   }
 
   async nextEventsForGroup(groupJid, now = new Date(), limit = 5) {
-    const events = (await this.readCalendar(groupJid)).events;
-    return events
+    const groups = await this.readGroups();
+    const group = groups.groups.find((candidate) => candidate.jid === groupJid);
+    const groupEvents = (await this.readCalendar(groupJid)).events;
+    const courseEvents = group?.courseId
+      ? (await this.readCourseCalendar(group.courseId)).events.filter((event) => {
+        const targets = event.targetGroupJids ?? [];
+        return targets.length === 0 || targets.includes(groupJid);
+      })
+      : [];
+
+    return [...groupEvents, ...courseEvents]
       .filter((event) => event.status === 'active')
       .filter((event) => Date.parse(event.startsAt) >= now.getTime())
       .sort((left, right) => left.startsAt.localeCompare(right.startsAt))

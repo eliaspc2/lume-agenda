@@ -15,7 +15,7 @@ export function buildDefaultAlertMessage({ title, startsAt, groupName = null }) 
 }
 
 export function buildNoEventsReply(groupName) {
-  return `Nao tenho proximos eventos registados para ${groupName}.`;
+  return `Nao tenho proximos eventos registados para ${groupName}. Agenda quietinha, por agora.`;
 }
 
 export function buildAdminStatusReply(groupCount) {
@@ -28,6 +28,17 @@ export function buildAdminFallbackReply() {
 
 export function formatEventLine(event) {
   return `- ${formatPtDateTime(event.startsAt)}: ${event.title}`;
+}
+
+export function buildGeneralGroupReply(groupName) {
+  return [
+    `Estou por aqui no ${groupName}.`,
+    'Posso consultar a agenda deste grupo e responder a perguntas gerais com leveza. Para alterar o calendario, diz exatamente o que queres mudar e o Codex trata nos bastidores.',
+  ].join('\n');
+}
+
+export function isAgendaRequest(text) {
+  return /\b(agenda|calend[aá]rio|evento|eventos|aula|aulas|pr[oó]xim|quando|hor[aá]rio|alerta|alertas)\b/iu.test(text);
 }
 
 export function formatPtDateTime(value) {
