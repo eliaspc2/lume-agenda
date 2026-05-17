@@ -39,6 +39,7 @@ Link: https://meet.google.com/aep-ejqq-rbz
 
 - Este alerta existe apenas para aulas `VCx` em que `x` nao e `0`.
 - Nao criar alerta +24h para `VC0`, `AS`, `PRA` ou outros eventos nao-VC.
+- `PRA` e o nome da disciplina/evento e nunca leva alerta +24h.
 
 ```text
 EFA - Já passaram 24h do final da aula VC2 - UFCD 10795 - Segurança no desenvolvimento de software. O teste já deveria estar feito.
