@@ -3,7 +3,7 @@ import { randomUUID } from 'node:crypto';
 import { courseCalendarPath, groupCalendarPath } from '../config/paths.js';
 import { buildDefaultAlertMessage } from '../assistant/response-style.js';
 import { readJson, writeJson } from '../storage/json-store.js';
-import { buildStandardAlertText, loadCourseUnits } from './alert-text.js';
+import { buildStandardAlertText, loadCourseUnits, shouldKeepAlertForEvent } from './alert-text.js';
 import { buildAlertSendAt, buildPolicyAlertSendAt, ensureValidDate, parseAlertTokens } from './time.js';
 
 const EMPTY_CALENDAR = {
@@ -65,10 +65,12 @@ export class CalendarStore {
 
     if (input.courseId) {
       const courseUnits = await loadCourseUnits(this.paths);
-      event.alerts = event.alerts.map((alert) => ({
-        ...alert,
-        text: buildStandardAlertText({ courseId: input.courseId, event, alert, courseUnits }),
-      }));
+      event.alerts = event.alerts
+        .filter((alert) => shouldKeepAlertForEvent(event, alert))
+        .map((alert) => ({
+          ...alert,
+          text: buildStandardAlertText({ courseId: input.courseId, event, alert, courseUnits }),
+        }));
       event.message = buildStandardAlertText({
         courseId: input.courseId,
         event,

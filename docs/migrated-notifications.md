@@ -10,9 +10,9 @@ Relatorio gerado a partir dos calendarios JSON atuais da Lume Agenda.
 
 ## Resumo
 
-- Total: 132
-- pending: 58
-- sent: 74
+- Total: 123
+- pending: 57
+- sent: 66
 
 ## Lista completa
 
@@ -29,7 +29,6 @@ Relatorio gerado a partir dos calendarios JSON atuais da Lume Agenda.
 | 2026-04-23T19:30:00.000Z | sent | data/courses/CET/calendar.json | VC3 — UC00631 Planear e instalar a infraestrutura de redes locais | 2026-04-23T20:00:00.000Z | 30 min antes | 120363407086801381@g.us | job-418ca179-4d6a-43e8-a1dd-6f69d2c1aaf2-cet-30-min-before |
 | 2026-04-24T20:00:00.000Z | sent | data/courses/CET/calendar.json | VC3 — UC00631 Planear e instalar a infraestrutura de redes locais | 2026-04-23T20:00:00.000Z | 24h depois | 120363407086801381@g.us | job-418ca179-4d6a-43e8-a1dd-6f69d2c1aaf2-cet-24h-after |
 | 2026-04-24T22:29:00.000Z | sent | data/courses/EFA/calendar.json | AS - UFCD3935 | 2026-04-24T22:59:00.000Z | 30 min antes | 120363402446203704@g.us | job-729c6b83-4e50-4fa1-841f-67fb2fd7a43f-efa-30-min-before |
-| 2026-04-25T22:59:00.000Z | sent | data/courses/EFA/calendar.json | AS - UFCD3935 | 2026-04-24T22:59:00.000Z | 24h depois | 120363402446203704@g.us | job-729c6b83-4e50-4fa1-841f-67fb2fd7a43f-efa-24h-after |
 | 2026-04-26T19:00:00.000Z | sent | data/courses/EFA/calendar.json | VC3 — UFCD10788 Fundamentos da linguagem SQL | 2026-04-27T13:00:00.000Z | 20:00 no dia anterior | 120363402446203704@g.us | job-504c402c-075d-4013-9699-21d606385e3d-efa-day-before-20h |
 | 2026-04-26T19:00:00.000Z | sent | data/courses/EFA/calendar.json | VC5 — UFCD10794 Programacao avancada com Python | 2026-04-27T11:00:00.000Z | 20:00 no dia anterior | 120363402446203704@g.us | job-328f8d16-8e38-48af-8d94-b1920be592d6-efa-day-before-20h |
 | 2026-04-27T10:30:00.000Z | sent | data/courses/EFA/calendar.json | VC5 — UFCD10794 Programacao avancada com Python | 2026-04-27T11:00:00.000Z | 30 min antes | 120363402446203704@g.us | job-328f8d16-8e38-48af-8d94-b1920be592d6-efa-30-min-before |
@@ -52,23 +51,17 @@ Relatorio gerado a partir dos calendarios JSON atuais da Lume Agenda.
 | 2026-04-29T19:00:00.000Z | sent | data/courses/EFA/calendar.json | AS - UFCD0810 | 2026-04-30T22:59:00.000Z | 20:00 no dia anterior | 120363402446203704@g.us | job-9ac3ba1e-2f76-418a-8887-15d9de867c3e-efa-day-before-20h |
 | 2026-04-29T19:00:00.000Z | sent | data/courses/EFA/calendar.json | AS - UFCD0816 | 2026-04-30T22:59:00.000Z | 20:00 no dia anterior | 120363402446203704@g.us | job-2d46d9a1-8188-4967-922d-7d7a14adbf02-efa-day-before-20h |
 | 2026-04-29T22:29:00.000Z | sent | data/courses/EFA/calendar.json | AS - UFCD10794 | 2026-04-29T22:59:00.000Z | 30 min antes | 120363402446203704@g.us | job-308f697b-d210-409f-b84d-3659ec513a78-efa-30-min-before |
-| 2026-04-30T08:00:00.000Z | sent | data/courses/EFA/calendar.json | PRA | 2026-04-29T08:00:00.000Z | 24h depois | 120363402446203704@g.us | job-dd9b913d-3a42-4136-8424-1b22b352c736-efa-24h-after |
 | 2026-04-30T16:00:00.000Z | sent | data/courses/CET/calendar.json | CV4 — UC00631 Planear e instalar a infraestrutura de redes locais | 2026-04-30T20:00:00.000Z | 17:00 no proprio dia | 120363407086801381@g.us | job-294ee02f-c5f9-496b-a47d-45d3ff5c2e27-cet-same-day-17h |
 | 2026-04-30T17:30:00.000Z | sent | data/groups/120363407930749323@g.us/calendar.json | Sessao Animação Videojogos FMC 01 | 2026-05-01T17:30:00.000Z | 24h antes | 120363407930749323@g.us | job-evt-5567b0df-e2ed-4753-8f9f-fc7828403085-rule-evt-5567b0df-e2ed-4753-8f9f-fc7828403085-before-1440 |
 | 2026-04-30T19:30:00.000Z | pending | data/courses/CET/calendar.json | CV4 — UC00631 Planear e instalar a infraestrutura de redes locais | 2026-04-30T20:00:00.000Z | 30 min antes | 120363407086801381@g.us | job-294ee02f-c5f9-496b-a47d-45d3ff5c2e27-cet-30-min-before |
 | 2026-04-30T22:29:00.000Z | sent | data/courses/EFA/calendar.json | AS - UFCD0810 | 2026-04-30T22:59:00.000Z | 30 min antes | 120363402446203704@g.us | job-9ac3ba1e-2f76-418a-8887-15d9de867c3e-efa-30-min-before |
 | 2026-04-30T22:29:00.000Z | sent | data/courses/EFA/calendar.json | AS - UFCD0816 | 2026-04-30T22:59:00.000Z | 30 min antes | 120363402446203704@g.us | job-2d46d9a1-8188-4967-922d-7d7a14adbf02-efa-30-min-before |
-| 2026-04-30T22:59:00.000Z | sent | data/courses/EFA/calendar.json | AS - UFCD10794 | 2026-04-29T22:59:00.000Z | 24h depois | 120363402446203704@g.us | job-308f697b-d210-409f-b84d-3659ec513a78-efa-24h-after |
 | 2026-05-01T17:00:00.000Z | sent | data/groups/120363407930749323@g.us/calendar.json | Sessao Animação Videojogos FMC 01 | 2026-05-01T17:30:00.000Z | 30 min antes | 120363407930749323@g.us | job-evt-5567b0df-e2ed-4753-8f9f-fc7828403085-rule-evt-5567b0df-e2ed-4753-8f9f-fc7828403085-before-30 |
-| 2026-05-01T20:00:00.000Z | sent | data/courses/CET/calendar.json | CV4 — UC00631 Planear e instalar a infraestrutura de redes locais | 2026-04-30T20:00:00.000Z | 24h depois | 120363407086801381@g.us | job-294ee02f-c5f9-496b-a47d-45d3ff5c2e27-cet-24h-after |
-| 2026-05-01T22:59:00.000Z | sent | data/courses/EFA/calendar.json | AS - UFCD0810 | 2026-04-30T22:59:00.000Z | 24h depois | 120363402446203704@g.us | job-9ac3ba1e-2f76-418a-8887-15d9de867c3e-efa-24h-after |
-| 2026-05-01T22:59:00.000Z | sent | data/courses/EFA/calendar.json | AS - UFCD0816 | 2026-04-30T22:59:00.000Z | 24h depois | 120363402446203704@g.us | job-2d46d9a1-8188-4967-922d-7d7a14adbf02-efa-24h-after |
 | 2026-05-04T16:00:00.000Z | sent | data/courses/CET/calendar.json | VC6 UC00599 | 2026-05-04T19:00:00.000Z | 17:00 no proprio dia | 120363407086801381@g.us | job-evt-90e466d7-e3b7-423a-8c31-980690924f60-cet-same-day-17h |
 | 2026-05-04T18:30:00.000Z | sent | data/courses/CET/calendar.json | VC6 UC00599 | 2026-05-04T19:00:00.000Z | 30 min antes | 120363407086801381@g.us | job-evt-90e466d7-e3b7-423a-8c31-980690924f60-cet-30-min-before |
 | 2026-05-05T16:00:00.000Z | sent | data/courses/CET/calendar.json | VC0 UC01478 | 2026-05-05T19:00:00.000Z | 17:00 no proprio dia | 120363407086801381@g.us | job-evt-7a0be4c0-8e53-43d6-b2f5-49baf1750fe8-cet-same-day-17h |
 | 2026-05-05T18:30:00.000Z | sent | data/courses/CET/calendar.json | VC0 UC01478 | 2026-05-05T19:00:00.000Z | 30 min antes | 120363407086801381@g.us | job-evt-7a0be4c0-8e53-43d6-b2f5-49baf1750fe8-cet-30-min-before |
 | 2026-05-05T19:00:00.000Z | sent | data/courses/CET/calendar.json | VC6 UC00599 | 2026-05-04T19:00:00.000Z | 24h depois | 120363407086801381@g.us | job-evt-90e466d7-e3b7-423a-8c31-980690924f60-cet-24h-after |
-| 2026-05-06T19:00:00.000Z | sent | data/courses/CET/calendar.json | VC0 UC01478 | 2026-05-05T19:00:00.000Z | 24h depois | 120363407086801381@g.us | job-evt-7a0be4c0-8e53-43d6-b2f5-49baf1750fe8-cet-24h-after |
 | 2026-05-07T16:00:00.000Z | sent | data/courses/CET/calendar.json | VC5 UC00631 | 2026-05-07T20:00:00.000Z | 17:00 no proprio dia | 120363407086801381@g.us | job-evt-28c14b33-5dca-4bff-b052-42a3485d740a-cet-same-day-17h |
 | 2026-05-07T19:30:00.000Z | sent | data/courses/CET/calendar.json | VC5 UC00631 | 2026-05-07T20:00:00.000Z | 30 min antes | 120363407086801381@g.us | job-evt-28c14b33-5dca-4bff-b052-42a3485d740a-cet-30-min-before |
 | 2026-05-08T20:00:00.000Z | sent | data/courses/CET/calendar.json | VC5 UC00631 | 2026-05-07T20:00:00.000Z | 24h depois | 120363407086801381@g.us | job-evt-28c14b33-5dca-4bff-b052-42a3485d740a-cet-24h-after |
@@ -83,7 +76,6 @@ Relatorio gerado a partir dos calendarios JSON atuais da Lume Agenda.
 | 2026-05-14T16:00:00.000Z | sent | data/courses/CET/calendar.json | VC6 UC00631 | 2026-05-14T20:00:00.000Z | 17:00 no proprio dia | 120363407086801381@g.us | job-evt-172152a3-dbb0-4684-a26c-7ea0d9ed209f-cet-same-day-17h |
 | 2026-05-14T18:00:00.000Z | sent | data/groups/120363407930749323@g.us/calendar.json | UC00524 — Desenvolver animação multimédia | 2026-05-15T18:00:00.000Z | 1 dia(s) antes as 19:00 | 120363407930749323@g.us | job-6be09d98-3887-453d-84da-0c24ba90673b-rule-6be09d98-3887-453d-84da-0c24ba90673b-fixed-1-19:00 |
 | 2026-05-14T18:30:00.000Z | sent | data/courses/CET/calendar.json | VC1 UC01478 | 2026-05-14T19:00:00.000Z | 30 min antes | 120363407086801381@g.us | job-evt-e43d0812-14ff-44e3-9c8b-041e2ba03b8e-cet-30-min-before |
-| 2026-05-14T19:00:00.000Z | sent | data/courses/CET/calendar.json | VC0 UC00245 | 2026-05-13T19:00:00.000Z | 24h depois | 120363407086801381@g.us | job-evt-28357fc3-6561-440e-920a-1556b81e62ba-cet-24h-after |
 | 2026-05-14T19:30:00.000Z | sent | data/courses/CET/calendar.json | VC6 UC00631 | 2026-05-14T20:00:00.000Z | 30 min antes | 120363407086801381@g.us | job-evt-172152a3-dbb0-4684-a26c-7ea0d9ed209f-cet-30-min-before |
 | 2026-05-14T20:00:00.000Z | sent | data/courses/EFA/calendar.json | VC1 - 10789 | 2026-05-15T12:00:00.000Z | 20:00 no dia anterior | 120363402446203704@g.us | job-evt-61d24754-cc0f-4bfe-aa96-03e0eb92e9f3-efa-day-before-20h |
 | 2026-05-14T20:00:00.000Z | sent | data/courses/EFA/calendar.json | VC1 - 10795 | 2026-05-15T11:00:00.000Z | 20:00 no dia anterior | 120363402446203704@g.us | job-evt-0ca43d64-0a9a-450a-9c3f-d5e6c7ba0fb5-efa-day-before-20h |
@@ -107,7 +99,6 @@ Relatorio gerado a partir dos calendarios JSON atuais da Lume Agenda.
 | 2026-05-21T19:00:00.000Z | pending | data/courses/CET/calendar.json | VC1 UC00245 | 2026-05-20T19:00:00.000Z | 24h depois | 120363407086801381@g.us | job-evt-29277dc1-9cc9-4a66-b936-68663f45e619-cet-24h-after |
 | 2026-05-21T19:00:00.000Z | pending | data/courses/EFA/calendar.json | VC2 - 10789 | 2026-05-22T11:00:00.000Z | 20:00 no dia anterior | 120363402446203704@g.us | job-evt-e5c0b501-0aec-4cf1-8998-d1c5bbce7e92-efa-day-before-20h |
 | 2026-05-21T19:00:00.000Z | pending | data/courses/EFA/calendar.json | VC2 - 10795 | 2026-05-22T10:00:00.000Z | 20:00 no dia anterior | 120363402446203704@g.us | job-evt-2803920c-a993-410b-9fb3-aa4041b883a4-efa-day-before-20h |
-| 2026-05-21T20:00:00.000Z | pending | data/courses/CET/calendar.json | VC0 UC00602 | 2026-05-20T20:00:00.000Z | 24h depois | 120363407086801381@g.us | job-evt-adc84433-2ebe-42f7-967d-05ec588f240a-cet-24h-after |
 | 2026-05-22T09:30:00.000Z | pending | data/courses/EFA/calendar.json | VC2 - 10795 | 2026-05-22T10:00:00.000Z | 30 min antes | 120363402446203704@g.us | job-evt-2803920c-a993-410b-9fb3-aa4041b883a4-efa-30-min-before |
 | 2026-05-22T10:30:00.000Z | pending | data/courses/EFA/calendar.json | VC2 - 10789 | 2026-05-22T11:00:00.000Z | 30 min antes | 120363402446203704@g.us | job-evt-e5c0b501-0aec-4cf1-8998-d1c5bbce7e92-efa-30-min-before |
 | 2026-05-22T19:00:00.000Z | pending | data/courses/CET/calendar.json | VC2 UC01478 | 2026-05-21T19:00:00.000Z | 24h depois | 120363407086801381@g.us | job-evt-f4207a84-c6de-453d-a6d6-e759b4a98727-cet-24h-after |

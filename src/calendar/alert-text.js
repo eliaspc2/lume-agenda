@@ -18,6 +18,10 @@ export function buildStandardAlertText({ courseId, event, alert, courseUnits }) 
   const date = formatDate(startsAt);
   const time = formatTime(startsAt);
 
+  if (isAssessmentEvent(event)) {
+    return `${courseId} - Acabou o prazo de ${eventLabel}. Tem de estar tudo feito HOJE.`;
+  }
+
   if (isDayBeforeAlert(alert)) {
     return `${courseId} - Amanhã, ${date}, há ${eventLabel} às ${time}.`;
   }
@@ -32,10 +36,23 @@ export function buildStandardAlertText({ courseId, event, alert, courseUnits }) 
   }
 
   if (isDayAfterAlert(alert)) {
-    return `${courseId} - Já passou 1 dia desde ${eventLabel}. Confirma se ficou tudo tratado.`;
+    return `${courseId} - Já passaram 24h do final da aula ${eventLabel}. O teste já deveria estar feito.`;
   }
 
   return `${courseId} - ${eventLabel} em ${date} às ${time}.`;
+}
+
+export function shouldKeepAlertForEvent(event, alert) {
+  if (!isDayAfterAlert(alert)) {
+    return true;
+  }
+
+  return shouldHaveDayAfterAlert(event);
+}
+
+export function shouldHaveDayAfterAlert(event) {
+  const visit = parseVisitCode(event.title);
+  return visit !== null && visit > 0;
 }
 
 export function buildEventLabel({ courseId, title, course }) {
@@ -69,6 +86,15 @@ export function parseUnitToken(title) {
     code: match[1],
     index: match.index,
   };
+}
+
+export function parseVisitCode(title) {
+  const match = /\bVC\s*(\d+)\b/iu.exec(title);
+  return match ? Number.parseInt(match[1], 10) : null;
+}
+
+export function isAssessmentEvent(event) {
+  return /^\s*AS\b/iu.test(event.title);
 }
 
 export function isDayBeforeAlert(alert) {

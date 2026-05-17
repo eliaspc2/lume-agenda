@@ -70,7 +70,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET - Já passou 1 dia desde VC5 - UC 01477 - Aplicar métodos estatísticos. Confirma se ficou tudo tratado.",
+          "text": "CET - Já passaram 24h do final da aula VC5 - UC 01477 - Aplicar métodos estatísticos. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -152,7 +152,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET - Já passou 1 dia desde VC3 - UC 00631 - Planear e instalar a infraestrutura de redes locais. Confirma se ficou tudo tratado.",
+          "text": "CET - Já passaram 24h do final da aula VC3 - UC 00631 - Planear e instalar a infraestrutura de redes locais. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -234,7 +234,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET - Já passou 1 dia desde VC5 - UC 00599 - Inglês na informática. Confirma se ficou tudo tratado.",
+          "text": "CET - Já passaram 24h do final da aula VC5 - UC 00599 - Inglês na informática. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -316,7 +316,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET - Já passou 1 dia desde VC1 - UC 00606 - Desenvolver programas em linguagem estruturada. Confirma se ficou tudo tratado.",
+          "text": "CET - Já passaram 24h do final da aula VC1 - UC 00606 - Desenvolver programas em linguagem estruturada. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -388,25 +388,6 @@
             "attempts": 0,
             "ruleId": "cet-30-min-before",
             "ruleType": "relative_before_event"
-          }
-        },
-        {
-          "alertId": "job-294ee02f-c5f9-496b-a47d-45d3ff5c2e27-cet-24h-after",
-          "sendAt": "2026-05-01T20:00:00.000Z",
-          "status": "sent",
-          "sentAt": "2026-05-04T08:21:38.591Z",
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "text": "CET - Já passou 1 dia desde CV4 - UC 00631 - Planear e instalar a infraestrutura de redes locais. Confirma se ficou tudo tratado.",
-          "rule": "24h depois",
-          "metadata": {
-            "migratedFrom": "lume-hub",
-            "originalStatus": "waiting_confirmation",
-            "preparedAt": "2026-05-04T08:19:22.726Z",
-            "attempts": 3,
-            "ruleId": "cet-24h-after",
-            "ruleType": "relative_after_event"
           }
         }
       ]
@@ -480,7 +461,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET - Já passou 1 dia desde VC6 - UC 00599 - Inglês na informática. Confirma se ficou tudo tratado.",
+          "text": "CET - Já passaram 24h do final da aula VC6 - UC 00599 - Inglês na informática. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -552,25 +533,6 @@
             "attempts": 1,
             "ruleId": "cet-30-min-before",
             "ruleType": "relative_before_event"
-          }
-        },
-        {
-          "alertId": "job-evt-7a0be4c0-8e53-43d6-b2f5-49baf1750fe8-cet-24h-after",
-          "sendAt": "2026-05-06T19:00:00.000Z",
-          "status": "sent",
-          "sentAt": "2026-05-06T19:00:59.288Z",
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "text": "CET - Já passou 1 dia desde VC0 - UC 01478 - Configurar redes de computadores. Confirma se ficou tudo tratado.",
-          "rule": "24h depois",
-          "metadata": {
-            "migratedFrom": "lume-hub",
-            "originalStatus": "waiting_confirmation",
-            "preparedAt": "2026-05-06T19:00:56.431Z",
-            "attempts": 1,
-            "ruleId": "cet-24h-after",
-            "ruleType": "relative_after_event"
           }
         }
       ]
@@ -644,7 +606,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET - Já passou 1 dia desde VC5 - UC 00631 - Planear e instalar a infraestrutura de redes locais. Confirma se ficou tudo tratado.",
+          "text": "CET - Já passaram 24h do final da aula VC5 - UC 00631 - Planear e instalar a infraestrutura de redes locais. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -716,25 +678,6 @@
             "attempts": 1,
             "ruleId": "cet-30-min-before",
             "ruleType": "relative_before_event"
-          }
-        },
-        {
-          "alertId": "job-evt-28357fc3-6561-440e-920a-1556b81e62ba-cet-24h-after",
-          "sendAt": "2026-05-14T19:00:00.000Z",
-          "status": "sent",
-          "sentAt": "2026-05-14T19:00:13.232Z",
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "text": "CET - Já passou 1 dia desde VC0 - UC 00245 - Desenvolver algoritmos. Confirma se ficou tudo tratado.",
-          "rule": "24h depois",
-          "metadata": {
-            "migratedFrom": "lume-hub",
-            "originalStatus": "waiting_confirmation",
-            "preparedAt": "2026-05-14T19:00:09.235Z",
-            "attempts": 1,
-            "ruleId": "cet-24h-after",
-            "ruleType": "relative_after_event"
           }
         }
       ]
@@ -808,7 +751,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET - Já passou 1 dia desde VC1 - UC 01478 - Configurar redes de computadores. Confirma se ficou tudo tratado.",
+          "text": "CET - Já passaram 24h do final da aula VC1 - UC 01478 - Configurar redes de computadores. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -890,7 +833,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET - Já passou 1 dia desde VC6 - UC 00631 - Planear e instalar a infraestrutura de redes locais. Confirma se ficou tudo tratado.",
+          "text": "CET - Já passaram 24h do final da aula VC6 - UC 00631 - Planear e instalar a infraestrutura de redes locais. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -972,7 +915,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET - Já passou 1 dia desde VC1 - UC 00245 - Desenvolver algoritmos. Confirma se ficou tudo tratado.",
+          "text": "CET - Já passaram 24h do final da aula VC1 - UC 00245 - Desenvolver algoritmos. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1044,25 +987,6 @@
             "attempts": 0,
             "ruleId": "cet-30-min-before",
             "ruleType": "relative_before_event"
-          }
-        },
-        {
-          "alertId": "job-evt-adc84433-2ebe-42f7-967d-05ec588f240a-cet-24h-after",
-          "sendAt": "2026-05-21T20:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "text": "CET - Já passou 1 dia desde VC0 - UC 00602 - Modelar bases de dados relacionais. Confirma se ficou tudo tratado.",
-          "rule": "24h depois",
-          "metadata": {
-            "migratedFrom": "lume-hub",
-            "originalStatus": "pending",
-            "preparedAt": null,
-            "attempts": 0,
-            "ruleId": "cet-24h-after",
-            "ruleType": "relative_after_event"
           }
         }
       ]
@@ -1136,7 +1060,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET - Já passou 1 dia desde VC2 - UC 01478 - Configurar redes de computadores. Confirma se ficou tudo tratado.",
+          "text": "CET - Já passaram 24h do final da aula VC2 - UC 01478 - Configurar redes de computadores. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1218,7 +1142,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET - Já passou 1 dia desde VC2 - UC 00245 - Desenvolver algoritmos. Confirma se ficou tudo tratado.",
+          "text": "CET - Já passaram 24h do final da aula VC2 - UC 00245 - Desenvolver algoritmos. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1300,7 +1224,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET - Já passou 1 dia desde VC1 - UC 00602 - Modelar bases de dados relacionais. Confirma se ficou tudo tratado.",
+          "text": "CET - Já passaram 24h do final da aula VC1 - UC 00602 - Modelar bases de dados relacionais. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -1382,7 +1306,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET - Já passou 1 dia desde VC3 - UC 01478 - Configurar redes de computadores. Confirma se ficou tudo tratado.",
+          "text": "CET - Já passaram 24h do final da aula VC3 - UC 01478 - Configurar redes de computadores. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "lume-hub",

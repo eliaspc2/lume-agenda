@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 
-import { buildStandardAlertText } from '../src/calendar/alert-text.js';
+import { buildStandardAlertText, shouldHaveDayAfterAlert } from '../src/calendar/alert-text.js';
 
 const courseUnits = {
   courses: {
@@ -51,7 +51,7 @@ test('standard EFA alerts include unit designation and Meet link for 30 min aler
       alert: { rule: '24h depois' },
       courseUnits,
     }),
-    'EFA - Já passou 1 dia desde VC2 - UFCD 10795 - Segurança no desenvolvimento de software. Confirma se ficou tudo tratado.',
+    'EFA - Já passaram 24h do final da aula VC2 - UFCD 10795 - Segurança no desenvolvimento de software. O teste já deveria estar feito.',
   );
 });
 
@@ -69,6 +69,29 @@ test('standard CET alerts preserve leading zero UC codes', () => {
       courseUnits,
     }),
     'CET - Daqui a 30 min: VC0 - UC 00602 - Modelar bases de dados relacionais às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz',
+  );
+});
+
+test('24h after alerts are only for VC numbers above zero', () => {
+  assert.equal(shouldHaveDayAfterAlert({ title: 'VC0 - 3933' }), false);
+  assert.equal(shouldHaveDayAfterAlert({ title: 'VC1 - 3933' }), true);
+  assert.equal(shouldHaveDayAfterAlert({ title: 'VC2 UC01478' }), true);
+  assert.equal(shouldHaveDayAfterAlert({ title: 'AS - 10795' }), false);
+  assert.equal(shouldHaveDayAfterAlert({ title: 'PRA' }), false);
+});
+
+test('AS alerts use final deadline wording', () => {
+  assert.equal(
+    buildStandardAlertText({
+      courseId: 'EFA',
+      event: {
+        title: 'AS - 10795',
+        startsAt: '2026-05-31T18:00:00.000Z',
+      },
+      alert: { rule: 'Na hora do AS' },
+      courseUnits,
+    }),
+    'EFA - Acabou o prazo de AS - UFCD 10795 - Segurança no desenvolvimento de software. Tem de estar tudo feito HOJE.',
   );
 });
 

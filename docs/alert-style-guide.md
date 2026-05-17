@@ -1,0 +1,53 @@
+# Guia de estilo dos alertas
+
+Este ficheiro e a regra editorial para criar e normalizar os alertas seguintes da Lume Agenda.
+
+## Fonte das materias
+
+- EFA usa `UFCD`.
+- CET usa `UC`.
+- As equivalencias entre codigo e designacao ficam em `data/courses/course-units.json`.
+- Nao escrever materias manualmente se o codigo existir nesse ficheiro.
+
+## Formato das aulas
+
+- Usar sempre: `<CURSO> - <mensagem>`.
+- Expandir o evento para: `<VCx> - <UFCD/UC> <codigo> - <designacao>`.
+- Incluir hora local de Lisboa no formato `HH:MM`.
+
+## 1 dia antes
+
+```text
+EFA - Amanhã, 18/05/2026, há VC0 - UFCD 3933 - Administração de bases de dados para programadores às 13:00.
+```
+
+## 30 minutos antes
+
+O alerta de 30 minutos inclui sempre o link Meet do curso.
+
+```text
+EFA - Daqui a 30 min: VC0 - UFCD 3933 - Administração de bases de dados para programadores às 13:00.
+Link: https://meet.google.com/zww-omaj-ihr?pli=1
+```
+
+```text
+CET - Daqui a 30 min: VC1 - UC 00245 - Desenvolver algoritmos às 20:00.
+Link: https://meet.google.com/aep-ejqq-rbz
+```
+
+## 24 horas depois
+
+- Este alerta existe apenas para aulas `VCx` em que `x` nao e `0`.
+- Nao criar alerta +24h para `VC0`, `AS`, `PRA` ou outros eventos nao-VC.
+
+```text
+EFA - Já passaram 24h do final da aula VC2 - UFCD 10795 - Segurança no desenvolvimento de software. O teste já deveria estar feito.
+```
+
+## AS
+
+Eventos `AS` sao prazos finais, nao aulas. A mensagem deve ser imperativa e clara.
+
+```text
+EFA - Acabou o prazo de AS - UFCD 10795 - Segurança no desenvolvimento de software. Tem de estar tudo feito HOJE.
+```
