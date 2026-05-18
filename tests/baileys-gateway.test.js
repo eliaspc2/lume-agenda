@@ -33,6 +33,32 @@ test('gateway ignores incomplete message keys when marking as read', async () =>
   await gateway.markRead(null);
 });
 
+test('gateway sends composing and paused presence updates', async () => {
+  const calls = [];
+  const gateway = new BaileysGateway({ authDir: '/tmp/lume-agenda-unused', logger: silentLogger() });
+
+  gateway.socket = {
+    async sendPresenceUpdate(type, chatJid) {
+      calls.push({ type, chatJid });
+    },
+  };
+
+  await gateway.startTyping('351964947689@s.whatsapp.net');
+  await gateway.stopTyping('351964947689@s.whatsapp.net');
+
+  assert.deepEqual(calls, [
+    { type: 'composing', chatJid: '351964947689@s.whatsapp.net' },
+    { type: 'paused', chatJid: '351964947689@s.whatsapp.net' },
+  ]);
+});
+
+test('gateway ignores presence updates without a connected socket', async () => {
+  const gateway = new BaileysGateway({ authDir: '/tmp/lume-agenda-unused', logger: silentLogger() });
+
+  await gateway.startTyping('351964947689@s.whatsapp.net');
+  await gateway.stopTyping('351964947689@s.whatsapp.net');
+});
+
 function silentLogger() {
   return {
     info() {},

@@ -97,13 +97,18 @@ export async function createApp({ rootPath = process.cwd(), gateway = null, logg
           return;
         }
 
-        const reply = await responder.buildReply(message);
-        if (reply) {
-          await whatsappGateway.sendText({
-            chatJid: message.chatJid,
-            text: reply,
-            idempotencyKey: `reply:${message.messageId}`,
-          });
+        await whatsappGateway.startTyping?.(message.chatJid);
+        try {
+          const reply = await responder.buildReply(message);
+          if (reply) {
+            await whatsappGateway.sendText({
+              chatJid: message.chatJid,
+              text: reply,
+              idempotencyKey: `reply:${message.messageId}`,
+            });
+          }
+        } finally {
+          await whatsappGateway.stopTyping?.(message.chatJid);
         }
       });
     },

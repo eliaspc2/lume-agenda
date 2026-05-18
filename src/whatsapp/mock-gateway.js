@@ -1,6 +1,7 @@
 export class MockWhatsAppGateway {
   constructor() {
     this.sent = [];
+    this.presence = [];
     this.inboundListeners = new Set();
     this.selfJid = '351000000000@s.whatsapp.net';
   }
@@ -19,6 +20,14 @@ export class MockWhatsAppGateway {
     };
     this.sent.push(result);
     return result;
+  }
+
+  async startTyping(chatJid) {
+    this.presence.push({ chatJid, type: 'composing' });
+  }
+
+  async stopTyping(chatJid) {
+    this.presence.push({ chatJid, type: 'paused' });
   }
 
   subscribeInbound(listener) {

@@ -58,6 +58,22 @@ export class BaileysGateway {
     await this.socket.readMessages([key]);
   }
 
+  async startTyping(chatJid) {
+    await this.sendPresence('composing', chatJid);
+  }
+
+  async stopTyping(chatJid) {
+    await this.sendPresence('paused', chatJid);
+  }
+
+  async sendPresence(type, chatJid) {
+    if (!this.socket?.sendPresenceUpdate || !chatJid) {
+      return;
+    }
+
+    await this.socket.sendPresenceUpdate(type, chatJid);
+  }
+
   subscribeInbound(listener) {
     this.inboundListeners.add(listener);
     return () => this.inboundListeners.delete(listener);
