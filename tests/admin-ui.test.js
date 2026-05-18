@@ -8,7 +8,7 @@ import { startAdminUi } from '../src/admin/web-ui.js';
 import { createApp } from '../src/runtime/app.js';
 import { MockWhatsAppGateway } from '../src/whatsapp/mock-gateway.js';
 
-test('admin UI serves status, Baileys dump and admin chat', async () => {
+test('admin UI serves status, activity log and admin chat', async () => {
   const root = await createAdminUiFixture();
   const gateway = new MockWhatsAppGateway();
   const app = await createApp({ rootPath: root, gateway, logger: silentLogger() });
@@ -41,8 +41,9 @@ test('admin UI serves status, Baileys dump and admin chat', async () => {
     assert.equal(status.groups[0].name, 'Turma');
     assert.equal(status.groups[0].authorized, true);
 
-    const dump = await (await fetch(`${baseUrl}/api/baileys`)).json();
-    assert.equal(dump.events[0].raw.text, 'lume status');
+    const logs = await (await fetch(`${baseUrl}/api/logs`)).json();
+    assert.equal(logs.entries.some((entry) => entry.type === 'whatsapp.inbound' && entry.text === 'lume status'), true);
+    assert.equal(logs.entries.some((entry) => entry.type === 'assistant.decision' && entry.allowed === true), true);
 
     const chat = await (await fetch(`${baseUrl}/api/chat`, {
       method: 'POST',

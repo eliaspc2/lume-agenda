@@ -13,12 +13,13 @@ import {
 } from './response-style.js';
 
 export class AssistantResponder {
-  constructor({ config, groupStore, calendarStore, llm = null, messageHistoryStore = null, nowProvider = () => new Date() }) {
+  constructor({ config, groupStore, calendarStore, llm = null, messageHistoryStore = null, activityLog = null, nowProvider = () => new Date() }) {
     this.config = config;
     this.groupStore = groupStore;
     this.calendarStore = calendarStore;
     this.llm = llm;
     this.messageHistoryStore = messageHistoryStore;
+    this.activityLog = activityLog;
     this.nowProvider = nowProvider;
   }
 
@@ -171,19 +172,62 @@ export class AssistantResponder {
     }
 
     const prompt = await this.buildLlmPrompt(message, { scope, group });
-    const first = validateLlmReply(await this.llm.generate(prompt));
+    this.activityLog?.append('llm.request', {
+      chatJid: message.chatJid,
+      messageId: message.messageId ?? null,
+      scope,
+      attempt: 1,
+      promptChars: prompt.length,
+    });
+    const firstRaw = await this.llm.generate(prompt);
+    const first = validateLlmReply(firstRaw);
+    this.activityLog?.append('llm.response', {
+      chatJid: message.chatJid,
+      messageId: message.messageId ?? null,
+      scope,
+      attempt: 1,
+      ok: first.ok,
+      retryable: first.retryable ?? false,
+      reason: first.reason ?? null,
+      text: firstRaw ?? null,
+    });
     if (first.ok) {
       return first.text;
     }
 
     if (first.retryable) {
       const retryPrompt = buildRetryPrompt(prompt, first.reason);
-      const second = validateLlmReply(await this.llm.generate(retryPrompt));
+      this.activityLog?.append('llm.request', {
+        chatJid: message.chatJid,
+        messageId: message.messageId ?? null,
+        scope,
+        attempt: 2,
+        promptChars: retryPrompt.length,
+        retryReason: first.reason,
+      });
+      const secondRaw = await this.llm.generate(retryPrompt);
+      const second = validateLlmReply(secondRaw);
+      this.activityLog?.append('llm.response', {
+        chatJid: message.chatJid,
+        messageId: message.messageId ?? null,
+        scope,
+        attempt: 2,
+        ok: second.ok,
+        retryable: second.retryable ?? false,
+        reason: second.reason ?? null,
+        text: secondRaw ?? null,
+      });
       if (second.ok) {
         return second.text;
       }
     }
 
+    this.activityLog?.append('llm.fallback', {
+      chatJid: message.chatJid,
+      messageId: message.messageId ?? null,
+      scope,
+      reason: first.reason,
+    });
     return null;
   }
 

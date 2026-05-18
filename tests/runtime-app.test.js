@@ -27,6 +27,9 @@ test('app shows typing presence while building an accepted reply', async () => {
     { chatJid: '351964947689@s.whatsapp.net', type: 'paused' },
   ]);
   assert.equal(gateway.sent.length, 1);
+  assert.equal(app.activityLog.list().some((entry) => entry.type === 'whatsapp.inbound' && entry.text === 'status'), true);
+  assert.equal(app.activityLog.list().some((entry) => entry.type === 'assistant.decision' && entry.allowed === true), true);
+  assert.equal(app.activityLog.list().some((entry) => entry.type === 'whatsapp.outbound'), true);
 });
 
 async function createRuntimeFixture() {

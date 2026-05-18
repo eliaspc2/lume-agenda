@@ -10,6 +10,7 @@ import { loadResponseStyle } from '../assistant/response-style.js';
 import { loadAppConfig } from '../config/config.js';
 import { BaileysGateway } from '../whatsapp/baileys-gateway.js';
 import { MockWhatsAppGateway } from '../whatsapp/mock-gateway.js';
+import { ActivityLog } from './activity-log.js';
 
 export async function createApp({ rootPath = process.cwd(), gateway = null, logger = console } = {}) {
   const config = await loadAppConfig(rootPath);
@@ -21,6 +22,7 @@ export async function createApp({ rootPath = process.cwd(), gateway = null, logg
     paths: config.paths,
     settings: config.settings.assistant?.messageHistory,
   });
+  const activityLog = new ActivityLog({ limit: config.settings.adminUi?.activityLogLimit ?? 300 });
   const whatsappGateway =
     gateway ??
     (config.settings.whatsapp.enabled
@@ -39,6 +41,12 @@ export async function createApp({ rootPath = process.cwd(), gateway = null, logg
         idempotencyKey: input.idempotencyKey ?? null,
       },
     });
+    activityLog.append('whatsapp.outbound', {
+      chatJid: input.chatJid,
+      messageId: result.messageId,
+      text: input.text,
+      idempotencyKey: input.idempotencyKey ?? null,
+    });
     return result;
   };
   const scheduler = new AlertScheduler({
@@ -52,7 +60,7 @@ export async function createApp({ rootPath = process.cwd(), gateway = null, logg
     settings: config.settings.assistant?.llm,
     logger,
   });
-  const responder = new AssistantResponder({ config, groupStore, calendarStore, llm, messageHistoryStore });
+  const responder = new AssistantResponder({ config, groupStore, calendarStore, llm, messageHistoryStore, activityLog });
 
   return {
     config,
@@ -65,9 +73,18 @@ export async function createApp({ rootPath = process.cwd(), gateway = null, logg
     responder,
     llm,
     messageHistoryStore,
+    activityLog,
     async start() {
       await whatsappGateway.start();
       whatsappGateway.subscribeInbound(async (message) => {
+        activityLog.append('whatsapp.inbound', {
+          chatJid: message.chatJid,
+          participantJid: message.participantJid,
+          groupJid: message.groupJid ?? null,
+          messageId: message.messageId,
+          text: message.text,
+          pushName: message.pushName ?? null,
+        });
         await messageHistoryStore.record({
           direction: 'inbound',
           chatJid: message.chatJid,
@@ -92,6 +109,13 @@ export async function createApp({ rootPath = process.cwd(), gateway = null, logg
             ? configuredAuthorizedGroups
             : enabledGroups.map((group) => group.jid),
         });
+        activityLog.append('assistant.decision', {
+          chatJid: message.chatJid,
+          participantJid: message.participantJid,
+          messageId: message.messageId,
+          allowed: decision.allowed,
+          reason: decision.reason,
+        });
 
         if (!decision.allowed) {
           logger.info?.('[assistant] ignored', {
@@ -103,8 +127,19 @@ export async function createApp({ rootPath = process.cwd(), gateway = null, logg
         }
 
         await whatsappGateway.startTyping?.(message.chatJid);
+        activityLog.append('whatsapp.presence', {
+          chatJid: message.chatJid,
+          messageId: message.messageId,
+          state: 'composing',
+        });
         try {
           const reply = await responder.buildReply(message);
+          activityLog.append('assistant.reply_built', {
+            chatJid: message.chatJid,
+            messageId: message.messageId,
+            hasReply: Boolean(reply),
+            text: reply ?? null,
+          });
           if (reply) {
             await whatsappGateway.sendText({
               chatJid: message.chatJid,
@@ -114,6 +149,11 @@ export async function createApp({ rootPath = process.cwd(), gateway = null, logg
           }
         } finally {
           await whatsappGateway.stopTyping?.(message.chatJid);
+          activityLog.append('whatsapp.presence', {
+            chatJid: message.chatJid,
+            messageId: message.messageId,
+            state: 'paused',
+          });
         }
       });
     },

@@ -42,9 +42,9 @@ async function handleRequest({ app, request, response }) {
     return;
   }
 
-  if (request.method === 'GET' && url.pathname === '/api/baileys') {
+  if (request.method === 'GET' && url.pathname === '/api/logs') {
     sendJson(response, 200, {
-      events: app.whatsappGateway.getDebugEvents?.() ?? [],
+      entries: app.activityLog?.list() ?? [],
     });
     return;
   }
@@ -97,7 +97,7 @@ async function servePublicAsset(app, response, pathname, method = 'GET') {
 async function buildStatus(app) {
   const groups = await app.groupStore.listGroups();
   const authorized = new Set(app.config.settings.assistant.authorizedGroupJids ?? []);
-  const debugEvents = app.whatsappGateway.getDebugEvents?.() ?? [];
+  const activityEntries = app.activityLog?.list() ?? [];
 
   return {
     now: new Date().toISOString(),
@@ -106,7 +106,7 @@ async function buildStatus(app) {
       enabled: app.config.settings.whatsapp.enabled,
       connected: Boolean(app.whatsappGateway.socket),
       selfJids: await app.whatsappGateway.getSelfJids(),
-      debugEventCount: debugEvents.length,
+      logEventCount: activityEntries.length,
     },
     assistant: {
       llmEnabled: app.llm.enabled,
@@ -173,7 +173,7 @@ function renderPage() {
       <img src="/assets/favicon-64.png" alt="">
       <div>
         <h1>Lume Agenda</h1>
-        <div class="row-muted">Painel local de estado, grupos, LLM e Baileys</div>
+        <div class="row-muted">Painel local de estado, grupos, LLM e log WhatsApp</div>
       </div>
     </div>
     <div class="topline">
@@ -213,8 +213,8 @@ function renderPage() {
         </table></div>
       </section>
       <section>
-        <h2>Dump Baileys recebido</h2>
-        <pre id="baileysDump">A carregar...</pre>
+        <h2>Log de atividade</h2>
+        <pre id="activityLog">A carregar...</pre>
       </section>
     </div>
   </main>
@@ -240,7 +240,7 @@ function renderPage() {
         ['Projeto', status.root],
         ['WhatsApp', status.whatsapp.enabled ? 'ativo' : 'desativado'],
         ['Self JIDs', status.whatsapp.selfJids.join('\\n') || '-'],
-        ['Eventos dump', String(status.whatsapp.debugEventCount)],
+        ['Eventos log', String(status.whatsapp.logEventCount)],
         ['Tags', status.assistant.nameTags.join(', ')],
       ].map(([k, v]) => '<dt>' + escapeHtml(k) + '</dt><dd>' + escapeHtml(v) + '</dd>').join('');
       $('adminBox').innerHTML = status.admin.jids.map((jid) => '<div><code>' + escapeHtml(jid) + '</code></div>').join('') || '<span class="row-muted">Sem admin configurado</span>';
@@ -254,9 +254,9 @@ function renderPage() {
     }
 
     async function refresh() {
-      const [status, baileys] = await Promise.all([json('/api/status'), json('/api/baileys')]);
+      const [status, logs] = await Promise.all([json('/api/status'), json('/api/logs')]);
       renderStatus(status);
-      $('baileysDump').textContent = JSON.stringify(baileys.events, null, 2);
+      $('activityLog').textContent = formatActivityLog(logs.entries);
     }
 
     async function sendChat() {
@@ -279,6 +279,23 @@ function renderPage() {
 
     function escapeHtml(value) {
       return String(value ?? '').replace(/[&<>"']/g, (char) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[char]));
+    }
+
+    function formatActivityLog(entries) {
+      if (!entries.length) return 'Ainda não há eventos nesta execução.';
+      return entries.map((entry) => {
+        const lines = ['[' + entry.at + '] ' + entry.type];
+        for (const [key, value] of Object.entries(entry)) {
+          if (key === 'id' || key === 'at' || key === 'type') continue;
+          lines.push('  ' + key + ': ' + formatLogValue(value));
+        }
+        return lines.join('\\n');
+      }).join('\\n\\n');
+    }
+
+    function formatLogValue(value) {
+      if (typeof value === 'string') return value;
+      return JSON.stringify(value);
     }
 
     $('refreshBtn').addEventListener('click', refresh);
