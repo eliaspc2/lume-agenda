@@ -11,7 +11,8 @@ const DEFAULT_SETTINGS = {
     authDir: 'data/runtime/whatsapp-auth',
   },
   assistant: {
-    nameTags: ['@lume', '@lumehub'],
+    nameTags: ['@lume', 'lume', '@lumehub', 'lumehub'],
+    authorizedGroupJids: [],
     maxGroupEvents: 5,
   },
 };

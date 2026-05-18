@@ -42,6 +42,7 @@ test('group messages require tag, mention or reply to bot', () => {
     adminJid: '351910000000@s.whatsapp.net',
     selfJids: ['351999999999@s.whatsapp.net'],
     nameTags: ['@lume'],
+    authorizedGroupJids: ['120363@g.us'],
   }).allowed, false);
 
   assert.equal(shouldProcessInbound({
@@ -49,6 +50,7 @@ test('group messages require tag, mention or reply to bot', () => {
     adminJid: '351910000000@s.whatsapp.net',
     selfJids: ['351999999999@s.whatsapp.net'],
     nameTags: ['@lume'],
+    authorizedGroupJids: ['120363@g.us'],
   }).allowed, true);
 
   assert.equal(shouldProcessInbound({
@@ -56,5 +58,38 @@ test('group messages require tag, mention or reply to bot', () => {
     adminJid: '351910000000@s.whatsapp.net',
     selfJids: ['351999999999@s.whatsapp.net'],
     nameTags: ['@lume'],
+    authorizedGroupJids: ['120363@g.us'],
   }).allowed, true);
+});
+
+test('authorized groups accept non-admin participants when the bot is called', () => {
+  assert.deepEqual(shouldProcessInbound({
+    message: {
+      fromMe: false,
+      chatJid: '120363@g.us',
+      groupJid: '120363@g.us',
+      participantJid: '351920000000@s.whatsapp.net',
+      text: 'lume, qual é a próxima aula?',
+    },
+    adminJid: '351910000000@s.whatsapp.net',
+    selfJids: ['351999999999@s.whatsapp.net'],
+    nameTags: ['@lume', 'lume'],
+    authorizedGroupJids: ['120363@g.us'],
+  }), { allowed: true, reason: 'group_tagged' });
+});
+
+test('unauthorized groups are ignored even when the bot is called', () => {
+  assert.equal(shouldProcessInbound({
+    message: {
+      fromMe: false,
+      chatJid: '120363unknown@g.us',
+      groupJid: '120363unknown@g.us',
+      participantJid: '351920000000@s.whatsapp.net',
+      text: '@lume agenda',
+    },
+    adminJid: '351910000000@s.whatsapp.net',
+    selfJids: ['351999999999@s.whatsapp.net'],
+    nameTags: ['@lume', 'lume'],
+    authorizedGroupJids: ['120363@g.us'],
+  }).allowed, false);
 });

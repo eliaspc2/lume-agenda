@@ -81,11 +81,16 @@ export async function createApp({ rootPath = process.cwd(), gateway = null, logg
           },
         });
 
+        const enabledGroups = (await groupStore.listGroups()).filter((group) => group.enabled !== false);
+        const configuredAuthorizedGroups = config.settings.assistant.authorizedGroupJids ?? [];
         const decision = shouldProcessInbound({
           message,
           adminJid: config.adminJids,
           selfJids: await whatsappGateway.getSelfJids(),
           nameTags: config.settings.assistant.nameTags,
+          authorizedGroupJids: configuredAuthorizedGroups.length > 0
+            ? configuredAuthorizedGroups
+            : enabledGroups.map((group) => group.jid),
         });
 
         if (!decision.allowed) {
