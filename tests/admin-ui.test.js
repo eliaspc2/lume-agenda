@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdir, mkdtemp, writeFile } from 'node:fs/promises';
+import { copyFile, mkdir, mkdtemp, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 
@@ -30,6 +30,11 @@ test('admin UI serves status, Baileys dump and admin chat', async () => {
   try {
     const html = await (await fetch(`${baseUrl}/`)).text();
     assert.match(html, /Lume Agenda/u);
+    assert.match(html, /\/assets\/favicon-64\.png/u);
+
+    const icon = await fetch(`${baseUrl}/assets/favicon-64.png`);
+    assert.equal(icon.headers.get('content-type'), 'image/png');
+    assert.equal(icon.status, 200);
 
     const status = await (await fetch(`${baseUrl}/api/status`)).json();
     assert.equal(status.admin.jids[0], '351964947689@s.whatsapp.net');
@@ -55,6 +60,8 @@ async function createAdminUiFixture() {
   await mkdir(join(root, 'config'), { recursive: true });
   await mkdir(join(root, 'data', 'groups', '120363@g.us'), { recursive: true });
   await mkdir(join(root, 'data', 'courses'), { recursive: true });
+  await mkdir(join(root, 'public'), { recursive: true });
+  await copyFile(join(process.cwd(), 'public', 'favicon-64.png'), join(root, 'public', 'favicon-64.png'));
 
   await writeFile(join(root, 'config', 'admin-phone.txt'), '+351964947689\n');
   await writeFile(join(root, 'config', 'settings.json'), JSON.stringify({

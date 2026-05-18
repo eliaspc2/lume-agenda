@@ -9,6 +9,7 @@ export function resolvePaths(rootPath = process.cwd()) {
     root,
     dataRoot,
     configRoot,
+    publicRoot: resolve(root, 'public'),
     settingsPath: resolve(configRoot, 'settings.json'),
     adminPhonePath: resolve(configRoot, 'admin-phone.txt'),
     groupsPath: resolve(dataRoot, 'groups', 'groups.json'),

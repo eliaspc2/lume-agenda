@@ -1,4 +1,6 @@
 import { createServer } from 'node:http';
+import { readFile } from 'node:fs/promises';
+import { join, normalize } from 'node:path';
 
 export function startAdminUi(app, { logger = console } = {}) {
   const settings = app.config.settings.adminUi ?? {};
@@ -27,6 +29,11 @@ async function handleRequest({ app, request, response }) {
 
   if (request.method === 'GET' && url.pathname === '/') {
     sendHtml(response, renderPage());
+    return;
+  }
+
+  if ((request.method === 'GET' || request.method === 'HEAD') && url.pathname.startsWith('/assets/')) {
+    await servePublicAsset(app, response, url.pathname, request.method);
     return;
   }
 
@@ -65,6 +72,28 @@ async function handleRequest({ app, request, response }) {
   sendJson(response, 404, { error: 'not_found' });
 }
 
+async function servePublicAsset(app, response, pathname, method = 'GET') {
+  const assetName = pathname.replace(/^\/assets\//u, '');
+  const publicRoot = app.config.paths.publicRoot;
+  const assetPath = normalize(join(publicRoot, assetName));
+  if (!assetPath.startsWith(publicRoot) || !PUBLIC_ASSET_TYPES.has(assetName)) {
+    sendJson(response, 404, { error: 'not_found' });
+    return;
+  }
+
+  try {
+    const content = await readFile(assetPath);
+    response.writeHead(200, { 'content-type': PUBLIC_ASSET_TYPES.get(assetName), 'cache-control': 'public, max-age=3600' });
+    response.end(method === 'HEAD' ? undefined : content);
+  } catch (error) {
+    if (error.code === 'ENOENT') {
+      sendJson(response, 404, { error: 'not_found' });
+      return;
+    }
+    throw error;
+  }
+}
+
 async function buildStatus(app) {
   const groups = await app.groupStore.listGroups();
   const authorized = new Set(app.config.settings.assistant.authorizedGroupJids ?? []);
@@ -100,11 +129,16 @@ function renderPage() {
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Lume Agenda</title>
+  <link rel="icon" href="/assets/favicon.ico" sizes="any">
+  <link rel="icon" href="/assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   <style>
     :root { color-scheme: light; --bg:#f7f8fa; --panel:#ffffff; --text:#18202a; --muted:#687385; --line:#dfe4ea; --accent:#1267d8; --ok:#0f8a4b; --warn:#b26a00; --bad:#b42318; }
     * { box-sizing: border-box; }
     body { margin:0; font:14px/1.45 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color:var(--text); background:var(--bg); }
     header { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:16px 20px; border-bottom:1px solid var(--line); background:var(--panel); position:sticky; top:0; z-index:2; }
+    .brand { display:flex; align-items:center; gap:12px; }
+    .brand img { width:36px; height:36px; border-radius:8px; }
     h1 { font-size:18px; margin:0; }
     main { display:grid; grid-template-columns: 360px 1fr; gap:16px; padding:16px; max-width:1500px; margin:0 auto; }
     section { background:var(--panel); border:1px solid var(--line); border-radius:8px; min-width:0; }
@@ -135,9 +169,12 @@ function renderPage() {
 </head>
 <body>
   <header>
-    <div>
-      <h1>Lume Agenda</h1>
-      <div class="row-muted">Painel local de estado, grupos, LLM e Baileys</div>
+    <div class="brand">
+      <img src="/assets/favicon-64.png" alt="">
+      <div>
+        <h1>Lume Agenda</h1>
+        <div class="row-muted">Painel local de estado, grupos, LLM e Baileys</div>
+      </div>
     </div>
     <div class="topline">
       <span id="waState" class="pill warn">WhatsApp</span>
@@ -255,6 +292,14 @@ function renderPage() {
 </body>
 </html>`;
 }
+
+const PUBLIC_ASSET_TYPES = new Map([
+  ['favicon.ico', 'image/x-icon'],
+  ['favicon.png', 'image/png'],
+  ['favicon-32.png', 'image/png'],
+  ['favicon-64.png', 'image/png'],
+  ['apple-touch-icon.png', 'image/png'],
+]);
 
 async function readJsonBody(request) {
   const chunks = [];
