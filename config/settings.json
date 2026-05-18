@@ -20,7 +20,7 @@
       "sandbox": "read-only"
     },
     "messageHistory": {
-      "contextHours": 34,
+      "contextHours": 24,
       "minFallbackMessages": 25,
       "maxStoredMessages": 1000
     }

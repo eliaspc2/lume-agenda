@@ -9,7 +9,7 @@ export class MessageHistoryStore {
   constructor({ paths, settings = {} }) {
     this.path = `${paths.runtimeRoot}/message-history.json`;
     this.maxStoredMessages = settings.maxStoredMessages ?? 1000;
-    this.contextHours = settings.contextHours ?? 34;
+    this.contextHours = settings.contextHours ?? 24;
     this.minFallbackMessages = settings.minFallbackMessages ?? 25;
   }
 
