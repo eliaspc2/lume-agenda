@@ -171,8 +171,20 @@ export class AssistantResponder {
     }
 
     const prompt = await this.buildLlmPrompt(message, { scope, group });
-    const reply = await this.llm.generate(prompt);
-    return isUsableLlmReply(reply) ? reply.trim() : null;
+    const first = validateLlmReply(await this.llm.generate(prompt));
+    if (first.ok) {
+      return first.text;
+    }
+
+    if (first.retryable) {
+      const retryPrompt = buildRetryPrompt(prompt, first.reason);
+      const second = validateLlmReply(await this.llm.generate(retryPrompt));
+      if (second.ok) {
+        return second.text;
+      }
+    }
+
+    return null;
   }
 
   async buildLlmPrompt(message, { scope, group }) {
@@ -320,10 +332,10 @@ async function readOptionalText(path) {
   }
 }
 
-function isUsableLlmReply(reply) {
+function validateLlmReply(reply) {
   const text = String(reply ?? '').trim();
   if (!text) {
-    return false;
+    return { ok: false, retryable: true, reason: 'resposta vazia' };
   }
 
   const normalized = text
@@ -331,7 +343,25 @@ function isUsableLlmReply(reply) {
     .replace(/\p{Diacritic}/gu, '')
     .toLowerCase();
 
-  return !BAD_LLM_REPLY_PATTERNS.some((pattern) => pattern.test(normalized));
+  const matchedPattern = BAD_LLM_REPLY_PATTERNS.find((pattern) => pattern.test(normalized));
+  if (matchedPattern) {
+    return { ok: false, retryable: true, reason: `resposta meta/insegura: ${matchedPattern.source}` };
+  }
+
+  return { ok: true, text };
+}
+
+function buildRetryPrompt(prompt, reason) {
+  return [
+    prompt,
+    '',
+    'A resposta anterior foi rejeitada antes de chegar ao WhatsApp.',
+    `Motivo: ${reason}.`,
+    'Tenta uma vez mais.',
+    'Responde como o Lume, sem mencionar Codex, LLM, contexto, runtime, scripts, ficheiros ou limitações internas.',
+    'Não peças dados que já estejam no contexto acima.',
+    'Responde apenas à última mensagem recebida, de forma curta e útil.',
+  ].join('\n');
 }
 
 const BAD_LLM_REPLY_PATTERNS = [

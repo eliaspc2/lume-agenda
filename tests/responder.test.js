@@ -68,6 +68,7 @@ test('LLM prompt tells the assistant to avoid meta replies and answer the latest
 });
 
 test('weird meta LLM replies are rejected and use a clear fallback', async () => {
+  const calls = [];
   const responder = new AssistantResponder({
     config: { settings: { assistant: { maxGroupEvents: 5 } } },
     groupStore: {
@@ -82,7 +83,8 @@ test('weird meta LLM replies are rejected and use a clear fallback', async () =>
     },
     llm: {
       enabled: true,
-      async generate() {
+      async generate(prompt) {
+        calls.push(prompt);
         return 'Neste contexto não tenho grupos nem agendamentos disponíveis. O Codex tem de confirmar isso no código.';
       },
     },
@@ -91,10 +93,13 @@ test('weird meta LLM replies are rejected and use a clear fallback', async () =>
   const reply = await responder.buildAdminReply({ text: 'olá' });
 
   assert.equal(reply, 'Estou aqui. Nao consegui tratar esse pedido automaticamente; diz-me so o que queres consultar ou alterar.');
+  assert.equal(calls.length, 2);
+  assert.match(calls[1], /A resposta anterior foi rejeitada/u);
 });
 
 test('weird agenda LLM replies fall back to agenda mode with warning', async () => {
   const root = await createCourseFixture();
+  const calls = [];
   const responder = new AssistantResponder({
     config: {
       paths: { courseRoot: join(root, 'courses') },
@@ -114,7 +119,8 @@ test('weird agenda LLM replies fall back to agenda mode with warning', async () 
     },
     llm: {
       enabled: true,
-      async generate() {
+      async generate(prompt) {
+        calls.push(prompt);
         return 'Envia-me a lista dos grupos/turmas e eu confirmo contigo.';
       },
     },
@@ -125,6 +131,69 @@ test('weird agenda LLM replies fall back to agenda mode with warning', async () 
 
   assert.match(reply, /^A LLM nao respondeu/u);
   assert.match(reply, /UFCD 10791 - Desenvolvimento de aplicações web em JAVA/u);
+  assert.equal(calls.length, 2);
+  assert.match(calls[1], /Motivo: resposta meta\/insegura/u);
+});
+
+test('empty LLM replies are retried once before fallback', async () => {
+  const calls = [];
+  const responder = new AssistantResponder({
+    config: { settings: { assistant: { maxGroupEvents: 5 } } },
+    groupStore: {
+      async listGroups() {
+        return [];
+      },
+    },
+    calendarStore: {
+      async nextEventsForGroup() {
+        return [];
+      },
+    },
+    llm: {
+      enabled: true,
+      async generate(prompt) {
+        calls.push(prompt);
+        return calls.length === 1 ? '   ' : 'Sim, estou por aqui.';
+      },
+    },
+  });
+
+  const reply = await responder.buildAdminReply({ text: 'olá' });
+
+  assert.equal(reply, 'Sim, estou por aqui.');
+  assert.equal(calls.length, 2);
+  assert.match(calls[1], /Motivo: resposta vazia/u);
+});
+
+test('bad LLM replies are retried once and accepted when corrected', async () => {
+  const calls = [];
+  const responder = new AssistantResponder({
+    config: { settings: { assistant: { maxGroupEvents: 5 } } },
+    groupStore: {
+      async listGroups() {
+        return [];
+      },
+    },
+    calendarStore: {
+      async nextEventsForGroup() {
+        return [];
+      },
+    },
+    llm: {
+      enabled: true,
+      async generate(prompt) {
+        calls.push(prompt);
+        return calls.length === 1
+          ? 'Neste contexto não tenho acesso a isso.'
+          : 'Estou aqui e pronto.';
+      },
+    },
+  });
+
+  const reply = await responder.buildAdminReply({ text: 'olá' });
+
+  assert.equal(reply, 'Estou aqui e pronto.');
+  assert.equal(calls.length, 2);
 });
 
 test('group general reply uses LLM with group context', async () => {
