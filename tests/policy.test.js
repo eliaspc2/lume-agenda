@@ -78,6 +78,28 @@ test('authorized groups accept non-admin participants when the bot is called', (
   }), { allowed: true, reason: 'group_tagged' });
 });
 
+test('group name tags are case insensitive and accept optional at sign', () => {
+  const base = {
+    fromMe: false,
+    chatJid: '120363@g.us',
+    groupJid: '120363@g.us',
+    participantJid: '351920000000@s.whatsapp.net',
+  };
+  const common = {
+    adminJid: '351910000000@s.whatsapp.net',
+    selfJids: ['351999999999@s.whatsapp.net'],
+    nameTags: ['@lume', 'lume', '@lumehub', 'lumehub'],
+    authorizedGroupJids: ['120363@g.us'],
+  };
+
+  for (const text of ['LUME agenda', '@LUME agenda', 'LumeHub ajuda', '@LUMEHUB ajuda']) {
+    assert.equal(shouldProcessInbound({
+      message: { ...base, text },
+      ...common,
+    }).allowed, true);
+  }
+});
+
 test('unauthorized groups are ignored even when the bot is called', () => {
   assert.equal(shouldProcessInbound({
     message: {
