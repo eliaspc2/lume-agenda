@@ -11,15 +11,15 @@ Relatorio gerado a partir dos calendarios JSON atuais da Lume Agenda.
 ## Resumo
 
 - Total: 57
-- pending: 56
-- sent: 1
+- pending: 55
+- sent: 2
 
 ## Lista completa
 
 | Envio | Estado | Calendario | Evento | Data do evento | Regra | Destino | Alert ID |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2026-05-17T17:23:01.812Z | sent | data/groups/120363046242336098@g.us/calendar.json | Teste de envio WhatsApp | 2026-05-17T17:23:01.812Z | teste manual em 5 min | 120363046242336098@g.us | alert_1eb66ad3-94fa-4719-847b-3fedd0db5d0f |
-| 2026-05-17T19:00:00.000Z | pending | data/courses/EFA/calendar.json | VC0 - 3933 | 2026-05-18T11:00:00.000Z | 20:00 no dia anterior | 120363402446203704@g.us | job-evt-496d8253-c341-45a8-9ddc-a83092622727-efa-day-before-20h |
+| 2026-05-17T19:00:00.000Z | sent | data/courses/EFA/calendar.json | VC0 - 3933 | 2026-05-18T11:00:00.000Z | 20:00 no dia anterior | 120363402446203704@g.us | job-evt-496d8253-c341-45a8-9ddc-a83092622727-efa-day-before-20h |
 | 2026-05-18T10:30:00.000Z | pending | data/courses/EFA/calendar.json | VC0 - 3933 | 2026-05-18T11:00:00.000Z | 30 min antes | 120363402446203704@g.us | job-evt-496d8253-c341-45a8-9ddc-a83092622727-efa-30-min-before |
 | 2026-05-18T19:00:00.000Z | pending | data/courses/EFA/calendar.json | VC2 - 10791 | 2026-05-19T16:00:00.000Z | 20:00 no dia anterior | 120363402446203704@g.us | job-evt-cd18c142-02ec-4740-b772-ae8e1a167bb7-efa-day-before-20h |
 | 2026-05-19T15:30:00.000Z | pending | data/courses/EFA/calendar.json | VC2 - 10791 | 2026-05-19T16:00:00.000Z | 30 min antes | 120363402446203704@g.us | job-evt-cd18c142-02ec-4740-b772-ae8e1a167bb7-efa-30-min-before |

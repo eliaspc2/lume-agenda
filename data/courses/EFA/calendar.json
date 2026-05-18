@@ -13,7 +13,7 @@
       "message": "Lembrete: VC0 - 3933 em 18/05/26 12:00.",
       "status": "active",
       "createdAt": "2026-05-18T12:00:00.000Z",
-      "updatedAt": "2026-05-17T17:08:31.471Z",
+      "updatedAt": "2026-05-17T20:39:18.823Z",
       "metadata": {
         "migratedFrom": "lume-hub",
         "originalGroupJid": "120363402446203704@g.us",
@@ -27,11 +27,11 @@
         {
           "alertId": "job-evt-496d8253-c341-45a8-9ddc-a83092622727-efa-day-before-20h",
           "sendAt": "2026-05-17T19:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
+          "status": "sent",
+          "sentAt": "2026-05-17T20:39:18.154Z",
           "failedAt": null,
           "error": null,
-          "whatsAppMessageId": null,
+          "whatsAppMessageId": "3EB02ED7CC6E686A9D7CAD",
           "text": "EFA - Amanhã, 18/05/2026, há VC0 - UFCD 3933 - Administração de bases de dados para programadores às 12:00.",
           "rule": "20:00 no dia anterior",
           "metadata": {
