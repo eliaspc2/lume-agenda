@@ -50,6 +50,14 @@ export class BaileysGateway {
     };
   }
 
+  async markRead(key) {
+    if (!this.socket?.readMessages || !key?.id || !key?.remoteJid) {
+      return;
+    }
+
+    await this.socket.readMessages([key]);
+  }
+
   subscribeInbound(listener) {
     this.inboundListeners.add(listener);
     return () => this.inboundListeners.delete(listener);
@@ -102,6 +110,14 @@ export class BaileysGateway {
         if (!normalized || normalized.fromMe) {
           continue;
         }
+
+        void this.markRead(raw.key).catch((error) => {
+          this.logger.warn?.('[whatsapp] mark read failed', {
+            chatJid: normalized.chatJid,
+            messageId: normalized.messageId,
+            error: error instanceof Error ? error.message : String(error),
+          });
+        });
 
         for (const listener of this.inboundListeners) {
           void listener(normalized);
