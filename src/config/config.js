@@ -31,6 +31,8 @@ export async function loadAppConfig(rootPath = process.cwd()) {
     ...(settings.assistant ?? {}),
   };
 
+  const adminJids = normaliseAdminIdentifiers(await readText(paths.adminPhonePath, ''));
+
   return {
     paths,
     settings: {
@@ -40,15 +42,21 @@ export async function loadAppConfig(rootPath = process.cwd()) {
         authDir: resolve(paths.root, settings.whatsapp.authDir),
       },
     },
-    adminJid: normalisePhoneToWhatsAppJid(await readText(paths.adminPhonePath, '')),
+    adminJid: adminJids[0] ?? null,
+    adminJids,
   };
 }
 
-export function normalisePhoneToWhatsAppJid(input) {
-  const firstLine = String(input)
+export function normaliseAdminIdentifiers(input) {
+  return [...new Set(String(input)
     .split(/\r?\n/u)
     .map((line) => line.trim())
-    .find((line) => line && !line.startsWith('#'));
+    .filter((line) => line && !line.startsWith('#'))
+    .map(normalisePhoneToWhatsAppJid))];
+}
+
+export function normalisePhoneToWhatsAppJid(input) {
+  const firstLine = String(input).trim();
 
   if (!firstLine) {
     return null;

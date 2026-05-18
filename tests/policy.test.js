@@ -19,6 +19,15 @@ test('private messages are accepted only from admin', () => {
   }).allowed, false);
 });
 
+test('private messages accept admin aliases such as WhatsApp LID', () => {
+  assert.equal(shouldProcessInbound({
+    message: { fromMe: false, chatJid: '176076613492773@lid', participantJid: '176076613492773@lid', text: 'ola' },
+    adminJid: ['351964947689@s.whatsapp.net', '176076613492773@lid'],
+    selfJids: ['351999999999@s.whatsapp.net'],
+    nameTags: ['@lume'],
+  }).allowed, true);
+});
+
 test('group messages require tag, mention or reply to bot', () => {
   const base = {
     fromMe: false,

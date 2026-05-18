@@ -42,13 +42,17 @@ export async function createApp({ rootPath = process.cwd(), gateway = null, logg
       whatsappGateway.subscribeInbound(async (message) => {
         const decision = shouldProcessInbound({
           message,
-          adminJid: config.adminJid,
+          adminJid: config.adminJids,
           selfJids: await whatsappGateway.getSelfJids(),
           nameTags: config.settings.assistant.nameTags,
         });
 
         if (!decision.allowed) {
-          logger.info?.('[assistant] ignored', { reason: decision.reason, chatJid: message.chatJid });
+          logger.info?.('[assistant] ignored', {
+            reason: decision.reason,
+            chatJid: message.chatJid,
+            participantJid: message.participantJid,
+          });
           return;
         }
 

@@ -4,7 +4,8 @@ export function shouldProcessInbound({ message, adminJid, selfJids, nameTags }) 
   }
 
   if (!message.groupJid) {
-    if (sameJid(message.participantJid, adminJid) || sameJid(message.chatJid, adminJid)) {
+    const adminJids = Array.isArray(adminJid) ? adminJid : [adminJid];
+    if (adminJids.some((jid) => sameJid(message.participantJid, jid) || sameJid(message.chatJid, jid))) {
       return { allowed: true, reason: 'admin_private' };
     }
 

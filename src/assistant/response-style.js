@@ -23,7 +23,7 @@ export function buildAdminStatusReply(groupCount) {
 }
 
 export function buildAdminFallbackReply() {
-  return 'Admin reconhecido. Posso consultar status, grupos e agenda. A gestao completa fica por Codex.';
+  return 'Admin reconhecido. Posso consultar status, grupos e agenda. Para ja ainda nao tenho LLM/Codex ligado aqui dentro; sou mais agenda com WhatsApp e cafe curto.';
 }
 
 export function formatEventLine(event) {
@@ -39,6 +39,45 @@ export function buildGeneralGroupReply(groupName) {
 
 export function isAgendaRequest(text) {
   return /\b(agenda|calend[aá]rio|evento|eventos|aula|aulas|pr[oó]xim|quando|hor[aá]rio|alerta|alertas)\b/iu.test(text);
+}
+
+export function detectAgendaWindow(text, now = new Date()) {
+  const normalized = text.toLowerCase();
+  const start = startOfLisbonDay(now);
+  const end = new Date(start);
+
+  if (/\bamanh[aã]\b/iu.test(normalized)) {
+    start.setDate(start.getDate() + 1);
+    end.setTime(start.getTime());
+    end.setDate(end.getDate() + 1);
+    return { label: 'amanha', start, end };
+  }
+
+  if (/\bhoje\b/iu.test(normalized)) {
+    end.setDate(end.getDate() + 1);
+    return { label: 'hoje', start, end };
+  }
+
+  if (/\bsemana\b/iu.test(normalized)) {
+    end.setDate(end.getDate() + 7);
+    return { label: 'proximos 7 dias', start, end };
+  }
+
+  end.setDate(end.getDate() + 14);
+  return { label: 'proximos eventos', start, end };
+}
+
+function startOfLisbonDay(value) {
+  const parts = new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Europe/Lisbon',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  }).formatToParts(value);
+  const year = parts.find((part) => part.type === 'year').value;
+  const month = parts.find((part) => part.type === 'month').value;
+  const day = parts.find((part) => part.type === 'day').value;
+  return new Date(`${year}-${month}-${day}T00:00:00+01:00`);
 }
 
 export function formatPtDateTime(value) {

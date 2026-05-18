@@ -1,4 +1,7 @@
 # One phone number or WhatsApp JID.
-# Example:
+# One entry per line is allowed.
+# Examples:
 # +351910000000
+# 123456789@lid
 +351964947689
+176076613492773@lid

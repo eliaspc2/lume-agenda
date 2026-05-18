@@ -3,6 +3,7 @@ import {
   buildGeneralGroupReply,
   buildAdminStatusReply,
   buildNoEventsReply,
+  detectAgendaWindow,
   formatEventLine,
   isAgendaRequest,
 } from './response-style.js';
@@ -37,7 +38,36 @@ export class AssistantResponder {
         : 'Ainda nao ha grupos configurados.';
     }
 
+    if (isAgendaRequest(message.text)) {
+      return this.buildAdminAgendaReply(message);
+    }
+
     return buildAdminFallbackReply();
+  }
+
+  async buildAdminAgendaReply(message) {
+    const groups = (await this.groupStore.listGroups()).filter((group) => group.enabled !== false);
+    const window = detectAgendaWindow(message.text, new Date());
+    const lines = [];
+
+    for (const group of groups) {
+      const events = await this.calendarStore.nextEventsForGroup(group.jid, window.start, 20);
+      const selected = events.filter((event) => {
+        const time = Date.parse(event.startsAt);
+        return time >= window.start.getTime() && time < window.end.getTime();
+      });
+
+      if (selected.length > 0) {
+        lines.push(`${group.name}:`);
+        lines.push(...selected.map(formatEventLine));
+      }
+    }
+
+    if (lines.length === 0) {
+      return `Nao encontrei aulas para ${window.label}. Pequena vitoria logistica.`;
+    }
+
+    return [`Aulas de ${window.label}:`, ...lines].join('\n');
   }
 
   async buildGroupReply(message) {
