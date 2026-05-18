@@ -214,12 +214,19 @@ function renderPage() {
       </section>
       <section>
         <h2>Log de atividade</h2>
+        <div class="body" style="padding-bottom:0">
+          <div class="actions" style="margin-top:0">
+            <button class="secondary" id="logOrderBtn">Mais antigo em cima</button>
+            <span class="row-muted">Agrupado por mensagem</span>
+          </div>
+        </div>
         <pre id="activityLog">A carregar...</pre>
       </section>
     </div>
   </main>
   <script>
     const $ = (id) => document.getElementById(id);
+    let newestFirst = false;
 
     async function json(path, options) {
       const response = await fetch(path, options);
@@ -283,14 +290,16 @@ function renderPage() {
 
     function formatActivityLog(entries) {
       if (!entries.length) return 'Ainda não há eventos nesta execução.';
-      return entries.map((entry) => {
-        const lines = ['[' + entry.at + '] ' + entry.type];
-        for (const [key, value] of Object.entries(entry)) {
-          if (key === 'id' || key === 'at' || key === 'type') continue;
-          lines.push('  ' + key + ': ' + formatLogValue(value));
-        }
-        return lines.join('\\n');
-      }).join('\\n\\n');
+      const ordered = [...entries].sort((left, right) => Date.parse(left.at) - Date.parse(right.at));
+      const buckets = new Map();
+      for (const entry of ordered) {
+        const key = entry.messageId || entry.id;
+        if (!buckets.has(key)) buckets.set(key, []);
+        buckets.get(key).push(entry);
+      }
+      const groups = [...buckets.values()];
+      if (newestFirst) groups.reverse();
+      return groups.map(formatMessageFlow).join('\\n\\n' + '-'.repeat(72) + '\\n\\n');
     }
 
     function formatLogValue(value) {
@@ -298,7 +307,82 @@ function renderPage() {
       return JSON.stringify(value);
     }
 
+    function formatMessageFlow(entries) {
+      const first = entries[0];
+      const inbound = entries.find((entry) => entry.type === 'whatsapp.inbound');
+      const decision = entries.find((entry) => entry.type === 'assistant.decision');
+      const outbound = entries.find((entry) => entry.type === 'whatsapp.outbound');
+      const llmRequests = entries.filter((entry) => entry.type === 'llm.request');
+      const llmResponses = entries.filter((entry) => entry.type === 'llm.response');
+      const replyBuilt = entries.find((entry) => entry.type === 'assistant.reply_built');
+      const fallback = entries.find((entry) => entry.type === 'llm.fallback');
+      const started = Date.parse(entries[0].at);
+      const finished = Date.parse(entries[entries.length - 1].at);
+      const duration = Number.isFinite(started) && Number.isFinite(finished) ? ' · ' + ((finished - started) / 1000).toFixed(1) + 's' : '';
+      const lines = [
+        'Mensagem ' + (first.messageId || first.id) + duration,
+        'Chat: ' + (first.chatJid || '-'),
+      ];
+
+      if (inbound) {
+        lines.push('Recebida de ' + (inbound.pushName || inbound.participantJid || '-') + ':');
+        lines.push(indent(inbound.text || '(sem texto)', 2));
+      }
+
+      if (decision) {
+        lines.push('Decisão: ' + (decision.allowed ? 'aceite' : 'ignorada') + ' · motivo: ' + decision.reason);
+      }
+
+      for (const request of llmRequests) {
+        lines.push('LLM pedido #' + request.attempt + ' · prompt: ' + request.promptChars + ' caracteres' + (request.retryReason ? ' · retry: ' + request.retryReason : ''));
+        const response = llmResponses.find((candidate) => candidate.attempt === request.attempt);
+        if (response) {
+          lines.push('LLM resposta #' + response.attempt + ' · ' + (response.ok ? 'aceite' : 'rejeitada') + (response.reason ? ' · ' + response.reason : '') + ':');
+          lines.push(indent(response.text || '(vazia)', 2));
+        }
+      }
+
+      if (fallback) {
+        lines.push('Fallback: usado · motivo: ' + fallback.reason);
+      }
+
+      if (replyBuilt) {
+        lines.push('Resposta final ' + (replyBuilt.hasReply ? 'criada' : 'sem resposta') + ':');
+        lines.push(indent(replyBuilt.text || '(sem texto)', 2));
+      }
+
+      if (outbound) {
+        lines.push('Enviada para WhatsApp:');
+        lines.push(indent(outbound.text || '(sem texto)', 2));
+      }
+
+      const other = entries.filter((entry) => ![
+        'whatsapp.inbound',
+        'assistant.decision',
+        'llm.request',
+        'llm.response',
+        'llm.fallback',
+        'assistant.reply_built',
+        'whatsapp.outbound',
+      ].includes(entry.type));
+      if (other.length) {
+        lines.push('Outros eventos: ' + other.map((entry) => entry.type + '@' + new Date(entry.at).toLocaleTimeString('pt-PT')).join(', '));
+      }
+
+      return lines.join('\\n');
+    }
+
+    function indent(text, spaces) {
+      const prefix = ' '.repeat(spaces);
+      return String(text).split('\\n').map((line) => prefix + line).join('\\n');
+    }
+
     $('refreshBtn').addEventListener('click', refresh);
+    $('logOrderBtn').addEventListener('click', () => {
+      newestFirst = !newestFirst;
+      $('logOrderBtn').textContent = newestFirst ? 'Mais recente em cima' : 'Mais antigo em cima';
+      refresh();
+    });
     $('sendBtn').addEventListener('click', sendChat);
     $('chatInput').addEventListener('keydown', (event) => {
       if (event.key === 'Enter' && (event.ctrlKey || event.metaKey)) sendChat();
