@@ -36,6 +36,97 @@ test('admin fallback uses configured LLM when available', async () => {
   assert.match(calls[0], /Mensagem recebida: olá lume/u);
 });
 
+test('LLM prompt tells the assistant to avoid meta replies and answer the latest request', async () => {
+  const calls = [];
+  const responder = new AssistantResponder({
+    config: { settings: { assistant: { maxGroupEvents: 5 } } },
+    groupStore: {
+      async listGroups() {
+        return [];
+      },
+    },
+    calendarStore: {
+      async nextEventsForGroup() {
+        return [];
+      },
+    },
+    llm: {
+      enabled: true,
+      async generate(prompt) {
+        calls.push(prompt);
+        return 'Percebido.';
+      },
+    },
+  });
+
+  await responder.buildAdminReply({ text: 'quando acabar quero que me avises' });
+
+  assert.match(calls[0], /A tua identidade no WhatsApp é simples: és o Lume/u);
+  assert.match(calls[0], /Responde primeiro à última mensagem recebida/u);
+  assert.match(calls[0], /Exemplos proibidos/u);
+  assert.match(calls[0], /O Codex tem de confirmar isso no código/u);
+});
+
+test('weird meta LLM replies are rejected and use a clear fallback', async () => {
+  const responder = new AssistantResponder({
+    config: { settings: { assistant: { maxGroupEvents: 5 } } },
+    groupStore: {
+      async listGroups() {
+        return [];
+      },
+    },
+    calendarStore: {
+      async nextEventsForGroup() {
+        return [];
+      },
+    },
+    llm: {
+      enabled: true,
+      async generate() {
+        return 'Neste contexto não tenho grupos nem agendamentos disponíveis. O Codex tem de confirmar isso no código.';
+      },
+    },
+  });
+
+  const reply = await responder.buildAdminReply({ text: 'olá' });
+
+  assert.equal(reply, 'Estou aqui. Nao consegui tratar esse pedido automaticamente; diz-me so o que queres consultar ou alterar.');
+});
+
+test('weird agenda LLM replies fall back to agenda mode with warning', async () => {
+  const root = await createCourseFixture();
+  const responder = new AssistantResponder({
+    config: {
+      paths: { courseRoot: join(root, 'courses') },
+      settings: { assistant: { maxGroupEvents: 5 } },
+    },
+    groupStore: {
+      async listGroups() {
+        return [
+          { jid: '120363efa@g.us', name: 'EFA Programador/a de Informática', enabled: true, courseId: 'EFA' },
+        ];
+      },
+    },
+    calendarStore: {
+      async nextEventsForGroup() {
+        return [{ startsAt: '2026-05-19T17:00:00+01:00', title: 'VC2 - 10791', status: 'active' }];
+      },
+    },
+    llm: {
+      enabled: true,
+      async generate() {
+        return 'Envia-me a lista dos grupos/turmas e eu confirmo contigo.';
+      },
+    },
+    nowProvider: () => new Date('2026-05-18T11:00:00+01:00'),
+  });
+
+  const reply = await responder.buildAdminReply({ text: 'lista as aulas de amanhã' });
+
+  assert.match(reply, /^A LLM nao respondeu/u);
+  assert.match(reply, /UFCD 10791 - Desenvolvimento de aplicações web em JAVA/u);
+});
+
 test('group general reply uses LLM with group context', async () => {
   const responder = new AssistantResponder({
     config: { settings: { assistant: { maxGroupEvents: 5 } } },

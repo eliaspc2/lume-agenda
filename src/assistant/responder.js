@@ -171,13 +171,15 @@ export class AssistantResponder {
     }
 
     const prompt = await this.buildLlmPrompt(message, { scope, group });
-    return this.llm.generate(prompt);
+    const reply = await this.llm.generate(prompt);
+    return isUsableLlmReply(reply) ? reply.trim() : null;
   }
 
   async buildLlmPrompt(message, { scope, group }) {
     const groups = (await this.groupStore.listGroups()).filter((candidate) => candidate.enabled !== false);
     const contextLines = [
       'Tu és o Lume, assistente WhatsApp local de agendas.',
+      'A tua identidade no WhatsApp é simples: és o Lume. Não digas que és Codex, CLI, LLM, modelo, processo, script ou runtime.',
       'Responde em Português de Portugal, de forma curta, útil e natural.',
       'Podes usar humor leve, mas sem exagerar.',
       'Responde primeiro à última mensagem recebida; usa o histórico só para perceber o referente.',
@@ -185,8 +187,22 @@ export class AssistantResponder {
       'Não transformes agradecimentos, confirmações ou pedidos tipo "quando acabar avisa" em listas de agenda.',
       'Para pedidos de agenda, respeita exatamente a janela pedida: amanhã é só amanhã, hoje é só hoje, próxima aula é só uma aula.',
       'Não inventes datas, grupos, eventos, links, permissões nem ações executadas.',
-      'Se o utilizador pedir alterações de calendário, explica que o Codex gere isso por trás e pede os dados exatos.',
+      'Não digas "neste contexto", "não tenho acesso", "envia-me a lista dos grupos", "o Codex tem de confirmar" ou frases parecidas quando a informação está abaixo.',
+      'Não peças nomes de grupos/turmas quando os grupos configurados já estão no contexto.',
+      'Se faltar mesmo um dado crítico, pede só esse dado numa frase curta.',
+      'Se o utilizador pedir uma alteração que exige editar ficheiros, confirma a intenção e pede os dados concretos que faltarem; não prometas que já alteraste sem evidência.',
       'Se o pedido for agenda/aulas/eventos, usa apenas o contexto abaixo.',
+      '',
+      'Exemplos de resposta boa:',
+      '- Utilizador: "lista as aulas de amanhã" -> responder só às aulas de amanhã.',
+      '- Utilizador: "só quero saber a próxima" -> responder uma única aula, a mais próxima.',
+      '- Utilizador: "quando acabar quero que me avises" -> confirmar que percebido, sem listar agenda.',
+      '',
+      'Exemplos proibidos:',
+      '- "Neste contexto não tenho grupos/agendamentos."',
+      '- "Envia-me a lista dos grupos/turmas."',
+      '- "O Codex tem de confirmar isso no código."',
+      '- "Sou mais agenda com WhatsApp e café curto."',
       `Data atual: ${this.nowProvider().toLocaleString('pt-PT', { timeZone: 'Europe/Lisbon' })}`,
       `Âmbito: ${scope}`,
     ];
@@ -303,6 +319,31 @@ async function readOptionalText(path) {
     throw error;
   }
 }
+
+function isUsableLlmReply(reply) {
+  const text = String(reply ?? '').trim();
+  if (!text) {
+    return false;
+  }
+
+  const normalized = text
+    .normalize('NFD')
+    .replace(/\p{Diacritic}/gu, '')
+    .toLowerCase();
+
+  return !BAD_LLM_REPLY_PATTERNS.some((pattern) => pattern.test(normalized));
+}
+
+const BAD_LLM_REPLY_PATTERNS = [
+  /\bneste contexto\b/u,
+  /\bnao tenho (?:os )?(?:grupos|agendamentos|calendarios|calendario|agenda)\b/u,
+  /\bnao tenho acesso\b/u,
+  /\benvia(?:-me)? .{0,40}\blista dos (?:nomes dos )?(?:grupos|grupos\/turmas|turmas)\b/u,
+  /\bcodex (?:tem de|precisa de|vai|faz|trata|gere|confirma)\b/u,
+  /\bpor tras\b/u,
+  /\bsou mais agenda\b/u,
+  /\bcafe curto\b/u,
+];
 
 async function readOptionalJson(path) {
   const content = await readOptionalText(path);
