@@ -1,0 +1,54 @@
+import { readJson, writeJson } from '../storage/json-store.js';
+
+const EMPTY_HISTORY = {
+  schemaVersion: 1,
+  messages: [],
+};
+
+export class MessageHistoryStore {
+  constructor({ paths, settings = {} }) {
+    this.path = `${paths.runtimeRoot}/message-history.json`;
+    this.maxStoredMessages = settings.maxStoredMessages ?? 1000;
+    this.contextHours = settings.contextHours ?? 34;
+    this.minFallbackMessages = settings.minFallbackMessages ?? 25;
+  }
+
+  async record(input) {
+    const history = await this.read();
+    history.messages.push({
+      direction: input.direction,
+      chatJid: input.chatJid,
+      participantJid: input.participantJid ?? null,
+      messageId: input.messageId ?? null,
+      text: input.text,
+      timestamp: input.timestamp ?? new Date().toISOString(),
+      metadata: input.metadata ?? {},
+    });
+    history.messages = history.messages
+      .filter((message) => message.chatJid && message.text)
+      .sort((left, right) => left.timestamp.localeCompare(right.timestamp))
+      .slice(-this.maxStoredMessages);
+    await writeJson(this.path, history);
+  }
+
+  async contextForChat(chatJid, now = new Date()) {
+    const history = await this.read();
+    const messages = history.messages
+      .filter((message) => message.chatJid === chatJid)
+      .sort((left, right) => left.timestamp.localeCompare(right.timestamp));
+    const cutoff = now.getTime() - this.contextHours * 60 * 60 * 1000;
+    const recent = messages.filter((message) => Date.parse(message.timestamp) >= cutoff);
+    const selected = recent.length > 0 ? recent : messages.slice(-this.minFallbackMessages);
+
+    return selected.map(formatMessageForPaste).join('\n');
+  }
+
+  async read() {
+    return readJson(this.path, EMPTY_HISTORY);
+  }
+}
+
+function formatMessageForPaste(message) {
+  const who = message.direction === 'outbound' ? 'Lume' : message.participantJid ?? message.chatJid;
+  return `[${message.timestamp}] ${who}: ${message.text}`;
+}

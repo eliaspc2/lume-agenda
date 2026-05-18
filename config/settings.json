@@ -11,6 +11,18 @@
   },
   "assistant": {
     "nameTags": ["@lume", "@lumehub"],
-    "maxGroupEvents": 5
+    "maxGroupEvents": 5,
+    "llm": {
+      "enabled": true,
+      "provider": "codex-cli",
+      "codexPath": "/home/eliaspc/.local/bin/codex",
+      "timeoutMs": 60000,
+      "sandbox": "read-only"
+    },
+    "messageHistory": {
+      "contextHours": 34,
+      "minFallbackMessages": 25,
+      "maxStoredMessages": 1000
+    }
   }
 }

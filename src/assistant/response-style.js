@@ -23,7 +23,7 @@ export function buildAdminStatusReply(groupCount) {
 }
 
 export function buildAdminFallbackReply() {
-  return 'Admin reconhecido. Posso consultar status, grupos e agenda. Para ja ainda nao tenho LLM/Codex ligado aqui dentro; sou mais agenda com WhatsApp e cafe curto.';
+  return 'Admin reconhecido. Posso consultar status, grupos e agenda. Se a LLM falhar, fico em modo agenda com cafe curto.';
 }
 
 export function formatEventLine(event) {

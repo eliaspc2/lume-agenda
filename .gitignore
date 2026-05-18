@@ -1,5 +1,6 @@
 node_modules/
 data/runtime/whatsapp-auth/
+data/runtime/*.json
 data/runtime/*.log
 data/runtime/*.pid
 .env

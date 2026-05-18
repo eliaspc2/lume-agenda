@@ -2,7 +2,9 @@ import { CalendarStore } from '../calendar/calendar-store.js';
 import { CourseStore } from '../calendar/course-store.js';
 import { GroupStore } from '../calendar/group-store.js';
 import { AlertScheduler } from '../calendar/scheduler.js';
+import { CodexLlm } from '../assistant/codex-llm.js';
 import { AssistantResponder } from '../assistant/responder.js';
+import { MessageHistoryStore } from '../assistant/message-history-store.js';
 import { shouldProcessInbound } from '../assistant/policy.js';
 import { loadResponseStyle } from '../assistant/response-style.js';
 import { loadAppConfig } from '../config/config.js';
@@ -15,18 +17,42 @@ export async function createApp({ rootPath = process.cwd(), gateway = null, logg
   const groupStore = new GroupStore(config.paths);
   const courseStore = new CourseStore(config.paths);
   const calendarStore = new CalendarStore(config.paths);
+  const messageHistoryStore = new MessageHistoryStore({
+    paths: config.paths,
+    settings: config.settings.assistant?.messageHistory,
+  });
   const whatsappGateway =
     gateway ??
     (config.settings.whatsapp.enabled
       ? new BaileysGateway({ authDir: config.settings.whatsapp.authDir, logger })
       : new MockWhatsAppGateway());
+  const originalSendText = whatsappGateway.sendText.bind(whatsappGateway);
+  whatsappGateway.sendText = async (input) => {
+    const result = await originalSendText(input);
+    await messageHistoryStore.record({
+      direction: 'outbound',
+      chatJid: input.chatJid,
+      messageId: result.messageId,
+      text: input.text,
+      timestamp: result.acceptedAt,
+      metadata: {
+        idempotencyKey: input.idempotencyKey ?? null,
+      },
+    });
+    return result;
+  };
   const scheduler = new AlertScheduler({
     calendarStore,
     whatsappGateway,
     logger,
     maxAlertLatenessMinutes: config.settings.scheduler?.maxAlertLatenessMinutes,
   });
-  const responder = new AssistantResponder({ config, groupStore, calendarStore });
+  const llm = new CodexLlm({
+    rootPath: config.paths.root,
+    settings: config.settings.assistant?.llm,
+    logger,
+  });
+  const responder = new AssistantResponder({ config, groupStore, calendarStore, llm, messageHistoryStore });
 
   return {
     config,
@@ -37,9 +63,24 @@ export async function createApp({ rootPath = process.cwd(), gateway = null, logg
     whatsappGateway,
     scheduler,
     responder,
+    llm,
+    messageHistoryStore,
     async start() {
       await whatsappGateway.start();
       whatsappGateway.subscribeInbound(async (message) => {
+        await messageHistoryStore.record({
+          direction: 'inbound',
+          chatJid: message.chatJid,
+          participantJid: message.participantJid,
+          messageId: message.messageId,
+          text: message.text,
+          timestamp: message.timestamp,
+          metadata: {
+            groupJid: message.groupJid ?? null,
+            pushName: message.pushName ?? null,
+          },
+        });
+
         const decision = shouldProcessInbound({
           message,
           adminJid: config.adminJids,
