@@ -1,7 +1,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 
-import { buildDefaultAlertMessage, buildNoEventsReply, formatEventLine } from '../src/assistant/response-style.js';
+import {
+  buildDefaultAlertMessage,
+  buildNoEventsReply,
+  detectAgendaWindow,
+  formatEventLine,
+  isAgendaRequest,
+} from '../src/assistant/response-style.js';
 
 test('default alert style is short and includes explicit event date/time', () => {
   const message = buildDefaultAlertMessage({
@@ -22,4 +28,22 @@ test('group replies keep a concise agenda-first style with light humor', () => {
     formatEventLine({ startsAt: '2026-05-20T09:00:00+01:00', title: 'Aula' }),
     '- 20/05/26, 09:00: Aula',
   );
+});
+
+test('agenda intent understands accented relative dates and ignores unrelated when follow-up text', () => {
+  assert.equal(isAgendaRequest('lista as aulas de AMANHÃ'), true);
+  assert.equal(isAgendaRequest('obrigado, só de amanhã'), true);
+  assert.equal(isAgendaRequest('quando acabar quero que me avises'), false);
+
+  const window = detectAgendaWindow('lista as aulas de AMANHÃ', new Date('2026-05-18T10:00:00+01:00'));
+  assert.equal(window.kind, 'window');
+  assert.equal(window.label, 'amanha');
+  assert.equal(window.start.toISOString(), '2026-05-18T23:00:00.000Z');
+  assert.equal(window.end.toISOString(), '2026-05-19T23:00:00.000Z');
+});
+
+test('agenda intent detects a single next class request', () => {
+  const window = detectAgendaWindow('qual é a próxima aula?', new Date('2026-05-18T10:00:00+01:00'));
+  assert.equal(window.kind, 'next');
+  assert.equal(window.label, 'proxima aula');
 });

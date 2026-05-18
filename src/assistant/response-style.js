@@ -23,7 +23,11 @@ export function buildAdminStatusReply(groupCount) {
 }
 
 export function buildAdminFallbackReply() {
-  return 'Admin reconhecido. Posso consultar status, grupos e agenda. Se a LLM falhar, fico em modo agenda com cafe curto.';
+  return 'Estou aqui. Nao consegui tratar esse pedido automaticamente; diz-me so o que queres consultar ou alterar.';
+}
+
+export function buildLlmFallbackPrefix() {
+  return 'A LLM nao respondeu. Em modo simples, consigo ver isto:';
 }
 
 export function formatEventLine(event) {
@@ -38,33 +42,50 @@ export function buildGeneralGroupReply(groupName) {
 }
 
 export function isAgendaRequest(text) {
-  return /\b(agenda|calend[aá]rio|evento|eventos|aula|aulas|pr[oó]xim|quando|hor[aá]rio|alerta|alertas)\b/iu.test(text);
+  const normalized = normalizeForIntent(text);
+  return /(^|\s)(agenda|calendario|evento|eventos|aula|aulas|horario|alerta|alertas|amanha|hoje|semana)(\s|$)/iu.test(normalized)
+    || /(^|\s)(proxima|proximo|proximas|proximos|prox)(\s|$)/iu.test(normalized);
 }
 
 export function detectAgendaWindow(text, now = new Date()) {
-  const normalized = text.toLowerCase();
+  const normalized = normalizeForIntent(text);
   const start = startOfLisbonDay(now);
   const end = new Date(start);
 
-  if (/\bamanh[aã]\b/iu.test(normalized)) {
+  if (/(^|\s)(proxima|proximo|prox)(\s|$)/iu.test(normalized)
+    && /(^|\s)(aula|aulas|evento|eventos)(\s|$)/iu.test(normalized)) {
+    return { kind: 'next', label: 'proxima aula', start: new Date(now), end: null };
+  }
+
+  if (/(^|\s)amanha(\s|$)/iu.test(normalized)) {
     start.setDate(start.getDate() + 1);
     end.setTime(start.getTime());
     end.setDate(end.getDate() + 1);
-    return { label: 'amanha', start, end };
+    return { kind: 'window', label: 'amanha', start, end };
   }
 
-  if (/\bhoje\b/iu.test(normalized)) {
+  if (/(^|\s)hoje(\s|$)/iu.test(normalized)) {
     end.setDate(end.getDate() + 1);
-    return { label: 'hoje', start, end };
+    return { kind: 'window', label: 'hoje', start, end };
   }
 
-  if (/\bsemana\b/iu.test(normalized)) {
+  if (/(^|\s)semana(\s|$)/iu.test(normalized)) {
     end.setDate(end.getDate() + 7);
-    return { label: 'proximos 7 dias', start, end };
+    return { kind: 'window', label: 'proximos 7 dias', start, end };
   }
 
   end.setDate(end.getDate() + 14);
-  return { label: 'proximos eventos', start, end };
+  return { kind: 'window', label: 'proximos eventos', start, end };
+}
+
+function normalizeForIntent(text) {
+  return String(text ?? '')
+    .normalize('NFD')
+    .replace(/\p{Diacritic}/gu, '')
+    .toLowerCase()
+    .replace(/[^\p{Letter}\p{Number}]+/gu, ' ')
+    .replace(/\s+/gu, ' ')
+    .trim();
 }
 
 function startOfLisbonDay(value) {

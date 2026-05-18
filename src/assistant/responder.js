@@ -1,9 +1,11 @@
 import { readFile } from 'node:fs/promises';
 
+import { buildEventLabel, loadCourseUnits } from '../calendar/alert-text.js';
 import {
   buildAdminFallbackReply,
   buildGeneralGroupReply,
   buildAdminStatusReply,
+  buildLlmFallbackPrefix,
   buildNoEventsReply,
   detectAgendaWindow,
   formatEventLine,
@@ -11,12 +13,13 @@ import {
 } from './response-style.js';
 
 export class AssistantResponder {
-  constructor({ config, groupStore, calendarStore, llm = null, messageHistoryStore = null }) {
+  constructor({ config, groupStore, calendarStore, llm = null, messageHistoryStore = null, nowProvider = () => new Date() }) {
     this.config = config;
     this.groupStore = groupStore;
     this.calendarStore = calendarStore;
     this.llm = llm;
     this.messageHistoryStore = messageHistoryStore;
+    this.nowProvider = nowProvider;
   }
 
   async buildReply(message) {
@@ -43,7 +46,8 @@ export class AssistantResponder {
     }
 
     if (isAgendaRequest(message.text)) {
-      return this.buildAdminAgendaReply(message);
+      return await this.buildLlmReply(message, { scope: 'admin' })
+        ?? this.withLlmFallbackPrefix(await this.buildAdminAgendaReply(message));
     }
 
     return await this.buildLlmReply(message, { scope: 'admin' }) ?? buildAdminFallbackReply();
@@ -51,8 +55,28 @@ export class AssistantResponder {
 
   async buildAdminAgendaReply(message) {
     const groups = (await this.groupStore.listGroups()).filter((group) => group.enabled !== false);
-    const window = detectAgendaWindow(message.text, new Date());
+    const window = detectAgendaWindow(message.text, this.nowProvider());
     const lines = [];
+
+    if (window.kind === 'next') {
+      const nextByGroup = await Promise.all(groups.map(async (group) => {
+        const [event] = await this.calendarStore.nextEventsForGroup(group.jid, window.start, 1);
+        return event ? { group, event } : null;
+      }));
+      const next = nextByGroup
+        .filter(Boolean)
+        .sort((left, right) => left.event.startsAt.localeCompare(right.event.startsAt))[0];
+
+      if (!next) {
+        return 'Nao encontrei nenhuma aula futura registada.';
+      }
+
+      return [
+        'A proxima aula é:',
+        `${next.group.name}:`,
+        await this.formatFallbackEventLine(next.event, next.group),
+      ].join('\n');
+    }
 
     for (const group of groups) {
       const events = await this.calendarStore.nextEventsForGroup(group.jid, window.start, 20);
@@ -63,7 +87,7 @@ export class AssistantResponder {
 
       if (selected.length > 0) {
         lines.push(`${group.name}:`);
-        lines.push(...selected.map(formatEventLine));
+        lines.push(...(await Promise.all(selected.map((event) => this.formatFallbackEventLine(event, group)))));
       }
     }
 
@@ -84,19 +108,61 @@ export class AssistantResponder {
       return await this.buildLlmReply(message, { scope: 'group', group }) ?? buildGeneralGroupReply(group.name);
     }
 
+    const llmReply = await this.buildLlmReply(message, { scope: 'group', group });
+    if (llmReply) {
+      return llmReply;
+    }
+
+    const window = detectAgendaWindow(message.text, this.nowProvider());
+    if (window.kind === 'next') {
+      const [event] = await this.calendarStore.nextEventsForGroup(message.groupJid, window.start, 1);
+      if (!event) {
+        return buildNoEventsReply(group.name);
+      }
+
+      return [
+        buildLlmFallbackPrefix(),
+        `Proxima aula de ${group.name}:`,
+        await this.formatFallbackEventLine(event, group),
+      ].join('\n');
+    }
+
     const events = await this.calendarStore.nextEventsForGroup(
       message.groupJid,
-      new Date(),
-      this.config.settings.assistant.maxGroupEvents,
+      window.start,
+      20,
     );
-    if (events.length === 0) {
+    const selected = events.filter((event) => {
+      const time = Date.parse(event.startsAt);
+      return time >= window.start.getTime() && time < window.end.getTime();
+    });
+    if (selected.length === 0) {
       return buildNoEventsReply(group.name);
     }
 
     return [
-      `Proximos eventos de ${group.name}:`,
-      ...events.map(formatEventLine),
+      buildLlmFallbackPrefix(),
+      `Aulas de ${window.label} em ${group.name}:`,
+      ...(await Promise.all(selected
+        .slice(0, this.config.settings.assistant.maxGroupEvents)
+        .map((event) => this.formatFallbackEventLine(event, group)))),
     ].join('\n');
+  }
+
+  withLlmFallbackPrefix(reply) {
+    return [buildLlmFallbackPrefix(), reply].join('\n');
+  }
+
+  async formatFallbackEventLine(event, group) {
+    if (!group.courseId || !this.config.paths) {
+      return formatEventLine(event);
+    }
+
+    const courseUnits = await loadCourseUnits(this.config.paths);
+    const course = courseUnits.courses?.[group.courseId] ?? {};
+    const title = buildEventLabel({ courseId: group.courseId, title: event.title, course });
+    const link = course.meetUrl ? `\n  Link: ${course.meetUrl}` : '';
+    return `${formatEventLine({ ...event, title })}${link}`;
   }
 
   async buildLlmReply(message, { scope, group = null }) {
@@ -114,10 +180,14 @@ export class AssistantResponder {
       'Tu és o Lume, assistente WhatsApp local de agendas.',
       'Responde em Português de Portugal, de forma curta, útil e natural.',
       'Podes usar humor leve, mas sem exagerar.',
+      'Responde primeiro à última mensagem recebida; usa o histórico só para perceber o referente.',
+      'Se a última mensagem corrigir ou restringir um pedido anterior, obedece à restrição mais recente.',
+      'Não transformes agradecimentos, confirmações ou pedidos tipo "quando acabar avisa" em listas de agenda.',
+      'Para pedidos de agenda, respeita exatamente a janela pedida: amanhã é só amanhã, hoje é só hoje, próxima aula é só uma aula.',
       'Não inventes datas, grupos, eventos, links, permissões nem ações executadas.',
       'Se o utilizador pedir alterações de calendário, explica que o Codex gere isso por trás e pede os dados exatos.',
       'Se o pedido for agenda/aulas/eventos, usa apenas o contexto abaixo.',
-      `Data atual: ${new Date().toLocaleString('pt-PT', { timeZone: 'Europe/Lisbon' })}`,
+      `Data atual: ${this.nowProvider().toLocaleString('pt-PT', { timeZone: 'Europe/Lisbon' })}`,
       `Âmbito: ${scope}`,
     ];
 
@@ -125,14 +195,14 @@ export class AssistantResponder {
       contextLines.push(`Grupo atual: ${group.name} (${group.jid})`);
       contextLines.push(await this.buildScopedFileContext({ scope, group }));
       contextLines.push('Próximos eventos deste grupo:');
-      const events = await this.calendarStore.nextEventsForGroup(group.jid, new Date(), 10);
+      const events = await this.calendarStore.nextEventsForGroup(group.jid, this.nowProvider(), 10);
       contextLines.push(...(events.length ? events.map(formatEventLine) : ['- sem eventos futuros registados']));
     } else {
       contextLines.push(await this.buildScopedFileContext({ scope, group }));
       contextLines.push('Grupos configurados e próximos eventos:');
       for (const configuredGroup of groups) {
         contextLines.push(`${configuredGroup.name}:`);
-        const events = await this.calendarStore.nextEventsForGroup(configuredGroup.jid, new Date(), 5);
+        const events = await this.calendarStore.nextEventsForGroup(configuredGroup.jid, this.nowProvider(), 5);
         contextLines.push(...(events.length ? events.map(formatEventLine) : ['- sem eventos futuros registados']));
       }
     }
@@ -220,6 +290,10 @@ export class AssistantResponder {
 }
 
 async function readOptionalText(path) {
+  if (!path) {
+    return '';
+  }
+
   try {
     return await readFile(path, 'utf8');
   } catch (error) {
