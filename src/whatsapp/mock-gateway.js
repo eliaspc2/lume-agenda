@@ -2,6 +2,7 @@ export class MockWhatsAppGateway {
   constructor() {
     this.sent = [];
     this.presence = [];
+    this.debugEvents = [];
     this.inboundListeners = new Set();
     this.selfJid = '351000000000@s.whatsapp.net';
   }
@@ -36,9 +37,18 @@ export class MockWhatsAppGateway {
   }
 
   async emitInbound(message) {
+    this.debugEvents.push({
+      receivedAt: new Date().toISOString(),
+      type: 'mock.inbound',
+      raw: message,
+    });
     for (const listener of this.inboundListeners) {
       await listener(message);
     }
+  }
+
+  getDebugEvents() {
+    return [...this.debugEvents].reverse();
   }
 
   async getSelfJids() {

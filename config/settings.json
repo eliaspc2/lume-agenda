@@ -9,6 +9,11 @@
     "enabled": true,
     "authDir": "data/runtime/whatsapp-auth"
   },
+  "adminUi": {
+    "enabled": true,
+    "host": "127.0.0.1",
+    "port": 3177
+  },
   "assistant": {
     "nameTags": ["@lume", "lume", "@lumehub", "lumehub"],
     "authorizedGroupJids": [

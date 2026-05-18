@@ -1,7 +1,9 @@
 import { createApp } from './app.js';
+import { startAdminUi } from '../admin/web-ui.js';
 
 const app = await createApp();
 await app.start();
+const adminUi = startAdminUi(app);
 
 const pruneRetentionDays = app.config.settings.scheduler?.pastEventRetentionDays ?? 7;
 const prunePastEvents = async () => {
@@ -20,3 +22,13 @@ setInterval(() => {
 }, app.config.settings.tickIntervalMs);
 
 console.log('[lume-agenda] running');
+
+process.on('SIGINT', () => {
+  adminUi?.close();
+  process.exit(0);
+});
+
+process.on('SIGTERM', () => {
+  adminUi?.close();
+  process.exit(0);
+});

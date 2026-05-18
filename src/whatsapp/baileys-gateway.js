@@ -14,6 +14,8 @@ export class BaileysGateway {
     this.socket = null;
     this.selfJids = [];
     this.started = false;
+    this.debugEvents = [];
+    this.maxDebugEvents = 100;
   }
 
   async start() {
@@ -122,6 +124,7 @@ export class BaileysGateway {
 
     socket.ev.on('messages.upsert', ({ messages }) => {
       for (const raw of messages) {
+        this.recordDebugEvent('messages.upsert', raw);
         const normalized = normalizeInbound(raw);
         if (!normalized || normalized.fromMe) {
           continue;
@@ -140,6 +143,21 @@ export class BaileysGateway {
         }
       }
     });
+  }
+
+  getDebugEvents() {
+    return [...this.debugEvents].reverse();
+  }
+
+  recordDebugEvent(type, raw) {
+    this.debugEvents.push({
+      receivedAt: new Date().toISOString(),
+      type,
+      raw: toDebugJson(raw),
+    });
+    if (this.debugEvents.length > this.maxDebugEvents) {
+      this.debugEvents.splice(0, this.debugEvents.length - this.maxDebugEvents);
+    }
   }
 }
 
@@ -198,4 +216,16 @@ export function normaliseJid(value) {
   }
 
   return `${trimmed.slice(0, at).replace(/:\d+$/u, '')}@${trimmed.slice(at + 1).toLowerCase()}`;
+}
+
+function toDebugJson(value) {
+  return JSON.parse(JSON.stringify(value, (_key, item) => {
+    if (Buffer.isBuffer(item)) {
+      return { type: 'Buffer', length: item.length };
+    }
+    if (item instanceof Uint8Array) {
+      return { type: item.constructor.name, length: item.length };
+    }
+    return item;
+  }));
 }

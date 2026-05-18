@@ -10,6 +10,11 @@ const DEFAULT_SETTINGS = {
     enabled: true,
     authDir: 'data/runtime/whatsapp-auth',
   },
+  adminUi: {
+    enabled: true,
+    host: '127.0.0.1',
+    port: 3177,
+  },
   assistant: {
     nameTags: ['@lume', 'lume', '@lumehub', 'lumehub'],
     authorizedGroupJids: [],
@@ -26,6 +31,10 @@ export async function loadAppConfig(rootPath = process.cwd()) {
   settings.whatsapp = {
     ...DEFAULT_SETTINGS.whatsapp,
     ...(settings.whatsapp ?? {}),
+  };
+  settings.adminUi = {
+    ...DEFAULT_SETTINGS.adminUi,
+    ...(settings.adminUi ?? {}),
   };
   settings.assistant = {
     ...DEFAULT_SETTINGS.assistant,
