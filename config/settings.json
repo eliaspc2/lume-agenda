@@ -36,7 +36,7 @@
       "maxStoredMessages": 1000
     },
     "relationshipMemory": {
-      "enabled": false,
+      "enabled": true,
       "tone": "warm_not_cringe",
       "batchSize": 100,
       "maxNotesPerPerson": 20
