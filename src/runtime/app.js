@@ -5,6 +5,7 @@ import { AlertScheduler } from '../calendar/scheduler.js';
 import { CodexLlm } from '../assistant/codex-llm.js';
 import { AssistantResponder } from '../assistant/responder.js';
 import { MessageHistoryStore } from '../assistant/message-history-store.js';
+import { ApprovalRequestStore } from '../assistant/approval-request-store.js';
 import { shouldProcessInbound } from '../assistant/policy.js';
 import { loadResponseStyle } from '../assistant/response-style.js';
 import { loadAppConfig } from '../config/config.js';
@@ -22,6 +23,7 @@ export async function createApp({ rootPath = process.cwd(), gateway = null, logg
     paths: config.paths,
     settings: config.settings.assistant?.messageHistory,
   });
+  const approvalRequestStore = new ApprovalRequestStore({ paths: config.paths });
   const activityLog = new ActivityLog({
     limit: config.settings.adminUi?.activityLogLimit ?? 300,
     filePath: `${config.paths.runtimeRoot}/activity.log`,
@@ -64,7 +66,31 @@ export async function createApp({ rootPath = process.cwd(), gateway = null, logg
     settings: config.settings.assistant?.llm,
     logger,
   });
-  const responder = new AssistantResponder({ config, groupStore, calendarStore, llm, messageHistoryStore, activityLog });
+  const responder = new AssistantResponder({
+    config,
+    groupStore,
+    calendarStore,
+    llm,
+    messageHistoryStore,
+    activityLog,
+    approvalRequestStore,
+    notifyAdmin: async (text) => {
+      const [adminJid] = config.adminJids;
+      if (!adminJid) {
+        return null;
+      }
+      return whatsappGateway.sendText({
+        chatJid: adminJid,
+        text,
+        idempotencyKey: `approval-admin:${Date.now()}`,
+      });
+    },
+    notifyGroup: async (chatJid, text) => whatsappGateway.sendText({
+      chatJid,
+      text,
+      idempotencyKey: `approval-group:${Date.now()}`,
+    }),
+  });
 
   return {
     config,
@@ -77,6 +103,7 @@ export async function createApp({ rootPath = process.cwd(), gateway = null, logg
     responder,
     llm,
     messageHistoryStore,
+    approvalRequestStore,
     activityLog,
     async start() {
       activityLog.append('runtime.start', {

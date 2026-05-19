@@ -1,6 +1,7 @@
 import { readFile } from 'node:fs/promises';
 
 import { buildEventLabel, loadCourseUnits } from '../calendar/alert-text.js';
+import { isEditRequest, parseApprovalCommand } from './approval-request-store.js';
 import {
   buildAdminFallbackReply,
   buildGeneralGroupReply,
@@ -13,13 +14,27 @@ import {
 } from './response-style.js';
 
 export class AssistantResponder {
-  constructor({ config, groupStore, calendarStore, llm = null, messageHistoryStore = null, activityLog = null, nowProvider = () => new Date() }) {
+  constructor({
+    config,
+    groupStore,
+    calendarStore,
+    llm = null,
+    messageHistoryStore = null,
+    activityLog = null,
+    approvalRequestStore = null,
+    notifyAdmin = null,
+    notifyGroup = null,
+    nowProvider = () => new Date(),
+  }) {
     this.config = config;
     this.groupStore = groupStore;
     this.calendarStore = calendarStore;
     this.llm = llm;
     this.messageHistoryStore = messageHistoryStore;
     this.activityLog = activityLog;
+    this.approvalRequestStore = approvalRequestStore;
+    this.notifyAdmin = notifyAdmin;
+    this.notifyGroup = notifyGroup;
     this.nowProvider = nowProvider;
   }
 
@@ -33,6 +48,10 @@ export class AssistantResponder {
 
   async buildAdminReply(message) {
     const text = message.text.trim().toLowerCase();
+    const approvalRequestId = parseApprovalCommand(message.text);
+    if (approvalRequestId) {
+      return this.approvePendingRequest(approvalRequestId, message);
+    }
 
     if (text.includes('status')) {
       const groups = await this.groupStore.listGroups();
@@ -111,7 +130,14 @@ export class AssistantResponder {
     }
 
     if (!isAgendaRequest(message.text)) {
+      if (isEditRequest(message.text)) {
+        return this.createGroupEditApprovalRequest(message, group);
+      }
       return await this.buildLlmReply(message, { scope: 'group', group }) ?? buildGeneralGroupReply(group.name);
+    }
+
+    if (isEditRequest(message.text)) {
+      return this.createGroupEditApprovalRequest(message, group);
     }
 
     const llmReply = await this.buildLlmReply(message, { scope: 'group', group });
@@ -148,6 +174,87 @@ export class AssistantResponder {
 
     const fallback = await this.buildGroupAgendaFallback({ group, window, events: selected });
     return this.llm?.enabled ? this.withLlmFallbackPrefix(fallback) : fallback;
+  }
+
+  async createGroupEditApprovalRequest(message, group) {
+    if (!this.approvalRequestStore || !this.notifyAdmin) {
+      return [
+        'Posso preparar esse pedido, mas ainda nao tenho o fluxo de aprovacao ligado.',
+        'Pede ao admin para tratar comigo no Codex.',
+      ].join('\n');
+    }
+
+    const request = await this.approvalRequestStore.create({
+      sourceChatJid: message.chatJid,
+      groupJid: group.jid,
+      groupName: group.name,
+      participantJid: message.participantJid,
+      pushName: message.pushName,
+      messageId: message.messageId,
+      text: message.text,
+      scope: 'lume-agenda',
+    });
+    this.activityLog?.append('approval.request_created', {
+      chatJid: message.chatJid,
+      groupJid: group.jid,
+      messageId: message.messageId ?? null,
+      requestId: request.requestId,
+      text: message.text,
+    });
+
+    await this.notifyAdmin(buildAdminApprovalMessage(request));
+    await this.approvalRequestStore.markAdminNotified(request.requestId);
+    this.activityLog?.append('approval.admin_notified', {
+      chatJid: message.chatJid,
+      groupJid: group.jid,
+      messageId: message.messageId ?? null,
+      requestId: request.requestId,
+    });
+
+    return [
+      'Claro. Posso preparar isso, mas precisa de aprovacao do admin antes de mexer no calendario.',
+      `Enviei o pedido ao André com o código ${request.requestId}.`,
+    ].join('\n');
+  }
+
+  async approvePendingRequest(requestId, message) {
+    if (!this.approvalRequestStore) {
+      return 'Nao tenho a caixa de pedidos de aprovacao ligada.';
+    }
+
+    const request = await this.approvalRequestStore.find(requestId);
+    if (!request) {
+      return `Nao encontrei nenhum pedido pendente com o codigo ${requestId}.`;
+    }
+    if (request.status !== 'pending') {
+      return `Esse pedido ja esta marcado como ${request.status}.`;
+    }
+
+    const approved = await this.approvalRequestStore.approve(requestId, {
+      approvedBy: message.chatJid,
+      approvalText: message.text,
+    });
+    this.activityLog?.append('approval.approved', {
+      chatJid: message.chatJid,
+      messageId: message.messageId ?? null,
+      requestId: approved.requestId,
+      sourceChatJid: approved.sourceChatJid,
+      groupJid: approved.groupJid,
+      text: approved.text,
+    });
+
+    if (this.notifyGroup) {
+      await this.notifyGroup(approved.sourceChatJid, [
+        `Pedido ${approved.requestId} aprovado pelo admin.`,
+        'Fica em fila para o Codex aplicar com cuidado.',
+      ].join('\n'));
+    }
+
+    return [
+      `Aprovado: ${approved.requestId}.`,
+      'Ficou registado para o Codex aplicar as edicoes na pasta lume-agenda.',
+      `Pedido original: ${approved.text}`,
+    ].join('\n');
   }
 
   async buildGroupAgendaFallback({ group, window, events }) {
@@ -431,6 +538,20 @@ async function readOptionalText(path) {
     }
     throw error;
   }
+}
+
+function buildAdminApprovalMessage(request) {
+  return [
+    'Pedido de edicao vindo de grupo.',
+    '',
+    `Codigo: ${request.requestId}`,
+    `Grupo: ${request.groupName}`,
+    `Pedido por: ${request.pushName || request.participantJid || 'desconhecido'}`,
+    '',
+    request.text,
+    '',
+    `Para aprovar, responde: aprovar ${request.requestId}`,
+  ].join('\n');
 }
 
 function validateLlmReply(reply) {

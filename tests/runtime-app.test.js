@@ -63,6 +63,54 @@ test('app logs ignored private messages from non-admin senders', async () => {
   )), true);
 });
 
+test('group edit requests are sent to admin for approval by WhatsApp', async () => {
+  const root = await createRuntimeFixture();
+  const gateway = new MockWhatsAppGateway();
+  const app = await createApp({ rootPath: root, gateway, logger: silentLogger() });
+
+  await app.start();
+  await gateway.emitInbound({
+    messageId: 'msg-edit-1',
+    chatJid: '120363@g.us',
+    groupJid: '120363@g.us',
+    participantJid: '351920000000@s.whatsapp.net',
+    pushName: 'José',
+    fromMe: false,
+    text: '@lume muda a aula de amanhã para as 21h',
+    timestamp: '2026-05-19T12:00:00.000Z',
+  });
+
+  const adminNotification = gateway.sent.find((message) => message.chatJid === '351964947689@s.whatsapp.net');
+  assert.match(adminNotification.text, /Pedido de edicao vindo de grupo/u);
+  assert.match(adminNotification.text, /Grupo: Turma/u);
+  assert.match(adminNotification.text, /Para aprovar, responde: aprovar [a-z0-9]{8}/u);
+
+  const groupReply = gateway.sent.find((message) => message.chatJid === '120363@g.us');
+  assert.match(groupReply.text, /precisa de aprovacao do admin/u);
+
+  const requestId = adminNotification.text.match(/aprovar ([a-z0-9]{8})/u)[1];
+  await gateway.emitInbound({
+    messageId: 'msg-approve-1',
+    chatJid: '351964947689@s.whatsapp.net',
+    participantJid: '351964947689@s.whatsapp.net',
+    fromMe: false,
+    text: `aprovar ${requestId}`,
+    timestamp: '2026-05-19T12:01:00.000Z',
+  });
+
+  const store = await app.approvalRequestStore.read();
+  assert.equal(store.requests[0].requestId, requestId);
+  assert.equal(store.requests[0].status, 'approved');
+  assert.equal(gateway.sent.some((message) => (
+    message.chatJid === '120363@g.us'
+    && message.text.includes(`Pedido ${requestId} aprovado pelo admin`)
+  )), true);
+  assert.equal(gateway.sent.some((message) => (
+    message.chatJid === '351964947689@s.whatsapp.net'
+    && message.text.includes(`Aprovado: ${requestId}`)
+  )), true);
+});
+
 async function createRuntimeFixture() {
   const root = await mkdtemp(join(tmpdir(), 'lume-runtime-'));
   await mkdir(join(root, 'config'), { recursive: true });
@@ -75,6 +123,7 @@ async function createRuntimeFixture() {
     scheduler: { intervalMs: 60_000, maxAlertLatenessMinutes: 180 },
     assistant: {
       nameTags: ['@lume'],
+      authorizedGroupJids: ['120363@g.us'],
       maxGroupEvents: 5,
       llm: { enabled: false },
       messageHistory: {
@@ -84,7 +133,12 @@ async function createRuntimeFixture() {
       },
     },
   }));
-  await writeFile(join(root, 'data', 'groups', 'groups.json'), JSON.stringify({ schemaVersion: 1, groups: [] }));
+  await mkdir(join(root, 'data', 'groups', '120363@g.us'), { recursive: true });
+  await writeFile(join(root, 'data', 'groups', 'groups.json'), JSON.stringify({
+    schemaVersion: 1,
+    groups: [{ jid: '120363@g.us', name: 'Turma', enabled: true, courseId: null }],
+  }));
+  await writeFile(join(root, 'data', 'groups', '120363@g.us', 'calendar.json'), JSON.stringify({ schemaVersion: 1, events: [] }));
   await writeFile(join(root, 'data', 'courses', 'courses.json'), JSON.stringify({ schemaVersion: 1, courses: [] }));
   await writeFile(join(root, 'data', 'courses', 'course-units.json'), JSON.stringify({ schemaVersion: 1, courses: {} }));
 
