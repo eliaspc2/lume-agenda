@@ -76,7 +76,7 @@
       "message": "Lembrete: VC2 - 10791 em 19/05/26 17:00.",
       "status": "active",
       "createdAt": "2026-05-19T17:00:00.000Z",
-      "updatedAt": "2026-05-18T19:00:53.533Z",
+      "updatedAt": "2026-05-19T15:30:21.087Z",
       "metadata": {
         "migratedFrom": "lume-hub",
         "originalGroupJid": "120363402446203704@g.us",
@@ -109,11 +109,11 @@
         {
           "alertId": "job-evt-cd18c142-02ec-4740-b772-ae8e1a167bb7-efa-30-min-before",
           "sendAt": "2026-05-19T15:30:00.000Z",
-          "status": "pending",
-          "sentAt": null,
+          "status": "sent",
+          "sentAt": "2026-05-19T15:30:20.585Z",
           "failedAt": null,
           "error": null,
-          "whatsAppMessageId": null,
+          "whatsAppMessageId": "3EB0DB0B7E9CAD4809CAB0",
           "text": "EFA - Daqui a 30 min: VC2 - UFCD 10791 - Desenvolvimento de aplicações web em JAVA às 17:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
           "rule": "30 min antes",
           "metadata": {

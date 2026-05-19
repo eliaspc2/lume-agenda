@@ -234,6 +234,46 @@ test('group general reply uses LLM with group context', async () => {
   assert.equal(reply, 'Olá, Turma.');
 });
 
+test('group weekly agenda fallback highlights the next class before the list', async () => {
+  const root = await createCourseFixture();
+  const responder = new AssistantResponder({
+    config: {
+      paths: { courseRoot: join(root, 'courses') },
+      settings: { assistant: { maxGroupEvents: 5 } },
+    },
+    groupStore: {
+      async findGroup() {
+        return { jid: '120363cet@g.us', name: 'CET Cibersegurança', enabled: true, courseId: 'CET' };
+      },
+    },
+    calendarStore: {
+      async nextEventsForGroup() {
+        return [
+          { startsAt: '2026-05-20T20:00:00+01:00', title: 'VC1 UC00245', status: 'active' },
+          { startsAt: '2026-05-20T21:00:00+01:00', title: 'VC0 UC00602', status: 'active' },
+          { startsAt: '2026-05-21T20:00:00+01:00', title: 'VC2 UC01478', status: 'active' },
+        ];
+      },
+    },
+    llm: {
+      enabled: false,
+    },
+    nowProvider: () => new Date('2026-05-19T17:26:00+01:00'),
+  });
+
+  const reply = await responder.buildGroupReply({
+    groupJid: '120363cet@g.us',
+    text: '@lume quando temos aulas esta semana?',
+  });
+
+  assert.match(reply, /^Esta semana há 3 aulas em CET Cibersegurança\./u);
+  assert.match(reply, /A próxima é amanhã às 20:00:/u);
+  assert.match(reply, /VC1 - UC 00245 - Desenvolver algoritmos/u);
+  assert.match(reply, /Depois:/u);
+  assert.match(reply, /VC0 - UC 00602 - Modelar bases de dados relacionais/u);
+  assert.match(reply, /Link: https:\/\/meet\.google\.com\/aep-ejqq-rbz/u);
+});
+
 test('admin agenda fallback warns when LLM is unavailable and respects tomorrow window', async () => {
   const root = await createCourseFixture();
   const groups = [
@@ -373,6 +413,8 @@ async function createCourseFixture() {
         meetUrl: 'https://meet.google.com/aep-ejqq-rbz',
         units: {
           '00245': 'Desenvolver algoritmos',
+          '00602': 'Modelar bases de dados relacionais',
+          '01478': 'Configurar redes de computadores',
         },
       },
     },

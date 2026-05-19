@@ -146,13 +146,43 @@ export class AssistantResponder {
       return buildNoEventsReply(group.name);
     }
 
-    const fallback = [
-      `Aulas de ${window.label} em ${group.name}:`,
-      ...(await Promise.all(selected
-        .slice(0, this.config.settings.assistant.maxGroupEvents)
-        .map((event) => this.formatFallbackEventLine(event, group)))),
-    ].join('\n');
+    const fallback = await this.buildGroupAgendaFallback({ group, window, events: selected });
     return this.llm?.enabled ? this.withLlmFallbackPrefix(fallback) : fallback;
+  }
+
+  async buildGroupAgendaFallback({ group, window, events }) {
+    const limit = this.config.settings.assistant.maxGroupEvents ?? 5;
+    const selected = events.slice(0, limit);
+    const [next, ...rest] = selected;
+    const totalText = events.length === 1 ? '1 aula' : `${events.length} aulas`;
+
+    if (window.label === 'proximos 7 dias') {
+      const lines = [
+        `Esta semana há ${totalText} em ${group.name}.`,
+        `A próxima é ${relativeDayLabel(next.startsAt, this.nowProvider())}:`,
+        await this.formatFallbackEventLine(next, group),
+      ];
+      if (rest.length > 0) {
+        lines.push('', 'Depois:');
+        lines.push(...(await Promise.all(rest.map((event) => this.formatFallbackEventLine(event, group)))));
+      }
+      if (events.length > selected.length) {
+        lines.push(`Mostrei ${selected.length} de ${events.length}.`);
+      }
+      return lines.join('\n');
+    }
+
+    if (window.label === 'amanha') {
+      return [
+        `Amanhã há ${totalText} em ${group.name}:`,
+        ...(await Promise.all(selected.map((event) => this.formatFallbackEventLine(event, group)))),
+      ].join('\n');
+    }
+
+    return [
+      `Aulas de ${window.label} em ${group.name}:`,
+      ...(await Promise.all(selected.map((event) => this.formatFallbackEventLine(event, group)))),
+    ].join('\n');
   }
 
   withLlmFallbackPrefix(reply) {
@@ -411,6 +441,43 @@ function buildRetryPrompt(prompt, reason) {
     'Não peças dados que já estejam no contexto acima.',
     'Responde apenas à última mensagem recebida, de forma curta e útil.',
   ].join('\n');
+}
+
+function relativeDayLabel(value, now) {
+  const day = startOfLisbonDay(value);
+  const today = startOfLisbonDay(now);
+  const diffDays = Math.round((day.getTime() - today.getTime()) / 86_400_000);
+  const time = new Date(value).toLocaleTimeString('pt-PT', {
+    hour: '2-digit',
+    minute: '2-digit',
+    timeZone: 'Europe/Lisbon',
+  });
+
+  if (diffDays === 0) {
+    return `hoje às ${time}`;
+  }
+  if (diffDays === 1) {
+    return `amanhã às ${time}`;
+  }
+  return `${new Date(value).toLocaleDateString('pt-PT', {
+    weekday: 'long',
+    day: '2-digit',
+    month: '2-digit',
+    timeZone: 'Europe/Lisbon',
+  })} às ${time}`;
+}
+
+function startOfLisbonDay(value) {
+  const parts = new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Europe/Lisbon',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  }).formatToParts(new Date(value));
+  const year = parts.find((part) => part.type === 'year').value;
+  const month = parts.find((part) => part.type === 'month').value;
+  const day = parts.find((part) => part.type === 'day').value;
+  return new Date(`${year}-${month}-${day}T00:00:00+01:00`);
 }
 
 const BAD_LLM_REPLY_PATTERNS = [
