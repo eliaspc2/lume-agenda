@@ -92,7 +92,11 @@ test('weird meta LLM replies are rejected and use a clear fallback', async () =>
 
   const reply = await responder.buildAdminReply({ text: 'olá' });
 
-  assert.equal(reply, 'Estou aqui. Nao consegui tratar esse pedido automaticamente; diz-me so o que queres consultar ou alterar.');
+  assert.equal(reply, [
+    'Estou aqui.',
+    'Pelo WhatsApp nao consulto ficheiros do PC, home, canones do sistema nem conteudo confidencial. Para isso fala comigo no Codex.',
+    'Aqui posso ajudar com agenda, grupos e alertas configurados.',
+  ].join('\n'));
   assert.equal(calls.length, 2);
   assert.match(calls[1], /A resposta anterior foi rejeitada/u);
 });
@@ -275,6 +279,41 @@ test('admin agenda fallback warns when LLM is unavailable and respects tomorrow 
   assert.match(reply, /UFCD 10791 - Desenvolvimento de aplicações web em JAVA/u);
   assert.match(reply, /Link: https:\/\/meet\.google\.com\/zww-omaj-ihr\?pli=1/u);
   assert.doesNotMatch(reply, /CET Cibersegurança/u);
+});
+
+test('admin agenda fallback does not warn about LLM when LLM is intentionally disabled', async () => {
+  const root = await createCourseFixture();
+  const responder = new AssistantResponder({
+    config: {
+      paths: { courseRoot: join(root, 'courses') },
+      settings: { assistant: { maxGroupEvents: 5 } },
+    },
+    groupStore: {
+      async listGroups() {
+        return [
+          { jid: '120363efa@g.us', name: 'EFA Programador/a de Informática', enabled: true, courseId: 'EFA' },
+        ];
+      },
+    },
+    calendarStore: {
+      async nextEventsForGroup() {
+        return [{ startsAt: '2026-05-19T17:00:00+01:00', title: 'VC2 - 10791', status: 'active' }];
+      },
+    },
+    llm: {
+      enabled: false,
+      async generate() {
+        throw new Error('should not be called');
+      },
+    },
+    nowProvider: () => new Date('2026-05-18T11:00:00+01:00'),
+  });
+
+  const reply = await responder.buildAdminReply({ text: 'lista as aulas de amanhã' });
+
+  assert.doesNotMatch(reply, /^A LLM nao respondeu/u);
+  assert.match(reply, /^Aulas de amanha/u);
+  assert.match(reply, /UFCD 10791 - Desenvolvimento de aplicações web em JAVA/u);
 });
 
 test('admin agenda fallback returns only the next class for next class requests', async () => {

@@ -24,7 +24,7 @@
     ],
     "maxGroupEvents": 5,
     "llm": {
-      "enabled": true,
+      "enabled": false,
       "provider": "codex-cli",
       "codexPath": "/home/eliaspc/.local/bin/codex",
       "timeoutMs": 60000,

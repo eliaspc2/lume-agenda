@@ -47,8 +47,13 @@ export class AssistantResponder {
     }
 
     if (isAgendaRequest(message.text)) {
-      return await this.buildLlmReply(message, { scope: 'admin' })
-        ?? this.withLlmFallbackPrefix(await this.buildAdminAgendaReply(message));
+      const llmReply = await this.buildLlmReply(message, { scope: 'admin' });
+      if (llmReply) {
+        return llmReply;
+      }
+
+      const fallback = await this.buildAdminAgendaReply(message);
+      return this.llm?.enabled ? this.withLlmFallbackPrefix(fallback) : fallback;
     }
 
     return await this.buildLlmReply(message, { scope: 'admin' }) ?? buildAdminFallbackReply();
@@ -121,11 +126,11 @@ export class AssistantResponder {
         return buildNoEventsReply(group.name);
       }
 
-      return [
-        buildLlmFallbackPrefix(),
+      const fallback = [
         `Proxima aula de ${group.name}:`,
         await this.formatFallbackEventLine(event, group),
       ].join('\n');
+      return this.llm?.enabled ? this.withLlmFallbackPrefix(fallback) : fallback;
     }
 
     const events = await this.calendarStore.nextEventsForGroup(
@@ -141,13 +146,13 @@ export class AssistantResponder {
       return buildNoEventsReply(group.name);
     }
 
-    return [
-      buildLlmFallbackPrefix(),
+    const fallback = [
       `Aulas de ${window.label} em ${group.name}:`,
       ...(await Promise.all(selected
         .slice(0, this.config.settings.assistant.maxGroupEvents)
         .map((event) => this.formatFallbackEventLine(event, group)))),
     ].join('\n');
+    return this.llm?.enabled ? this.withLlmFallbackPrefix(fallback) : fallback;
   }
 
   withLlmFallbackPrefix(reply) {

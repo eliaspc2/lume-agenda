@@ -23,7 +23,11 @@ export function buildAdminStatusReply(groupCount) {
 }
 
 export function buildAdminFallbackReply() {
-  return 'Estou aqui. Nao consegui tratar esse pedido automaticamente; diz-me so o que queres consultar ou alterar.';
+  return [
+    'Estou aqui.',
+    'Pelo WhatsApp nao consulto ficheiros do PC, home, canones do sistema nem conteudo confidencial. Para isso fala comigo no Codex.',
+    'Aqui posso ajudar com agenda, grupos e alertas configurados.',
+  ].join('\n');
 }
 
 export function buildLlmFallbackPrefix() {
@@ -37,7 +41,7 @@ export function formatEventLine(event) {
 export function buildGeneralGroupReply(groupName) {
   return [
     `Estou por aqui no ${groupName}.`,
-    'Posso consultar a agenda deste grupo e responder a perguntas gerais com leveza. Para alterar o calendario, diz exatamente o que queres mudar e o Codex trata nos bastidores.',
+    'Posso consultar a agenda deste grupo e responder com leveza dentro do contexto permitido. Alteracoes ao calendario ficam para o admin.',
   ].join('\n');
 }
 
