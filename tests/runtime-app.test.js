@@ -131,6 +131,10 @@ async function createRuntimeFixture() {
         minFallbackMessages: 25,
         maxStoredMessages: 1000,
       },
+      relationshipMemory: {
+        enabled: false,
+        batchSize: 100,
+      },
     },
   }));
   await mkdir(join(root, 'data', 'groups', '120363@g.us'), { recursive: true });

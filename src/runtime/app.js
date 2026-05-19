@@ -6,6 +6,7 @@ import { CodexLlm } from '../assistant/codex-llm.js';
 import { AssistantResponder } from '../assistant/responder.js';
 import { MessageHistoryStore } from '../assistant/message-history-store.js';
 import { ApprovalRequestStore } from '../assistant/approval-request-store.js';
+import { RelationshipMemoryStore } from '../assistant/relationship-memory-store.js';
 import { shouldProcessInbound } from '../assistant/policy.js';
 import { loadResponseStyle } from '../assistant/response-style.js';
 import { loadAppConfig } from '../config/config.js';
@@ -24,6 +25,10 @@ export async function createApp({ rootPath = process.cwd(), gateway = null, logg
     settings: config.settings.assistant?.messageHistory,
   });
   const approvalRequestStore = new ApprovalRequestStore({ paths: config.paths });
+  const relationshipMemoryStore = new RelationshipMemoryStore({
+    paths: config.paths,
+    settings: config.settings.assistant?.relationshipMemory,
+  });
   const activityLog = new ActivityLog({
     limit: config.settings.adminUi?.activityLogLimit ?? 300,
     filePath: `${config.paths.runtimeRoot}/activity.log`,
@@ -74,6 +79,7 @@ export async function createApp({ rootPath = process.cwd(), gateway = null, logg
     messageHistoryStore,
     activityLog,
     approvalRequestStore,
+    relationshipMemoryStore,
     notifyAdmin: async (text) => {
       const [adminJid] = config.adminJids;
       if (!adminJid) {
@@ -104,6 +110,7 @@ export async function createApp({ rootPath = process.cwd(), gateway = null, logg
     llm,
     messageHistoryStore,
     approvalRequestStore,
+    relationshipMemoryStore,
     activityLog,
     async start() {
       activityLog.append('runtime.start', {
@@ -133,6 +140,27 @@ export async function createApp({ rootPath = process.cwd(), gateway = null, logg
             pushName: message.pushName ?? null,
           },
         });
+        if (relationshipMemoryStore.enabled) {
+          const relationshipObservation = await relationshipMemoryStore.observeGroupMessage(message);
+          if (relationshipObservation?.note) {
+            activityLog.append('relationship.note_saved', {
+              chatJid: message.chatJid,
+              groupJid: message.groupJid ?? null,
+              participantJid: message.participantJid,
+              messageId: message.messageId,
+              kind: relationshipObservation.note.kind,
+            });
+          }
+          if (relationshipObservation?.batch) {
+            activityLog.append('relationship.batch_ready', {
+              chatJid: message.chatJid,
+              groupJid: message.groupJid ?? null,
+              batchId: relationshipObservation.batch.batchId,
+              messageCount: relationshipObservation.batch.messageCount,
+              status: relationshipObservation.batch.status,
+            });
+          }
+        }
 
         const enabledGroups = (await groupStore.listGroups()).filter((group) => group.enabled !== false);
         const configuredAuthorizedGroups = config.settings.assistant.authorizedGroupJids ?? [];

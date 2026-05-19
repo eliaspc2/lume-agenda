@@ -22,6 +22,7 @@ export class AssistantResponder {
     messageHistoryStore = null,
     activityLog = null,
     approvalRequestStore = null,
+    relationshipMemoryStore = null,
     notifyAdmin = null,
     notifyGroup = null,
     nowProvider = () => new Date(),
@@ -33,6 +34,7 @@ export class AssistantResponder {
     this.messageHistoryStore = messageHistoryStore;
     this.activityLog = activityLog;
     this.approvalRequestStore = approvalRequestStore;
+    this.relationshipMemoryStore = relationshipMemoryStore;
     this.notifyAdmin = notifyAdmin;
     this.notifyGroup = notifyGroup;
     this.nowProvider = nowProvider;
@@ -446,6 +448,12 @@ export class AssistantResponder {
     const pasteContext = await this.messageHistoryStore?.contextForChat(message.chatJid);
     contextLines.push('Paste do contexto recente do chat:');
     contextLines.push(pasteContext?.trim() ? pasteContext : '(sem historico local ainda)');
+
+    if (this.relationshipMemoryStore?.enabled && message.groupJid && message.participantJid) {
+      const personContext = await this.relationshipMemoryStore?.contextForParticipant(message.participantJid);
+      contextLines.push('Memoria permitida da pessoa que escreveu:');
+      contextLines.push(personContext?.trim() ? personContext : '(sem notas permitidas)');
+    }
 
     return [
       contextLines.join('\n'),

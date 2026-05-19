@@ -34,6 +34,12 @@
       "contextHours": 24,
       "minFallbackMessages": 25,
       "maxStoredMessages": 1000
+    },
+    "relationshipMemory": {
+      "enabled": false,
+      "tone": "warm_not_cringe",
+      "batchSize": 100,
+      "maxNotesPerPerson": 20
     }
   }
 }
