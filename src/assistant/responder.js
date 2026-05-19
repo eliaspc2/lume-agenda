@@ -153,18 +153,19 @@ export class AssistantResponder {
   async buildGroupAgendaFallback({ group, window, events }) {
     const limit = this.config.settings.assistant.maxGroupEvents ?? 5;
     const selected = events.slice(0, limit);
-    const [next, ...rest] = selected;
+    const [next] = selected;
     const totalText = events.length === 1 ? '1 aula' : `${events.length} aulas`;
 
     if (window.label === 'proximos 7 dias') {
+      const grouped = groupEventsByLisbonDay(selected);
       const lines = [
         `Esta semana há ${totalText} em ${group.name}.`,
-        `A próxima é ${relativeDayLabel(next.startsAt, this.nowProvider())}:`,
-        await this.formatFallbackEventLine(next, group),
+        `A próxima é ${relativeDayLabel(next.startsAt, this.nowProvider())}.`,
       ];
-      if (rest.length > 0) {
-        lines.push('', 'Depois:');
-        lines.push(...(await Promise.all(rest.map((event) => this.formatFallbackEventLine(event, group)))));
+      for (const day of grouped) {
+        lines.push('');
+        lines.push(`${dayGroupLabel(day.events[0].startsAt, this.nowProvider())} temos ${day.events.length === 1 ? '1 aula' : `${day.events.length} aulas`}:`);
+        lines.push(...(await Promise.all(day.events.map((event) => this.formatFallbackEventLine(event, group)))));
       }
       if (events.length > selected.length) {
         lines.push(`Mostrei ${selected.length} de ${events.length}.`);
@@ -465,6 +466,47 @@ function relativeDayLabel(value, now) {
     month: '2-digit',
     timeZone: 'Europe/Lisbon',
   })} às ${time}`;
+}
+
+function groupEventsByLisbonDay(events) {
+  const groups = new Map();
+  for (const event of events) {
+    const key = lisbonDayKey(event.startsAt);
+    if (!groups.has(key)) {
+      groups.set(key, []);
+    }
+    groups.get(key).push(event);
+  }
+
+  return [...groups.entries()].map(([key, dayEvents]) => ({ key, events: dayEvents }));
+}
+
+function dayGroupLabel(value, now) {
+  const day = startOfLisbonDay(value);
+  const today = startOfLisbonDay(now);
+  const diffDays = Math.round((day.getTime() - today.getTime()) / 86_400_000);
+
+  if (diffDays === 0) {
+    return 'Hoje';
+  }
+  if (diffDays === 1) {
+    return 'Amanhã';
+  }
+  return new Date(value).toLocaleDateString('pt-PT', {
+    weekday: 'long',
+    day: '2-digit',
+    month: '2-digit',
+    timeZone: 'Europe/Lisbon',
+  });
+}
+
+function lisbonDayKey(value) {
+  return new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Europe/Lisbon',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  }).format(new Date(value));
 }
 
 function startOfLisbonDay(value) {

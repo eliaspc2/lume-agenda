@@ -267,10 +267,11 @@ test('group weekly agenda fallback highlights the next class before the list', a
   });
 
   assert.match(reply, /^Esta semana há 3 aulas em CET Cibersegurança\./u);
-  assert.match(reply, /A próxima é amanhã às 20:00:/u);
+  assert.match(reply, /A próxima é amanhã às 20:00\./u);
+  assert.match(reply, /Amanhã temos 2 aulas:/u);
   assert.match(reply, /VC1 - UC 00245 - Desenvolver algoritmos/u);
-  assert.match(reply, /Depois:/u);
   assert.match(reply, /VC0 - UC 00602 - Modelar bases de dados relacionais/u);
+  assert.match(reply, /quinta-feira, 21\/05 temos 1 aula:/u);
   assert.match(reply, /Link: https:\/\/meet\.google\.com\/aep-ejqq-rbz/u);
 });
 
