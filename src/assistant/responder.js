@@ -151,15 +151,35 @@ export class AssistantResponder {
   }
 
   async buildGroupAgendaFallback({ group, window, events }) {
-    const limit = this.config.settings.assistant.maxGroupEvents ?? 5;
+    const limit = window.groupBy === 'week' ? 20 : (this.config.settings.assistant.maxGroupEvents ?? 5);
     const selected = events.slice(0, limit);
     const [next] = selected;
     const totalText = events.length === 1 ? '1 aula' : `${events.length} aulas`;
 
+    if (window.groupBy === 'week') {
+      const grouped = groupEventsByLisbonWeek(selected, this.nowProvider());
+      const lines = [
+        `Claro. Organizei as próximas semanas de ${group.name}: há ${totalText}.`,
+        `A próxima é ${relativeDayLabel(next.startsAt, this.nowProvider())}.`,
+      ];
+      for (const week of grouped) {
+        lines.push('');
+        lines.push(`${weekGroupLabel(week.offset)}:`);
+        for (const day of groupEventsByLisbonDay(week.events)) {
+          lines.push(`${dayGroupLabel(day.events[0].startsAt, this.nowProvider())} temos ${day.events.length === 1 ? '1 aula' : `${day.events.length} aulas`}:`);
+          lines.push(...(await Promise.all(day.events.map((event) => this.formatFallbackEventLine(event, group)))));
+        }
+      }
+      if (events.length > selected.length) {
+        lines.push(`Mostrei ${selected.length} de ${events.length}.`);
+      }
+      return lines.join('\n');
+    }
+
     if (window.label === 'proximos 7 dias') {
       const grouped = groupEventsByLisbonDay(selected);
       const lines = [
-        `Esta semana há ${totalText} em ${group.name}.`,
+        `Claro. Esta semana há ${totalText} em ${group.name}.`,
         `A próxima é ${relativeDayLabel(next.startsAt, this.nowProvider())}.`,
       ];
       for (const day of grouped) {
@@ -481,6 +501,36 @@ function groupEventsByLisbonDay(events) {
   return [...groups.entries()].map(([key, dayEvents]) => ({ key, events: dayEvents }));
 }
 
+function groupEventsByLisbonWeek(events, now) {
+  const currentWeekStart = startOfLisbonWeek(now);
+  const groups = new Map();
+  for (const event of events) {
+    const weekStart = startOfLisbonWeek(event.startsAt);
+    const offset = Math.round((weekStart.getTime() - currentWeekStart.getTime()) / (7 * 86_400_000));
+    if (!groups.has(offset)) {
+      groups.set(offset, []);
+    }
+    groups.get(offset).push(event);
+  }
+
+  return [...groups.entries()]
+    .sort(([left], [right]) => left - right)
+    .map(([offset, weekEvents]) => ({ offset, events: weekEvents }));
+}
+
+function weekGroupLabel(offset) {
+  if (offset === 0) {
+    return 'Esta semana';
+  }
+  if (offset === 1) {
+    return 'Na próxima semana';
+  }
+  if (offset === 2) {
+    return 'A seguir';
+  }
+  return `Daqui a ${offset} semanas`;
+}
+
 function dayGroupLabel(value, now) {
   const day = startOfLisbonDay(value);
   const today = startOfLisbonDay(now);
@@ -520,6 +570,16 @@ function startOfLisbonDay(value) {
   const month = parts.find((part) => part.type === 'month').value;
   const day = parts.find((part) => part.type === 'day').value;
   return new Date(`${year}-${month}-${day}T00:00:00+01:00`);
+}
+
+function startOfLisbonWeek(value) {
+  const dayKey = lisbonDayKey(value);
+  const noon = new Date(`${dayKey}T12:00:00Z`);
+  const jsDay = noon.getUTCDay();
+  const mondayOffset = jsDay === 0 ? -6 : 1 - jsDay;
+  noon.setUTCDate(noon.getUTCDate() + mondayOffset);
+  const mondayKey = noon.toISOString().slice(0, 10);
+  return new Date(`${mondayKey}T00:00:00+01:00`);
 }
 
 const BAD_LLM_REPLY_PATTERNS = [

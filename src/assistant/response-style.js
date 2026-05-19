@@ -47,7 +47,7 @@ export function buildGeneralGroupReply(groupName) {
 
 export function isAgendaRequest(text) {
   const normalized = normalizeForIntent(text);
-  return /(^|\s)(agenda|calendario|evento|eventos|aula|aulas|horario|alerta|alertas|amanha|hoje|semana)(\s|$)/iu.test(normalized)
+  return /(^|\s)(agenda|calendario|evento|eventos|aula|aulas|horario|alerta|alertas|amanha|hoje|semana|semanas)(\s|$)/iu.test(normalized)
     || /(^|\s)(proxima|proximo|proximas|proximos|prox)(\s|$)/iu.test(normalized);
 }
 
@@ -73,13 +73,59 @@ export function detectAgendaWindow(text, now = new Date()) {
     return { kind: 'window', label: 'hoje', start, end };
   }
 
-  if (/(^|\s)semana(\s|$)/iu.test(normalized)) {
+  const weekCount = detectWeekCount(normalized);
+  if (weekCount > 1) {
+    end.setDate(end.getDate() + (weekCount * 7));
+    return {
+      kind: 'window',
+      label: `proximas ${weekCount} semanas`,
+      start,
+      end,
+      weekCount,
+      groupBy: 'week',
+    };
+  }
+
+  if (/(^|\s)(semana|semanas)(\s|$)/iu.test(normalized)) {
     end.setDate(end.getDate() + 7);
-    return { kind: 'window', label: 'proximos 7 dias', start, end };
+    return { kind: 'window', label: 'proximos 7 dias', start, end, weekCount: 1, groupBy: 'day' };
   }
 
   end.setDate(end.getDate() + 14);
   return { kind: 'window', label: 'proximos eventos', start, end };
+}
+
+function detectWeekCount(normalized) {
+  const digitMatch = normalized.match(/\b(?:proximas?|seguintes?|varias?)\s+(\d{1,2})\s+semanas\b/u)
+    ?? normalized.match(/\b(\d{1,2})\s+semanas\b/u);
+  if (digitMatch) {
+    return clampWeekCount(Number(digitMatch[1]));
+  }
+
+  const wordNumbers = new Map([
+    ['duas', 2],
+    ['dois', 2],
+    ['tres', 3],
+    ['quatro', 4],
+  ]);
+  const wordMatch = normalized.match(/\b(?:proximas?|seguintes?|varias?)\s+(duas|dois|tres|quatro)\s+semanas\b/u)
+    ?? normalized.match(/\b(duas|dois|tres|quatro)\s+semanas\b/u);
+  if (wordMatch) {
+    return wordNumbers.get(wordMatch[1]) ?? 3;
+  }
+
+  if (/\b(?:proximas|seguintes|varias)\s+semanas\b/u.test(normalized)) {
+    return 3;
+  }
+
+  return 1;
+}
+
+function clampWeekCount(value) {
+  if (!Number.isFinite(value)) {
+    return 3;
+  }
+  return Math.min(Math.max(Math.trunc(value), 2), 6);
 }
 
 function normalizeForIntent(text) {

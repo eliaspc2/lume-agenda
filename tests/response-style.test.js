@@ -47,3 +47,13 @@ test('agenda intent detects a single next class request', () => {
   assert.equal(window.kind, 'next');
   assert.equal(window.label, 'proxima aula');
 });
+
+test('agenda intent detects multi-week requests', () => {
+  assert.equal(isAgendaRequest('mostra as próximas semanas'), true);
+
+  const window = detectAgendaWindow('mostra as próximas 3 semanas', new Date('2026-05-19T10:00:00+01:00'));
+  assert.equal(window.kind, 'window');
+  assert.equal(window.label, 'proximas 3 semanas');
+  assert.equal(window.weekCount, 3);
+  assert.equal(window.groupBy, 'week');
+});
