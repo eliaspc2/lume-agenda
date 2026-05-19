@@ -13,7 +13,7 @@
       "message": "Lembrete: VC0 - 3933 em 18/05/26 12:00.",
       "status": "active",
       "createdAt": "2026-05-18T12:00:00.000Z",
-      "updatedAt": "2026-05-17T20:39:18.823Z",
+      "updatedAt": "2026-05-18T10:30:07.416Z",
       "metadata": {
         "migratedFrom": "lume-hub",
         "originalGroupJid": "120363402446203704@g.us",
@@ -46,11 +46,11 @@
         {
           "alertId": "job-evt-496d8253-c341-45a8-9ddc-a83092622727-efa-30-min-before",
           "sendAt": "2026-05-18T10:30:00.000Z",
-          "status": "pending",
-          "sentAt": null,
+          "status": "sent",
+          "sentAt": "2026-05-18T10:30:06.506Z",
           "failedAt": null,
           "error": null,
-          "whatsAppMessageId": null,
+          "whatsAppMessageId": "3EB0B9D7D4660EDC69B4D6",
           "text": "EFA - Daqui a 30 min: VC0 - UFCD 3933 - Administração de bases de dados para programadores às 12:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
           "rule": "30 min antes",
           "metadata": {
@@ -76,7 +76,7 @@
       "message": "Lembrete: VC2 - 10791 em 19/05/26 17:00.",
       "status": "active",
       "createdAt": "2026-05-19T17:00:00.000Z",
-      "updatedAt": "2026-05-17T16:54:51.745Z",
+      "updatedAt": "2026-05-18T19:00:53.533Z",
       "metadata": {
         "migratedFrom": "lume-hub",
         "originalGroupJid": "120363402446203704@g.us",
@@ -90,11 +90,11 @@
         {
           "alertId": "job-evt-cd18c142-02ec-4740-b772-ae8e1a167bb7-efa-day-before-20h",
           "sendAt": "2026-05-18T19:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
+          "status": "sent",
+          "sentAt": "2026-05-18T19:00:51.808Z",
           "failedAt": null,
           "error": null,
-          "whatsAppMessageId": null,
+          "whatsAppMessageId": "3EB0ABD1F4EEADD9D518F1",
           "text": "EFA - Amanhã, 19/05/2026, há VC2 - UFCD 10791 - Desenvolvimento de aplicações web em JAVA às 17:00.",
           "rule": "20:00 no dia anterior",
           "metadata": {
