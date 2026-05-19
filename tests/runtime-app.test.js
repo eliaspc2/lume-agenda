@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdir, mkdtemp, writeFile } from 'node:fs/promises';
+import { mkdir, mkdtemp, readFile, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 
@@ -30,6 +30,12 @@ test('app shows typing presence while building an accepted reply', async () => {
   assert.equal(app.activityLog.list().some((entry) => entry.type === 'whatsapp.inbound' && entry.text === 'status'), true);
   assert.equal(app.activityLog.list().some((entry) => entry.type === 'assistant.decision' && entry.allowed === true), true);
   assert.equal(app.activityLog.list().some((entry) => entry.type === 'whatsapp.outbound'), true);
+
+  await app.activityLog.writeQueue;
+  const persistedLog = await readFile(join(root, 'data', 'runtime', 'activity.log'), 'utf8');
+  assert.match(persistedLog, /"type":"runtime\.start"/u);
+  assert.match(persistedLog, /"type":"whatsapp\.inbound"/u);
+  assert.match(persistedLog, /"text":"status"/u);
 });
 
 test('app logs ignored private messages from non-admin senders', async () => {

@@ -107,6 +107,7 @@ async function buildStatus(app) {
       connected: Boolean(app.whatsappGateway.socket),
       selfJids: await app.whatsappGateway.getSelfJids(),
       logEventCount: activityEntries.length,
+      logFilePath: app.activityLog?.filePath ?? null,
     },
     assistant: {
       llmEnabled: app.llm.enabled,
@@ -248,6 +249,7 @@ function renderPage() {
         ['WhatsApp', status.whatsapp.enabled ? 'ativo' : 'desativado'],
         ['Self JIDs', status.whatsapp.selfJids.join('\\n') || '-'],
         ['Eventos log', String(status.whatsapp.logEventCount)],
+        ['Ficheiro log', status.whatsapp.logFilePath || '-'],
         ['Tags', status.assistant.nameTags.join(', ')],
       ].map(([k, v]) => '<dt>' + escapeHtml(k) + '</dt><dd>' + escapeHtml(v) + '</dd>').join('');
       $('adminBox').innerHTML = status.admin.jids.map((jid) => '<div><code>' + escapeHtml(jid) + '</code></div>').join('') || '<span class="row-muted">Sem admin configurado</span>';

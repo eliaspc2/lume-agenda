@@ -22,7 +22,11 @@ export async function createApp({ rootPath = process.cwd(), gateway = null, logg
     paths: config.paths,
     settings: config.settings.assistant?.messageHistory,
   });
-  const activityLog = new ActivityLog({ limit: config.settings.adminUi?.activityLogLimit ?? 300 });
+  const activityLog = new ActivityLog({
+    limit: config.settings.adminUi?.activityLogLimit ?? 300,
+    filePath: `${config.paths.runtimeRoot}/activity.log`,
+    logger,
+  });
   const whatsappGateway =
     gateway ??
     (config.settings.whatsapp.enabled
@@ -75,6 +79,11 @@ export async function createApp({ rootPath = process.cwd(), gateway = null, logg
     messageHistoryStore,
     activityLog,
     async start() {
+      activityLog.append('runtime.start', {
+        root: config.paths.root,
+        whatsappEnabled: config.settings.whatsapp.enabled,
+        llmEnabled: llm.enabled,
+      });
       await whatsappGateway.start();
       whatsappGateway.subscribeInbound(async (message) => {
         activityLog.append('whatsapp.inbound', {
