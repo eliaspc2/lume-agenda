@@ -56,4 +56,18 @@ test('agenda intent detects multi-week requests', () => {
   assert.equal(window.label, 'proximas 3 semanas');
   assert.equal(window.weekCount, 3);
   assert.equal(window.groupBy, 'week');
+  assert.equal(window.start.toISOString(), '2026-05-18T23:00:00.000Z');
+  assert.equal(window.end.toISOString(), '2026-06-07T23:00:00.000Z');
+});
+
+test('agenda weeks follow Monday to Sunday calendar weeks', () => {
+  const current = detectAgendaWindow('quando temos aulas esta semana?', new Date('2026-05-19T10:00:00+01:00'));
+  assert.equal(current.label, 'esta semana');
+  assert.equal(current.start.toISOString(), '2026-05-18T23:00:00.000Z');
+  assert.equal(current.end.toISOString(), '2026-05-24T23:00:00.000Z');
+
+  const next = detectAgendaWindow('e na próxima semana?', new Date('2026-05-19T10:00:00+01:00'));
+  assert.equal(next.label, 'proxima semana');
+  assert.equal(next.start.toISOString(), '2026-05-24T23:00:00.000Z');
+  assert.equal(next.end.toISOString(), '2026-05-31T23:00:00.000Z');
 });

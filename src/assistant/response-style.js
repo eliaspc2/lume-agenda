@@ -55,6 +55,8 @@ export function detectAgendaWindow(text, now = new Date()) {
   const normalized = normalizeForIntent(text);
   const start = startOfLisbonDay(now);
   const end = new Date(start);
+  const currentWeekStart = startOfLisbonWeek(now);
+  const nextWeekStart = addDays(currentWeekStart, 7);
 
   if (/(^|\s)(proxima|proximo|prox)(\s|$)/iu.test(normalized)
     && /(^|\s)(aula|aulas|evento|eventos)(\s|$)/iu.test(normalized)) {
@@ -75,20 +77,37 @@ export function detectAgendaWindow(text, now = new Date()) {
 
   const weekCount = detectWeekCount(normalized);
   if (weekCount > 1) {
-    end.setDate(end.getDate() + (weekCount * 7));
+    const weekEnd = addDays(currentWeekStart, weekCount * 7);
     return {
       kind: 'window',
       label: `proximas ${weekCount} semanas`,
       start,
-      end,
+      end: weekEnd,
       weekCount,
       groupBy: 'week',
     };
   }
 
+  if (/\bproxima\s+semana\b/u.test(normalized)) {
+    return {
+      kind: 'window',
+      label: 'proxima semana',
+      start: nextWeekStart,
+      end: addDays(nextWeekStart, 7),
+      weekCount: 1,
+      groupBy: 'day',
+    };
+  }
+
   if (/(^|\s)(semana|semanas)(\s|$)/iu.test(normalized)) {
-    end.setDate(end.getDate() + 7);
-    return { kind: 'window', label: 'proximos 7 dias', start, end, weekCount: 1, groupBy: 'day' };
+    return {
+      kind: 'window',
+      label: 'esta semana',
+      start,
+      end: nextWeekStart,
+      weekCount: 1,
+      groupBy: 'day',
+    };
   }
 
   end.setDate(end.getDate() + 14);
@@ -149,6 +168,27 @@ function startOfLisbonDay(value) {
   const month = parts.find((part) => part.type === 'month').value;
   const day = parts.find((part) => part.type === 'day').value;
   return new Date(`${year}-${month}-${day}T00:00:00+01:00`);
+}
+
+function startOfLisbonWeek(value) {
+  const dayKey = new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Europe/Lisbon',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  }).format(new Date(value));
+  const noon = new Date(`${dayKey}T12:00:00Z`);
+  const jsDay = noon.getUTCDay();
+  const mondayOffset = jsDay === 0 ? -6 : 1 - jsDay;
+  noon.setUTCDate(noon.getUTCDate() + mondayOffset);
+  const mondayKey = noon.toISOString().slice(0, 10);
+  return new Date(`${mondayKey}T00:00:00+01:00`);
+}
+
+function addDays(value, days) {
+  const result = new Date(value);
+  result.setDate(result.getDate() + days);
+  return result;
 }
 
 export function formatPtDateTime(value) {

@@ -176,10 +176,11 @@ export class AssistantResponder {
       return lines.join('\n');
     }
 
-    if (window.label === 'proximos 7 dias') {
+    if (window.groupBy === 'day' && (window.label === 'esta semana' || window.label === 'proxima semana')) {
       const grouped = groupEventsByLisbonDay(selected);
+      const periodLabel = window.label === 'proxima semana' ? 'na próxima semana' : 'esta semana';
       const lines = [
-        `Claro. Esta semana há ${totalText} em ${group.name}.`,
+        `Claro. ${capitalize(periodLabel)} há ${totalText} em ${group.name}.`,
         `A próxima é ${relativeDayLabel(next.startsAt, this.nowProvider())}.`,
       ];
       for (const day of grouped) {
@@ -462,6 +463,10 @@ function buildRetryPrompt(prompt, reason) {
     'Não peças dados que já estejam no contexto acima.',
     'Responde apenas à última mensagem recebida, de forma curta e útil.',
   ].join('\n');
+}
+
+function capitalize(value) {
+  return `${value.charAt(0).toUpperCase()}${value.slice(1)}`;
 }
 
 function relativeDayLabel(value, now) {
