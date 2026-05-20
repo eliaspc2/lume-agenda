@@ -328,7 +328,8 @@ export class AssistantResponder {
     const courseUnits = await loadCourseUnits(this.config.paths);
     const course = courseUnits.courses?.[group.courseId] ?? {};
     const title = buildEventLabel({ courseId: group.courseId, title: event.title, course });
-    const link = course.meetUrl ? `\n  Link: ${course.meetUrl}` : '';
+    const meetUrl = event.metadata?.meetUrl ?? course.meetUrl;
+    const link = meetUrl ? `\n  Link: ${meetUrl}` : '';
     return `${formatEventLine({ ...event, title })}${link}`;
   }
 

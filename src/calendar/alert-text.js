@@ -31,7 +31,8 @@ export function buildStandardAlertText({ courseId, event, alert, courseUnits }) 
   }
 
   if (isThirtyMinuteAlert(alert)) {
-    const linkLine = course.meetUrl ? `\nLink: ${course.meetUrl}` : '';
+    const meetUrl = event.metadata?.meetUrl ?? course.meetUrl;
+    const linkLine = meetUrl ? `\nLink: ${meetUrl}` : '';
     return `${courseId} - Daqui a 30 min: ${eventLabel} às ${time}.${linkLine}`;
   }
 

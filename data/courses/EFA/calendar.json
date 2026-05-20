@@ -76,7 +76,7 @@
       "message": "Lembrete: VC2 - 10791 em 19/05/26 17:00.",
       "status": "active",
       "createdAt": "2026-05-19T17:00:00.000Z",
-      "updatedAt": "2026-05-19T15:30:21.087Z",
+      "updatedAt": "2026-05-20T16:00:06.576Z",
       "metadata": {
         "migratedFrom": "lume-hub",
         "originalGroupJid": "120363402446203704@g.us",
@@ -128,11 +128,11 @@
         {
           "alertId": "job-evt-cd18c142-02ec-4740-b772-ae8e1a167bb7-efa-24h-after",
           "sendAt": "2026-05-20T16:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
+          "status": "sent",
+          "sentAt": "2026-05-20T16:00:05.288Z",
           "failedAt": null,
           "error": null,
-          "whatsAppMessageId": null,
+          "whatsAppMessageId": "3EB0A17E118450AE3AB911",
           "text": "EFA - Já passaram 24h do final da aula VC2 - UFCD 10791 - Desenvolvimento de aplicações web em JAVA. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {

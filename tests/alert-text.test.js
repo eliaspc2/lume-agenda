@@ -72,6 +72,26 @@ test('standard CET alerts preserve leading zero UC codes', () => {
   );
 });
 
+test('event-specific Meet link overrides the course link', () => {
+  const event = {
+    title: 'VC0 UC00602',
+    startsAt: '2026-05-20T20:00:00.000Z',
+    metadata: {
+      meetUrl: 'https://meet.google.com/rkp-rhfs-kcq',
+    },
+  };
+
+  assert.equal(
+    buildStandardAlertText({
+      courseId: 'CET',
+      event,
+      alert: { rule: '30 min antes' },
+      courseUnits,
+    }),
+    'CET - Daqui a 30 min: VC0 - UC 00602 - Modelar bases de dados relacionais às 21:00.\nLink: https://meet.google.com/rkp-rhfs-kcq',
+  );
+});
+
 test('24h after alerts are only for VC numbers above zero', () => {
   assert.equal(shouldHaveDayAfterAlert({ title: 'VC0 - 3933' }), false);
   assert.equal(shouldHaveDayAfterAlert({ title: 'VC1 - 3933' }), true);

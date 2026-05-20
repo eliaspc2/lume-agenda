@@ -13,7 +13,7 @@
       "message": "Lembrete: VC1 UC00245 em 20/05/26, 20:00.",
       "status": "active",
       "createdAt": "2026-05-20T19:00:00.000Z",
-      "updatedAt": "2026-05-17T16:42:08.063Z",
+      "updatedAt": "2026-05-20T18:30:06.612Z",
       "metadata": {
         "migratedFrom": "lume-hub",
         "originalGroupJid": "120363407086801381@g.us",
@@ -27,11 +27,11 @@
         {
           "alertId": "job-evt-29277dc1-9cc9-4a66-b936-68663f45e619-cet-same-day-17h",
           "sendAt": "2026-05-20T16:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
+          "status": "sent",
+          "sentAt": "2026-05-20T16:00:05.288Z",
           "failedAt": null,
           "error": null,
-          "whatsAppMessageId": null,
+          "whatsAppMessageId": "3EB05A8CBE10ACDFA63CA3",
           "text": "CET - Hoje, 20/05/2026, há VC1 - UC 00245 - Desenvolver algoritmos às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
@@ -46,11 +46,11 @@
         {
           "alertId": "job-evt-29277dc1-9cc9-4a66-b936-68663f45e619-cet-30-min-before",
           "sendAt": "2026-05-20T18:30:00.000Z",
-          "status": "pending",
-          "sentAt": null,
+          "status": "sent",
+          "sentAt": "2026-05-20T18:30:05.743Z",
           "failedAt": null,
           "error": null,
-          "whatsAppMessageId": null,
+          "whatsAppMessageId": "3EB03B1F9D164565A64101",
           "text": "CET - Daqui a 30 min: VC1 - UC 00245 - Desenvolver algoritmos às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
@@ -95,7 +95,7 @@
       "message": "Lembrete: VC0 UC00602 em 20/05/26, 21:00.",
       "status": "active",
       "createdAt": "2026-05-20T20:00:00.000Z",
-      "updatedAt": "2026-05-17T16:42:08.064Z",
+      "updatedAt": "2026-05-20T18:36:42.000Z",
       "metadata": {
         "migratedFrom": "lume-hub",
         "originalGroupJid": "120363407086801381@g.us",
@@ -103,17 +103,18 @@
         "weekId": "2026-W21",
         "kind": "generic",
         "durationMinutes": 60,
-        "notes": ""
+        "notes": "",
+        "meetUrl": "https://meet.google.com/rkp-rhfs-kcq"
       },
       "alerts": [
         {
           "alertId": "job-evt-adc84433-2ebe-42f7-967d-05ec588f240a-cet-same-day-17h",
           "sendAt": "2026-05-20T16:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
+          "status": "sent",
+          "sentAt": "2026-05-20T16:00:05.288Z",
           "failedAt": null,
           "error": null,
-          "whatsAppMessageId": null,
+          "whatsAppMessageId": "3EB0A8D0186A20FD95B1B3",
           "text": "CET - Hoje, 20/05/2026, há VC0 - UC 00602 - Modelar bases de dados relacionais às 21:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
@@ -133,7 +134,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET - Daqui a 30 min: VC0 - UC 00602 - Modelar bases de dados relacionais às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET - Daqui a 30 min: VC0 - UC 00602 - Modelar bases de dados relacionais às 21:00.\nLink: https://meet.google.com/rkp-rhfs-kcq",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
