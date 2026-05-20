@@ -933,6 +933,1658 @@
           }
         }
       ]
+    },
+    {
+      "eventId": "evt-aab6384c-78f3-40c1-94db-33ef9a37c60b",
+      "groupJid": null,
+      "courseId": "EFA",
+      "targetGroupJids": [
+        "120363402446203704@g.us"
+      ],
+      "title": "VC1 - 10790",
+      "startsAt": "2026-06-01T16:00:00.000Z",
+      "message": "EFA - VC1 - UFCD 10790 - Projeto de programação em 01/06/2026 às 17:00.",
+      "status": "active",
+      "createdAt": "2026-05-20T18:44:23.157Z",
+      "updatedAt": "2026-05-20T18:44:23.157Z",
+      "metadata": {
+        "source": "Cronograma EFA 1ª Edição Programador.pdf",
+        "originalGroupJid": "120363402446203704@g.us",
+        "originalGroupLabel": "EFA Programador/a de Informática",
+        "weekId": "2026-W23",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": ""
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-aab6384c-78f3-40c1-94db-33ef9a37c60b-efa-day-before-20h",
+          "sendAt": "2026-05-31T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Amanhã, 01/06/2026, há VC1 - UFCD 10790 - Projeto de programação às 17:00.",
+          "rule": "20:00 no dia anterior",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-day-before-20h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-aab6384c-78f3-40c1-94db-33ef9a37c60b-efa-30-min-before",
+          "sendAt": "2026-06-01T15:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Daqui a 30 min: VC1 - UFCD 10790 - Projeto de programação às 17:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-aab6384c-78f3-40c1-94db-33ef9a37c60b-efa-24h-after",
+          "sendAt": "2026-06-02T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Já passaram 24h do final da aula VC1 - UFCD 10790 - Projeto de programação. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-02dae52c-02e5-4031-9fc8-462f61371bc3",
+      "groupJid": null,
+      "courseId": "EFA",
+      "targetGroupJids": [
+        "120363402446203704@g.us"
+      ],
+      "title": "VC2 - 10792",
+      "startsAt": "2026-06-02T15:00:00.000Z",
+      "message": "EFA - VC2 - UFCD 10792 - Programação ASP.Net Core MVC em 02/06/2026 às 16:00.",
+      "status": "active",
+      "createdAt": "2026-05-20T18:44:23.179Z",
+      "updatedAt": "2026-05-20T18:44:23.179Z",
+      "metadata": {
+        "source": "Cronograma EFA 1ª Edição Programador.pdf",
+        "originalGroupJid": "120363402446203704@g.us",
+        "originalGroupLabel": "EFA Programador/a de Informática",
+        "weekId": "2026-W23",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": ""
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-02dae52c-02e5-4031-9fc8-462f61371bc3-efa-day-before-20h",
+          "sendAt": "2026-06-01T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Amanhã, 02/06/2026, há VC2 - UFCD 10792 - Programação ASP.Net Core MVC às 16:00.",
+          "rule": "20:00 no dia anterior",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-day-before-20h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-02dae52c-02e5-4031-9fc8-462f61371bc3-efa-30-min-before",
+          "sendAt": "2026-06-02T14:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Daqui a 30 min: VC2 - UFCD 10792 - Programação ASP.Net Core MVC às 16:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-02dae52c-02e5-4031-9fc8-462f61371bc3-efa-24h-after",
+          "sendAt": "2026-06-03T15:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Já passaram 24h do final da aula VC2 - UFCD 10792 - Programação ASP.Net Core MVC. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-89c4d03c-826c-412a-a9db-644e2237122b",
+      "groupJid": null,
+      "courseId": "EFA",
+      "targetGroupJids": [
+        "120363402446203704@g.us"
+      ],
+      "title": "VC4 - 10791",
+      "startsAt": "2026-06-02T16:00:00.000Z",
+      "message": "EFA - VC4 - UFCD 10791 - Desenvolvimento de aplicações web em JAVA em 02/06/2026 às 17:00.",
+      "status": "active",
+      "createdAt": "2026-05-20T18:44:23.180Z",
+      "updatedAt": "2026-05-20T18:44:23.180Z",
+      "metadata": {
+        "source": "Cronograma EFA 1ª Edição Programador.pdf",
+        "originalGroupJid": "120363402446203704@g.us",
+        "originalGroupLabel": "EFA Programador/a de Informática",
+        "weekId": "2026-W23",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": ""
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-89c4d03c-826c-412a-a9db-644e2237122b-efa-day-before-20h",
+          "sendAt": "2026-06-01T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Amanhã, 02/06/2026, há VC4 - UFCD 10791 - Desenvolvimento de aplicações web em JAVA às 17:00.",
+          "rule": "20:00 no dia anterior",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-day-before-20h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-89c4d03c-826c-412a-a9db-644e2237122b-efa-30-min-before",
+          "sendAt": "2026-06-02T15:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Daqui a 30 min: VC4 - UFCD 10791 - Desenvolvimento de aplicações web em JAVA às 17:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-89c4d03c-826c-412a-a9db-644e2237122b-efa-24h-after",
+          "sendAt": "2026-06-03T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Já passaram 24h do final da aula VC4 - UFCD 10791 - Desenvolvimento de aplicações web em JAVA. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-45feba79-4d1d-42d6-8d28-4375c868b750",
+      "groupJid": null,
+      "courseId": "EFA",
+      "targetGroupJids": [
+        "120363402446203704@g.us"
+      ],
+      "title": "VC2 - 3933",
+      "startsAt": "2026-06-03T15:00:00.000Z",
+      "message": "EFA - VC2 - UFCD 3933 - Administração de bases de dados para programadores em 03/06/2026 às 16:00.",
+      "status": "active",
+      "createdAt": "2026-05-20T18:44:23.181Z",
+      "updatedAt": "2026-05-20T18:44:23.181Z",
+      "metadata": {
+        "source": "Cronograma EFA 1ª Edição Programador.pdf",
+        "originalGroupJid": "120363402446203704@g.us",
+        "originalGroupLabel": "EFA Programador/a de Informática",
+        "weekId": "2026-W23",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": ""
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-45feba79-4d1d-42d6-8d28-4375c868b750-efa-day-before-20h",
+          "sendAt": "2026-06-02T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Amanhã, 03/06/2026, há VC2 - UFCD 3933 - Administração de bases de dados para programadores às 16:00.",
+          "rule": "20:00 no dia anterior",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-day-before-20h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-45feba79-4d1d-42d6-8d28-4375c868b750-efa-30-min-before",
+          "sendAt": "2026-06-03T14:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Daqui a 30 min: VC2 - UFCD 3933 - Administração de bases de dados para programadores às 16:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-45feba79-4d1d-42d6-8d28-4375c868b750-efa-24h-after",
+          "sendAt": "2026-06-04T15:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Já passaram 24h do final da aula VC2 - UFCD 3933 - Administração de bases de dados para programadores. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-ba193d89-f663-4bc9-8a62-f1603484d871",
+      "groupJid": null,
+      "courseId": "EFA",
+      "targetGroupJids": [
+        "120363402446203704@g.us"
+      ],
+      "title": "PRA",
+      "startsAt": "2026-06-08T10:00:00.000Z",
+      "message": "EFA - PRA em 08/06/2026 às 11:00.",
+      "status": "active",
+      "createdAt": "2026-05-20T18:44:23.181Z",
+      "updatedAt": "2026-05-20T18:44:23.181Z",
+      "metadata": {
+        "source": "Cronograma EFA 1ª Edição Programador.pdf",
+        "originalGroupJid": "120363402446203704@g.us",
+        "originalGroupLabel": "EFA Programador/a de Informática",
+        "weekId": "2026-W24",
+        "kind": "pra",
+        "durationMinutes": 60,
+        "notes": ""
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-ba193d89-f663-4bc9-8a62-f1603484d871-efa-day-before-20h",
+          "sendAt": "2026-06-07T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Amanhã, 08/06/2026, há PRA às 11:00.",
+          "rule": "20:00 no dia anterior",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-day-before-20h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-ba193d89-f663-4bc9-8a62-f1603484d871-efa-30-min-before",
+          "sendAt": "2026-06-08T09:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Daqui a 30 min: PRA às 11:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-a35997a4-f767-42dc-a796-00ebc29414ab",
+      "groupJid": null,
+      "courseId": "EFA",
+      "targetGroupJids": [
+        "120363402446203704@g.us"
+      ],
+      "title": "VC2 - 10790",
+      "startsAt": "2026-06-08T16:00:00.000Z",
+      "message": "EFA - VC2 - UFCD 10790 - Projeto de programação em 08/06/2026 às 17:00.",
+      "status": "active",
+      "createdAt": "2026-05-20T18:44:23.182Z",
+      "updatedAt": "2026-05-20T18:44:23.182Z",
+      "metadata": {
+        "source": "Cronograma EFA 1ª Edição Programador.pdf",
+        "originalGroupJid": "120363402446203704@g.us",
+        "originalGroupLabel": "EFA Programador/a de Informática",
+        "weekId": "2026-W24",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": ""
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-a35997a4-f767-42dc-a796-00ebc29414ab-efa-day-before-20h",
+          "sendAt": "2026-06-07T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Amanhã, 08/06/2026, há VC2 - UFCD 10790 - Projeto de programação às 17:00.",
+          "rule": "20:00 no dia anterior",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-day-before-20h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-a35997a4-f767-42dc-a796-00ebc29414ab-efa-30-min-before",
+          "sendAt": "2026-06-08T15:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Daqui a 30 min: VC2 - UFCD 10790 - Projeto de programação às 17:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-a35997a4-f767-42dc-a796-00ebc29414ab-efa-24h-after",
+          "sendAt": "2026-06-09T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Já passaram 24h do final da aula VC2 - UFCD 10790 - Projeto de programação. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-bc37f1b8-68fb-4666-8010-f3f8d01b7894",
+      "groupJid": null,
+      "courseId": "EFA",
+      "targetGroupJids": [
+        "120363402446203704@g.us"
+      ],
+      "title": "VC5 - 10791",
+      "startsAt": "2026-06-09T16:00:00.000Z",
+      "message": "EFA - VC5 - UFCD 10791 - Desenvolvimento de aplicações web em JAVA em 09/06/2026 às 17:00.",
+      "status": "active",
+      "createdAt": "2026-05-20T18:44:23.183Z",
+      "updatedAt": "2026-05-20T18:44:23.183Z",
+      "metadata": {
+        "source": "Cronograma EFA 1ª Edição Programador.pdf",
+        "originalGroupJid": "120363402446203704@g.us",
+        "originalGroupLabel": "EFA Programador/a de Informática",
+        "weekId": "2026-W24",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": ""
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-bc37f1b8-68fb-4666-8010-f3f8d01b7894-efa-day-before-20h",
+          "sendAt": "2026-06-08T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Amanhã, 09/06/2026, há VC5 - UFCD 10791 - Desenvolvimento de aplicações web em JAVA às 17:00.",
+          "rule": "20:00 no dia anterior",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-day-before-20h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-bc37f1b8-68fb-4666-8010-f3f8d01b7894-efa-30-min-before",
+          "sendAt": "2026-06-09T15:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Daqui a 30 min: VC5 - UFCD 10791 - Desenvolvimento de aplicações web em JAVA às 17:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-bc37f1b8-68fb-4666-8010-f3f8d01b7894-efa-24h-after",
+          "sendAt": "2026-06-10T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Já passaram 24h do final da aula VC5 - UFCD 10791 - Desenvolvimento de aplicações web em JAVA. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-a6a2221f-62e6-40e8-945c-5d0fdfbb6cb6",
+      "groupJid": null,
+      "courseId": "EFA",
+      "targetGroupJids": [
+        "120363402446203704@g.us"
+      ],
+      "title": "VC3 - 10792",
+      "startsAt": "2026-06-11T15:00:00.000Z",
+      "message": "EFA - VC3 - UFCD 10792 - Programação ASP.Net Core MVC em 11/06/2026 às 16:00.",
+      "status": "active",
+      "createdAt": "2026-05-20T18:44:23.184Z",
+      "updatedAt": "2026-05-20T18:44:23.184Z",
+      "metadata": {
+        "source": "Cronograma EFA 1ª Edição Programador.pdf",
+        "originalGroupJid": "120363402446203704@g.us",
+        "originalGroupLabel": "EFA Programador/a de Informática",
+        "weekId": "2026-W24",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": ""
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-a6a2221f-62e6-40e8-945c-5d0fdfbb6cb6-efa-day-before-20h",
+          "sendAt": "2026-06-10T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Amanhã, 11/06/2026, há VC3 - UFCD 10792 - Programação ASP.Net Core MVC às 16:00.",
+          "rule": "20:00 no dia anterior",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-day-before-20h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-a6a2221f-62e6-40e8-945c-5d0fdfbb6cb6-efa-30-min-before",
+          "sendAt": "2026-06-11T14:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Daqui a 30 min: VC3 - UFCD 10792 - Programação ASP.Net Core MVC às 16:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-a6a2221f-62e6-40e8-945c-5d0fdfbb6cb6-efa-24h-after",
+          "sendAt": "2026-06-12T15:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Já passaram 24h do final da aula VC3 - UFCD 10792 - Programação ASP.Net Core MVC. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-2dcd1aa7-b150-42f1-99e5-ac0dd3bbfb88",
+      "groupJid": null,
+      "courseId": "EFA",
+      "targetGroupJids": [
+        "120363402446203704@g.us"
+      ],
+      "title": "VC3 - 3933",
+      "startsAt": "2026-06-12T11:00:00.000Z",
+      "message": "EFA - VC3 - UFCD 3933 - Administração de bases de dados para programadores em 12/06/2026 às 12:00.",
+      "status": "active",
+      "createdAt": "2026-05-20T18:44:23.184Z",
+      "updatedAt": "2026-05-20T18:44:23.184Z",
+      "metadata": {
+        "source": "Cronograma EFA 1ª Edição Programador.pdf",
+        "originalGroupJid": "120363402446203704@g.us",
+        "originalGroupLabel": "EFA Programador/a de Informática",
+        "weekId": "2026-W24",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": ""
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-2dcd1aa7-b150-42f1-99e5-ac0dd3bbfb88-efa-day-before-20h",
+          "sendAt": "2026-06-11T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Amanhã, 12/06/2026, há VC3 - UFCD 3933 - Administração de bases de dados para programadores às 12:00.",
+          "rule": "20:00 no dia anterior",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-day-before-20h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-2dcd1aa7-b150-42f1-99e5-ac0dd3bbfb88-efa-30-min-before",
+          "sendAt": "2026-06-12T10:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Daqui a 30 min: VC3 - UFCD 3933 - Administração de bases de dados para programadores às 12:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-2dcd1aa7-b150-42f1-99e5-ac0dd3bbfb88-efa-24h-after",
+          "sendAt": "2026-06-13T11:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Já passaram 24h do final da aula VC3 - UFCD 3933 - Administração de bases de dados para programadores. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-0758f984-2858-4ae9-b3a6-6b8e8c1da2e9",
+      "groupJid": null,
+      "courseId": "EFA",
+      "targetGroupJids": [
+        "120363402446203704@g.us"
+      ],
+      "title": "VC3 - 10790",
+      "startsAt": "2026-06-12T16:00:00.000Z",
+      "message": "EFA - VC3 - UFCD 10790 - Projeto de programação em 12/06/2026 às 17:00.",
+      "status": "active",
+      "createdAt": "2026-05-20T18:44:23.185Z",
+      "updatedAt": "2026-05-20T18:44:23.185Z",
+      "metadata": {
+        "source": "Cronograma EFA 1ª Edição Programador.pdf",
+        "originalGroupJid": "120363402446203704@g.us",
+        "originalGroupLabel": "EFA Programador/a de Informática",
+        "weekId": "2026-W24",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": ""
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-0758f984-2858-4ae9-b3a6-6b8e8c1da2e9-efa-day-before-20h",
+          "sendAt": "2026-06-11T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Amanhã, 12/06/2026, há VC3 - UFCD 10790 - Projeto de programação às 17:00.",
+          "rule": "20:00 no dia anterior",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-day-before-20h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-0758f984-2858-4ae9-b3a6-6b8e8c1da2e9-efa-30-min-before",
+          "sendAt": "2026-06-12T15:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Daqui a 30 min: VC3 - UFCD 10790 - Projeto de programação às 17:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-0758f984-2858-4ae9-b3a6-6b8e8c1da2e9-efa-24h-after",
+          "sendAt": "2026-06-13T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Já passaram 24h do final da aula VC3 - UFCD 10790 - Projeto de programação. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-ecf31345-7692-45e9-8381-db9f807212b9",
+      "groupJid": null,
+      "courseId": "EFA",
+      "targetGroupJids": [
+        "120363402446203704@g.us"
+      ],
+      "title": "VC4 - 10792",
+      "startsAt": "2026-06-16T15:00:00.000Z",
+      "message": "EFA - VC4 - UFCD 10792 - Programação ASP.Net Core MVC em 16/06/2026 às 16:00.",
+      "status": "active",
+      "createdAt": "2026-05-20T18:44:23.186Z",
+      "updatedAt": "2026-05-20T18:44:23.186Z",
+      "metadata": {
+        "source": "Cronograma EFA 1ª Edição Programador.pdf",
+        "originalGroupJid": "120363402446203704@g.us",
+        "originalGroupLabel": "EFA Programador/a de Informática",
+        "weekId": "2026-W25",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": ""
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-ecf31345-7692-45e9-8381-db9f807212b9-efa-day-before-20h",
+          "sendAt": "2026-06-15T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Amanhã, 16/06/2026, há VC4 - UFCD 10792 - Programação ASP.Net Core MVC às 16:00.",
+          "rule": "20:00 no dia anterior",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-day-before-20h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-ecf31345-7692-45e9-8381-db9f807212b9-efa-30-min-before",
+          "sendAt": "2026-06-16T14:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Daqui a 30 min: VC4 - UFCD 10792 - Programação ASP.Net Core MVC às 16:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-ecf31345-7692-45e9-8381-db9f807212b9-efa-24h-after",
+          "sendAt": "2026-06-17T15:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Já passaram 24h do final da aula VC4 - UFCD 10792 - Programação ASP.Net Core MVC. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-03651533-a456-468b-89ff-99ba741bb6bd",
+      "groupJid": null,
+      "courseId": "EFA",
+      "targetGroupJids": [
+        "120363402446203704@g.us"
+      ],
+      "title": "VC6 - 10791",
+      "startsAt": "2026-06-16T16:00:00.000Z",
+      "message": "EFA - VC6 - UFCD 10791 - Desenvolvimento de aplicações web em JAVA em 16/06/2026 às 17:00.",
+      "status": "active",
+      "createdAt": "2026-05-20T18:44:23.187Z",
+      "updatedAt": "2026-05-20T18:44:23.187Z",
+      "metadata": {
+        "source": "Cronograma EFA 1ª Edição Programador.pdf",
+        "originalGroupJid": "120363402446203704@g.us",
+        "originalGroupLabel": "EFA Programador/a de Informática",
+        "weekId": "2026-W25",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": ""
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-03651533-a456-468b-89ff-99ba741bb6bd-efa-day-before-20h",
+          "sendAt": "2026-06-15T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Amanhã, 16/06/2026, há VC6 - UFCD 10791 - Desenvolvimento de aplicações web em JAVA às 17:00.",
+          "rule": "20:00 no dia anterior",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-day-before-20h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-03651533-a456-468b-89ff-99ba741bb6bd-efa-30-min-before",
+          "sendAt": "2026-06-16T15:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Daqui a 30 min: VC6 - UFCD 10791 - Desenvolvimento de aplicações web em JAVA às 17:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-03651533-a456-468b-89ff-99ba741bb6bd-efa-24h-after",
+          "sendAt": "2026-06-17T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Já passaram 24h do final da aula VC6 - UFCD 10791 - Desenvolvimento de aplicações web em JAVA. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-e5ad094a-267e-42cb-a919-3a28c5e2501e",
+      "groupJid": null,
+      "courseId": "EFA",
+      "targetGroupJids": [
+        "120363402446203704@g.us"
+      ],
+      "title": "AS - 10791",
+      "startsAt": "2026-06-18T18:00:00.000Z",
+      "message": "EFA - Acabou o prazo de AS - UFCD 10791 - Desenvolvimento de aplicações web em JAVA. Tem de estar tudo feito HOJE.",
+      "status": "active",
+      "createdAt": "2026-05-20T18:44:23.188Z",
+      "updatedAt": "2026-05-20T18:44:23.188Z",
+      "metadata": {
+        "source": "Cronograma EFA 1ª Edição Programador.pdf",
+        "originalGroupJid": "120363402446203704@g.us",
+        "originalGroupLabel": "EFA Programador/a de Informática",
+        "weekId": "2026-W25",
+        "kind": "assessment",
+        "durationMinutes": 0,
+        "notes": ""
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-e5ad094a-267e-42cb-a919-3a28c5e2501e-efa-as-same-hour",
+          "sendAt": "2026-06-18T18:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Acabou o prazo de AS - UFCD 10791 - Desenvolvimento de aplicações web em JAVA. Tem de estar tudo feito HOJE.",
+          "rule": "Na hora do AS",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-as-same-hour",
+            "ruleType": "fixed_local_time"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-380ff4b1-b504-4746-bea3-6bfd7f0fd553",
+      "groupJid": null,
+      "courseId": "EFA",
+      "targetGroupJids": [
+        "120363402446203704@g.us"
+      ],
+      "title": "VC4 - 3933",
+      "startsAt": "2026-06-19T11:00:00.000Z",
+      "message": "EFA - VC4 - UFCD 3933 - Administração de bases de dados para programadores em 19/06/2026 às 12:00.",
+      "status": "active",
+      "createdAt": "2026-05-20T18:44:23.188Z",
+      "updatedAt": "2026-05-20T18:44:23.188Z",
+      "metadata": {
+        "source": "Cronograma EFA 1ª Edição Programador.pdf",
+        "originalGroupJid": "120363402446203704@g.us",
+        "originalGroupLabel": "EFA Programador/a de Informática",
+        "weekId": "2026-W25",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": ""
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-380ff4b1-b504-4746-bea3-6bfd7f0fd553-efa-day-before-20h",
+          "sendAt": "2026-06-18T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Amanhã, 19/06/2026, há VC4 - UFCD 3933 - Administração de bases de dados para programadores às 12:00.",
+          "rule": "20:00 no dia anterior",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-day-before-20h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-380ff4b1-b504-4746-bea3-6bfd7f0fd553-efa-30-min-before",
+          "sendAt": "2026-06-19T10:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Daqui a 30 min: VC4 - UFCD 3933 - Administração de bases de dados para programadores às 12:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-380ff4b1-b504-4746-bea3-6bfd7f0fd553-efa-24h-after",
+          "sendAt": "2026-06-20T11:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Já passaram 24h do final da aula VC4 - UFCD 3933 - Administração de bases de dados para programadores. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-74cc6b94-bd65-4769-84f1-51e76d122148",
+      "groupJid": null,
+      "courseId": "EFA",
+      "targetGroupJids": [
+        "120363402446203704@g.us"
+      ],
+      "title": "VC4 - 10790",
+      "startsAt": "2026-06-22T16:00:00.000Z",
+      "message": "EFA - VC4 - UFCD 10790 - Projeto de programação em 22/06/2026 às 17:00.",
+      "status": "active",
+      "createdAt": "2026-05-20T18:44:23.189Z",
+      "updatedAt": "2026-05-20T18:44:23.189Z",
+      "metadata": {
+        "source": "Cronograma EFA 1ª Edição Programador.pdf",
+        "originalGroupJid": "120363402446203704@g.us",
+        "originalGroupLabel": "EFA Programador/a de Informática",
+        "weekId": "2026-W26",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": ""
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-74cc6b94-bd65-4769-84f1-51e76d122148-efa-day-before-20h",
+          "sendAt": "2026-06-21T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Amanhã, 22/06/2026, há VC4 - UFCD 10790 - Projeto de programação às 17:00.",
+          "rule": "20:00 no dia anterior",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-day-before-20h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-74cc6b94-bd65-4769-84f1-51e76d122148-efa-30-min-before",
+          "sendAt": "2026-06-22T15:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Daqui a 30 min: VC4 - UFCD 10790 - Projeto de programação às 17:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-74cc6b94-bd65-4769-84f1-51e76d122148-efa-24h-after",
+          "sendAt": "2026-06-23T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Já passaram 24h do final da aula VC4 - UFCD 10790 - Projeto de programação. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-edf3a80b-b887-4e2f-8f32-e2da07a5f763",
+      "groupJid": null,
+      "courseId": "EFA",
+      "targetGroupJids": [
+        "120363402446203704@g.us"
+      ],
+      "title": "VC5 - 10792",
+      "startsAt": "2026-06-23T15:00:00.000Z",
+      "message": "EFA - VC5 - UFCD 10792 - Programação ASP.Net Core MVC em 23/06/2026 às 16:00.",
+      "status": "active",
+      "createdAt": "2026-05-20T18:44:23.190Z",
+      "updatedAt": "2026-05-20T18:44:23.190Z",
+      "metadata": {
+        "source": "Cronograma EFA 1ª Edição Programador.pdf",
+        "originalGroupJid": "120363402446203704@g.us",
+        "originalGroupLabel": "EFA Programador/a de Informática",
+        "weekId": "2026-W26",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": ""
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-edf3a80b-b887-4e2f-8f32-e2da07a5f763-efa-day-before-20h",
+          "sendAt": "2026-06-22T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Amanhã, 23/06/2026, há VC5 - UFCD 10792 - Programação ASP.Net Core MVC às 16:00.",
+          "rule": "20:00 no dia anterior",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-day-before-20h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-edf3a80b-b887-4e2f-8f32-e2da07a5f763-efa-30-min-before",
+          "sendAt": "2026-06-23T14:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Daqui a 30 min: VC5 - UFCD 10792 - Programação ASP.Net Core MVC às 16:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-edf3a80b-b887-4e2f-8f32-e2da07a5f763-efa-24h-after",
+          "sendAt": "2026-06-24T15:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Já passaram 24h do final da aula VC5 - UFCD 10792 - Programação ASP.Net Core MVC. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-1bf57326-74d8-44c3-83e9-ba6c58ef0e2f",
+      "groupJid": null,
+      "courseId": "EFA",
+      "targetGroupJids": [
+        "120363402446203704@g.us"
+      ],
+      "title": "VC5 - 3933",
+      "startsAt": "2026-06-26T11:00:00.000Z",
+      "message": "EFA - VC5 - UFCD 3933 - Administração de bases de dados para programadores em 26/06/2026 às 12:00.",
+      "status": "active",
+      "createdAt": "2026-05-20T18:44:23.191Z",
+      "updatedAt": "2026-05-20T18:44:23.191Z",
+      "metadata": {
+        "source": "Cronograma EFA 1ª Edição Programador.pdf",
+        "originalGroupJid": "120363402446203704@g.us",
+        "originalGroupLabel": "EFA Programador/a de Informática",
+        "weekId": "2026-W26",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": ""
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-1bf57326-74d8-44c3-83e9-ba6c58ef0e2f-efa-day-before-20h",
+          "sendAt": "2026-06-25T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Amanhã, 26/06/2026, há VC5 - UFCD 3933 - Administração de bases de dados para programadores às 12:00.",
+          "rule": "20:00 no dia anterior",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-day-before-20h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-1bf57326-74d8-44c3-83e9-ba6c58ef0e2f-efa-30-min-before",
+          "sendAt": "2026-06-26T10:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Daqui a 30 min: VC5 - UFCD 3933 - Administração de bases de dados para programadores às 12:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-1bf57326-74d8-44c3-83e9-ba6c58ef0e2f-efa-24h-after",
+          "sendAt": "2026-06-27T11:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Já passaram 24h do final da aula VC5 - UFCD 3933 - Administração de bases de dados para programadores. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-ddae9e0f-15ed-4624-8026-34ae66f19655",
+      "groupJid": null,
+      "courseId": "EFA",
+      "targetGroupJids": [
+        "120363402446203704@g.us"
+      ],
+      "title": "AS - 3933",
+      "startsAt": "2026-06-28T18:00:00.000Z",
+      "message": "EFA - Acabou o prazo de AS - UFCD 3933 - Administração de bases de dados para programadores. Tem de estar tudo feito HOJE.",
+      "status": "active",
+      "createdAt": "2026-05-20T18:44:23.191Z",
+      "updatedAt": "2026-05-20T18:44:23.191Z",
+      "metadata": {
+        "source": "Cronograma EFA 1ª Edição Programador.pdf",
+        "originalGroupJid": "120363402446203704@g.us",
+        "originalGroupLabel": "EFA Programador/a de Informática",
+        "weekId": "2026-W26",
+        "kind": "assessment",
+        "durationMinutes": 0,
+        "notes": ""
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-ddae9e0f-15ed-4624-8026-34ae66f19655-efa-as-same-hour",
+          "sendAt": "2026-06-28T18:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Acabou o prazo de AS - UFCD 3933 - Administração de bases de dados para programadores. Tem de estar tudo feito HOJE.",
+          "rule": "Na hora do AS",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-as-same-hour",
+            "ruleType": "fixed_local_time"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-23cf0b42-0afe-4093-87e8-3b577e3f9640",
+      "groupJid": null,
+      "courseId": "EFA",
+      "targetGroupJids": [
+        "120363402446203704@g.us"
+      ],
+      "title": "PRA",
+      "startsAt": "2026-06-29T09:00:00.000Z",
+      "message": "EFA - PRA em 29/06/2026 às 10:00.",
+      "status": "active",
+      "createdAt": "2026-05-20T18:44:23.192Z",
+      "updatedAt": "2026-05-20T18:44:23.192Z",
+      "metadata": {
+        "source": "Cronograma EFA 1ª Edição Programador.pdf",
+        "originalGroupJid": "120363402446203704@g.us",
+        "originalGroupLabel": "EFA Programador/a de Informática",
+        "weekId": "2026-W27",
+        "kind": "pra",
+        "durationMinutes": 60,
+        "notes": ""
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-23cf0b42-0afe-4093-87e8-3b577e3f9640-efa-day-before-20h",
+          "sendAt": "2026-06-28T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Amanhã, 29/06/2026, há PRA às 10:00.",
+          "rule": "20:00 no dia anterior",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-day-before-20h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-23cf0b42-0afe-4093-87e8-3b577e3f9640-efa-30-min-before",
+          "sendAt": "2026-06-29T08:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Daqui a 30 min: PRA às 10:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-c377f69c-0cfd-4713-896c-359cdc893154",
+      "groupJid": null,
+      "courseId": "EFA",
+      "targetGroupJids": [
+        "120363402446203704@g.us"
+      ],
+      "title": "VC5 - 10790",
+      "startsAt": "2026-06-29T16:00:00.000Z",
+      "message": "EFA - VC5 - UFCD 10790 - Projeto de programação em 29/06/2026 às 17:00.",
+      "status": "active",
+      "createdAt": "2026-05-20T18:44:23.192Z",
+      "updatedAt": "2026-05-20T18:44:23.192Z",
+      "metadata": {
+        "source": "Cronograma EFA 1ª Edição Programador.pdf",
+        "originalGroupJid": "120363402446203704@g.us",
+        "originalGroupLabel": "EFA Programador/a de Informática",
+        "weekId": "2026-W27",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": ""
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-c377f69c-0cfd-4713-896c-359cdc893154-efa-day-before-20h",
+          "sendAt": "2026-06-28T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Amanhã, 29/06/2026, há VC5 - UFCD 10790 - Projeto de programação às 17:00.",
+          "rule": "20:00 no dia anterior",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-day-before-20h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-c377f69c-0cfd-4713-896c-359cdc893154-efa-30-min-before",
+          "sendAt": "2026-06-29T15:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Daqui a 30 min: VC5 - UFCD 10790 - Projeto de programação às 17:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-c377f69c-0cfd-4713-896c-359cdc893154-efa-24h-after",
+          "sendAt": "2026-06-30T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Já passaram 24h do final da aula VC5 - UFCD 10790 - Projeto de programação. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-2cb668bb-1b85-4270-98a9-bedb1b16a0fd",
+      "groupJid": null,
+      "courseId": "EFA",
+      "targetGroupJids": [
+        "120363402446203704@g.us"
+      ],
+      "title": "AS - 10790",
+      "startsAt": "2026-06-29T18:00:00.000Z",
+      "message": "EFA - Acabou o prazo de AS - UFCD 10790 - Projeto de programação. Tem de estar tudo feito HOJE.",
+      "status": "active",
+      "createdAt": "2026-05-20T18:44:23.193Z",
+      "updatedAt": "2026-05-20T18:44:23.193Z",
+      "metadata": {
+        "source": "Cronograma EFA 1ª Edição Programador.pdf",
+        "originalGroupJid": "120363402446203704@g.us",
+        "originalGroupLabel": "EFA Programador/a de Informática",
+        "weekId": "2026-W27",
+        "kind": "assessment",
+        "durationMinutes": 0,
+        "notes": ""
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-2cb668bb-1b85-4270-98a9-bedb1b16a0fd-efa-as-same-hour",
+          "sendAt": "2026-06-29T18:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Acabou o prazo de AS - UFCD 10790 - Projeto de programação. Tem de estar tudo feito HOJE.",
+          "rule": "Na hora do AS",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-as-same-hour",
+            "ruleType": "fixed_local_time"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-0e299443-6c6a-4dd0-b242-17b9d09cff19",
+      "groupJid": null,
+      "courseId": "EFA",
+      "targetGroupJids": [
+        "120363402446203704@g.us"
+      ],
+      "title": "VC6 - 10792",
+      "startsAt": "2026-06-30T15:00:00.000Z",
+      "message": "EFA - VC6 - UFCD 10792 - Programação ASP.Net Core MVC em 30/06/2026 às 16:00.",
+      "status": "active",
+      "createdAt": "2026-05-20T18:44:23.193Z",
+      "updatedAt": "2026-05-20T18:44:23.193Z",
+      "metadata": {
+        "source": "Cronograma EFA 1ª Edição Programador.pdf",
+        "originalGroupJid": "120363402446203704@g.us",
+        "originalGroupLabel": "EFA Programador/a de Informática",
+        "weekId": "2026-W27",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": ""
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-0e299443-6c6a-4dd0-b242-17b9d09cff19-efa-day-before-20h",
+          "sendAt": "2026-06-29T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Amanhã, 30/06/2026, há VC6 - UFCD 10792 - Programação ASP.Net Core MVC às 16:00.",
+          "rule": "20:00 no dia anterior",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-day-before-20h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-0e299443-6c6a-4dd0-b242-17b9d09cff19-efa-30-min-before",
+          "sendAt": "2026-06-30T14:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Daqui a 30 min: VC6 - UFCD 10792 - Programação ASP.Net Core MVC às 16:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-0e299443-6c6a-4dd0-b242-17b9d09cff19-efa-24h-after",
+          "sendAt": "2026-07-01T15:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Já passaram 24h do final da aula VC6 - UFCD 10792 - Programação ASP.Net Core MVC. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
     }
   ]
 }
