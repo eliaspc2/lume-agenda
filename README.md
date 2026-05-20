@@ -2,6 +2,8 @@
 
 App nova e pequena para gerir alertas WhatsApp por calendario.
 
+Para agentes/LLMs que mexam neste repo, ler primeiro [AGENTS.md](AGENTS.md).
+
 Objetivo:
 
 - ligar ao WhatsApp via Baileys
