@@ -11,7 +11,7 @@
       "message": "Lembrete: UC00524 — Desenvolver animação multimédia em 28/05/26, 18:00.",
       "status": "active",
       "createdAt": "2026-05-28T17:00:00.000Z",
-      "updatedAt": "2026-05-17T16:42:08.070Z",
+      "updatedAt": "2026-05-21T15:22:43.557Z",
       "metadata": {
         "migratedFrom": "lume-hub",
         "originalGroupJid": "120363407930749323@g.us",
@@ -36,7 +36,10 @@
           "messageSamples": [
             "Lembrete: amanhã começa UC00524 — Desenvolver animação multimédia. O evento vai ocorrer em 28/05/2026, às 18:00. Link: https://meet.google.com/shg-tecw-bvj"
           ]
-        }
+        },
+        "verifiedAgainst": [
+          "Cronograma da UC00524.pdf"
+        ]
       },
       "alerts": [
         {
@@ -57,6 +60,27 @@
             "ruleId": "rule-8c53f0af-a051-4e58-a76e-d25d380d6bf5-fixed-1-18:00",
             "ruleType": "fixed_local_time"
           }
+        },
+        {
+          "alertId": "job-8c53f0af-a051-4e58-a76e-d25d380d6bf5-30-min-before",
+          "sendAt": "2026-05-28T16:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Daqui a 30 min: UC00524 — Desenvolver animação multimédia. O evento é hoje, 28/05/2026, às 18:00.\nLink: https://meet.google.com/shg-tecw-bvj",
+          "rule": "30 min antes",
+          "metadata": {
+            "migratedFrom": null,
+            "originalStatus": "pending",
+            "preparedAt": "2026-05-21T15:22:43.557Z",
+            "attempts": 0,
+            "ruleId": "30-min-before",
+            "ruleType": "relative_before_event",
+            "createdBy": "codex",
+            "source": "Cronograma da UC00524.pdf + Cronograma da UC02155.pdf"
+          }
         }
       ]
     },
@@ -70,7 +94,7 @@
       "message": "Lembrete: UC02155 — Criar níveis e ambientes (abertura) em 29/05/26, 18:00.",
       "status": "active",
       "createdAt": "2026-05-29T17:00:00.000Z",
-      "updatedAt": "2026-05-17T16:42:08.071Z",
+      "updatedAt": "2026-05-21T15:22:43.557Z",
       "metadata": {
         "migratedFrom": "lume-hub",
         "originalGroupJid": "120363407930749323@g.us",
@@ -95,7 +119,10 @@
           "messageSamples": [
             "Lembrete: amanhã começa a abertura de UC02155 — Criar níveis e ambientes. O evento vai ocorrer em 29/05/2026, às 18:00. Link: https://meet.google.com/shg-tecw-bvj"
           ]
-        }
+        },
+        "verifiedAgainst": [
+          "Cronograma da UC02155.pdf"
+        ]
       },
       "alerts": [
         {
@@ -116,6 +143,27 @@
             "ruleId": "rule-7514f3fe-462f-4a6d-8b13-5e0946ef128c-fixed-1-18:00",
             "ruleType": "fixed_local_time"
           }
+        },
+        {
+          "alertId": "job-7514f3fe-462f-4a6d-8b13-5e0946ef128c-30-min-before",
+          "sendAt": "2026-05-29T16:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Daqui a 30 min: UC02155 — Criar níveis e ambientes (abertura). O evento é hoje, 29/05/2026, às 18:00.\nLink: https://meet.google.com/shg-tecw-bvj",
+          "rule": "30 min antes",
+          "metadata": {
+            "migratedFrom": null,
+            "originalStatus": "pending",
+            "preparedAt": "2026-05-21T15:22:43.557Z",
+            "attempts": 0,
+            "ruleId": "30-min-before",
+            "ruleType": "relative_before_event",
+            "createdBy": "codex",
+            "source": "Cronograma da UC00524.pdf + Cronograma da UC02155.pdf"
+          }
         }
       ]
     },
@@ -129,7 +177,7 @@
       "message": "Lembrete: UC02155 — Criar níveis e ambientes em 08/06/26, 18:00.",
       "status": "active",
       "createdAt": "2026-06-08T17:00:00.000Z",
-      "updatedAt": "2026-05-17T16:42:08.071Z",
+      "updatedAt": "2026-05-21T15:22:43.557Z",
       "metadata": {
         "migratedFrom": "lume-hub",
         "originalGroupJid": "120363407930749323@g.us",
@@ -154,7 +202,10 @@
           "messageSamples": [
             "Lembrete: amanhã começa UC02155 — Criar níveis e ambientes. O evento vai ocorrer em 08/06/2026, às 18:00. Link: https://meet.google.com/shg-tecw-bvj"
           ]
-        }
+        },
+        "verifiedAgainst": [
+          "Cronograma da UC02155.pdf"
+        ]
       },
       "alerts": [
         {
@@ -175,6 +226,27 @@
             "ruleId": "rule-77ae2260-544c-46d7-8cc8-ce5ad06c7344-fixed-1-18:00",
             "ruleType": "fixed_local_time"
           }
+        },
+        {
+          "alertId": "job-77ae2260-544c-46d7-8cc8-ce5ad06c7344-30-min-before",
+          "sendAt": "2026-06-08T16:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Daqui a 30 min: UC02155 — Criar níveis e ambientes. O evento é hoje, 08/06/2026, às 18:00.\nLink: https://meet.google.com/shg-tecw-bvj",
+          "rule": "30 min antes",
+          "metadata": {
+            "migratedFrom": null,
+            "originalStatus": "pending",
+            "preparedAt": "2026-05-21T15:22:43.557Z",
+            "attempts": 0,
+            "ruleId": "30-min-before",
+            "ruleType": "relative_before_event",
+            "createdBy": "codex",
+            "source": "Cronograma da UC00524.pdf + Cronograma da UC02155.pdf"
+          }
         }
       ]
     },
@@ -188,7 +260,7 @@
       "message": "Lembrete: UC02155 — Criar níveis e ambientes em 22/06/26, 18:00.",
       "status": "active",
       "createdAt": "2026-06-22T17:00:00.000Z",
-      "updatedAt": "2026-05-17T16:42:08.072Z",
+      "updatedAt": "2026-05-21T15:22:43.557Z",
       "metadata": {
         "migratedFrom": "lume-hub",
         "originalGroupJid": "120363407930749323@g.us",
@@ -213,7 +285,10 @@
           "messageSamples": [
             "Lembrete: amanhã começa UC02155 — Criar níveis e ambientes. O evento vai ocorrer em 22/06/2026, às 18:00. Link: https://meet.google.com/shg-tecw-bvj"
           ]
-        }
+        },
+        "verifiedAgainst": [
+          "Cronograma da UC02155.pdf"
+        ]
       },
       "alerts": [
         {
@@ -234,6 +309,27 @@
             "ruleId": "rule-243bc384-368d-44e4-b5af-d3b779d43801-fixed-1-18:00",
             "ruleType": "fixed_local_time"
           }
+        },
+        {
+          "alertId": "job-243bc384-368d-44e4-b5af-d3b779d43801-30-min-before",
+          "sendAt": "2026-06-22T16:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Daqui a 30 min: UC02155 — Criar níveis e ambientes. O evento é hoje, 22/06/2026, às 18:00.\nLink: https://meet.google.com/shg-tecw-bvj",
+          "rule": "30 min antes",
+          "metadata": {
+            "migratedFrom": null,
+            "originalStatus": "pending",
+            "preparedAt": "2026-05-21T15:22:43.557Z",
+            "attempts": 0,
+            "ruleId": "30-min-before",
+            "ruleType": "relative_before_event",
+            "createdBy": "codex",
+            "source": "Cronograma da UC00524.pdf + Cronograma da UC02155.pdf"
+          }
         }
       ]
     },
@@ -247,7 +343,7 @@
       "message": "Lembrete: UC02155 — Criar níveis e ambientes em 03/07/26, 18:00.",
       "status": "active",
       "createdAt": "2026-07-03T17:00:00.000Z",
-      "updatedAt": "2026-05-17T16:42:08.073Z",
+      "updatedAt": "2026-05-21T15:22:43.557Z",
       "metadata": {
         "migratedFrom": "lume-hub",
         "originalGroupJid": "120363407930749323@g.us",
@@ -272,7 +368,10 @@
           "messageSamples": [
             "Lembrete: amanhã começa UC02155 — Criar níveis e ambientes. O evento vai ocorrer em 03/07/2026, às 18:00. Link: https://meet.google.com/shg-tecw-bvj"
           ]
-        }
+        },
+        "verifiedAgainst": [
+          "Cronograma da UC02155.pdf"
+        ]
       },
       "alerts": [
         {
@@ -293,6 +392,27 @@
             "ruleId": "rule-0c6a5de8-265d-4e67-8e87-ae9faa6ef7f4-fixed-1-18:00",
             "ruleType": "fixed_local_time"
           }
+        },
+        {
+          "alertId": "job-0c6a5de8-265d-4e67-8e87-ae9faa6ef7f4-30-min-before",
+          "sendAt": "2026-07-03T16:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Daqui a 30 min: UC02155 — Criar níveis e ambientes. O evento é hoje, 03/07/2026, às 18:00.\nLink: https://meet.google.com/shg-tecw-bvj",
+          "rule": "30 min antes",
+          "metadata": {
+            "migratedFrom": null,
+            "originalStatus": "pending",
+            "preparedAt": "2026-05-21T15:22:43.557Z",
+            "attempts": 0,
+            "ruleId": "30-min-before",
+            "ruleType": "relative_before_event",
+            "createdBy": "codex",
+            "source": "Cronograma da UC00524.pdf + Cronograma da UC02155.pdf"
+          }
         }
       ]
     },
@@ -306,7 +426,7 @@
       "message": "Lembrete: UC02155 — Criar níveis e ambientes em 20/07/26, 18:00.",
       "status": "active",
       "createdAt": "2026-07-20T17:00:00.000Z",
-      "updatedAt": "2026-05-17T16:42:08.073Z",
+      "updatedAt": "2026-05-21T15:22:43.557Z",
       "metadata": {
         "migratedFrom": "lume-hub",
         "originalGroupJid": "120363407930749323@g.us",
@@ -331,7 +451,10 @@
           "messageSamples": [
             "Lembrete: amanhã começa UC02155 — Criar níveis e ambientes. O evento vai ocorrer em 20/07/2026, às 18:00. Link: https://meet.google.com/shg-tecw-bvj"
           ]
-        }
+        },
+        "verifiedAgainst": [
+          "Cronograma da UC02155.pdf"
+        ]
       },
       "alerts": [
         {
@@ -352,6 +475,27 @@
             "ruleId": "rule-b698a675-d24f-42ba-a4be-7870adca2ffd-fixed-1-18:00",
             "ruleType": "fixed_local_time"
           }
+        },
+        {
+          "alertId": "job-b698a675-d24f-42ba-a4be-7870adca2ffd-30-min-before",
+          "sendAt": "2026-07-20T16:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Daqui a 30 min: UC02155 — Criar níveis e ambientes. O evento é hoje, 20/07/2026, às 18:00.\nLink: https://meet.google.com/shg-tecw-bvj",
+          "rule": "30 min antes",
+          "metadata": {
+            "migratedFrom": null,
+            "originalStatus": "pending",
+            "preparedAt": "2026-05-21T15:22:43.557Z",
+            "attempts": 0,
+            "ruleId": "30-min-before",
+            "ruleType": "relative_before_event",
+            "createdBy": "codex",
+            "source": "Cronograma da UC00524.pdf + Cronograma da UC02155.pdf"
+          }
         }
       ]
     },
@@ -365,7 +509,7 @@
       "message": "Lembrete: UC02155 — Criar níveis e ambientes em 30/07/26, 18:00.",
       "status": "active",
       "createdAt": "2026-07-30T17:00:00.000Z",
-      "updatedAt": "2026-05-17T16:42:08.074Z",
+      "updatedAt": "2026-05-21T15:22:43.557Z",
       "metadata": {
         "migratedFrom": "lume-hub",
         "originalGroupJid": "120363407930749323@g.us",
@@ -390,7 +534,10 @@
           "messageSamples": [
             "Lembrete: amanhã começa UC02155 — Criar níveis e ambientes. O evento vai ocorrer em 30/07/2026, às 18:00. Link: https://meet.google.com/shg-tecw-bvj"
           ]
-        }
+        },
+        "verifiedAgainst": [
+          "Cronograma da UC02155.pdf"
+        ]
       },
       "alerts": [
         {
@@ -410,6 +557,27 @@
             "attempts": 0,
             "ruleId": "rule-934de1c9-6671-4206-a6d3-bacd258f5314-fixed-1-18:00",
             "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-934de1c9-6671-4206-a6d3-bacd258f5314-30-min-before",
+          "sendAt": "2026-07-30T16:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Daqui a 30 min: UC02155 — Criar níveis e ambientes. O evento é hoje, 30/07/2026, às 18:00.\nLink: https://meet.google.com/shg-tecw-bvj",
+          "rule": "30 min antes",
+          "metadata": {
+            "migratedFrom": null,
+            "originalStatus": "pending",
+            "preparedAt": "2026-05-21T15:22:43.557Z",
+            "attempts": 0,
+            "ruleId": "30-min-before",
+            "ruleType": "relative_before_event",
+            "createdBy": "codex",
+            "source": "Cronograma da UC00524.pdf + Cronograma da UC02155.pdf"
           }
         }
       ]
