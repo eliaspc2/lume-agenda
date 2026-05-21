@@ -33,13 +33,14 @@ export class CodexLlm {
       outputPath,
       '-C',
       this.rootPath,
-      prompt,
+      '-',
     ];
 
     try {
       const output = await runProcess(this.codexPath, args, {
         cwd: this.rootPath,
         timeout: this.timeoutMs,
+        input: prompt,
         env: {
           ...process.env,
           NO_COLOR: '1',
@@ -96,7 +97,7 @@ function runProcess(command, args, options) {
         reject(error);
       }
     });
-    child.stdin.end();
+    child.stdin.end(options.input ?? '');
   });
 }
 
