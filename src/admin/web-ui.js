@@ -2,7 +2,9 @@ import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
 import { join, normalize } from 'node:path';
 
-import { readJson, writeJson } from '../storage/json-store.js';
+import { readJson, writeJson, writeText } from '../storage/json-store.js';
+import { normaliseAdminIdentifiers } from '../config/config.js';
+import { sameJid } from '../assistant/policy.js';
 
 export function startAdminUi(app, { logger = console } = {}) {
   const settings = app.config.settings.adminUi ?? {};
@@ -58,6 +60,62 @@ async function handleRequest({ app, request, response }) {
     return;
   }
 
+  if (request.method === 'POST' && url.pathname === '/api/admin') {
+    const body = await readJsonBody(request);
+    const identifiers = String(body.identifiers ?? '').trim();
+    const adminJids = normaliseAdminIdentifiers(identifiers);
+    if (adminJids.length === 0) {
+      sendJson(response, 400, { error: 'empty_admin' });
+      return;
+    }
+    await writeText(app.config.paths.adminPhonePath, identifiers);
+    app.config.adminJids = adminJids;
+    app.config.adminJid = adminJids[0] ?? null;
+    app.activityLog?.append('admin.updated', { adminJids });
+    sendJson(response, 200, await buildStatus(app));
+    return;
+  }
+
+  if (request.method === 'POST' && url.pathname === '/api/course') {
+    const body = await readJsonBody(request);
+    const courseId = String(body.courseId ?? '').trim().toUpperCase();
+    const name = String(body.name ?? '').trim();
+    if (!courseId || !name) {
+      sendJson(response, 400, { error: 'invalid_course' });
+      return;
+    }
+    const current = await app.courseStore.requireCourse(courseId);
+    const course = await app.courseStore.upsertCourse({ ...current, courseId, name });
+    app.activityLog?.append('course.updated', { courseId: course.courseId, name: course.name });
+    sendJson(response, 200, await buildStatus(app));
+    return;
+  }
+
+  if (request.method === 'POST' && url.pathname === '/api/group') {
+    const body = await readJsonBody(request);
+    const jid = String(body.jid ?? '').trim();
+    const name = String(body.name ?? '').trim();
+    const courseId = String(body.courseId ?? '').trim().toUpperCase();
+    if (!jid || !name) {
+      sendJson(response, 400, { error: 'invalid_group' });
+      return;
+    }
+    const groups = await app.groupStore.readGroups();
+    const group = groups.groups.find((candidate) => candidate.jid === jid);
+    if (!group) {
+      sendJson(response, 404, { error: 'unknown_group' });
+      return;
+    }
+    group.name = name;
+    group.courseId = courseId || null;
+    group.updatedAt = new Date().toISOString();
+    groups.groups.sort((left, right) => left.name.localeCompare(right.name));
+    await writeJson(app.config.paths.groupsPath, groups);
+    app.activityLog?.append('group.updated', { jid: group.jid, name: group.name, courseId: group.courseId });
+    sendJson(response, 200, await buildStatus(app));
+    return;
+  }
+
   if (request.method === 'POST' && url.pathname === '/api/chat') {
     const body = await readJsonBody(request);
     const message = String(body.message ?? '').trim();
@@ -78,7 +136,74 @@ async function handleRequest({ app, request, response }) {
     return;
   }
 
+  if (request.method === 'POST' && url.pathname === '/api/codex-chat') {
+    const body = await readJsonBody(request);
+    const message = String(body.message ?? '').trim();
+    const files = normalizeUploadedFiles(body.files);
+    if (!message && files.length === 0) {
+      sendJson(response, 400, { error: 'empty_message' });
+      return;
+    }
+    if (!app.llm?.enabled) {
+      sendJson(response, 409, { error: 'llm_disabled', message: 'Codex/LLM desligado no painel.' });
+      return;
+    }
+
+    const prompt = buildDirectCodexPrompt({ app, message, files });
+    const messageId = `admin-ui-direct-${Date.now()}`;
+    app.activityLog?.append('codex.direct_request', {
+      chatJid: 'admin-ui',
+      messageId,
+      promptChars: prompt.length,
+      fileCount: files.length,
+      files: files.map((file) => ({ name: file.name, type: file.type, size: file.size, textChars: file.text.length })),
+    });
+    const reply = await app.llm.generate(prompt);
+    app.activityLog?.append('codex.direct_response', {
+      chatJid: 'admin-ui',
+      messageId,
+      ok: Boolean(reply),
+      text: reply ?? null,
+    });
+    sendJson(response, 200, { reply: reply || '(sem resposta do Codex)' });
+    return;
+  }
+
   sendJson(response, 404, { error: 'not_found' });
+}
+
+function normalizeUploadedFiles(input) {
+  const files = Array.isArray(input) ? input : [];
+  return files.slice(0, 10).map((file) => ({
+    name: String(file.name ?? 'ficheiro-sem-nome').slice(0, 240),
+    type: String(file.type ?? 'application/octet-stream').slice(0, 120),
+    size: Number.isFinite(file.size) ? file.size : 0,
+    text: String(file.text ?? '').slice(0, 1_000_000),
+  }));
+}
+
+function buildDirectCodexPrompt({ app, message, files }) {
+  const fileBlocks = files.map((file, index) => [
+    `--- Ficheiro ${index + 1}: ${file.name} ---`,
+    `Tipo: ${file.type || 'desconhecido'}`,
+    `Tamanho declarado: ${file.size} bytes`,
+    '',
+    file.text || '(sem texto extraído pelo browser)',
+  ].join('\n'));
+
+  return [
+    'És o Codex a responder diretamente ao admin no painel local do Lume Agenda.',
+    'Responde em Português de Portugal, de forma útil e direta.',
+    'Esta conversa é administrativa e não é uma mensagem WhatsApp do Lume.',
+    `Repositório atual: ${app.config.paths.root}`,
+    `Sandbox configurada: ${app.llm.sandbox ?? 'read-only'}`,
+    '',
+    fileBlocks.length ? 'Ficheiros anexados:' : 'Ficheiros anexados: nenhum.',
+    ...fileBlocks,
+    '',
+    'Pedido do admin:',
+    message || '(sem texto; usa os ficheiros anexados)',
+  ].join('\n');
 }
 
 async function applyToggle(app, body) {
@@ -183,8 +308,11 @@ async function servePublicAsset(app, response, pathname, method = 'GET') {
 
 async function buildStatus(app) {
   const groups = await app.groupStore.listGroups();
+  const courses = await app.courseStore.listCourses();
+  const courseNames = new Map(courses.map((course) => [course.courseId, course.name]));
   const authorized = new Set(app.config.settings.assistant.authorizedGroupJids ?? []);
   const activityEntries = app.activityLog?.list() ?? [];
+  const adminNames = await resolveAdminNames(app, app.config.adminJids);
 
   return {
     now: new Date().toISOString(),
@@ -202,12 +330,35 @@ async function buildStatus(app) {
     },
     admin: {
       jids: app.config.adminJids,
+      entries: app.config.adminJids.map((jid) => ({
+        jid,
+        name: adminNames.get(jid) ?? null,
+      })),
     },
+    courses,
     groups: groups.map((group) => ({
       ...group,
+      courseName: group.courseId ? courseNames.get(group.courseId) ?? null : null,
       authorized: authorized.size === 0 ? group.enabled !== false : authorized.has(group.jid),
     })),
   };
+}
+
+async function resolveAdminNames(app, adminJids) {
+  const names = new Map();
+  const history = await app.messageHistoryStore?.read?.();
+  for (const message of history?.messages ?? []) {
+    const pushName = message.metadata?.pushName;
+    if (!pushName) {
+      continue;
+    }
+    for (const jid of adminJids) {
+      if (sameJid(message.participantJid, jid) || sameJid(message.chatJid, jid)) {
+        names.set(jid, pushName);
+      }
+    }
+  }
+  return names;
 }
 
 function renderPage() {
@@ -252,11 +403,16 @@ function renderPage() {
     code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
     pre { white-space:pre-wrap; word-break:break-word; margin:0; padding:14px; max-height:520px; overflow:auto; background:#111827; color:#dbeafe; border-radius:0 0 8px 8px; font-size:12px; }
     textarea { width:100%; min-height:96px; resize:vertical; border:1px solid var(--line); border-radius:6px; padding:10px; font:inherit; }
+    input[type=text] { width:100%; border:1px solid var(--line); border-radius:6px; padding:7px 8px; font:inherit; background:white; }
     button { border:1px solid #0d58b7; background:var(--accent); color:white; border-radius:6px; padding:8px 12px; font-weight:600; cursor:pointer; }
+    button.compact { padding:6px 9px; }
     button.secondary { background:white; color:var(--text); border-color:var(--line); }
     .actions { display:flex; gap:8px; align-items:center; margin-top:10px; }
     .reply { margin-top:12px; padding:12px; background:#f5f8ff; border:1px solid #d9e6ff; border-radius:6px; white-space:pre-wrap; }
     .row-muted { color:var(--muted); font-size:12px; }
+    .file-row { display:flex; align-items:center; justify-content:space-between; gap:8px; padding:6px 0; border-bottom:1px solid var(--line); }
+    .file-row:last-child { border-bottom:0; }
+    input[type=file] { width:100%; border:1px dashed var(--line); border-radius:6px; padding:8px; background:#fbfcfd; }
     .topline { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
     @media (max-width: 900px) { main { grid-template-columns:1fr; } header { align-items:flex-start; flex-direction:column; } }
   </style>
@@ -284,12 +440,27 @@ function renderPage() {
       </section>
       <section>
         <h2>Admin</h2>
-        <div class="body" id="adminBox"></div>
+        <div class="body">
+          <div id="adminBox"></div>
+          <textarea id="adminInput" style="margin-top:10px; min-height:72px" placeholder="+351... ou jid@lid, um por linha"></textarea>
+          <div class="actions">
+            <button class="secondary" id="saveAdminBtn">Guardar admin</button>
+            <span id="adminState" class="row-muted"></span>
+          </div>
+        </div>
       </section>
       <section>
-        <h2>Falar com a LLM</h2>
+        <h2>Cursos</h2>
+        <div class="body" id="coursesBox"></div>
+      </section>
+      <section>
+        <h2>Falar com Codex</h2>
         <div class="body">
-          <textarea id="chatInput" placeholder="Escreve aqui como admin..."></textarea>
+          <textarea id="chatInput" placeholder="Escreve aqui diretamente ao Codex..."></textarea>
+          <div class="actions">
+            <input id="fileInput" type="file" multiple>
+          </div>
+          <div id="fileList" class="row-muted"></div>
           <div class="actions">
             <button id="sendBtn">Enviar</button>
             <span id="chatState" class="row-muted"></span>
@@ -302,7 +473,7 @@ function renderPage() {
       <section>
         <h2>Grupos</h2>
         <div class="body" style="padding:0"><table>
-          <thead><tr><th>Nome</th><th>JID</th><th>Curso</th><th>Autorizado</th><th>Ativo</th></tr></thead>
+          <thead><tr><th>Nome</th><th>JID</th><th>Curso</th><th>Guardar</th><th>Autorizado</th><th>Ativo</th></tr></thead>
           <tbody id="groupsBody"></tbody>
         </table></div>
       </section>
@@ -321,6 +492,7 @@ function renderPage() {
   <script>
     const $ = (id) => document.getElementById(id);
     let newestFirst = false;
+    let attachedFiles = [];
 
     async function json(path, options) {
       const response = await fetch(path, options);
@@ -358,11 +530,22 @@ function renderPage() {
         ['Ficheiro log', status.whatsapp.logFilePath || '-'],
         ['Tags', status.assistant.nameTags.join(', ')],
       ].map(([k, v]) => '<dt>' + escapeHtml(k) + '</dt><dd>' + escapeHtml(v) + '</dd>').join('');
-      $('adminBox').innerHTML = status.admin.jids.map((jid) => '<div><code>' + escapeHtml(jid) + '</code></div>').join('') || '<span class="row-muted">Sem admin configurado</span>';
+      const adminEntries = status.admin.entries || status.admin.jids.map((jid) => ({ jid, name: null }));
+      $('adminBox').innerHTML = adminEntries.map((entry) => '<div><code>' + escapeHtml(entry.jid) + '</code>'
+        + (entry.name ? '<div class="row-muted">' + escapeHtml(entry.name) + '</div>' : '')
+        + '</div>').join('') || '<span class="row-muted">Sem admin configurado</span>';
+      $('adminInput').value = status.admin.jids.join('\\n');
+      $('coursesBox').innerHTML = status.courses.map((course) => '<div class="file-row">'
+        + '<code>' + escapeHtml(course.courseId) + '</code>'
+        + '<input type="text" data-course-name="' + escapeHtml(course.courseId) + '" value="' + escapeHtml(course.name) + '" aria-label="Nome do curso ' + escapeHtml(course.courseId) + '">'
+        + '<button class="secondary compact" type="button" data-save-course="' + escapeHtml(course.courseId) + '">Guardar</button>'
+        + '</div>').join('') || '<span class="row-muted">Sem cursos configurados</span>';
       $('groupsBody').innerHTML = status.groups.map((group) => '<tr>'
-        + '<td>' + escapeHtml(group.name) + '</td>'
+        + '<td><input type="text" data-group-name="' + escapeHtml(group.jid) + '" value="' + escapeHtml(group.name) + '" aria-label="Nome do grupo"></td>'
         + '<td><code>' + escapeHtml(group.jid) + '</code></td>'
-        + '<td>' + escapeHtml(group.courseId || '-') + '</td>'
+        + '<td><input type="text" data-group-course="' + escapeHtml(group.jid) + '" value="' + escapeHtml(group.courseId || '') + '" placeholder="EFA/CET" aria-label="Curso do grupo">'
+        + (group.courseName ? '<div class="row-muted">' + escapeHtml(group.courseName) + '</div>' : '') + '</td>'
+        + '<td><button class="secondary compact" type="button" data-save-group="' + escapeHtml(group.jid) + '">Guardar</button></td>'
         + '<td><button class="switch ' + (group.authorized ? 'on' : 'off') + '" type="button" data-toggle="group-authorized" data-jid="' + escapeHtml(group.jid) + '" data-enabled="' + (group.authorized ? 'true' : 'false') + '" aria-pressed="' + (group.authorized ? 'true' : 'false') + '">Autorizado ' + (group.authorized ? 'on' : 'off') + '</button></td>'
         + '<td><button class="switch ' + (group.enabled === false ? 'off' : 'on') + '" type="button" data-toggle="group-enabled" data-jid="' + escapeHtml(group.jid) + '" data-enabled="' + (group.enabled === false ? 'false' : 'true') + '" aria-pressed="' + (group.enabled === false ? 'false' : 'true') + '">Ativo ' + (group.enabled === false ? 'off' : 'on') + '</button></td>'
         + '</tr>').join('');
@@ -382,6 +565,57 @@ function renderPage() {
       }
     }
 
+    async function saveAdmin() {
+      const identifiers = $('adminInput').value.trim();
+      if (!identifiers) return;
+      $('adminState').textContent = 'A guardar...';
+      try {
+        await json('/api/admin', {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ identifiers }),
+        });
+        await refresh();
+        $('adminState').textContent = 'Guardado';
+      } finally {
+        setTimeout(() => { $('adminState').textContent = ''; }, 2000);
+      }
+    }
+
+    async function saveCourse(courseId, button) {
+      const input = document.querySelector('[data-course-name="' + cssEscape(courseId) + '"]');
+      const name = input?.value.trim();
+      if (!courseId || !name) return;
+      if (button) button.disabled = true;
+      try {
+        await json('/api/course', {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ courseId, name }),
+        });
+        await refresh();
+      } finally {
+        if (button) button.disabled = false;
+      }
+    }
+
+    async function saveGroup(jid, button) {
+      const name = document.querySelector('[data-group-name="' + cssEscape(jid) + '"]')?.value.trim();
+      const courseId = document.querySelector('[data-group-course="' + cssEscape(jid) + '"]')?.value.trim();
+      if (!jid || !name) return;
+      if (button) button.disabled = true;
+      try {
+        await json('/api/group', {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ jid, name, courseId }),
+        });
+        await refresh();
+      } finally {
+        if (button) button.disabled = false;
+      }
+    }
+
     async function refresh() {
       const [status, logs] = await Promise.all([json('/api/status'), json('/api/logs')]);
       renderStatus(status);
@@ -390,14 +624,14 @@ function renderPage() {
 
     async function sendChat() {
       const message = $('chatInput').value.trim();
-      if (!message) return;
-      $('chatState').textContent = 'A gerar...';
+      if (!message && attachedFiles.length === 0) return;
+      $('chatState').textContent = 'A falar com Codex...';
       $('chatReply').hidden = true;
       try {
-        const result = await json('/api/chat', {
+        const result = await json('/api/codex-chat', {
           method: 'POST',
           headers: { 'content-type': 'application/json' },
-          body: JSON.stringify({ message }),
+          body: JSON.stringify({ message, files: attachedFiles }),
         });
         $('chatReply').textContent = result.reply;
         $('chatReply').hidden = false;
@@ -406,8 +640,43 @@ function renderPage() {
       }
     }
 
+    async function handleFiles() {
+      const files = [...$('fileInput').files];
+      $('chatState').textContent = files.length ? 'A ler ficheiros...' : '';
+      try {
+        attachedFiles = await Promise.all(files.slice(0, 10).map(readAttachedFile));
+        renderFiles();
+      } finally {
+        $('chatState').textContent = '';
+      }
+    }
+
+    function readAttachedFile(file) {
+      return new Promise((resolve) => {
+        if (file.size > 1000000) {
+          resolve({ name: file.name, type: file.type, size: file.size, text: '(ficheiro maior que 1 MB; conteúdo não enviado)' });
+          return;
+        }
+        const reader = new FileReader();
+        reader.onload = () => resolve({ name: file.name, type: file.type, size: file.size, text: String(reader.result ?? '') });
+        reader.onerror = () => resolve({ name: file.name, type: file.type, size: file.size, text: '(não foi possível ler este ficheiro)' });
+        reader.readAsText(file);
+      });
+    }
+
+    function renderFiles() {
+      $('fileList').innerHTML = attachedFiles.map((file, index) => '<div class="file-row">'
+        + '<span>' + escapeHtml(file.name) + ' · ' + Math.ceil(file.size / 1024) + ' KB</span>'
+        + '<button class="secondary" type="button" data-remove-file="' + index + '">Remover</button>'
+        + '</div>').join('');
+    }
+
     function escapeHtml(value) {
       return String(value ?? '').replace(/[&<>"']/g, (char) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[char]));
+    }
+
+    function cssEscape(value) {
+      return String(value ?? '').replace(/["\\\\]/g, '\\\\$&');
     }
 
     function formatActivityLog(entries) {
@@ -504,8 +773,16 @@ function renderPage() {
     $('llmState').addEventListener('click', (event) => toggle('llm', $('llmState').dataset.enabled !== 'true', null, event.currentTarget));
     $('groupsBody').addEventListener('click', (event) => {
       const button = event.target.closest('button[data-toggle]');
-      if (!button) return;
-      toggle(button.dataset.toggle, button.dataset.enabled !== 'true', button.dataset.jid, button);
+      if (button) {
+        toggle(button.dataset.toggle, button.dataset.enabled !== 'true', button.dataset.jid, button);
+        return;
+      }
+      const saveButton = event.target.closest('button[data-save-group]');
+      if (saveButton) saveGroup(saveButton.dataset.saveGroup, saveButton);
+    });
+    $('coursesBox').addEventListener('click', (event) => {
+      const button = event.target.closest('button[data-save-course]');
+      if (button) saveCourse(button.dataset.saveCourse, button);
     });
     $('logOrderBtn').addEventListener('click', () => {
       newestFirst = !newestFirst;
@@ -513,6 +790,15 @@ function renderPage() {
       refresh();
     });
     $('sendBtn').addEventListener('click', sendChat);
+    $('saveAdminBtn').addEventListener('click', saveAdmin);
+    $('fileInput').addEventListener('change', handleFiles);
+    $('fileList').addEventListener('click', (event) => {
+      const button = event.target.closest('button[data-remove-file]');
+      if (!button) return;
+      attachedFiles.splice(Number(button.dataset.removeFile), 1);
+      $('fileInput').value = '';
+      renderFiles();
+    });
     $('chatInput').addEventListener('keydown', (event) => {
       if (event.key === 'Enter' && (event.ctrlKey || event.metaKey)) sendChat();
     });

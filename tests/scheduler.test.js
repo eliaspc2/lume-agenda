@@ -96,7 +96,7 @@ test('course calendar sends default EFA alert to enabled course groups', async (
 
     assert.equal(result.sent, 1);
     assert.equal(gateway.sent[0].chatJid, '120363efa@g.us');
-    assert.equal(gateway.sent[0].text, 'EFA - Amanhã, 20/05/2026, há Aula EFA às 10:00.');
+    assert.equal(gateway.sent[0].text, 'Curso EFA - Amanhã, 20/05/2026, há Aula EFA às 10:00.');
 
     const stored = await calendarStore.readCourseCalendar('EFA');
     assert.equal(stored.events[0].alerts[0].status, 'sent');

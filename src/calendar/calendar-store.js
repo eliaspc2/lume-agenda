@@ -65,17 +65,19 @@ export class CalendarStore {
 
     if (input.courseId) {
       const courseUnits = await loadCourseUnits(this.paths);
+      const courseInfo = await this.findCourse(input.courseId);
       event.alerts = event.alerts
         .filter((alert) => shouldKeepAlertForEvent(event, alert))
         .map((alert) => ({
           ...alert,
-          text: buildStandardAlertText({ courseId: input.courseId, event, alert, courseUnits }),
+          text: buildStandardAlertText({ courseId: input.courseId, event, alert, courseUnits, courseInfo }),
         }));
       event.message = buildStandardAlertText({
         courseId: input.courseId,
         event,
         alert: { rule: 'evento' },
         courseUnits,
+        courseInfo,
       });
     }
 
@@ -110,6 +112,7 @@ export class CalendarStore {
     }
 
     const courses = await this.readCourses();
+    const courseUnits = await loadCourseUnits(this.paths);
     for (const course of courses.courses) {
       if (course.enabled === false) {
         continue;
@@ -131,7 +134,15 @@ export class CalendarStore {
         for (const alert of event.alerts) {
           if (alert.status === 'pending' && Date.parse(alert.sendAt) <= now.getTime()) {
             for (const group of eventTargets) {
-              due.push({ group, course, event, alert });
+              due.push({
+                group,
+                course,
+                event,
+                alert: {
+                  ...alert,
+                  text: buildStandardAlertText({ courseId: course.courseId, event, alert, courseUnits, courseInfo: course }),
+                },
+              });
             }
           }
         }
@@ -238,6 +249,11 @@ export class CalendarStore {
 
   async readCourses() {
     return readJson(`${this.paths.courseRoot}/courses.json`, { schemaVersion: 1, courses: [] });
+  }
+
+  async findCourse(courseId) {
+    const normalized = String(courseId ?? '').trim().toUpperCase();
+    return (await this.readCourses()).courses.find((course) => String(course.courseId).trim().toUpperCase() === normalized) ?? null;
   }
 
   async updateAlert(ownerId, eventId, alertId, update, ownerType = 'group') {

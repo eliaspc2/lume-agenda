@@ -22,6 +22,15 @@ test('admin UI serves status, activity log and admin chat', async () => {
     text: 'lume status',
     timestamp: '2026-05-18T12:00:00.000Z',
   });
+  await gateway.emitInbound({
+    messageId: 'admin-name',
+    chatJid: '351964947689@s.whatsapp.net',
+    participantJid: '351964947689@s.whatsapp.net',
+    fromMe: false,
+    text: 'status',
+    timestamp: '2026-05-18T12:01:00.000Z',
+    pushName: 'André Elias',
+  });
 
   const server = startAdminUi(app, { logger: silentLogger() });
   await onceListening(server);
@@ -30,6 +39,7 @@ test('admin UI serves status, activity log and admin chat', async () => {
   try {
     const html = await (await fetch(`${baseUrl}/`)).text();
     assert.match(html, /Lume Agenda/u);
+    assert.match(html, /Falar com Codex/u);
     assert.match(html, /\/assets\/favicon-64\.png/u);
 
     const icon = await fetch(`${baseUrl}/assets/favicon-64.png`);
@@ -38,6 +48,8 @@ test('admin UI serves status, activity log and admin chat', async () => {
 
     const status = await (await fetch(`${baseUrl}/api/status`)).json();
     assert.equal(status.admin.jids[0], '351964947689@s.whatsapp.net');
+    assert.equal(status.admin.entries[0].name, 'André Elias');
+    assert.equal(status.courses[0].name, 'Curso EFA');
     assert.equal(status.groups[0].name, 'Turma');
     assert.equal(status.groups[0].authorized, true);
     assert.equal(status.assistant.llmEnabled, false);
@@ -52,6 +64,60 @@ test('admin UI serves status, activity log and admin chat', async () => {
       body: JSON.stringify({ message: 'status' }),
     })).json();
     assert.match(chat.reply, /Lume Agenda ativo/u);
+
+    const disabledCodex = await fetch(`${baseUrl}/api/codex-chat`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ message: 'olá' }),
+    });
+    assert.equal(disabledCodex.status, 409);
+
+    let directPrompt = '';
+    app.llm = {
+      enabled: true,
+      sandbox: 'read-only',
+      async generate(prompt) {
+        directPrompt = prompt;
+        return 'resposta direta';
+      },
+    };
+    const directCodex = await (await fetch(`${baseUrl}/api/codex-chat`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({
+        message: 'resume isto',
+        files: [{ name: 'nota.txt', type: 'text/plain', size: 12, text: 'conteudo' }],
+      }),
+    })).json();
+    assert.equal(directCodex.reply, 'resposta direta');
+    assert.match(directPrompt, /Pedido do admin:\nresume isto/u);
+    assert.match(directPrompt, /Ficheiro 1: nota\.txt/u);
+    assert.match(directPrompt, /conteudo/u);
+
+    const adminUpdate = await (await fetch(`${baseUrl}/api/admin`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ identifiers: '+351910000000\n176076613492773@lid' }),
+    })).json();
+    assert.deepEqual(adminUpdate.admin.jids, ['351910000000@s.whatsapp.net', '176076613492773@lid']);
+    assert.equal((await readFile(join(root, 'config', 'admin-phone.txt'), 'utf8')).trim(), '+351910000000\n176076613492773@lid');
+
+    const courseUpdate = await (await fetch(`${baseUrl}/api/course`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ courseId: 'EFA', name: 'EFA Programador/a de Informática' }),
+    })).json();
+    assert.equal(courseUpdate.courses.find((course) => course.courseId === 'EFA').name, 'EFA Programador/a de Informática');
+    assert.equal(JSON.parse(await readFile(join(root, 'data', 'courses', 'courses.json'), 'utf8')).courses[0].name, 'EFA Programador/a de Informática');
+
+    const groupUpdate = await (await fetch(`${baseUrl}/api/group`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ jid: '120363@g.us', name: 'Turma Nova', courseId: 'EFA' }),
+    })).json();
+    assert.equal(groupUpdate.groups[0].name, 'Turma Nova');
+    assert.equal(groupUpdate.groups[0].courseId, 'EFA');
+    assert.equal(JSON.parse(await readFile(join(root, 'data', 'groups', 'groups.json'), 'utf8')).groups[0].courseId, 'EFA');
 
     const llmToggle = await (await fetch(`${baseUrl}/api/toggle`, {
       method: 'POST',
@@ -118,7 +184,10 @@ async function createAdminUiFixture() {
     groups: [{ jid: '120363@g.us', name: 'Turma', enabled: true, courseId: null }],
   }));
   await writeFile(join(root, 'data', 'groups', '120363@g.us', 'calendar.json'), JSON.stringify({ schemaVersion: 1, events: [] }));
-  await writeFile(join(root, 'data', 'courses', 'courses.json'), JSON.stringify({ schemaVersion: 1, courses: [] }));
+  await writeFile(join(root, 'data', 'courses', 'courses.json'), JSON.stringify({
+    schemaVersion: 1,
+    courses: [{ courseId: 'EFA', name: 'Curso EFA', enabled: true }],
+  }));
   await writeFile(join(root, 'data', 'courses', 'course-units.json'), JSON.stringify({ schemaVersion: 1, courses: {} }));
 
   return root;

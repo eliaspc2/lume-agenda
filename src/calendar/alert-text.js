@@ -11,36 +11,37 @@ export async function loadCourseUnits(paths) {
   return readJson(`${paths.courseRoot}/course-units.json`, DEFAULT_COURSE_UNITS);
 }
 
-export function buildStandardAlertText({ courseId, event, alert, courseUnits }) {
+export function buildStandardAlertText({ courseId, event, alert, courseUnits, courseInfo = null }) {
   const course = courseUnits.courses?.[courseId] ?? {};
+  const courseName = courseInfo?.name || course.name || courseId;
   const startsAt = new Date(event.startsAt);
   const eventLabel = buildEventLabel({ courseId, title: event.title, course });
   const date = formatDate(startsAt);
   const time = formatTime(startsAt);
 
   if (isAssessmentEvent(event)) {
-    return `${courseId} - Acabou o prazo de ${eventLabel}. Tem de estar tudo feito HOJE.`;
+    return `${courseName} - Acabou o prazo de ${eventLabel}. Tem de estar tudo feito HOJE.`;
   }
 
   if (isDayBeforeAlert(alert)) {
-    return `${courseId} - Amanhã, ${date}, há ${eventLabel} às ${time}.`;
+    return `${courseName} - Amanhã, ${date}, há ${eventLabel} às ${time}.`;
   }
 
   if (isSameDayAlert(alert)) {
-    return `${courseId} - Hoje, ${date}, há ${eventLabel} às ${time}.`;
+    return `${courseName} - Hoje, ${date}, há ${eventLabel} às ${time}.`;
   }
 
   if (isThirtyMinuteAlert(alert)) {
     const meetUrl = event.metadata?.meetUrl ?? course.meetUrl;
     const linkLine = meetUrl ? `\nLink: ${meetUrl}` : '';
-    return `${courseId} - Daqui a 30 min: ${eventLabel} às ${time}.${linkLine}`;
+    return `${courseName} - Daqui a 30 min: ${eventLabel} às ${time}.${linkLine}`;
   }
 
   if (isDayAfterAlert(alert)) {
-    return `${courseId} - Já passaram 24h do final da aula ${eventLabel}. O teste já deveria estar feito.`;
+    return `${courseName} - Já passaram 24h do final da aula ${eventLabel}. O teste já deveria estar feito.`;
   }
 
-  return `${courseId} - ${eventLabel} em ${date} às ${time}.`;
+  return `${courseName} - ${eventLabel} em ${date} às ${time}.`;
 }
 
 export function shouldKeepAlertForEvent(event, alert) {

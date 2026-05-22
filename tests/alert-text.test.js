@@ -55,6 +55,22 @@ test('standard EFA alerts include unit designation and Meet link for 30 min aler
   );
 });
 
+test('standard alerts use the configured course name when provided', () => {
+  assert.equal(
+    buildStandardAlertText({
+      courseId: 'EFA',
+      courseInfo: { courseId: 'EFA', name: 'EFA Programador/a de Informática' },
+      event: {
+        title: 'VC2 - 10795',
+        startsAt: '2026-05-22T10:00:00.000Z',
+      },
+      alert: { rule: '30 min antes' },
+      courseUnits,
+    }),
+    'EFA Programador/a de Informática - Daqui a 30 min: VC2 - UFCD 10795 - Segurança no desenvolvimento de software às 11:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1',
+  );
+});
+
 test('standard CET alerts preserve leading zero UC codes', () => {
   const event = {
     title: 'VC0 UC00602',
