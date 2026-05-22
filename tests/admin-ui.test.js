@@ -51,6 +51,8 @@ test('admin UI serves status, activity log and admin chat', async () => {
     assert.equal(status.admin.jids[0], '351964947689@s.whatsapp.net');
     assert.equal(status.admin.entries[0].name, 'André Elias');
     assert.equal(status.groups[0].name, 'Turma');
+    assert.equal(status.groups[0].hasGroupCalendar, true);
+    assert.equal(status.groups[0].groupCalendarEventCount, 1);
     assert.equal(status.groups[0].authorized, true);
     assert.equal(status.assistant.llmEnabled, false);
     assert.equal(status.whatsapp.connection.state, 'open');
@@ -185,7 +187,18 @@ async function createAdminUiFixture() {
     schemaVersion: 1,
     groups: [{ jid: '120363@g.us', name: 'Turma', enabled: true, courseId: null }],
   }));
-  await writeFile(join(root, 'data', 'groups', '120363@g.us', 'calendar.json'), JSON.stringify({ schemaVersion: 1, events: [] }));
+  await writeFile(join(root, 'data', 'groups', '120363@g.us', 'calendar.json'), JSON.stringify({
+    schemaVersion: 1,
+    events: [{
+      eventId: 'evt-own',
+      groupJid: '120363@g.us',
+      courseId: null,
+      title: 'Sessão própria',
+      startsAt: '2026-05-20T10:00:00.000Z',
+      status: 'active',
+      alerts: [],
+    }],
+  }));
   await writeFile(join(root, 'data', 'courses', 'courses.json'), JSON.stringify({
     schemaVersion: 1,
     courses: [{ courseId: 'EFA', name: 'Curso EFA', enabled: true }],
