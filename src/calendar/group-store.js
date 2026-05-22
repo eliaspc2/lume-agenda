@@ -1,9 +1,14 @@
-import { groupPromptPath } from '../config/paths.js';
+import { groupCalendarPath, groupPromptPath } from '../config/paths.js';
 import { readJson, readText, writeJson, writeText } from '../storage/json-store.js';
 
 const EMPTY_GROUPS = {
   schemaVersion: 1,
   groups: [],
+};
+
+const EMPTY_CALENDAR = {
+  schemaVersion: 1,
+  events: [],
 };
 
 export class GroupStore {
@@ -48,7 +53,15 @@ export class GroupStore {
 
     groups.groups.sort((left, right) => left.name.localeCompare(right.name));
     await writeJson(this.paths.groupsPath, groups);
+    await this.ensureGroupCalendar(next.jid);
     return next;
+  }
+
+  async ensureGroupCalendar(groupJid) {
+    const calendarPath = groupCalendarPath(this.paths, groupJid);
+    const calendar = await readJson(calendarPath, EMPTY_CALENDAR);
+    await writeJson(calendarPath, calendar);
+    return { groupJid, calendarPath };
   }
 
   async setPrompt(groupJid, content) {

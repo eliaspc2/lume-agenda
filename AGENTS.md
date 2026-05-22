@@ -36,6 +36,19 @@ Calendários específicos de grupos:
 
 - `data/groups/<group-jid>/calendar.json`
 
+Cada grupo deve ter sempre um calendário próprio nesta localização, mesmo que também esteja associado a um calendário de curso como `EFA` ou `CET`. Para o utilizador, o nome desse calendário é o nome do grupo. Exemplos:
+
+- “calendário da família” -> grupo `Família GPC`;
+- “calendário dos videojogos” -> grupo `Videojogos FMC 01`;
+- “calendário do CET” pode referir o grupo `CET Cibersegurança` ou o curso `CET`; se houver ambiguidade operacional, confirmar antes de alterar.
+
+Quando entrar um grupo novo:
+
+1. criar/atualizar a entrada em `data/groups/groups.json`;
+2. garantir que existe `data/groups/<group-jid>/calendar.json`;
+3. usar o nome do grupo como nome legível do calendário;
+4. não expor esta distinção técnica na UI principal se não for necessária ao utilizador.
+
 Prompts de grupos:
 
 - `data/groups/<group-jid>/prompt.md`

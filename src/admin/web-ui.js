@@ -133,7 +133,6 @@ async function handleRequest({ app, request, response }) {
     const body = await readJsonBody(request);
     const jid = String(body.jid ?? '').trim();
     const name = String(body.name ?? '').trim();
-    const courseId = String(body.courseId ?? '').trim().toUpperCase();
     if (!jid || !name) {
       sendJson(response, 400, { error: 'invalid_group' });
       return;
@@ -145,7 +144,6 @@ async function handleRequest({ app, request, response }) {
       return;
     }
     group.name = name;
-    group.courseId = courseId || null;
     group.updatedAt = new Date().toISOString();
     groups.groups.sort((left, right) => left.name.localeCompare(right.name));
     await writeJson(app.config.paths.groupsPath, groups);
@@ -446,12 +444,11 @@ function renderPage() {
     table { width:100%; border-collapse:collapse; }
     .table-wrap { overflow-x:auto; }
     .groups-table { min-width:980px; table-layout:fixed; }
-    .groups-table th:nth-child(1), .groups-table td:nth-child(1) { width:28%; }
-    .groups-table th:nth-child(2), .groups-table td:nth-child(2) { width:25%; }
-    .groups-table th:nth-child(3), .groups-table td:nth-child(3) { width:20%; }
+    .groups-table th:nth-child(1), .groups-table td:nth-child(1) { width:38%; }
+    .groups-table th:nth-child(2), .groups-table td:nth-child(2) { width:34%; }
+    .groups-table th:nth-child(3), .groups-table td:nth-child(3) { width:10%; }
     .groups-table th:nth-child(4), .groups-table td:nth-child(4) { width:9%; }
     .groups-table th:nth-child(5), .groups-table td:nth-child(5) { width:9%; }
-    .groups-table th:nth-child(6), .groups-table td:nth-child(6) { width:9%; }
     th, td { text-align:left; padding:9px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
     th { font-size:12px; color:var(--muted); font-weight:600; background:#fbfcfd; }
     code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
@@ -529,7 +526,7 @@ function renderPage() {
       <section>
         <h2>Grupos</h2>
         <div class="body table-wrap" style="padding:0"><table class="groups-table">
-          <thead><tr><th>Nome usado nas mensagens</th><th>JID</th><th>Calendário</th><th>Guardar</th><th>Autorizado</th><th>Ativo</th></tr></thead>
+          <thead><tr><th>Nome usado nas mensagens</th><th>JID</th><th>Guardar</th><th>Autorizado</th><th>Ativo</th></tr></thead>
           <tbody id="groupsBody"></tbody>
         </table></div>
       </section>
@@ -611,25 +608,19 @@ function renderPage() {
         + (entry.name ? '<div class="row-muted">' + escapeHtml(entry.name) + '</div>' : '')
         + '</div>').join('') || '<span class="row-muted">Sem admin configurado</span>';
       $('adminInput').value = status.admin.jids.join('\\n');
-      $('groupsBody').innerHTML = status.groups.map((group) => '<tr>'
+      if (!document.activeElement?.closest('#groupsBody')) {
+        renderGroups(status.groups);
+      }
+    }
+
+    function renderGroups(groups) {
+      $('groupsBody').innerHTML = groups.map((group) => '<tr>'
         + '<td><input type="text" data-group-name="' + escapeHtml(group.jid) + '" value="' + escapeHtml(group.name) + '" aria-label="Nome do grupo"></td>'
         + '<td><code>' + escapeHtml(group.jid) + '</code></td>'
-        + '<td>' + renderCourseSelect(group, status.courses) + '</td>'
         + '<td><button class="secondary compact" type="button" data-save-group="' + escapeHtml(group.jid) + '">Guardar</button></td>'
         + '<td><button class="switch ' + (group.authorized ? 'on' : 'off') + '" type="button" data-toggle="group-authorized" data-jid="' + escapeHtml(group.jid) + '" data-enabled="' + (group.authorized ? 'true' : 'false') + '" aria-pressed="' + (group.authorized ? 'true' : 'false') + '">' + (group.authorized ? 'Autorizado' : 'Bloqueado') + '</button></td>'
         + '<td><button class="switch ' + (group.enabled === false ? 'off' : 'on') + '" type="button" data-toggle="group-enabled" data-jid="' + escapeHtml(group.jid) + '" data-enabled="' + (group.enabled === false ? 'false' : 'true') + '" aria-pressed="' + (group.enabled === false ? 'false' : 'true') + '">' + (group.enabled === false ? 'Inativo' : 'Ativo') + '</button></td>'
         + '</tr>').join('');
-    }
-
-    function renderCourseSelect(group, courses) {
-      const ownCalendarLabel = group.hasGroupCalendar
-        ? 'Calendário próprio (' + group.groupCalendarEventCount + ')'
-        : 'Sem calendário';
-      const options = ['<option value="">' + escapeHtml(ownCalendarLabel) + '</option>'].concat(courses.map((course) => {
-        const selected = group.courseId === course.courseId ? ' selected' : '';
-        return '<option value="' + escapeHtml(course.courseId) + '"' + selected + '>' + escapeHtml(course.courseId) + '</option>';
-      }));
-      return '<select data-group-course="' + escapeHtml(group.jid) + '" aria-label="Calendário do grupo">' + options.join('') + '</select>';
     }
 
     function renderWhatsAppSession(whatsapp) {
@@ -695,14 +686,13 @@ function renderPage() {
 
     async function saveGroup(jid, button) {
       const name = document.querySelector('[data-group-name="' + cssEscape(jid) + '"]')?.value.trim();
-      const courseId = document.querySelector('[data-group-course="' + cssEscape(jid) + '"]')?.value.trim();
       if (!jid || !name) return;
       if (button) button.disabled = true;
       try {
         await json('/api/group', {
           method: 'POST',
           headers: { 'content-type': 'application/json' },
-          body: JSON.stringify({ jid, name, courseId }),
+          body: JSON.stringify({ jid, name }),
         });
         await refresh();
       } finally {
@@ -901,6 +891,14 @@ function renderPage() {
       }
       const saveButton = event.target.closest('button[data-save-group]');
       if (saveButton) saveGroup(saveButton.dataset.saveGroup, saveButton);
+    });
+    $('groupsBody').addEventListener('keydown', (event) => {
+      if (event.key !== 'Enter') return;
+      const input = event.target.closest('input[data-group-name]');
+      if (!input) return;
+      event.preventDefault();
+      const button = $('groupsBody').querySelector('[data-save-group="' + cssEscape(input.dataset.groupName) + '"]');
+      saveGroup(input.dataset.groupName, button);
     });
     $('logOrderBtn').addEventListener('click', () => {
       newestFirst = !newestFirst;

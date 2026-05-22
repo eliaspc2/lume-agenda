@@ -111,8 +111,8 @@ test('admin UI serves status, activity log and admin chat', async () => {
       body: JSON.stringify({ jid: '120363@g.us', name: 'Turma Nova', courseId: 'EFA' }),
     })).json();
     assert.equal(groupUpdate.groups[0].name, 'Turma Nova');
-    assert.equal(groupUpdate.groups[0].courseId, 'EFA');
-    assert.equal(JSON.parse(await readFile(join(root, 'data', 'groups', 'groups.json'), 'utf8')).groups[0].courseId, 'EFA');
+    assert.equal(groupUpdate.groups[0].courseId, null);
+    assert.equal(JSON.parse(await readFile(join(root, 'data', 'groups', 'groups.json'), 'utf8')).groups[0].courseId, null);
 
     const llmToggle = await (await fetch(`${baseUrl}/api/toggle`, {
       method: 'POST',
