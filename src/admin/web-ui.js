@@ -418,7 +418,7 @@ function renderPage() {
     .brand { display:flex; align-items:center; gap:12px; }
     .brand img { width:36px; height:36px; border-radius:8px; }
     h1 { font-size:18px; margin:0; }
-    main { display:grid; grid-template-columns: 360px 1fr; gap:16px; padding:16px; max-width:1500px; margin:0 auto; }
+    main { display:grid; grid-template-columns:minmax(360px, 430px) minmax(0, 1fr); gap:18px; padding:18px 24px; width:100%; max-width:none; margin:0; align-items:start; }
     section { background:var(--panel); border:1px solid var(--line); border-radius:8px; min-width:0; }
     section h2 { font-size:13px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); margin:0; padding:12px 14px; border-bottom:1px solid var(--line); }
     .stack { display:grid; gap:16px; align-content:start; }
@@ -427,7 +427,7 @@ function renderPage() {
     .kv dt { color:var(--muted); }
     .kv dd { margin:0; overflow-wrap:anywhere; }
     .pill { display:inline-flex; align-items:center; height:22px; padding:0 8px; border-radius:999px; font-size:12px; border:1px solid var(--line); background:#f9fafb; }
-    .switch { display:inline-grid; grid-template-columns:18px auto; align-items:center; gap:6px; min-height:26px; border:1px solid var(--line); border-radius:999px; padding:2px 9px 2px 3px; background:#fff; color:var(--muted); font-size:12px; font-weight:700; cursor:pointer; }
+    .switch { display:inline-grid; grid-template-columns:18px auto; align-items:center; gap:6px; min-height:26px; border:1px solid var(--line); border-radius:999px; padding:2px 9px 2px 3px; background:#fff; color:var(--muted); font-size:12px; font-weight:700; cursor:pointer; white-space:nowrap; }
     .switch::before { content:""; width:18px; height:18px; border-radius:999px; background:#c6ccd6; box-shadow:inset 0 0 0 1px rgba(0,0,0,.08); }
     .switch.on { color:var(--ok); border-color:#b7e4cb; background:#effaf3; }
     .switch.on::before { background:var(--ok); }
@@ -437,6 +437,14 @@ function renderPage() {
     .bad { color:var(--bad); border-color:#f4b9b4; background:#fff3f2; }
     .warn { color:var(--warn); border-color:#ffd89a; background:#fff8e8; }
     table { width:100%; border-collapse:collapse; }
+    .table-wrap { overflow-x:auto; }
+    .groups-table { min-width:980px; table-layout:fixed; }
+    .groups-table th:nth-child(1), .groups-table td:nth-child(1) { width:28%; }
+    .groups-table th:nth-child(2), .groups-table td:nth-child(2) { width:25%; }
+    .groups-table th:nth-child(3), .groups-table td:nth-child(3) { width:20%; }
+    .groups-table th:nth-child(4), .groups-table td:nth-child(4) { width:9%; }
+    .groups-table th:nth-child(5), .groups-table td:nth-child(5) { width:9%; }
+    .groups-table th:nth-child(6), .groups-table td:nth-child(6) { width:9%; }
     th, td { text-align:left; padding:9px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
     th { font-size:12px; color:var(--muted); font-weight:600; background:#fbfcfd; }
     code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
@@ -446,7 +454,7 @@ function renderPage() {
     button { border:1px solid #0d58b7; background:var(--accent); color:white; border-radius:6px; padding:8px 12px; font-weight:600; cursor:pointer; }
     button.compact { padding:6px 9px; }
     button.secondary { background:white; color:var(--text); border-color:var(--line); }
-    .actions { display:flex; gap:8px; align-items:center; margin-top:10px; }
+    .actions { display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin-top:10px; }
     .reply { margin-top:12px; padding:12px; background:#f5f8ff; border:1px solid #d9e6ff; border-radius:6px; white-space:pre-wrap; }
     .row-muted { color:var(--muted); font-size:12px; }
     .qr-box { display:grid; gap:10px; justify-items:start; }
@@ -455,7 +463,7 @@ function renderPage() {
     .file-row:last-child { border-bottom:0; }
     input[type=file] { width:100%; border:1px dashed var(--line); border-radius:6px; padding:8px; background:#fbfcfd; }
     .topline { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
-    @media (max-width: 900px) { main { grid-template-columns:1fr; } header { align-items:flex-start; flex-direction:column; } }
+    @media (max-width: 1180px) { main { grid-template-columns:1fr; padding:14px; } header { align-items:flex-start; flex-direction:column; } }
   </style>
 </head>
 <body>
@@ -520,7 +528,7 @@ function renderPage() {
     <div class="stack">
       <section>
         <h2>Grupos</h2>
-        <div class="body" style="padding:0"><table>
+        <div class="body table-wrap" style="padding:0"><table class="groups-table">
           <thead><tr><th>Nome usado nas mensagens</th><th>JID</th><th>Calendário</th><th>Guardar</th><th>Autorizado</th><th>Ativo</th></tr></thead>
           <tbody id="groupsBody"></tbody>
         </table></div>
@@ -588,10 +596,10 @@ function renderPage() {
       $('groupsBody').innerHTML = status.groups.map((group) => '<tr>'
         + '<td><input type="text" data-group-name="' + escapeHtml(group.jid) + '" value="' + escapeHtml(group.name) + '" aria-label="Nome do grupo"></td>'
         + '<td><code>' + escapeHtml(group.jid) + '</code></td>'
-        + '<td>' + renderCourseSelect(group, status.courses) + '<div class="row-muted">Define que calendário alimenta este grupo.</div></td>'
+        + '<td>' + renderCourseSelect(group, status.courses) + '</td>'
         + '<td><button class="secondary compact" type="button" data-save-group="' + escapeHtml(group.jid) + '">Guardar</button></td>'
-        + '<td><button class="switch ' + (group.authorized ? 'on' : 'off') + '" type="button" data-toggle="group-authorized" data-jid="' + escapeHtml(group.jid) + '" data-enabled="' + (group.authorized ? 'true' : 'false') + '" aria-pressed="' + (group.authorized ? 'true' : 'false') + '">Autorizado ' + (group.authorized ? 'on' : 'off') + '</button></td>'
-        + '<td><button class="switch ' + (group.enabled === false ? 'off' : 'on') + '" type="button" data-toggle="group-enabled" data-jid="' + escapeHtml(group.jid) + '" data-enabled="' + (group.enabled === false ? 'false' : 'true') + '" aria-pressed="' + (group.enabled === false ? 'false' : 'true') + '">Ativo ' + (group.enabled === false ? 'off' : 'on') + '</button></td>'
+        + '<td><button class="switch ' + (group.authorized ? 'on' : 'off') + '" type="button" data-toggle="group-authorized" data-jid="' + escapeHtml(group.jid) + '" data-enabled="' + (group.authorized ? 'true' : 'false') + '" aria-pressed="' + (group.authorized ? 'true' : 'false') + '">' + (group.authorized ? 'Autorizado' : 'Bloqueado') + '</button></td>'
+        + '<td><button class="switch ' + (group.enabled === false ? 'off' : 'on') + '" type="button" data-toggle="group-enabled" data-jid="' + escapeHtml(group.jid) + '" data-enabled="' + (group.enabled === false ? 'false' : 'true') + '" aria-pressed="' + (group.enabled === false ? 'false' : 'true') + '">' + (group.enabled === false ? 'Inativo' : 'Ativo') + '</button></td>'
         + '</tr>').join('');
     }
 
