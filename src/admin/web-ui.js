@@ -564,6 +564,10 @@ function renderPage() {
     let newestFirst = false;
     let attachedFiles = [];
     let chatMessages = [];
+    let latestStatus = null;
+    let latestLogs = [];
+    let statusRefreshInFlight = false;
+    let logRefreshInFlight = false;
 
     async function json(path, options) {
       const response = await fetch(path, options);
@@ -584,7 +588,7 @@ function renderPage() {
       element.dataset.enabled = on ? 'true' : 'false';
     }
 
-    function renderStatus(status) {
+    function renderChromeStatus(status) {
       switchButton(
         $('waState'),
         status.whatsapp.enabled,
@@ -592,6 +596,9 @@ function renderPage() {
         status.whatsapp.connected ? 'WhatsApp ligado e configurado como ativo' : 'WhatsApp configurado como desligado ou ainda sem ligação'
       );
       switchButton($('llmState'), status.assistant.llmEnabled, 'LLM', 'Liga/desliga respostas geradas pelo Codex');
+    }
+
+    function renderStatusBox(status) {
       $('statusBox').innerHTML = [
         ['Agora', status.now],
         ['Projeto', status.root],
@@ -602,15 +609,70 @@ function renderPage() {
         ['Ficheiro log', status.whatsapp.logFilePath || '-'],
         ['Tags', status.assistant.nameTags.join(', ')],
       ].map(([k, v]) => '<dt>' + escapeHtml(k) + '</dt><dd>' + escapeHtml(v) + '</dd>').join('');
-      renderWhatsAppSession(status.whatsapp);
+    }
+
+    function renderAdmin(status) {
+      if (document.activeElement?.closest('#adminInput')) return;
       const adminEntries = status.admin.entries || status.admin.jids.map((jid) => ({ jid, name: null }));
       $('adminBox').innerHTML = adminEntries.map((entry) => '<div><code>' + escapeHtml(entry.jid) + '</code>'
         + (entry.name ? '<div class="row-muted">' + escapeHtml(entry.name) + '</div>' : '')
         + '</div>').join('') || '<span class="row-muted">Sem admin configurado</span>';
       $('adminInput').value = status.admin.jids.join('\\n');
-      if (!document.activeElement?.closest('#groupsBody')) {
+    }
+
+    function renderStatus(status, { groups = true, admin = true, statusBox = true, whatsapp = true, chrome = true } = {}) {
+      latestStatus = status;
+      if (chrome) renderChromeStatus(status);
+      if (statusBox) renderStatusBox(status);
+      if (whatsapp) renderWhatsAppSession(status.whatsapp);
+      if (admin) renderAdmin(status);
+      if (groups && !document.activeElement?.closest('#groupsBody')) {
         renderGroups(status.groups);
       }
+    }
+
+    function renderLogs(logs) {
+      latestLogs = logs;
+      $('activityLog').textContent = formatActivityLog(logs.entries);
+    }
+
+    function shouldSkipGroupRefresh() {
+      return Boolean(document.activeElement?.closest('#groupsBody'));
+    }
+
+    function shouldSkipAdminRefresh() {
+      return Boolean(document.activeElement?.closest('#adminInput'));
+    }
+
+    async function refreshStatus({ full = false } = {}) {
+      if (statusRefreshInFlight) return;
+      statusRefreshInFlight = true;
+      try {
+        const status = await json('/api/status');
+        renderStatus(status, {
+          groups: full || !shouldSkipGroupRefresh(),
+          admin: full || !shouldSkipAdminRefresh(),
+          statusBox: true,
+          whatsapp: true,
+          chrome: true,
+        });
+      } finally {
+        statusRefreshInFlight = false;
+      }
+    }
+
+    async function refreshLogs() {
+      if (logRefreshInFlight) return;
+      logRefreshInFlight = true;
+      try {
+        renderLogs(await json('/api/logs'));
+      } finally {
+        logRefreshInFlight = false;
+      }
+    }
+
+    async function refresh({ full = false } = {}) {
+      await Promise.all([refreshStatus({ full }), refreshLogs()]);
     }
 
     function renderGroups(groups) {
@@ -639,12 +701,13 @@ function renderPage() {
     async function toggle(target, enabled, jid, button) {
       if (button) button.disabled = true;
       try {
-        await json('/api/toggle', {
+        const status = await json('/api/toggle', {
           method: 'POST',
           headers: { 'content-type': 'application/json' },
           body: JSON.stringify({ target, enabled, jid }),
         });
-        await refresh();
+        renderStatus(status, { groups: true, admin: true, statusBox: true, whatsapp: true, chrome: true });
+        await refreshLogs();
       } finally {
         if (button) button.disabled = false;
       }
@@ -655,12 +718,13 @@ function renderPage() {
       if (!identifiers) return;
       $('adminState').textContent = 'A guardar...';
       try {
-        await json('/api/admin', {
+        const status = await json('/api/admin', {
           method: 'POST',
           headers: { 'content-type': 'application/json' },
           body: JSON.stringify({ identifiers }),
         });
-        await refresh();
+        renderStatus(status, { groups: true, admin: true, statusBox: true, whatsapp: true, chrome: true });
+        await refreshLogs();
         $('adminState').textContent = 'Guardado';
       } finally {
         setTimeout(() => { $('adminState').textContent = ''; }, 2000);
@@ -670,12 +734,13 @@ function renderPage() {
     async function updateWhatsAppSession(action) {
       $('waSessionState').textContent = action === 'reset-auth' ? 'A preparar nova autenticação...' : 'A reiniciar ligação...';
       try {
-        await json('/api/whatsapp-session', {
+        const status = await json('/api/whatsapp-session', {
           method: 'POST',
           headers: { 'content-type': 'application/json' },
           body: JSON.stringify({ action }),
         });
-        await refresh();
+        renderStatus(status, { groups: true, admin: true, statusBox: true, whatsapp: true, chrome: true });
+        await refreshLogs();
         $('waSessionState').textContent = action === 'reset-auth'
           ? 'Se aparecer QR, lê no WhatsApp para emparelhar.'
           : 'Ligação reiniciada.';
@@ -689,21 +754,16 @@ function renderPage() {
       if (!jid || !name) return;
       if (button) button.disabled = true;
       try {
-        await json('/api/group', {
+        const status = await json('/api/group', {
           method: 'POST',
           headers: { 'content-type': 'application/json' },
           body: JSON.stringify({ jid, name }),
         });
-        await refresh();
+        renderStatus(status, { groups: true, admin: true, statusBox: true, whatsapp: true, chrome: true });
+        await refreshLogs();
       } finally {
         if (button) button.disabled = false;
       }
-    }
-
-    async function refresh() {
-      const [status, logs] = await Promise.all([json('/api/status'), json('/api/logs')]);
-      renderStatus(status);
-      $('activityLog').textContent = formatActivityLog(logs.entries);
     }
 
     async function sendChat() {
@@ -874,7 +934,7 @@ function renderPage() {
       return String(text).split('\\n').map((line) => prefix + line).join('\\n');
     }
 
-    $('refreshBtn').addEventListener('click', refresh);
+    $('refreshBtn').addEventListener('click', () => refresh({ full: true }));
     $('waState').addEventListener('click', (event) => toggle('whatsapp', $('waState').dataset.enabled !== 'true', null, event.currentTarget));
     $('llmState').addEventListener('click', (event) => toggle('llm', $('llmState').dataset.enabled !== 'true', null, event.currentTarget));
     $('waReconnectBtn').addEventListener('click', () => updateWhatsAppSession('reconnect'));
@@ -903,7 +963,11 @@ function renderPage() {
     $('logOrderBtn').addEventListener('click', () => {
       newestFirst = !newestFirst;
       $('logOrderBtn').textContent = newestFirst ? 'Mais recente em cima' : 'Mais antigo em cima';
-      refresh();
+      if (latestLogs.entries) {
+        renderLogs(latestLogs);
+      } else {
+        refreshLogs();
+      }
     });
     $('sendBtn').addEventListener('click', sendChat);
     $('saveAdminBtn').addEventListener('click', saveAdmin);
@@ -918,8 +982,9 @@ function renderPage() {
     $('chatInput').addEventListener('keydown', (event) => {
       if (event.key === 'Enter' && (event.ctrlKey || event.metaKey)) sendChat();
     });
-    refresh();
-    setInterval(refresh, 5000);
+    refresh({ full: true });
+    setInterval(() => refreshStatus({ full: false }), 5000);
+    setInterval(refreshLogs, 5000);
   </script>
 </body>
 </html>`;
