@@ -42,10 +42,14 @@ test('admin UI serves status, activity log and direct Codex chat', async () => {
     assert.match(html, /Configurar \/ trocar WhatsApp/u);
     assert.match(html, /Falar com Codex/u);
     assert.match(html, /\/assets\/favicon-64\.png/u);
+    assert.match(html, /\/assets\/admin\.css/u);
+    assert.match(html, /\/assets\/admin\.js/u);
 
     const icon = await fetch(`${baseUrl}/assets/favicon-64.png`);
     assert.equal(icon.headers.get('content-type'), 'image/png');
     assert.equal(icon.status, 200);
+    assert.equal((await fetch(`${baseUrl}/assets/admin.css`)).headers.get('content-type'), 'text/css; charset=utf-8');
+    assert.equal((await fetch(`${baseUrl}/assets/admin.js`)).headers.get('content-type'), 'text/javascript; charset=utf-8');
 
     const status = await (await fetch(`${baseUrl}/api/status`)).json();
     assert.equal(status.admin.jids[0], '351964947689@s.whatsapp.net');
@@ -158,7 +162,9 @@ async function createAdminUiFixture() {
   await mkdir(join(root, 'data', 'groups', '120363@g.us'), { recursive: true });
   await mkdir(join(root, 'data', 'courses'), { recursive: true });
   await mkdir(join(root, 'public'), { recursive: true });
-  await copyFile(join(process.cwd(), 'public', 'favicon-64.png'), join(root, 'public', 'favicon-64.png'));
+  for (const asset of ['favicon-64.png', 'admin.css', 'admin.js']) {
+    await copyFile(join(process.cwd(), 'public', asset), join(root, 'public', asset));
+  }
 
   await writeFile(join(root, 'config', 'admin-phone.txt'), '+351964947689\n');
   await writeFile(join(root, 'config', 'settings.json'), JSON.stringify({
