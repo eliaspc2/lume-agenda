@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { copyFile, mkdir, mkdtemp, writeFile } from 'node:fs/promises';
+import { copyFile, mkdir, mkdtemp, readFile, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 
@@ -40,6 +40,7 @@ test('admin UI serves status, activity log and admin chat', async () => {
     assert.equal(status.admin.jids[0], '351964947689@s.whatsapp.net');
     assert.equal(status.groups[0].name, 'Turma');
     assert.equal(status.groups[0].authorized, true);
+    assert.equal(status.assistant.llmEnabled, false);
 
     const logs = await (await fetch(`${baseUrl}/api/logs`)).json();
     assert.equal(logs.entries.some((entry) => entry.type === 'whatsapp.inbound' && entry.text === 'lume status'), true);
@@ -51,6 +52,38 @@ test('admin UI serves status, activity log and admin chat', async () => {
       body: JSON.stringify({ message: 'status' }),
     })).json();
     assert.match(chat.reply, /Lume Agenda ativo/u);
+
+    const llmToggle = await (await fetch(`${baseUrl}/api/toggle`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ target: 'llm', enabled: true }),
+    })).json();
+    assert.equal(llmToggle.assistant.llmEnabled, true);
+    assert.equal(JSON.parse(await readFile(join(root, 'config', 'settings.json'), 'utf8')).assistant.llm.enabled, true);
+
+    const whatsAppToggle = await (await fetch(`${baseUrl}/api/toggle`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ target: 'whatsapp', enabled: true }),
+    })).json();
+    assert.equal(whatsAppToggle.whatsapp.enabled, true);
+    assert.equal(JSON.parse(await readFile(join(root, 'config', 'settings.json'), 'utf8')).whatsapp.enabled, true);
+
+    const authToggle = await (await fetch(`${baseUrl}/api/toggle`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ target: 'group-authorized', jid: '120363@g.us', enabled: false }),
+    })).json();
+    assert.equal(authToggle.groups[0].authorized, false);
+    assert.deepEqual(JSON.parse(await readFile(join(root, 'config', 'settings.json'), 'utf8')).assistant.authorizedGroupJids, ['999@g.us']);
+
+    const activeToggle = await (await fetch(`${baseUrl}/api/toggle`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ target: 'group-enabled', jid: '120363@g.us', enabled: false }),
+    })).json();
+    assert.equal(activeToggle.groups[0].enabled, false);
+    assert.equal(JSON.parse(await readFile(join(root, 'data', 'groups', 'groups.json'), 'utf8')).groups[0].enabled, false);
   } finally {
     await closeServer(server);
   }
@@ -70,7 +103,7 @@ async function createAdminUiFixture() {
     adminUi: { enabled: true, host: '127.0.0.1', port: 0 },
     assistant: {
       nameTags: ['lume'],
-      authorizedGroupJids: ['120363@g.us'],
+      authorizedGroupJids: ['120363@g.us', '999@g.us'],
       maxGroupEvents: 5,
       llm: { enabled: false },
       messageHistory: {

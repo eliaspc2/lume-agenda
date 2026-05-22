@@ -2,6 +2,8 @@ import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
 import { join, normalize } from 'node:path';
 
+import { readJson, writeJson } from '../storage/json-store.js';
+
 export function startAdminUi(app, { logger = console } = {}) {
   const settings = app.config.settings.adminUi ?? {};
   if (settings.enabled === false) {
@@ -49,6 +51,13 @@ async function handleRequest({ app, request, response }) {
     return;
   }
 
+  if (request.method === 'POST' && url.pathname === '/api/toggle') {
+    const body = await readJsonBody(request);
+    await applyToggle(app, body);
+    sendJson(response, 200, await buildStatus(app));
+    return;
+  }
+
   if (request.method === 'POST' && url.pathname === '/api/chat') {
     const body = await readJsonBody(request);
     const message = String(body.message ?? '').trim();
@@ -70,6 +79,84 @@ async function handleRequest({ app, request, response }) {
   }
 
   sendJson(response, 404, { error: 'not_found' });
+}
+
+async function applyToggle(app, body) {
+  const target = String(body.target ?? '');
+  const enabled = Boolean(body.enabled);
+
+  if (target === 'llm') {
+    await updateSettings(app, (settings) => {
+      settings.assistant ??= {};
+      settings.assistant.llm ??= {};
+      settings.assistant.llm.enabled = enabled;
+      app.config.settings.assistant.llm ??= {};
+      app.config.settings.assistant.llm.enabled = enabled;
+      app.llm.enabled = enabled;
+    });
+    app.activityLog?.append('admin.toggle', { target, enabled });
+    return;
+  }
+
+  if (target === 'whatsapp') {
+    await updateSettings(app, (settings) => {
+      settings.whatsapp ??= {};
+      settings.whatsapp.enabled = enabled;
+      app.config.settings.whatsapp.enabled = enabled;
+    });
+    if (enabled) {
+      await app.whatsappGateway.start();
+    } else {
+      await app.whatsappGateway.stop();
+    }
+    app.activityLog?.append('admin.toggle', { target, enabled });
+    return;
+  }
+
+  if (target === 'group-enabled') {
+    const jid = String(body.jid ?? '').trim();
+    if (!jid) {
+      throw new Error('missing_group_jid');
+    }
+    const groups = await app.groupStore.readGroups();
+    const group = groups.groups.find((candidate) => candidate.jid === jid);
+    if (!group) {
+      throw new Error('unknown_group');
+    }
+    group.enabled = enabled;
+    group.updatedAt = new Date().toISOString();
+    await writeJson(app.config.paths.groupsPath, groups);
+    app.activityLog?.append('admin.toggle', { target, jid, enabled });
+    return;
+  }
+
+  if (target === 'group-authorized') {
+    const jid = String(body.jid ?? '').trim();
+    if (!jid) {
+      throw new Error('missing_group_jid');
+    }
+    await updateSettings(app, (settings) => {
+      settings.assistant ??= {};
+      const current = new Set(settings.assistant.authorizedGroupJids ?? []);
+      if (enabled) {
+        current.add(jid);
+      } else {
+        current.delete(jid);
+      }
+      settings.assistant.authorizedGroupJids = [...current].sort();
+      app.config.settings.assistant.authorizedGroupJids = settings.assistant.authorizedGroupJids;
+    });
+    app.activityLog?.append('admin.toggle', { target, jid, enabled });
+    return;
+  }
+
+  throw new Error('unknown_toggle_target');
+}
+
+async function updateSettings(app, update) {
+  const settings = await readJson(app.config.paths.settingsPath, {});
+  update(settings);
+  await writeJson(app.config.paths.settingsPath, settings);
 }
 
 async function servePublicAsset(app, response, pathname, method = 'GET') {
@@ -150,6 +237,12 @@ function renderPage() {
     .kv dt { color:var(--muted); }
     .kv dd { margin:0; overflow-wrap:anywhere; }
     .pill { display:inline-flex; align-items:center; height:22px; padding:0 8px; border-radius:999px; font-size:12px; border:1px solid var(--line); background:#f9fafb; }
+    .switch { display:inline-grid; grid-template-columns:18px auto; align-items:center; gap:6px; min-height:26px; border:1px solid var(--line); border-radius:999px; padding:2px 9px 2px 3px; background:#fff; color:var(--muted); font-size:12px; font-weight:700; cursor:pointer; }
+    .switch::before { content:""; width:18px; height:18px; border-radius:999px; background:#c6ccd6; box-shadow:inset 0 0 0 1px rgba(0,0,0,.08); }
+    .switch.on { color:var(--ok); border-color:#b7e4cb; background:#effaf3; }
+    .switch.on::before { background:var(--ok); }
+    .switch.off { color:var(--bad); border-color:#f4b9b4; background:#fff3f2; }
+    .switch:disabled { opacity:.55; cursor:wait; }
     .ok { color:var(--ok); border-color:#b7e4cb; background:#effaf3; }
     .bad { color:var(--bad); border-color:#f4b9b4; background:#fff3f2; }
     .warn { color:var(--warn); border-color:#ffd89a; background:#fff8e8; }
@@ -178,8 +271,8 @@ function renderPage() {
       </div>
     </div>
     <div class="topline">
-      <span id="waState" class="pill warn">WhatsApp</span>
-      <span id="llmState" class="pill warn">LLM</span>
+      <button id="waState" class="switch" type="button" aria-pressed="false">WhatsApp</button>
+      <button id="llmState" class="switch" type="button" aria-pressed="false">LLM</button>
       <button class="secondary" id="refreshBtn">Atualizar</button>
     </div>
   </header>
@@ -240,9 +333,22 @@ function renderPage() {
       element.textContent = label;
     }
 
+    function switchButton(element, on, label, title) {
+      element.className = 'switch ' + (on ? 'on' : 'off');
+      element.textContent = label + ' ' + (on ? 'on' : 'off');
+      element.setAttribute('aria-pressed', on ? 'true' : 'false');
+      element.title = title || '';
+      element.dataset.enabled = on ? 'true' : 'false';
+    }
+
     function renderStatus(status) {
-      pill($('waState'), status.whatsapp.connected, status.whatsapp.connected ? 'WhatsApp ligado' : 'WhatsApp desligado');
-      pill($('llmState'), status.assistant.llmEnabled, status.assistant.llmEnabled ? 'LLM ligada' : 'LLM desligada');
+      switchButton(
+        $('waState'),
+        status.whatsapp.enabled,
+        'WhatsApp',
+        status.whatsapp.connected ? 'WhatsApp ligado e configurado como ativo' : 'WhatsApp configurado como desligado ou ainda sem ligação'
+      );
+      switchButton($('llmState'), status.assistant.llmEnabled, 'LLM', 'Liga/desliga respostas geradas pelo Codex');
       $('statusBox').innerHTML = [
         ['Agora', status.now],
         ['Projeto', status.root],
@@ -257,9 +363,23 @@ function renderPage() {
         + '<td>' + escapeHtml(group.name) + '</td>'
         + '<td><code>' + escapeHtml(group.jid) + '</code></td>'
         + '<td>' + escapeHtml(group.courseId || '-') + '</td>'
-        + '<td><span class="pill ' + (group.authorized ? 'ok' : 'bad') + '">' + (group.authorized ? 'sim' : 'não') + '</span></td>'
-        + '<td><span class="pill ' + (group.enabled === false ? 'bad' : 'ok') + '">' + (group.enabled === false ? 'não' : 'sim') + '</span></td>'
+        + '<td><button class="switch ' + (group.authorized ? 'on' : 'off') + '" type="button" data-toggle="group-authorized" data-jid="' + escapeHtml(group.jid) + '" data-enabled="' + (group.authorized ? 'true' : 'false') + '" aria-pressed="' + (group.authorized ? 'true' : 'false') + '">Autorizado ' + (group.authorized ? 'on' : 'off') + '</button></td>'
+        + '<td><button class="switch ' + (group.enabled === false ? 'off' : 'on') + '" type="button" data-toggle="group-enabled" data-jid="' + escapeHtml(group.jid) + '" data-enabled="' + (group.enabled === false ? 'false' : 'true') + '" aria-pressed="' + (group.enabled === false ? 'false' : 'true') + '">Ativo ' + (group.enabled === false ? 'off' : 'on') + '</button></td>'
         + '</tr>').join('');
+    }
+
+    async function toggle(target, enabled, jid, button) {
+      if (button) button.disabled = true;
+      try {
+        await json('/api/toggle', {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ target, enabled, jid }),
+        });
+        await refresh();
+      } finally {
+        if (button) button.disabled = false;
+      }
     }
 
     async function refresh() {
@@ -380,6 +500,13 @@ function renderPage() {
     }
 
     $('refreshBtn').addEventListener('click', refresh);
+    $('waState').addEventListener('click', (event) => toggle('whatsapp', $('waState').dataset.enabled !== 'true', null, event.currentTarget));
+    $('llmState').addEventListener('click', (event) => toggle('llm', $('llmState').dataset.enabled !== 'true', null, event.currentTarget));
+    $('groupsBody').addEventListener('click', (event) => {
+      const button = event.target.closest('button[data-toggle]');
+      if (!button) return;
+      toggle(button.dataset.toggle, button.dataset.enabled !== 'true', button.dataset.jid, button);
+    });
     $('logOrderBtn').addEventListener('click', () => {
       newestFirst = !newestFirst;
       $('logOrderBtn').textContent = newestFirst ? 'Mais recente em cima' : 'Mais antigo em cima';
