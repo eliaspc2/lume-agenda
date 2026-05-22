@@ -83,6 +83,41 @@ test('scheduler sends image alert when event has image metadata', async () => {
   }
 });
 
+test('scheduler resolves relative image paths from repository root', async () => {
+  const root = await mkdtemp(join(tmpdir(), 'lume-agenda-image-path-'));
+  try {
+    await mkdir(join(root, 'data', 'groups'), { recursive: true });
+    await mkdir(join(root, 'data', 'media', 'images', 'alerts'), { recursive: true });
+    await writeFile(join(root, 'data', 'groups', 'groups.json'), JSON.stringify({ schemaVersion: 1, groups: [] }), 'utf8');
+    await writeFile(join(root, 'data', 'media', 'images', 'alerts', 'cartaz.png'), 'fake', 'utf8');
+
+    const paths = resolvePaths(root);
+    const groupStore = new GroupStore(paths);
+    await groupStore.addGroup({ jid: '120363@g.us', name: 'Turma' });
+
+    const calendarStore = new CalendarStore(paths);
+    await calendarStore.addEvent({
+      groupJid: '120363@g.us',
+      title: 'Aula com cartaz local',
+      startsAt: '2026-05-20T10:00:00+01:00',
+      message: 'Lembrete com imagem local',
+      alerts: '30m',
+      metadata: {
+        imagePath: 'data/media/images/alerts/cartaz.png',
+      },
+    });
+
+    const gateway = new MockWhatsAppGateway();
+    const scheduler = new AlertScheduler({ calendarStore, whatsappGateway: gateway, logger: silentLogger() });
+    await scheduler.tick(new Date('2026-05-20T09:30:00+01:00'));
+
+    assert.equal(gateway.sent[0].kind, 'image');
+    assert.equal(gateway.sent[0].imagePath, join(root, 'data', 'media', 'images', 'alerts', 'cartaz.png'));
+  } finally {
+    await rm(root, { recursive: true, force: true });
+  }
+});
+
 test('course calendar sends default EFA alert to enabled course groups', async () => {
   const root = await mkdtemp(join(tmpdir(), 'lume-agenda-course-'));
   try {

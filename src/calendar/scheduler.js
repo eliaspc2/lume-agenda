@@ -1,3 +1,5 @@
+import { isAbsolute, resolve } from 'node:path';
+
 export class AlertScheduler {
   constructor({ calendarStore, whatsappGateway, logger = console, maxAlertLatenessMinutes = 180 }) {
     this.calendarStore = calendarStore;
@@ -29,7 +31,7 @@ export class AlertScheduler {
           }
 
           const text = alert.text || event.message;
-          const image = imageForAlert(event, alert);
+          const image = resolveImagePath(this.calendarStore.paths.root, imageForAlert(event, alert));
           const idempotencyKey = `${alert.alertId}:${group.jid}`;
           const result = image && typeof this.whatsappGateway.sendImage === 'function'
             ? await this.whatsappGateway.sendImage({
@@ -82,4 +84,15 @@ function imageForAlert(event, alert) {
   }
 
   return null;
+}
+
+function resolveImagePath(rootPath, image) {
+  if (!image?.imagePath || isAbsolute(image.imagePath)) {
+    return image;
+  }
+
+  return {
+    ...image,
+    imagePath: resolve(rootPath, image.imagePath),
+  };
 }

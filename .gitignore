@@ -3,4 +3,13 @@ data/runtime/whatsapp-auth/
 data/runtime/*.json
 data/runtime/*.log
 data/runtime/*.pid
+data/media/images/**/*.jpg
+data/media/images/**/*.jpeg
+data/media/images/**/*.png
+data/media/images/**/*.webp
+data/media/images/**/*.gif
+data/media/images/**/*.avif
+data/media/images/tmp/*
+!data/media/images/**/.gitkeep
+!data/media/images/README.md
 .env

@@ -40,6 +40,12 @@ Prompts de grupos:
 
 - `data/groups/<group-jid>/prompt.md`
 
+Imagens para anexos WhatsApp:
+
+- `data/media/images/alerts/`
+- `data/media/images/groups/`
+- `data/media/images/tmp/`
+
 ## Regras de edição
 
 - Não apagar nem alterar eventos já enviados sem pedido explícito.
@@ -100,6 +106,48 @@ Se uma aula tiver link próprio, usar:
 ```
 
 O link próprio do evento tem prioridade sobre o link do curso.
+
+## Imagens em alertas WhatsApp
+
+A pasta canónica para imagens anexáveis é:
+
+```text
+data/media/images/
+```
+
+Organização esperada:
+
+- `data/media/images/alerts/`: imagens finais usadas por alertas agendados;
+- `data/media/images/groups/`: imagens específicas de um grupo/turma;
+- `data/media/images/tmp/`: imagens temporárias, rascunhos ou material ainda não validado.
+
+Os ficheiros de imagem (`.jpg`, `.jpeg`, `.png`, `.webp`, `.gif`, `.avif`) ficam ignorados por Git por defeito. Não commitar imagens reais sem pedido explícito. Manter apenas estrutura, README e metadados seguros.
+
+Para anexar imagem local a um evento, colocar o ficheiro numa destas pastas e referenciar em `metadata.imagePath` com caminho relativo ao repo:
+
+```json
+"metadata": {
+  "imagePath": "data/media/images/alerts/nome-da-imagem.png"
+}
+```
+
+Também é possível usar imagem remota:
+
+```json
+"metadata": {
+  "imageUrl": "https://example.com/imagem.png"
+}
+```
+
+Regras:
+
+- a mensagem do alerta é enviada como legenda da imagem;
+- preferir `imagePath` para material controlado pelo Lume;
+- usar nomes de ficheiro simples, em minúsculas, sem espaços, com data ou contexto quando fizer sentido;
+- verificar se a imagem pertence ao grupo/curso correto antes de anexar;
+- não reutilizar imagens de um grupo noutro sem confirmação;
+- não guardar imagens sensíveis, pessoais ou confidenciais nesta pasta sem pedido claro do admin;
+- se a imagem for temporária, deixar em `tmp/` e só mover para `alerts/` quando estiver pronta para envio.
 
 ## Equivalências de UC/UFCD
 
