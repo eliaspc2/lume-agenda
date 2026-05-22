@@ -60,6 +60,44 @@ async function handleRequest({ app, request, response }) {
     return;
   }
 
+  if (request.method === 'POST' && url.pathname === '/api/whatsapp-session') {
+    const body = await readJsonBody(request);
+    const action = String(body.action ?? '');
+    if (action === 'reconnect') {
+      await updateSettings(app, (settings) => {
+        settings.whatsapp ??= {};
+        settings.whatsapp.enabled = true;
+        app.config.settings.whatsapp.enabled = true;
+      });
+      await app.whatsappGateway.stop();
+      await app.whatsappGateway.start();
+      app.activityLog?.append('whatsapp.session_reconnect', {});
+      sendJson(response, 200, await buildStatus(app));
+      return;
+    }
+
+    if (action === 'reset-auth') {
+      await updateSettings(app, (settings) => {
+        settings.whatsapp ??= {};
+        settings.whatsapp.enabled = true;
+        app.config.settings.whatsapp.enabled = true;
+      });
+      if (typeof app.whatsappGateway.resetAuth !== 'function') {
+        sendJson(response, 400, { error: 'unsupported_gateway' });
+        return;
+      }
+      await app.whatsappGateway.resetAuth();
+      app.activityLog?.append('whatsapp.session_reset', {
+        authDir: app.whatsappGateway.getConnectionState?.().authDir ?? app.config.settings.whatsapp.authDir,
+      });
+      sendJson(response, 200, await buildStatus(app));
+      return;
+    }
+
+    sendJson(response, 400, { error: 'unknown_whatsapp_session_action' });
+    return;
+  }
+
   if (request.method === 'POST' && url.pathname === '/api/admin') {
     const body = await readJsonBody(request);
     const identifiers = String(body.identifiers ?? '').trim();
@@ -323,6 +361,7 @@ async function buildStatus(app) {
       selfJids: await app.whatsappGateway.getSelfJids(),
       logEventCount: activityEntries.length,
       logFilePath: app.activityLog?.filePath ?? null,
+      connection: app.whatsappGateway.getConnectionState?.() ?? null,
     },
     assistant: {
       llmEnabled: app.llm.enabled,
@@ -410,6 +449,8 @@ function renderPage() {
     .actions { display:flex; gap:8px; align-items:center; margin-top:10px; }
     .reply { margin-top:12px; padding:12px; background:#f5f8ff; border:1px solid #d9e6ff; border-radius:6px; white-space:pre-wrap; }
     .row-muted { color:var(--muted); font-size:12px; }
+    .qr-box { display:grid; gap:10px; justify-items:start; }
+    .qr-box img { width:220px; height:220px; border:1px solid var(--line); border-radius:6px; background:white; }
     .file-row { display:flex; align-items:center; justify-content:space-between; gap:8px; padding:6px 0; border-bottom:1px solid var(--line); }
     .file-row:last-child { border-bottom:0; }
     input[type=file] { width:100%; border:1px dashed var(--line); border-radius:6px; padding:8px; background:#fbfcfd; }
@@ -437,6 +478,17 @@ function renderPage() {
       <section>
         <h2>Estado</h2>
         <div class="body"><dl class="kv" id="statusBox"></dl></div>
+      </section>
+      <section>
+        <h2>WhatsApp</h2>
+        <div class="body">
+          <div id="whatsappBox"></div>
+          <div class="actions">
+            <button class="secondary" id="waReconnectBtn">Reiniciar ligação</button>
+            <button id="waResetBtn">Configurar / trocar WhatsApp</button>
+          </div>
+          <div id="waSessionState" class="row-muted" style="margin-top:8px"></div>
+        </div>
       </section>
       <section>
         <h2>Admin</h2>
@@ -525,11 +577,13 @@ function renderPage() {
         ['Agora', status.now],
         ['Projeto', status.root],
         ['WhatsApp', status.whatsapp.enabled ? 'ativo' : 'desativado'],
+        ['Estado WA', status.whatsapp.connection?.state || '-'],
         ['Self JIDs', status.whatsapp.selfJids.join('\\n') || '-'],
         ['Eventos log', String(status.whatsapp.logEventCount)],
         ['Ficheiro log', status.whatsapp.logFilePath || '-'],
         ['Tags', status.assistant.nameTags.join(', ')],
       ].map(([k, v]) => '<dt>' + escapeHtml(k) + '</dt><dd>' + escapeHtml(v) + '</dd>').join('');
+      renderWhatsAppSession(status.whatsapp);
       const adminEntries = status.admin.entries || status.admin.jids.map((jid) => ({ jid, name: null }));
       $('adminBox').innerHTML = adminEntries.map((entry) => '<div><code>' + escapeHtml(entry.jid) + '</code>'
         + (entry.name ? '<div class="row-muted">' + escapeHtml(entry.name) + '</div>' : '')
@@ -549,6 +603,19 @@ function renderPage() {
         + '<td><button class="switch ' + (group.authorized ? 'on' : 'off') + '" type="button" data-toggle="group-authorized" data-jid="' + escapeHtml(group.jid) + '" data-enabled="' + (group.authorized ? 'true' : 'false') + '" aria-pressed="' + (group.authorized ? 'true' : 'false') + '">Autorizado ' + (group.authorized ? 'on' : 'off') + '</button></td>'
         + '<td><button class="switch ' + (group.enabled === false ? 'off' : 'on') + '" type="button" data-toggle="group-enabled" data-jid="' + escapeHtml(group.jid) + '" data-enabled="' + (group.enabled === false ? 'false' : 'true') + '" aria-pressed="' + (group.enabled === false ? 'false' : 'true') + '">Ativo ' + (group.enabled === false ? 'off' : 'on') + '</button></td>'
         + '</tr>').join('');
+    }
+
+    function renderWhatsAppSession(whatsapp) {
+      const connection = whatsapp.connection || {};
+      const qr = connection.qrDataUrl
+        ? '<div class="qr-box"><img src="' + escapeHtml(connection.qrDataUrl) + '" alt="QR WhatsApp"><div class="row-muted">Abre WhatsApp no telemóvel, vai a Dispositivos ligados e lê este QR.</div></div>'
+        : '<div class="row-muted">Sem QR neste momento. Se queres trocar de conta, clica em “Configurar / trocar WhatsApp”.</div>';
+      $('whatsappBox').innerHTML = [
+        '<div><strong>Estado:</strong> ' + escapeHtml(connection.state || (whatsapp.enabled ? 'ativo' : 'desligado')) + '</div>',
+        '<div><strong>Ligado como:</strong><br>' + escapeHtml(whatsapp.selfJids.join('\\n') || '-') + '</div>',
+        connection.authDir ? '<div class="row-muted">Sessão: ' + escapeHtml(connection.authDir) + '</div>' : '',
+        qr,
+      ].filter(Boolean).join('');
     }
 
     async function toggle(target, enabled, jid, button) {
@@ -579,6 +646,23 @@ function renderPage() {
         $('adminState').textContent = 'Guardado';
       } finally {
         setTimeout(() => { $('adminState').textContent = ''; }, 2000);
+      }
+    }
+
+    async function updateWhatsAppSession(action) {
+      $('waSessionState').textContent = action === 'reset-auth' ? 'A preparar nova autenticação...' : 'A reiniciar ligação...';
+      try {
+        await json('/api/whatsapp-session', {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ action }),
+        });
+        await refresh();
+        $('waSessionState').textContent = action === 'reset-auth'
+          ? 'Se aparecer QR, lê no WhatsApp para emparelhar.'
+          : 'Ligação reiniciada.';
+      } finally {
+        setTimeout(() => { $('waSessionState').textContent = ''; }, 4000);
       }
     }
 
@@ -771,6 +855,12 @@ function renderPage() {
     $('refreshBtn').addEventListener('click', refresh);
     $('waState').addEventListener('click', (event) => toggle('whatsapp', $('waState').dataset.enabled !== 'true', null, event.currentTarget));
     $('llmState').addEventListener('click', (event) => toggle('llm', $('llmState').dataset.enabled !== 'true', null, event.currentTarget));
+    $('waReconnectBtn').addEventListener('click', () => updateWhatsAppSession('reconnect'));
+    $('waResetBtn').addEventListener('click', () => {
+      if (confirm('Isto vai desligar a sessão WhatsApp atual desta app e pedir um novo QR. Continuar?')) {
+        updateWhatsAppSession('reset-auth');
+      }
+    });
     $('groupsBody').addEventListener('click', (event) => {
       const button = event.target.closest('button[data-toggle]');
       if (button) {

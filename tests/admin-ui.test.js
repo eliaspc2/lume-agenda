@@ -39,6 +39,7 @@ test('admin UI serves status, activity log and admin chat', async () => {
   try {
     const html = await (await fetch(`${baseUrl}/`)).text();
     assert.match(html, /Lume Agenda/u);
+    assert.match(html, /Configurar \/ trocar WhatsApp/u);
     assert.match(html, /Falar com Codex/u);
     assert.match(html, /\/assets\/favicon-64\.png/u);
 
@@ -53,6 +54,7 @@ test('admin UI serves status, activity log and admin chat', async () => {
     assert.equal(status.groups[0].name, 'Turma');
     assert.equal(status.groups[0].authorized, true);
     assert.equal(status.assistant.llmEnabled, false);
+    assert.equal(status.whatsapp.connection.state, 'open');
 
     const logs = await (await fetch(`${baseUrl}/api/logs`)).json();
     assert.equal(logs.entries.some((entry) => entry.type === 'whatsapp.inbound' && entry.text === 'lume status'), true);
@@ -134,6 +136,15 @@ test('admin UI serves status, activity log and admin chat', async () => {
     })).json();
     assert.equal(whatsAppToggle.whatsapp.enabled, true);
     assert.equal(JSON.parse(await readFile(join(root, 'config', 'settings.json'), 'utf8')).whatsapp.enabled, true);
+
+    const waReset = await (await fetch(`${baseUrl}/api/whatsapp-session`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ action: 'reset-auth' }),
+    })).json();
+    assert.equal(waReset.whatsapp.enabled, true);
+    assert.equal(waReset.whatsapp.connection.state, 'qr');
+    assert.equal(waReset.whatsapp.connection.qrDataUrl, 'data:image/png;base64,mock');
 
     const authToggle = await (await fetch(`${baseUrl}/api/toggle`, {
       method: 'POST',

@@ -5,11 +5,27 @@ export class MockWhatsAppGateway {
     this.debugEvents = [];
     this.inboundListeners = new Set();
     this.selfJid = '351000000000@s.whatsapp.net';
+    this.connectionState = {
+      state: 'mock',
+      qr: null,
+      qrDataUrl: null,
+      lastDisconnectStatusCode: null,
+      updatedAt: null,
+      authDir: null,
+    };
   }
 
-  async start() {}
+  async start() {
+    this.connectionState = { ...this.connectionState, state: 'open', updatedAt: new Date().toISOString() };
+  }
 
-  async stop() {}
+  async stop() {
+    this.connectionState = { ...this.connectionState, state: 'stopped', updatedAt: new Date().toISOString() };
+  }
+
+  async resetAuth() {
+    this.connectionState = { ...this.connectionState, state: 'qr', qr: 'mock-qr', qrDataUrl: 'data:image/png;base64,mock', updatedAt: new Date().toISOString() };
+  }
 
   async sendText(input) {
     const result = {
@@ -53,5 +69,9 @@ export class MockWhatsAppGateway {
 
   async getSelfJids() {
     return [this.selfJid];
+  }
+
+  getConnectionState() {
+    return this.connectionState;
   }
 }

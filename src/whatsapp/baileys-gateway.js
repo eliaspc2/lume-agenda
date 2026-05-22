@@ -4,6 +4,7 @@ import {
   makeWASocket,
   useMultiFileAuthState,
 } from '@whiskeysockets/baileys';
+import { rm } from 'node:fs/promises';
 import QRCode from 'qrcode';
 
 export class BaileysGateway {
@@ -16,6 +17,11 @@ export class BaileysGateway {
     this.started = false;
     this.debugEvents = [];
     this.maxDebugEvents = 100;
+    this.connectionState = 'idle';
+    this.lastQr = null;
+    this.lastQrDataUrl = null;
+    this.lastDisconnectStatusCode = null;
+    this.lastUpdatedAt = null;
   }
 
   async start() {
@@ -31,6 +37,20 @@ export class BaileysGateway {
     this.started = false;
     this.socket?.end?.();
     this.socket = null;
+    this.connectionState = 'stopped';
+    this.lastUpdatedAt = new Date().toISOString();
+  }
+
+  async resetAuth() {
+    await this.stop();
+    await rm(this.authDir, { recursive: true, force: true });
+    this.selfJids = [];
+    this.lastQr = null;
+    this.lastQrDataUrl = null;
+    this.lastDisconnectStatusCode = null;
+    this.connectionState = 'auth_reset';
+    this.lastUpdatedAt = new Date().toISOString();
+    await this.start();
   }
 
   async sendText(input) {
@@ -85,7 +105,20 @@ export class BaileysGateway {
     return this.selfJids;
   }
 
+  getConnectionState() {
+    return {
+      state: this.connectionState,
+      qr: this.lastQr,
+      qrDataUrl: this.lastQrDataUrl,
+      lastDisconnectStatusCode: this.lastDisconnectStatusCode,
+      updatedAt: this.lastUpdatedAt,
+      authDir: this.authDir,
+    };
+  }
+
   async connect() {
+    this.connectionState = 'connecting';
+    this.lastUpdatedAt = new Date().toISOString();
     const { state, saveCreds } = await useMultiFileAuthState(this.authDir);
     const { version } = await fetchLatestBaileysVersion();
     const socket = makeWASocket({
@@ -99,17 +132,29 @@ export class BaileysGateway {
     socket.ev.on('creds.update', saveCreds);
     socket.ev.on('connection.update', async (update) => {
       if (update.qr) {
+        this.lastQr = update.qr;
+        this.lastQrDataUrl = await QRCode.toDataURL(update.qr);
+        this.connectionState = 'qr';
+        this.lastUpdatedAt = new Date().toISOString();
         this.logger.info(await QRCode.toString(update.qr, { type: 'terminal', small: true }));
       }
 
       if (update.connection === 'open') {
         this.selfJids = [socket.user?.id, socket.user?.lid].filter(Boolean).map(normaliseJid);
+        this.lastQr = null;
+        this.lastQrDataUrl = null;
+        this.lastDisconnectStatusCode = null;
+        this.connectionState = 'open';
+        this.lastUpdatedAt = new Date().toISOString();
         this.logger.info('[whatsapp] open');
       }
 
       if (update.connection === 'close') {
         const statusCode = update.lastDisconnect?.error?.output?.statusCode;
         const shouldReconnect = this.started && statusCode !== DisconnectReason.loggedOut;
+        this.lastDisconnectStatusCode = statusCode ?? null;
+        this.connectionState = statusCode === DisconnectReason.loggedOut ? 'logged_out' : 'closed';
+        this.lastUpdatedAt = new Date().toISOString();
         this.logger.warn('[whatsapp] closed', { statusCode, shouldReconnect });
 
         if (shouldReconnect) {
