@@ -8,7 +8,7 @@ import { startAdminUi } from '../src/admin/web-ui.js';
 import { createApp } from '../src/runtime/app.js';
 import { MockWhatsAppGateway } from '../src/whatsapp/mock-gateway.js';
 
-test('admin UI serves status, activity log and admin chat', async () => {
+test('admin UI serves status, activity log and direct Codex chat', async () => {
   const root = await createAdminUiFixture();
   const gateway = new MockWhatsAppGateway();
   const app = await createApp({ rootPath: root, gateway, logger: silentLogger() });
@@ -60,13 +60,6 @@ test('admin UI serves status, activity log and admin chat', async () => {
     const logs = await (await fetch(`${baseUrl}/api/logs`)).json();
     assert.equal(logs.entries.some((entry) => entry.type === 'whatsapp.inbound' && entry.text === 'lume status'), true);
     assert.equal(logs.entries.some((entry) => entry.type === 'assistant.decision' && entry.allowed === true), true);
-
-    const chat = await (await fetch(`${baseUrl}/api/chat`, {
-      method: 'POST',
-      headers: { 'content-type': 'application/json' },
-      body: JSON.stringify({ message: 'status' }),
-    })).json();
-    assert.match(chat.reply, /Lume Agenda ativo/u);
 
     const disabledCodex = await fetch(`${baseUrl}/api/codex-chat`, {
       method: 'POST',

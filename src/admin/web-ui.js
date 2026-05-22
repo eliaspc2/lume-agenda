@@ -114,21 +114,6 @@ async function handleRequest({ app, request, response }) {
     return;
   }
 
-  if (request.method === 'POST' && url.pathname === '/api/course') {
-    const body = await readJsonBody(request);
-    const courseId = String(body.courseId ?? '').trim().toUpperCase();
-    const name = String(body.name ?? '').trim();
-    if (!courseId || !name) {
-      sendJson(response, 400, { error: 'invalid_course' });
-      return;
-    }
-    const current = await app.courseStore.requireCourse(courseId);
-    const course = await app.courseStore.upsertCourse({ ...current, courseId, name });
-    app.activityLog?.append('course.updated', { courseId: course.courseId, name: course.name });
-    sendJson(response, 200, await buildStatus(app));
-    return;
-  }
-
   if (request.method === 'POST' && url.pathname === '/api/group') {
     const body = await readJsonBody(request);
     const jid = String(body.jid ?? '').trim();
@@ -149,26 +134,6 @@ async function handleRequest({ app, request, response }) {
     await writeJson(app.config.paths.groupsPath, groups);
     app.activityLog?.append('group.updated', { jid: group.jid, name: group.name, courseId: group.courseId });
     sendJson(response, 200, await buildStatus(app));
-    return;
-  }
-
-  if (request.method === 'POST' && url.pathname === '/api/chat') {
-    const body = await readJsonBody(request);
-    const message = String(body.message ?? '').trim();
-    if (!message) {
-      sendJson(response, 400, { error: 'empty_message' });
-      return;
-    }
-
-    const reply = await app.responder.buildAdminReply({
-      messageId: `admin-ui-${Date.now()}`,
-      chatJid: app.config.adminJids[0] ?? 'admin-ui@s.whatsapp.net',
-      participantJid: app.config.adminJids[0] ?? 'admin-ui@s.whatsapp.net',
-      fromMe: false,
-      text: message,
-      timestamp: new Date().toISOString(),
-    });
-    sendJson(response, 200, { reply: reply ?? '(sem resposta)' });
     return;
   }
 
@@ -564,7 +529,6 @@ function renderPage() {
     let newestFirst = false;
     let attachedFiles = [];
     let chatMessages = [];
-    let latestStatus = null;
     let latestLogs = [];
     let statusRefreshInFlight = false;
     let logRefreshInFlight = false;
@@ -573,11 +537,6 @@ function renderPage() {
       const response = await fetch(path, options);
       if (!response.ok) throw new Error(await response.text());
       return response.json();
-    }
-
-    function pill(element, ok, label) {
-      element.className = 'pill ' + (ok ? 'ok' : 'bad');
-      element.textContent = label;
     }
 
     function switchButton(element, on, label, title) {
@@ -621,7 +580,6 @@ function renderPage() {
     }
 
     function renderStatus(status, { groups = true, admin = true, statusBox = true, whatsapp = true, chrome = true } = {}) {
-      latestStatus = status;
       if (chrome) renderChromeStatus(status);
       if (statusBox) renderStatusBox(status);
       if (whatsapp) renderWhatsAppSession(status.whatsapp);
@@ -675,6 +633,11 @@ function renderPage() {
       await Promise.all([refreshStatus({ full }), refreshLogs()]);
     }
 
+    async function renderMutationResult(status) {
+      renderStatus(status, { groups: true, admin: true, statusBox: true, whatsapp: true, chrome: true });
+      await refreshLogs();
+    }
+
     function renderGroups(groups) {
       $('groupsBody').innerHTML = groups.map((group) => '<tr>'
         + '<td><input type="text" data-group-name="' + escapeHtml(group.jid) + '" value="' + escapeHtml(group.name) + '" aria-label="Nome do grupo"></td>'
@@ -706,8 +669,7 @@ function renderPage() {
           headers: { 'content-type': 'application/json' },
           body: JSON.stringify({ target, enabled, jid }),
         });
-        renderStatus(status, { groups: true, admin: true, statusBox: true, whatsapp: true, chrome: true });
-        await refreshLogs();
+        await renderMutationResult(status);
       } finally {
         if (button) button.disabled = false;
       }
@@ -723,8 +685,7 @@ function renderPage() {
           headers: { 'content-type': 'application/json' },
           body: JSON.stringify({ identifiers }),
         });
-        renderStatus(status, { groups: true, admin: true, statusBox: true, whatsapp: true, chrome: true });
-        await refreshLogs();
+        await renderMutationResult(status);
         $('adminState').textContent = 'Guardado';
       } finally {
         setTimeout(() => { $('adminState').textContent = ''; }, 2000);
@@ -739,8 +700,7 @@ function renderPage() {
           headers: { 'content-type': 'application/json' },
           body: JSON.stringify({ action }),
         });
-        renderStatus(status, { groups: true, admin: true, statusBox: true, whatsapp: true, chrome: true });
-        await refreshLogs();
+        await renderMutationResult(status);
         $('waSessionState').textContent = action === 'reset-auth'
           ? 'Se aparecer QR, lê no WhatsApp para emparelhar.'
           : 'Ligação reiniciada.';
@@ -759,8 +719,7 @@ function renderPage() {
           headers: { 'content-type': 'application/json' },
           body: JSON.stringify({ jid, name }),
         });
-        renderStatus(status, { groups: true, admin: true, statusBox: true, whatsapp: true, chrome: true });
-        await refreshLogs();
+        await renderMutationResult(status);
       } finally {
         if (button) button.disabled = false;
       }
@@ -853,11 +812,6 @@ function renderPage() {
       const groups = [...buckets.values()];
       if (newestFirst) groups.reverse();
       return groups.map(formatMessageFlow).join('\\n\\n' + '-'.repeat(72) + '\\n\\n');
-    }
-
-    function formatLogValue(value) {
-      if (typeof value === 'string') return value;
-      return JSON.stringify(value);
     }
 
     function formatMessageFlow(entries) {

@@ -8,7 +8,6 @@ import { MessageHistoryStore } from '../assistant/message-history-store.js';
 import { ApprovalRequestStore } from '../assistant/approval-request-store.js';
 import { RelationshipMemoryStore } from '../assistant/relationship-memory-store.js';
 import { shouldProcessInbound } from '../assistant/policy.js';
-import { loadResponseStyle } from '../assistant/response-style.js';
 import { loadAppConfig } from '../config/config.js';
 import { BaileysGateway } from '../whatsapp/baileys-gateway.js';
 import { MockWhatsAppGateway } from '../whatsapp/mock-gateway.js';
@@ -16,7 +15,6 @@ import { ActivityLog } from './activity-log.js';
 
 export async function createApp({ rootPath = process.cwd(), gateway = null, logger = console } = {}) {
   const config = await loadAppConfig(rootPath);
-  const responseStyle = await loadResponseStyle(config.paths);
   const groupStore = new GroupStore(config.paths);
   const courseStore = new CourseStore(config.paths);
   const calendarStore = new CalendarStore(config.paths);
@@ -129,7 +127,6 @@ export async function createApp({ rootPath = process.cwd(), gateway = null, logg
 
   return {
     config,
-    responseStyle,
     groupStore,
     courseStore,
     calendarStore,
