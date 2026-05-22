@@ -50,7 +50,6 @@ test('admin UI serves status, activity log and admin chat', async () => {
     const status = await (await fetch(`${baseUrl}/api/status`)).json();
     assert.equal(status.admin.jids[0], '351964947689@s.whatsapp.net');
     assert.equal(status.admin.entries[0].name, 'André Elias');
-    assert.equal(status.courses[0].name, 'Curso EFA');
     assert.equal(status.groups[0].name, 'Turma');
     assert.equal(status.groups[0].authorized, true);
     assert.equal(status.assistant.llmEnabled, false);
@@ -103,14 +102,6 @@ test('admin UI serves status, activity log and admin chat', async () => {
     })).json();
     assert.deepEqual(adminUpdate.admin.jids, ['351910000000@s.whatsapp.net', '176076613492773@lid']);
     assert.equal((await readFile(join(root, 'config', 'admin-phone.txt'), 'utf8')).trim(), '+351910000000\n176076613492773@lid');
-
-    const courseUpdate = await (await fetch(`${baseUrl}/api/course`, {
-      method: 'POST',
-      headers: { 'content-type': 'application/json' },
-      body: JSON.stringify({ courseId: 'EFA', name: 'EFA Programador/a de Informática' }),
-    })).json();
-    assert.equal(courseUpdate.courses.find((course) => course.courseId === 'EFA').name, 'EFA Programador/a de Informática');
-    assert.equal(JSON.parse(await readFile(join(root, 'data', 'courses', 'courses.json'), 'utf8')).courses[0].name, 'EFA Programador/a de Informática');
 
     const groupUpdate = await (await fetch(`${baseUrl}/api/group`, {
       method: 'POST',

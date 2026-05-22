@@ -442,7 +442,7 @@ function renderPage() {
     code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
     pre { white-space:pre-wrap; word-break:break-word; margin:0; padding:14px; max-height:520px; overflow:auto; background:#111827; color:#dbeafe; border-radius:0 0 8px 8px; font-size:12px; }
     textarea { width:100%; min-height:96px; resize:vertical; border:1px solid var(--line); border-radius:6px; padding:10px; font:inherit; }
-    input[type=text] { width:100%; border:1px solid var(--line); border-radius:6px; padding:7px 8px; font:inherit; background:white; }
+    input[type=text], select { width:100%; border:1px solid var(--line); border-radius:6px; padding:7px 8px; font:inherit; background:white; }
     button { border:1px solid #0d58b7; background:var(--accent); color:white; border-radius:6px; padding:8px 12px; font-weight:600; cursor:pointer; }
     button.compact { padding:6px 9px; }
     button.secondary { background:white; color:var(--text); border-color:var(--line); }
@@ -502,10 +502,6 @@ function renderPage() {
         </div>
       </section>
       <section>
-        <h2>Cursos</h2>
-        <div class="body" id="coursesBox"></div>
-      </section>
-      <section>
         <h2>Falar com Codex</h2>
         <div class="body">
           <textarea id="chatInput" placeholder="Escreve aqui diretamente ao Codex..."></textarea>
@@ -525,7 +521,7 @@ function renderPage() {
       <section>
         <h2>Grupos</h2>
         <div class="body" style="padding:0"><table>
-          <thead><tr><th>Nome</th><th>JID</th><th>Curso</th><th>Guardar</th><th>Autorizado</th><th>Ativo</th></tr></thead>
+          <thead><tr><th>Nome usado nas mensagens</th><th>JID</th><th>Calendário</th><th>Guardar</th><th>Autorizado</th><th>Ativo</th></tr></thead>
           <tbody id="groupsBody"></tbody>
         </table></div>
       </section>
@@ -589,20 +585,22 @@ function renderPage() {
         + (entry.name ? '<div class="row-muted">' + escapeHtml(entry.name) + '</div>' : '')
         + '</div>').join('') || '<span class="row-muted">Sem admin configurado</span>';
       $('adminInput').value = status.admin.jids.join('\\n');
-      $('coursesBox').innerHTML = status.courses.map((course) => '<div class="file-row">'
-        + '<code>' + escapeHtml(course.courseId) + '</code>'
-        + '<input type="text" data-course-name="' + escapeHtml(course.courseId) + '" value="' + escapeHtml(course.name) + '" aria-label="Nome do curso ' + escapeHtml(course.courseId) + '">'
-        + '<button class="secondary compact" type="button" data-save-course="' + escapeHtml(course.courseId) + '">Guardar</button>'
-        + '</div>').join('') || '<span class="row-muted">Sem cursos configurados</span>';
       $('groupsBody').innerHTML = status.groups.map((group) => '<tr>'
         + '<td><input type="text" data-group-name="' + escapeHtml(group.jid) + '" value="' + escapeHtml(group.name) + '" aria-label="Nome do grupo"></td>'
         + '<td><code>' + escapeHtml(group.jid) + '</code></td>'
-        + '<td><input type="text" data-group-course="' + escapeHtml(group.jid) + '" value="' + escapeHtml(group.courseId || '') + '" placeholder="EFA/CET" aria-label="Curso do grupo">'
-        + (group.courseName ? '<div class="row-muted">' + escapeHtml(group.courseName) + '</div>' : '') + '</td>'
+        + '<td>' + renderCourseSelect(group, status.courses) + '<div class="row-muted">Define que calendário alimenta este grupo.</div></td>'
         + '<td><button class="secondary compact" type="button" data-save-group="' + escapeHtml(group.jid) + '">Guardar</button></td>'
         + '<td><button class="switch ' + (group.authorized ? 'on' : 'off') + '" type="button" data-toggle="group-authorized" data-jid="' + escapeHtml(group.jid) + '" data-enabled="' + (group.authorized ? 'true' : 'false') + '" aria-pressed="' + (group.authorized ? 'true' : 'false') + '">Autorizado ' + (group.authorized ? 'on' : 'off') + '</button></td>'
         + '<td><button class="switch ' + (group.enabled === false ? 'off' : 'on') + '" type="button" data-toggle="group-enabled" data-jid="' + escapeHtml(group.jid) + '" data-enabled="' + (group.enabled === false ? 'false' : 'true') + '" aria-pressed="' + (group.enabled === false ? 'false' : 'true') + '">Ativo ' + (group.enabled === false ? 'off' : 'on') + '</button></td>'
         + '</tr>').join('');
+    }
+
+    function renderCourseSelect(group, courses) {
+      const options = ['<option value="">Sem calendário</option>'].concat(courses.map((course) => {
+        const selected = group.courseId === course.courseId ? ' selected' : '';
+        return '<option value="' + escapeHtml(course.courseId) + '"' + selected + '>' + escapeHtml(course.courseId) + '</option>';
+      }));
+      return '<select data-group-course="' + escapeHtml(group.jid) + '" aria-label="Calendário do grupo">' + options.join('') + '</select>';
     }
 
     function renderWhatsAppSession(whatsapp) {
@@ -663,23 +661,6 @@ function renderPage() {
           : 'Ligação reiniciada.';
       } finally {
         setTimeout(() => { $('waSessionState').textContent = ''; }, 4000);
-      }
-    }
-
-    async function saveCourse(courseId, button) {
-      const input = document.querySelector('[data-course-name="' + cssEscape(courseId) + '"]');
-      const name = input?.value.trim();
-      if (!courseId || !name) return;
-      if (button) button.disabled = true;
-      try {
-        await json('/api/course', {
-          method: 'POST',
-          headers: { 'content-type': 'application/json' },
-          body: JSON.stringify({ courseId, name }),
-        });
-        await refresh();
-      } finally {
-        if (button) button.disabled = false;
       }
     }
 
@@ -869,10 +850,6 @@ function renderPage() {
       }
       const saveButton = event.target.closest('button[data-save-group]');
       if (saveButton) saveGroup(saveButton.dataset.saveGroup, saveButton);
-    });
-    $('coursesBox').addEventListener('click', (event) => {
-      const button = event.target.closest('button[data-save-course]');
-      if (button) saveCourse(button.dataset.saveCourse, button);
     });
     $('logOrderBtn').addEventListener('click', () => {
       newestFirst = !newestFirst;

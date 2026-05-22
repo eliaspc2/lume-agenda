@@ -134,13 +134,17 @@ export class CalendarStore {
         for (const alert of event.alerts) {
           if (alert.status === 'pending' && Date.parse(alert.sendAt) <= now.getTime()) {
             for (const group of eventTargets) {
+              const targetCourseInfo = {
+                ...course,
+                name: group.name || course.name,
+              };
               due.push({
                 group,
                 course,
                 event,
                 alert: {
                   ...alert,
-                  text: buildStandardAlertText({ courseId: course.courseId, event, alert, courseUnits, courseInfo: course }),
+                  text: buildStandardAlertText({ courseId: course.courseId, event, alert, courseUnits, courseInfo: targetCourseInfo }),
                 },
               });
             }

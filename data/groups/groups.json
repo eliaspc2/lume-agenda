@@ -2,25 +2,12 @@
   "schemaVersion": 1,
   "groups": [
     {
-      "jid": "120363407930749323@g.us",
-      "name": "Animação Videojogos FMC 01",
-      "courseId": null,
-      "enabled": true,
-      "createdAt": "2026-05-17T16:42:08.004Z",
-      "updatedAt": "2026-05-17T17:15:42.975Z",
-      "description": "Desenvolver animação multimédia e Criar níveis e ambientes",
-      "subjects": [
-        "Desenvolver animação multimédia",
-        "Criar níveis e ambientes"
-      ]
-    },
-    {
       "jid": "120363407086801381@g.us",
       "name": "CET Cibersegurança",
       "courseId": "CET",
       "enabled": true,
       "createdAt": "2026-05-17T16:42:08.004Z",
-      "updatedAt": "2026-05-17T16:42:08.004Z"
+      "updatedAt": "2026-05-22T07:30:49.676Z"
     },
     {
       "jid": "120363402446203704@g.us",
@@ -28,7 +15,7 @@
       "courseId": "EFA",
       "enabled": true,
       "createdAt": "2026-05-17T16:42:08.004Z",
-      "updatedAt": "2026-05-17T16:42:08.004Z"
+      "updatedAt": "2026-05-22T07:30:53.197Z"
     },
     {
       "jid": "120363046242336098@g.us",
@@ -37,6 +24,19 @@
       "enabled": true,
       "createdAt": "2026-05-17T16:42:08.004Z",
       "updatedAt": "2026-05-17T16:42:08.004Z"
+    },
+    {
+      "jid": "120363407930749323@g.us",
+      "name": "Videojogos FMC 01",
+      "courseId": null,
+      "enabled": true,
+      "createdAt": "2026-05-17T16:42:08.004Z",
+      "updatedAt": "2026-05-22T07:30:44.269Z",
+      "description": "Desenvolver animação multimédia e Criar níveis e ambientes",
+      "subjects": [
+        "Desenvolver animação multimédia",
+        "Criar níveis e ambientes"
+      ]
     }
   ]
 }
