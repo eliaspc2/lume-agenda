@@ -457,6 +457,14 @@ function renderPage() {
     .actions { display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin-top:10px; }
     .reply { margin-top:12px; padding:12px; background:#f5f8ff; border:1px solid #d9e6ff; border-radius:6px; white-space:pre-wrap; }
     .row-muted { color:var(--muted); font-size:12px; }
+    .chat-thread { display:grid; gap:10px; min-height:150px; max-height:360px; overflow:auto; padding:12px; border:1px solid var(--line); border-radius:6px; background:#fbfcfd; }
+    .chat-empty { color:var(--muted); }
+    .chat-message { max-width:82%; padding:10px 12px; border:1px solid var(--line); border-radius:8px; white-space:pre-wrap; overflow-wrap:anywhere; }
+    .chat-message.user { justify-self:end; background:#eaf2ff; border-color:#cfe0ff; }
+    .chat-message.assistant { justify-self:start; background:white; }
+    .chat-message.system { justify-self:center; max-width:100%; padding:6px 9px; color:var(--muted); background:#f5f6f8; font-size:12px; }
+    .chat-composer { display:grid; grid-template-columns:1fr auto; gap:8px; align-items:end; margin-top:10px; }
+    .chat-composer textarea { min-height:76px; }
     .qr-box { display:grid; gap:10px; justify-items:start; }
     .qr-box img { width:220px; height:220px; border:1px solid var(--line); border-radius:6px; background:white; }
     .file-row { display:flex; align-items:center; justify-content:space-between; gap:8px; padding:6px 0; border-bottom:1px solid var(--line); }
@@ -509,21 +517,6 @@ function renderPage() {
           </div>
         </div>
       </section>
-      <section>
-        <h2>Falar com Codex</h2>
-        <div class="body">
-          <textarea id="chatInput" placeholder="Escreve aqui diretamente ao Codex..."></textarea>
-          <div class="actions">
-            <input id="fileInput" type="file" multiple>
-          </div>
-          <div id="fileList" class="row-muted"></div>
-          <div class="actions">
-            <button id="sendBtn">Enviar</button>
-            <span id="chatState" class="row-muted"></span>
-          </div>
-          <div id="chatReply" class="reply" hidden></div>
-        </div>
-      </section>
     </div>
     <div class="stack">
       <section>
@@ -532,6 +525,23 @@ function renderPage() {
           <thead><tr><th>Nome usado nas mensagens</th><th>JID</th><th>Calendário</th><th>Guardar</th><th>Autorizado</th><th>Ativo</th></tr></thead>
           <tbody id="groupsBody"></tbody>
         </table></div>
+      </section>
+      <section>
+        <h2>Falar com Codex</h2>
+        <div class="body">
+          <div id="chatThread" class="chat-thread">
+            <div class="chat-empty">Linha direta com o Codex para configurar envios, calendários, grupos e comportamento do Lume.</div>
+          </div>
+          <div class="actions">
+            <input id="fileInput" type="file" multiple>
+          </div>
+          <div id="fileList" class="row-muted"></div>
+          <div class="chat-composer">
+            <textarea id="chatInput" placeholder="Escreve aqui diretamente ao Codex..."></textarea>
+            <button id="sendBtn">Enviar</button>
+          </div>
+          <div id="chatState" class="row-muted" style="margin-top:8px"></div>
+        </div>
       </section>
       <section>
         <h2>Log de atividade</h2>
@@ -549,6 +559,7 @@ function renderPage() {
     const $ = (id) => document.getElementById(id);
     let newestFirst = false;
     let attachedFiles = [];
+    let chatMessages = [];
 
     async function json(path, options) {
       const response = await fetch(path, options);
@@ -698,19 +709,37 @@ function renderPage() {
     async function sendChat() {
       const message = $('chatInput').value.trim();
       if (!message && attachedFiles.length === 0) return;
+      const fileSummary = attachedFiles.length ? '\\n\\nFicheiros: ' + attachedFiles.map((file) => file.name).join(', ') : '';
+      appendChatMessage('user', (message || 'Usa os ficheiros anexados.') + fileSummary);
+      $('chatInput').value = '';
       $('chatState').textContent = 'A falar com Codex...';
-      $('chatReply').hidden = true;
+      appendChatMessage('system', 'Pedido recebido. A preparar contexto e a chamar Codex...');
       try {
         const result = await json('/api/codex-chat', {
           method: 'POST',
           headers: { 'content-type': 'application/json' },
           body: JSON.stringify({ message, files: attachedFiles }),
         });
-        $('chatReply').textContent = result.reply;
-        $('chatReply').hidden = false;
+        appendChatMessage('assistant', result.reply);
+        attachedFiles = [];
+        $('fileInput').value = '';
+        renderFiles();
       } finally {
         $('chatState').textContent = '';
       }
+    }
+
+    function appendChatMessage(role, text) {
+      chatMessages.push({ role, text });
+      if (chatMessages.length > 40) chatMessages = chatMessages.slice(-40);
+      renderChatThread();
+    }
+
+    function renderChatThread() {
+      $('chatThread').innerHTML = chatMessages.length
+        ? chatMessages.map((message) => '<div class="chat-message ' + escapeHtml(message.role) + '">' + escapeHtml(message.text) + '</div>').join('')
+        : '<div class="chat-empty">Linha direta com o Codex para configurar envios, calendários, grupos e comportamento do Lume.</div>';
+      $('chatThread').scrollTop = $('chatThread').scrollHeight;
     }
 
     async function handleFiles() {
@@ -775,7 +804,7 @@ function renderPage() {
       const first = entries[0];
       const inbound = entries.find((entry) => entry.type === 'whatsapp.inbound');
       const decision = entries.find((entry) => entry.type === 'assistant.decision');
-      const outbound = entries.find((entry) => entry.type === 'whatsapp.outbound');
+      const outbound = entries.find((entry) => entry.type === 'whatsapp.outbound' || entry.type === 'whatsapp.outbound_image');
       const llmRequests = entries.filter((entry) => entry.type === 'llm.request');
       const llmResponses = entries.filter((entry) => entry.type === 'llm.response');
       const replyBuilt = entries.find((entry) => entry.type === 'assistant.reply_built');
@@ -816,8 +845,11 @@ function renderPage() {
       }
 
       if (outbound) {
-        lines.push('Enviada para WhatsApp:');
+        lines.push(outbound.type === 'whatsapp.outbound_image' ? 'Imagem enviada para WhatsApp:' : 'Enviada para WhatsApp:');
         lines.push(indent(outbound.text || '(sem texto)', 2));
+        if (outbound.imagePath || outbound.imageUrl) {
+          lines.push(indent(outbound.imagePath || outbound.imageUrl, 2));
+        }
       }
 
       const other = entries.filter((entry) => ![
@@ -828,6 +860,7 @@ function renderPage() {
         'llm.fallback',
         'assistant.reply_built',
         'whatsapp.outbound',
+        'whatsapp.outbound_image',
       ].includes(entry.type));
       if (other.length) {
         lines.push('Outros eventos: ' + other.map((entry) => entry.type + '@' + new Date(entry.at).toLocaleTimeString('pt-PT')).join(', '));

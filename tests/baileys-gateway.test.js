@@ -1,5 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { mkdtemp, rm, writeFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 
 import { BaileysGateway } from '../src/whatsapp/baileys-gateway.js';
 
@@ -57,6 +60,36 @@ test('gateway ignores presence updates without a connected socket', async () => 
 
   await gateway.startTyping('351964947689@s.whatsapp.net');
   await gateway.stopTyping('351964947689@s.whatsapp.net');
+});
+
+test('gateway sends local image with caption', async () => {
+  const root = await mkdtemp(join(tmpdir(), 'lume-image-'));
+  try {
+    const imagePath = join(root, 'alert.png');
+    await writeFile(imagePath, Buffer.from([0x89, 0x50, 0x4e, 0x47]));
+    const calls = [];
+    const gateway = new BaileysGateway({ authDir: '/tmp/lume-agenda-unused', logger: silentLogger() });
+    gateway.socket = {
+      async sendMessage(chatJid, payload) {
+        calls.push({ chatJid, payload });
+        return { key: { id: 'img-1' } };
+      },
+    };
+
+    const result = await gateway.sendImage({
+      chatJid: '120363@g.us',
+      imagePath,
+      caption: 'Legenda',
+    });
+
+    assert.equal(result.messageId, 'img-1');
+    assert.equal(calls[0].chatJid, '120363@g.us');
+    assert.equal(calls[0].payload.caption, 'Legenda');
+    assert.equal(calls[0].payload.mimetype, 'image/png');
+    assert.ok(Buffer.isBuffer(calls[0].payload.image));
+  } finally {
+    await rm(root, { recursive: true, force: true });
+  }
 });
 
 function silentLogger() {

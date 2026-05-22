@@ -28,11 +28,21 @@ export class AlertScheduler {
             throw new Error('stale_alert_expired');
           }
 
-          const result = await this.whatsappGateway.sendText({
-            chatJid: group.jid,
-            text: alert.text || event.message,
-            idempotencyKey: `${alert.alertId}:${group.jid}`,
-          });
+          const text = alert.text || event.message;
+          const image = imageForAlert(event, alert);
+          const idempotencyKey = `${alert.alertId}:${group.jid}`;
+          const result = image && typeof this.whatsappGateway.sendImage === 'function'
+            ? await this.whatsappGateway.sendImage({
+              chatJid: group.jid,
+              caption: text,
+              idempotencyKey,
+              ...image,
+            })
+            : await this.whatsappGateway.sendText({
+              chatJid: group.jid,
+              text,
+              idempotencyKey,
+            });
           await this.calendarStore.markAlertSent(ownerId, event.eventId, alert.alertId, result, now, ownerType);
           sent += 1;
           this.logger.info?.('[scheduler] sent', { groupJid: group.jid, eventId: event.eventId, alertId: alert.alertId });
@@ -52,4 +62,24 @@ export class AlertScheduler {
   isStale(alert, now) {
     return now.getTime() - Date.parse(alert.sendAt) > this.maxAlertLatenessMs;
   }
+}
+
+function imageForAlert(event, alert) {
+  const imagePath = alert.imagePath ?? alert.metadata?.imagePath ?? event.metadata?.imagePath;
+  if (imagePath) {
+    return {
+      imagePath,
+      mimetype: alert.mimetype ?? alert.metadata?.mimetype ?? event.metadata?.imageMimeType ?? event.metadata?.mimetype,
+    };
+  }
+
+  const imageUrl = alert.imageUrl ?? alert.metadata?.imageUrl ?? event.metadata?.imageUrl;
+  if (imageUrl) {
+    return {
+      imageUrl,
+      mimetype: alert.mimetype ?? alert.metadata?.mimetype ?? event.metadata?.imageMimeType ?? event.metadata?.mimetype,
+    };
+  }
+
+  return null;
 }

@@ -60,6 +60,35 @@ export async function createApp({ rootPath = process.cwd(), gateway = null, logg
     });
     return result;
   };
+  if (typeof whatsappGateway.sendImage === 'function') {
+    const originalSendImage = whatsappGateway.sendImage.bind(whatsappGateway);
+    whatsappGateway.sendImage = async (input) => {
+      const result = await originalSendImage(input);
+      const text = input.caption ?? input.text ?? '';
+      await messageHistoryStore.record({
+        direction: 'outbound',
+        chatJid: input.chatJid,
+        messageId: result.messageId,
+        text,
+        timestamp: result.acceptedAt,
+        metadata: {
+          idempotencyKey: input.idempotencyKey ?? null,
+          mediaType: 'image',
+          imagePath: input.imagePath ?? null,
+          imageUrl: input.imageUrl ?? null,
+        },
+      });
+      activityLog.append('whatsapp.outbound_image', {
+        chatJid: input.chatJid,
+        messageId: result.messageId,
+        text,
+        imagePath: input.imagePath ?? null,
+        imageUrl: input.imageUrl ?? null,
+        idempotencyKey: input.idempotencyKey ?? null,
+      });
+      return result;
+    };
+  }
   const scheduler = new AlertScheduler({
     calendarStore,
     whatsappGateway,

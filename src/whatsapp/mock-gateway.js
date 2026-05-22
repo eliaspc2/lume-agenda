@@ -29,11 +29,29 @@ export class MockWhatsAppGateway {
 
   async sendText(input) {
     const result = {
+      kind: 'text',
       messageId: input.messageId ?? `mock_${this.sent.length + 1}`,
       chatJid: input.chatJid,
       acceptedAt: new Date().toISOString(),
       idempotencyKey: input.idempotencyKey,
       text: input.text,
+    };
+    this.sent.push(result);
+    return result;
+  }
+
+  async sendImage(input) {
+    const result = {
+      kind: 'image',
+      messageId: input.messageId ?? `mock_img_${this.sent.length + 1}`,
+      chatJid: input.chatJid,
+      acceptedAt: new Date().toISOString(),
+      idempotencyKey: input.idempotencyKey,
+      text: input.caption ?? input.text ?? '',
+      caption: input.caption ?? input.text ?? '',
+      imagePath: input.imagePath ?? null,
+      imageUrl: input.imageUrl ?? null,
+      mimetype: input.mimetype ?? null,
     };
     this.sent.push(result);
     return result;

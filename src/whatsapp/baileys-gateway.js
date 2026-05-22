@@ -4,7 +4,7 @@ import {
   makeWASocket,
   useMultiFileAuthState,
 } from '@whiskeysockets/baileys';
-import { rm } from 'node:fs/promises';
+import { readFile, rm } from 'node:fs/promises';
 import QRCode from 'qrcode';
 
 export class BaileysGateway {
@@ -69,6 +69,33 @@ export class BaileysGateway {
       chatJid: input.chatJid,
       acceptedAt: new Date().toISOString(),
       idempotencyKey: input.idempotencyKey,
+    };
+  }
+
+  async sendImage(input) {
+    if (!this.socket) {
+      throw new Error('WhatsApp socket is not connected.');
+    }
+
+    const image = input.imageUrl ? { url: input.imageUrl } : await readFile(input.imagePath);
+    const result = await this.socket.sendMessage(
+      input.chatJid,
+      {
+        image,
+        caption: input.caption ?? input.text ?? '',
+        mimetype: input.mimetype ?? guessImageMimeType(input.imagePath ?? input.imageUrl),
+      },
+      input.messageId ? { messageId: input.messageId } : undefined,
+    );
+
+    return {
+      messageId: result?.key?.id ?? input.messageId ?? `wa_img_${Date.now()}`,
+      chatJid: input.chatJid,
+      acceptedAt: new Date().toISOString(),
+      idempotencyKey: input.idempotencyKey,
+      imagePath: input.imagePath ?? null,
+      imageUrl: input.imageUrl ?? null,
+      caption: input.caption ?? input.text ?? '',
     };
   }
 
@@ -273,4 +300,18 @@ function toDebugJson(value) {
     }
     return item;
   }));
+}
+
+function guessImageMimeType(value) {
+  const lower = String(value ?? '').toLowerCase();
+  if (lower.endsWith('.png')) {
+    return 'image/png';
+  }
+  if (lower.endsWith('.webp')) {
+    return 'image/webp';
+  }
+  if (lower.endsWith('.gif')) {
+    return 'image/gif';
+  }
+  return 'image/jpeg';
 }
