@@ -1,5 +1,5 @@
 import { groupCalendarPath, groupPromptPath } from '../config/paths.js';
-import { readJson, readText, writeJson, writeText } from '../storage/json-store.js';
+import { readJson, writeJson, writeText } from '../storage/json-store.js';
 
 const EMPTY_GROUPS = {
   schemaVersion: 1,
@@ -68,10 +68,6 @@ export class GroupStore {
     await this.requireGroup(groupJid);
     await writeText(groupPromptPath(this.paths, groupJid), content);
     return { groupJid, promptPath: groupPromptPath(this.paths, groupJid) };
-  }
-
-  async readPrompt(groupJid) {
-    return readText(groupPromptPath(this.paths, groupJid), '');
   }
 
   async readGroups() {
