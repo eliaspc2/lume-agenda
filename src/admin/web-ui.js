@@ -32,6 +32,11 @@ export function startAdminUi(app, { logger = console } = {}) {
 async function handleRequest({ app, request, response }) {
   const url = new URL(request.url, 'http://localhost');
 
+  if (request.method === 'POST' && !isTrustedJsonPost(request)) {
+    sendJson(response, 403, { error: 'forbidden_origin_or_content_type' });
+    return;
+  }
+
   if (request.method === 'GET' && url.pathname === '/') {
     sendHtml(response, renderPage());
     return;
@@ -182,6 +187,24 @@ function normalizeUploadedFiles(input) {
     size: Number.isFinite(file.size) ? file.size : 0,
     text: String(file.text ?? '').slice(0, 1_000_000),
   }));
+}
+
+function isTrustedJsonPost(request) {
+  const contentType = String(request.headers['content-type'] ?? '').toLowerCase();
+  if (!contentType.startsWith('application/json')) {
+    return false;
+  }
+
+  const origin = request.headers.origin;
+  if (!origin) {
+    return true;
+  }
+
+  try {
+    return new URL(origin).host === request.headers.host;
+  } catch {
+    return false;
+  }
 }
 
 function buildDirectCodexPrompt({ app, message, files }) {

@@ -65,6 +65,13 @@ test('admin UI serves status, activity log and direct Codex chat', async () => {
     assert.equal(logs.entries.some((entry) => entry.type === 'whatsapp.inbound' && entry.text === 'lume status'), true);
     assert.equal(logs.entries.some((entry) => entry.type === 'assistant.decision' && entry.allowed === true), true);
 
+    const crossOriginPost = await fetch(`${baseUrl}/api/toggle`, {
+      method: 'POST',
+      headers: { 'content-type': 'text/plain', origin: 'https://evil.example' },
+      body: JSON.stringify({ target: 'llm', enabled: true }),
+    });
+    assert.equal(crossOriginPost.status, 403);
+
     const disabledCodex = await fetch(`${baseUrl}/api/codex-chat`, {
       method: 'POST',
       headers: { 'content-type': 'application/json' },
