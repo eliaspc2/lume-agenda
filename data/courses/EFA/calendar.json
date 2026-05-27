@@ -935,6 +935,69 @@
       ]
     },
     {
+      "eventId": "evt-ba193d89-f663-4bc9-8a62-f1603484d871",
+      "groupJid": null,
+      "courseId": "EFA",
+      "targetGroupJids": [
+        "120363402446203704@g.us"
+      ],
+      "title": "PRA",
+      "startsAt": "2026-06-01T09:00:00.000Z",
+      "message": "EFA - PRA em 01/06/2026 às 10:00.",
+      "status": "active",
+      "createdAt": "2026-05-20T18:44:23.181Z",
+      "updatedAt": "2026-05-20T18:44:23.181Z",
+      "metadata": {
+        "source": "Cronograma EFA 1ª Edição Programador.pdf",
+        "originalGroupJid": "120363402446203704@g.us",
+        "originalGroupLabel": "EFA Programador/a de Informática",
+        "weekId": "2026-W23",
+        "kind": "pra",
+        "durationMinutes": 60,
+        "notes": ""
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-ba193d89-f663-4bc9-8a62-f1603484d871-efa-day-before-20h",
+          "sendAt": "2026-05-31T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Amanhã, 01/06/2026, há PRA às 10:00.",
+          "rule": "20:00 no dia anterior",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-day-before-20h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-ba193d89-f663-4bc9-8a62-f1603484d871-efa-30-min-before",
+          "sendAt": "2026-06-01T08:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Daqui a 30 min: PRA às 10:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        }
+      ]
+    },
+    {
       "eventId": "evt-aab6384c-78f3-40c1-94db-33ef9a37c60b",
       "groupJid": null,
       "courseId": "EFA",
@@ -1263,69 +1326,6 @@
       ]
     },
     {
-      "eventId": "evt-ba193d89-f663-4bc9-8a62-f1603484d871",
-      "groupJid": null,
-      "courseId": "EFA",
-      "targetGroupJids": [
-        "120363402446203704@g.us"
-      ],
-      "title": "PRA",
-      "startsAt": "2026-06-08T10:00:00.000Z",
-      "message": "EFA - PRA em 08/06/2026 às 11:00.",
-      "status": "active",
-      "createdAt": "2026-05-20T18:44:23.181Z",
-      "updatedAt": "2026-05-20T18:44:23.181Z",
-      "metadata": {
-        "source": "Cronograma EFA 1ª Edição Programador.pdf",
-        "originalGroupJid": "120363402446203704@g.us",
-        "originalGroupLabel": "EFA Programador/a de Informática",
-        "weekId": "2026-W24",
-        "kind": "pra",
-        "durationMinutes": 60,
-        "notes": ""
-      },
-      "alerts": [
-        {
-          "alertId": "job-evt-ba193d89-f663-4bc9-8a62-f1603484d871-efa-day-before-20h",
-          "sendAt": "2026-06-07T19:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "text": "EFA - Amanhã, 08/06/2026, há PRA às 11:00.",
-          "rule": "20:00 no dia anterior",
-          "metadata": {
-            "source": "Cronograma EFA 1ª Edição Programador.pdf",
-            "originalStatus": "pending",
-            "preparedAt": null,
-            "attempts": 0,
-            "ruleId": "efa-day-before-20h",
-            "ruleType": "fixed_local_time"
-          }
-        },
-        {
-          "alertId": "job-evt-ba193d89-f663-4bc9-8a62-f1603484d871-efa-30-min-before",
-          "sendAt": "2026-06-08T09:30:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "text": "EFA - Daqui a 30 min: PRA às 11:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
-          "rule": "30 min antes",
-          "metadata": {
-            "source": "Cronograma EFA 1ª Edição Programador.pdf",
-            "originalStatus": "pending",
-            "preparedAt": null,
-            "attempts": 0,
-            "ruleId": "efa-30-min-before",
-            "ruleType": "relative_before_event"
-          }
-        }
-      ]
-    },
-    {
       "eventId": "evt-a35997a4-f767-42dc-a796-00ebc29414ab",
       "groupJid": null,
       "courseId": "EFA",
@@ -1403,6 +1403,69 @@
             "attempts": 0,
             "ruleId": "efa-24h-after",
             "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-23cf0b42-0afe-4093-87e8-3b577e3f9640",
+      "groupJid": null,
+      "courseId": "EFA",
+      "targetGroupJids": [
+        "120363402446203704@g.us"
+      ],
+      "title": "PRA",
+      "startsAt": "2026-06-09T08:00:00.000Z",
+      "message": "EFA - PRA em 09/06/2026 às 09:00.",
+      "status": "active",
+      "createdAt": "2026-05-20T18:44:23.192Z",
+      "updatedAt": "2026-05-20T18:44:23.192Z",
+      "metadata": {
+        "source": "Cronograma EFA 1ª Edição Programador.pdf",
+        "originalGroupJid": "120363402446203704@g.us",
+        "originalGroupLabel": "EFA Programador/a de Informática",
+        "weekId": "2026-W24",
+        "kind": "pra",
+        "durationMinutes": 60,
+        "notes": ""
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-23cf0b42-0afe-4093-87e8-3b577e3f9640-efa-day-before-20h",
+          "sendAt": "2026-06-08T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Amanhã, 09/06/2026, há PRA às 09:00.",
+          "rule": "20:00 no dia anterior",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-day-before-20h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-23cf0b42-0afe-4093-87e8-3b577e3f9640-efa-30-min-before",
+          "sendAt": "2026-06-09T07:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "EFA - Daqui a 30 min: PRA às 09:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma EFA 1ª Edição Programador.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "efa-30-min-before",
+            "ruleType": "relative_before_event"
           }
         }
       ]
@@ -2316,69 +2379,6 @@
       ]
     },
     {
-      "eventId": "evt-23cf0b42-0afe-4093-87e8-3b577e3f9640",
-      "groupJid": null,
-      "courseId": "EFA",
-      "targetGroupJids": [
-        "120363402446203704@g.us"
-      ],
-      "title": "PRA",
-      "startsAt": "2026-06-29T09:00:00.000Z",
-      "message": "EFA - PRA em 29/06/2026 às 10:00.",
-      "status": "active",
-      "createdAt": "2026-05-20T18:44:23.192Z",
-      "updatedAt": "2026-05-20T18:44:23.192Z",
-      "metadata": {
-        "source": "Cronograma EFA 1ª Edição Programador.pdf",
-        "originalGroupJid": "120363402446203704@g.us",
-        "originalGroupLabel": "EFA Programador/a de Informática",
-        "weekId": "2026-W27",
-        "kind": "pra",
-        "durationMinutes": 60,
-        "notes": ""
-      },
-      "alerts": [
-        {
-          "alertId": "job-evt-23cf0b42-0afe-4093-87e8-3b577e3f9640-efa-day-before-20h",
-          "sendAt": "2026-06-28T19:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "text": "EFA - Amanhã, 29/06/2026, há PRA às 10:00.",
-          "rule": "20:00 no dia anterior",
-          "metadata": {
-            "source": "Cronograma EFA 1ª Edição Programador.pdf",
-            "originalStatus": "pending",
-            "preparedAt": null,
-            "attempts": 0,
-            "ruleId": "efa-day-before-20h",
-            "ruleType": "fixed_local_time"
-          }
-        },
-        {
-          "alertId": "job-evt-23cf0b42-0afe-4093-87e8-3b577e3f9640-efa-30-min-before",
-          "sendAt": "2026-06-29T08:30:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "text": "EFA - Daqui a 30 min: PRA às 10:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
-          "rule": "30 min antes",
-          "metadata": {
-            "source": "Cronograma EFA 1ª Edição Programador.pdf",
-            "originalStatus": "pending",
-            "preparedAt": null,
-            "attempts": 0,
-            "ruleId": "efa-30-min-before",
-            "ruleType": "relative_before_event"
-          }
-        }
-      ]
-    },
-    {
       "eventId": "evt-c377f69c-0cfd-4713-896c-359cdc893154",
       "groupJid": null,
       "courseId": "EFA",
@@ -2638,8 +2638,8 @@
         "120363402446203704@g.us"
       ],
       "title": "PRA",
-      "startsAt": "2026-07-02T09:00:00.000Z",
-      "message": "EFA - PRA em 02/07/2026 às 10:00.",
+      "startsAt": "2026-07-02T08:00:00.000Z",
+      "message": "EFA - PRA em 02/07/2026 às 09:00.",
       "status": "active",
       "createdAt": "2026-05-20T18:46:06.384Z",
       "updatedAt": "2026-05-20T18:46:06.384Z",
@@ -2661,7 +2661,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "EFA - Amanhã, 02/07/2026, há PRA às 10:00.",
+          "text": "EFA - Amanhã, 02/07/2026, há PRA às 09:00.",
           "rule": "20:00 no dia anterior",
           "metadata": {
             "source": "Cronograma EFA 1ª Edição Programador.pdf",
@@ -2674,13 +2674,13 @@
         },
         {
           "alertId": "job-evt-a1432c6c-b282-418f-ab89-94024b9c3a78-efa-30-min-before",
-          "sendAt": "2026-07-02T08:30:00.000Z",
+          "sendAt": "2026-07-02T07:30:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "EFA - Daqui a 30 min: PRA às 10:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
+          "text": "EFA - Daqui a 30 min: PRA às 09:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma EFA 1ª Edição Programador.pdf",
@@ -2701,8 +2701,8 @@
         "120363402446203704@g.us"
       ],
       "title": "PRA",
-      "startsAt": "2026-07-22T09:00:00.000Z",
-      "message": "EFA - PRA em 22/07/2026 às 10:00.",
+      "startsAt": "2026-07-22T08:00:00.000Z",
+      "message": "EFA - PRA em 22/07/2026 às 09:00.",
       "status": "active",
       "createdAt": "2026-05-20T18:46:06.384Z",
       "updatedAt": "2026-05-20T18:46:06.384Z",
@@ -2724,7 +2724,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "EFA - Amanhã, 22/07/2026, há PRA às 10:00.",
+          "text": "EFA - Amanhã, 22/07/2026, há PRA às 09:00.",
           "rule": "20:00 no dia anterior",
           "metadata": {
             "source": "Cronograma EFA 1ª Edição Programador.pdf",
@@ -2737,13 +2737,13 @@
         },
         {
           "alertId": "job-evt-3b1f4627-634b-489a-b3d6-eda191377fc4-efa-30-min-before",
-          "sendAt": "2026-07-22T08:30:00.000Z",
+          "sendAt": "2026-07-22T07:30:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "EFA - Daqui a 30 min: PRA às 10:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
+          "text": "EFA - Daqui a 30 min: PRA às 09:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma EFA 1ª Edição Programador.pdf",
@@ -2764,8 +2764,8 @@
         "120363402446203704@g.us"
       ],
       "title": "PRA",
-      "startsAt": "2026-08-05T09:00:00.000Z",
-      "message": "EFA - PRA em 05/08/2026 às 10:00.",
+      "startsAt": "2026-08-05T08:00:00.000Z",
+      "message": "EFA - PRA em 05/08/2026 às 09:00.",
       "status": "active",
       "createdAt": "2026-05-20T18:46:06.384Z",
       "updatedAt": "2026-05-20T18:46:06.384Z",
@@ -2787,7 +2787,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "EFA - Amanhã, 05/08/2026, há PRA às 10:00.",
+          "text": "EFA - Amanhã, 05/08/2026, há PRA às 09:00.",
           "rule": "20:00 no dia anterior",
           "metadata": {
             "source": "Cronograma EFA 1ª Edição Programador.pdf",
@@ -2800,13 +2800,13 @@
         },
         {
           "alertId": "job-evt-e8703f5c-5a67-44a9-a101-06cc68e670a5-efa-30-min-before",
-          "sendAt": "2026-08-05T08:30:00.000Z",
+          "sendAt": "2026-08-05T07:30:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "EFA - Daqui a 30 min: PRA às 10:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
+          "text": "EFA - Daqui a 30 min: PRA às 09:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma EFA 1ª Edição Programador.pdf",
@@ -2827,8 +2827,8 @@
         "120363402446203704@g.us"
       ],
       "title": "PRA",
-      "startsAt": "2026-08-26T09:00:00.000Z",
-      "message": "EFA - PRA em 26/08/2026 às 10:00.",
+      "startsAt": "2026-08-26T08:00:00.000Z",
+      "message": "EFA - PRA em 26/08/2026 às 09:00.",
       "status": "active",
       "createdAt": "2026-05-20T18:46:06.384Z",
       "updatedAt": "2026-05-20T18:46:06.384Z",
@@ -2850,7 +2850,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "EFA - Amanhã, 26/08/2026, há PRA às 10:00.",
+          "text": "EFA - Amanhã, 26/08/2026, há PRA às 09:00.",
           "rule": "20:00 no dia anterior",
           "metadata": {
             "source": "Cronograma EFA 1ª Edição Programador.pdf",
@@ -2863,13 +2863,13 @@
         },
         {
           "alertId": "job-evt-ab008969-a52a-499e-8fa9-05a2f66e1822-efa-30-min-before",
-          "sendAt": "2026-08-26T08:30:00.000Z",
+          "sendAt": "2026-08-26T07:30:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "EFA - Daqui a 30 min: PRA às 10:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
+          "text": "EFA - Daqui a 30 min: PRA às 09:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma EFA 1ª Edição Programador.pdf",
