@@ -75,6 +75,44 @@ test('app logs ignored private messages from non-admin senders', async () => {
   )), true);
 });
 
+test('authorized group messages are read with online/offline presence even when ignored', async () => {
+  const root = await createRuntimeFixture();
+  const gateway = new MockWhatsAppGateway();
+  const app = await createApp({
+    rootPath: root,
+    gateway,
+    logger: silentLogger(),
+    presenceOfflineDelayMsProvider: () => 0,
+    sleep: async () => {},
+  });
+  const key = { id: 'msg-group-passive', remoteJid: '120363@g.us', participant: '351920000000@s.whatsapp.net', fromMe: false };
+
+  await app.start();
+  await gateway.emitInbound({
+    messageId: 'msg-group-passive',
+    key,
+    chatJid: '120363@g.us',
+    groupJid: '120363@g.us',
+    participantJid: '351920000000@s.whatsapp.net',
+    fromMe: false,
+    text: 'alguém tem o link da aula?',
+    timestamp: '2026-05-18T12:00:00.000Z',
+  });
+
+  assert.deepEqual(gateway.presence, [
+    { chatJid: null, type: 'available' },
+    { chatJid: null, type: 'unavailable' },
+  ]);
+  assert.deepEqual(gateway.read, [key]);
+  assert.equal(gateway.sent.length, 0);
+  assert.equal(app.activityLog.list().some((entry) => (
+    entry.type === 'assistant.decision'
+    && entry.allowed === false
+    && entry.reason === 'group_requires_tag_or_reply'
+  )), true);
+  assert.equal(app.activityLog.list().some((entry) => entry.type === 'whatsapp.read' && entry.hasKey === true), true);
+});
+
 test('group edit requests are sent to admin for approval by WhatsApp', async () => {
   const root = await createRuntimeFixture();
   const gateway = new MockWhatsAppGateway();

@@ -27,6 +27,65 @@ async function runGatewayAction(action, logger, label, details) {
   }
 }
 
+async function setOnlineAndRead({ whatsappGateway, logger, activityLog, message }) {
+  const onlineResult = await runGatewayAction(
+    () => whatsappGateway.setOnline?.(),
+    logger,
+    'set online',
+    { chatJid: message.chatJid, messageId: message.messageId },
+  );
+  activityLog.append('whatsapp.presence', {
+    chatJid: message.chatJid,
+    messageId: message.messageId,
+    state: 'available',
+    ok: onlineResult.ok,
+    error: onlineResult.error ?? null,
+  });
+  const readResult = await runGatewayAction(
+    () => whatsappGateway.markRead?.(message.key),
+    logger,
+    'mark read',
+    { chatJid: message.chatJid, messageId: message.messageId },
+  );
+  activityLog.append('whatsapp.read', {
+    chatJid: message.chatJid,
+    messageId: message.messageId,
+    hasKey: Boolean(message.key?.id && message.key?.remoteJid),
+    ok: readResult.ok,
+    error: readResult.error ?? null,
+  });
+}
+
+async function setOfflineAfterDelay({
+  whatsappGateway,
+  logger,
+  activityLog,
+  message,
+  presenceOfflineDelayMsProvider,
+  sleep,
+}) {
+  const offlineDelayMs = Math.max(0, Number(presenceOfflineDelayMsProvider?.() ?? 0));
+  activityLog.append('whatsapp.presence_delay', {
+    chatJid: message.chatJid,
+    messageId: message.messageId,
+    offlineDelayMs,
+  });
+  await sleep(offlineDelayMs);
+  const offlineResult = await runGatewayAction(
+    () => whatsappGateway.setOffline?.(),
+    logger,
+    'set offline',
+    { chatJid: message.chatJid, messageId: message.messageId },
+  );
+  activityLog.append('whatsapp.presence', {
+    chatJid: message.chatJid,
+    messageId: message.messageId,
+    state: 'unavailable',
+    ok: offlineResult.ok,
+    error: offlineResult.error ?? null,
+  });
+}
+
 export async function createApp({
   rootPath = process.cwd(),
   gateway = null,
@@ -228,6 +287,17 @@ export async function createApp({
         });
 
         if (!decision.allowed) {
+          if (decision.reason === 'group_requires_tag_or_reply') {
+            await setOnlineAndRead({ whatsappGateway, logger, activityLog, message });
+            await setOfflineAfterDelay({
+              whatsappGateway,
+              logger,
+              activityLog,
+              message,
+              presenceOfflineDelayMsProvider,
+              sleep,
+            });
+          }
           logger.info?.('[assistant] ignored', {
             reason: decision.reason,
             chatJid: message.chatJid,
@@ -236,32 +306,7 @@ export async function createApp({
           return;
         }
 
-        const onlineResult = await runGatewayAction(
-          () => whatsappGateway.setOnline?.(),
-          logger,
-          'set online',
-          { chatJid: message.chatJid, messageId: message.messageId },
-        );
-        activityLog.append('whatsapp.presence', {
-          chatJid: message.chatJid,
-          messageId: message.messageId,
-          state: 'available',
-          ok: onlineResult.ok,
-          error: onlineResult.error ?? null,
-        });
-        const readResult = await runGatewayAction(
-          () => whatsappGateway.markRead?.(message.key),
-          logger,
-          'mark read',
-          { chatJid: message.chatJid, messageId: message.messageId },
-        );
-        activityLog.append('whatsapp.read', {
-          chatJid: message.chatJid,
-          messageId: message.messageId,
-          hasKey: Boolean(message.key?.id && message.key?.remoteJid),
-          ok: readResult.ok,
-          error: readResult.error ?? null,
-        });
+        await setOnlineAndRead({ whatsappGateway, logger, activityLog, message });
         const typingResult = await runGatewayAction(
           () => whatsappGateway.startTyping?.(message.chatJid),
           logger,
@@ -304,25 +349,13 @@ export async function createApp({
             ok: pausedResult.ok,
             error: pausedResult.error ?? null,
           });
-          const offlineDelayMs = Math.max(0, Number(presenceOfflineDelayMsProvider?.() ?? 0));
-          activityLog.append('whatsapp.presence_delay', {
-            chatJid: message.chatJid,
-            messageId: message.messageId,
-            offlineDelayMs,
-          });
-          await sleep(offlineDelayMs);
-          const offlineResult = await runGatewayAction(
-            () => whatsappGateway.setOffline?.(),
+          await setOfflineAfterDelay({
+            whatsappGateway,
             logger,
-            'set offline',
-            { chatJid: message.chatJid, messageId: message.messageId },
-          );
-          activityLog.append('whatsapp.presence', {
-            chatJid: message.chatJid,
-            messageId: message.messageId,
-            state: 'unavailable',
-            ok: offlineResult.ok,
-            error: offlineResult.error ?? null,
+            activityLog,
+            message,
+            presenceOfflineDelayMsProvider,
+            sleep,
           });
         }
       });
