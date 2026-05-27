@@ -323,7 +323,7 @@
       "message": "Lembrete: VC1 UC00602 em 27/05/26, 21:00.",
       "status": "active",
       "createdAt": "2026-05-27T20:00:00.000Z",
-      "updatedAt": "2026-05-17T16:42:08.066Z",
+      "updatedAt": "2026-05-27T12:59:14.263Z",
       "metadata": {
         "migratedFrom": "lume-hub",
         "originalGroupJid": "120363407086801381@g.us",
@@ -331,7 +331,8 @@
         "weekId": "2026-W22",
         "kind": "generic",
         "durationMinutes": 60,
-        "notes": ""
+        "notes": "",
+        "meetUrl": "https://meet.google.com/rmq-seyw-rbt"
       },
       "alerts": [
         {
@@ -361,7 +362,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET - Daqui a 30 min: VC1 - UC 00602 - Modelar bases de dados relacionais às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET - Daqui a 30 min: VC1 - UC 00602 - Modelar bases de dados relacionais às 21:00.\nLink: https://meet.google.com/rmq-seyw-rbt",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "lume-hub",
@@ -369,7 +370,8 @@
             "preparedAt": null,
             "attempts": 0,
             "ruleId": "cet-30-min-before",
-            "ruleType": "relative_before_event"
+            "ruleType": "relative_before_event",
+            "meetUrl": "https://meet.google.com/rmq-seyw-rbt"
           }
         },
         {
