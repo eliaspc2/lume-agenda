@@ -36,7 +36,7 @@ test('gateway ignores incomplete message keys when marking as read', async () =>
   await gateway.markRead(null);
 });
 
-test('gateway sends composing and paused presence updates', async () => {
+test('gateway sends online, composing, paused and offline presence updates', async () => {
   const calls = [];
   const gateway = new BaileysGateway({ authDir: '/tmp/lume-agenda-unused', logger: silentLogger() });
 
@@ -46,20 +46,26 @@ test('gateway sends composing and paused presence updates', async () => {
     },
   };
 
+  await gateway.setOnline();
   await gateway.startTyping('351964947689@s.whatsapp.net');
   await gateway.stopTyping('351964947689@s.whatsapp.net');
+  await gateway.setOffline();
 
   assert.deepEqual(calls, [
+    { type: 'available', chatJid: undefined },
     { type: 'composing', chatJid: '351964947689@s.whatsapp.net' },
     { type: 'paused', chatJid: '351964947689@s.whatsapp.net' },
+    { type: 'unavailable', chatJid: undefined },
   ]);
 });
 
 test('gateway ignores presence updates without a connected socket', async () => {
   const gateway = new BaileysGateway({ authDir: '/tmp/lume-agenda-unused', logger: silentLogger() });
 
+  await gateway.setOnline();
   await gateway.startTyping('351964947689@s.whatsapp.net');
   await gateway.stopTyping('351964947689@s.whatsapp.net');
+  await gateway.setOffline();
 });
 
 test('gateway sends local image with caption', async () => {

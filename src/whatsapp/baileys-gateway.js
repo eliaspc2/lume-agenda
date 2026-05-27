@@ -107,6 +107,14 @@ export class BaileysGateway {
     await this.socket.readMessages([key]);
   }
 
+  async setOnline() {
+    await this.sendPresence('available');
+  }
+
+  async setOffline() {
+    await this.sendPresence('unavailable');
+  }
+
   async startTyping(chatJid) {
     await this.sendPresence('composing', chatJid);
   }
@@ -115,8 +123,12 @@ export class BaileysGateway {
     await this.sendPresence('paused', chatJid);
   }
 
-  async sendPresence(type, chatJid) {
-    if (!this.socket?.sendPresenceUpdate || !chatJid) {
+  async sendPresence(type, chatJid = undefined) {
+    if (!this.socket?.sendPresenceUpdate) {
+      return;
+    }
+
+    if (!chatJid && type !== 'available' && type !== 'unavailable') {
       return;
     }
 
@@ -153,6 +165,7 @@ export class BaileysGateway {
       version,
       printQRInTerminal: false,
       browser: ['Lume Agenda', 'Chrome', '1.0.0'],
+      markOnlineOnConnect: false,
     });
     this.socket = socket;
 
@@ -202,14 +215,6 @@ export class BaileysGateway {
           continue;
         }
 
-        void this.markRead(raw.key).catch((error) => {
-          this.logger.warn?.('[whatsapp] mark read failed', {
-            chatJid: normalized.chatJid,
-            messageId: normalized.messageId,
-            error: error instanceof Error ? error.message : String(error),
-          });
-        });
-
         for (const listener of this.inboundListeners) {
           void listener(normalized);
         }
@@ -251,6 +256,7 @@ function normalizeInbound(raw) {
 
   return {
     messageId,
+    key: raw.key,
     chatJid: normaliseJid(chatJid),
     participantJid: normaliseJid(raw.key?.participant ?? chatJid),
     groupJid: isGroup ? normaliseJid(chatJid) : undefined,

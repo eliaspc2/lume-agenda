@@ -10,11 +10,19 @@ import { MockWhatsAppGateway } from '../src/whatsapp/mock-gateway.js';
 test('app shows typing presence while building an accepted reply', async () => {
   const root = await createRuntimeFixture();
   const gateway = new MockWhatsAppGateway();
-  const app = await createApp({ rootPath: root, gateway, logger: silentLogger() });
+  const app = await createApp({
+    rootPath: root,
+    gateway,
+    logger: silentLogger(),
+    presenceOfflineDelayMsProvider: () => 0,
+    sleep: async () => {},
+  });
+  const key = { id: 'msg-1', remoteJid: '351964947689@s.whatsapp.net', fromMe: false };
 
   await app.start();
   await gateway.emitInbound({
     messageId: 'msg-1',
+    key,
     chatJid: '351964947689@s.whatsapp.net',
     participantJid: '351964947689@s.whatsapp.net',
     fromMe: false,
@@ -23,12 +31,16 @@ test('app shows typing presence while building an accepted reply', async () => {
   });
 
   assert.deepEqual(gateway.presence, [
+    { chatJid: null, type: 'available' },
     { chatJid: '351964947689@s.whatsapp.net', type: 'composing' },
     { chatJid: '351964947689@s.whatsapp.net', type: 'paused' },
+    { chatJid: null, type: 'unavailable' },
   ]);
+  assert.deepEqual(gateway.read, [key]);
   assert.equal(gateway.sent.length, 1);
   assert.equal(app.activityLog.list().some((entry) => entry.type === 'whatsapp.inbound' && entry.text === 'status'), true);
   assert.equal(app.activityLog.list().some((entry) => entry.type === 'assistant.decision' && entry.allowed === true), true);
+  assert.equal(app.activityLog.list().some((entry) => entry.type === 'whatsapp.read' && entry.hasKey === true), true);
   assert.equal(app.activityLog.list().some((entry) => entry.type === 'whatsapp.outbound'), true);
 
   await app.activityLog.writeQueue;
@@ -66,7 +78,13 @@ test('app logs ignored private messages from non-admin senders', async () => {
 test('group edit requests are sent to admin for approval by WhatsApp', async () => {
   const root = await createRuntimeFixture();
   const gateway = new MockWhatsAppGateway();
-  const app = await createApp({ rootPath: root, gateway, logger: silentLogger() });
+  const app = await createApp({
+    rootPath: root,
+    gateway,
+    logger: silentLogger(),
+    presenceOfflineDelayMsProvider: () => 0,
+    sleep: async () => {},
+  });
 
   await app.start();
   await gateway.emitInbound({

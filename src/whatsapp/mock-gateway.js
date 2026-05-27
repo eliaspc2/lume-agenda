@@ -2,6 +2,7 @@ export class MockWhatsAppGateway {
   constructor() {
     this.sent = [];
     this.presence = [];
+    this.read = [];
     this.debugEvents = [];
     this.inboundListeners = new Set();
     this.selfJid = '351000000000@s.whatsapp.net';
@@ -55,6 +56,20 @@ export class MockWhatsAppGateway {
     };
     this.sent.push(result);
     return result;
+  }
+
+  async markRead(key) {
+    if (key?.id && key?.remoteJid) {
+      this.read.push(key);
+    }
+  }
+
+  async setOnline() {
+    this.presence.push({ chatJid: null, type: 'available' });
+  }
+
+  async setOffline() {
+    this.presence.push({ chatJid: null, type: 'unavailable' });
   }
 
   async startTyping(chatJid) {
