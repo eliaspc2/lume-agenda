@@ -1020,12 +1020,12 @@
       "targetGroupJids": [
         "120363407086801381@g.us"
       ],
-      "title": "VC4 UC00606",
+      "title": "VC3 UC00606",
       "startsAt": "2026-06-16T19:00:00.000Z",
-      "message": "CET - VC4 - UC 00606 - Desenvolver programas em linguagem estruturada em 16/06/2026 às 20:00.",
+      "message": "CET - VC3 - UC 00606 - Desenvolver programas em linguagem estruturada em 16/06/2026 às 20:00.",
       "status": "active",
       "createdAt": "2026-05-20T18:50:59.250Z",
-      "updatedAt": "2026-05-20T18:50:59.250Z",
+      "updatedAt": "2026-06-09T08:03:25.151Z",
       "metadata": {
         "migratedFrom": "cronograma-tec3-vc-abr-junho-v2",
         "originalGroupJid": "120363407086801381@g.us",
@@ -1033,7 +1033,9 @@
         "weekId": "2026-W25",
         "kind": "generic",
         "durationMinutes": 60,
-        "notes": "Extraído do Cronograma TEC3_VC_abr a junho V2.pdf"
+        "notes": "Extraído do Cronograma TEC3_VC_abr a junho V2.pdf",
+        "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+        "correctedFromNewCronograma": true
       },
       "alerts": [
         {
@@ -1044,7 +1046,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET - Hoje, 16/06/2026, há VC4 - UC 00606 - Desenvolver programas em linguagem estruturada às 20:00.",
+          "text": "CET - Hoje, 16/06/2026, há VC3 - UC 00606 - Desenvolver programas em linguagem estruturada às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "migratedFrom": "cronograma-tec3-vc-abr-junho-v2",
@@ -1063,7 +1065,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET - Daqui a 30 min: VC4 - UC 00606 - Desenvolver programas em linguagem estruturada às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET - Daqui a 30 min: VC3 - UC 00606 - Desenvolver programas em linguagem estruturada às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "cronograma-tec3-vc-abr-junho-v2",
@@ -1082,7 +1084,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET - Já passaram 24h do final da aula VC4 - UC 00606 - Desenvolver programas em linguagem estruturada. O teste já deveria estar feito.",
+          "text": "CET - Já passaram 24h do final da aula VC3 - UC 00606 - Desenvolver programas em linguagem estruturada. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "cronograma-tec3-vc-abr-junho-v2",
@@ -1266,12 +1268,12 @@
       "targetGroupJids": [
         "120363407086801381@g.us"
       ],
-      "title": "VC5 UC00606",
+      "title": "VC4 UC00606",
       "startsAt": "2026-06-23T19:00:00.000Z",
-      "message": "CET - VC5 - UC 00606 - Desenvolver programas em linguagem estruturada em 23/06/2026 às 20:00.",
+      "message": "CET - VC4 - UC 00606 - Desenvolver programas em linguagem estruturada em 23/06/2026 às 20:00.",
       "status": "active",
       "createdAt": "2026-05-20T18:50:59.250Z",
-      "updatedAt": "2026-05-20T18:50:59.250Z",
+      "updatedAt": "2026-06-09T08:03:25.151Z",
       "metadata": {
         "migratedFrom": "cronograma-tec3-vc-abr-junho-v2",
         "originalGroupJid": "120363407086801381@g.us",
@@ -1279,7 +1281,9 @@
         "weekId": "2026-W26",
         "kind": "generic",
         "durationMinutes": 60,
-        "notes": "Extraído do Cronograma TEC3_VC_abr a junho V2.pdf"
+        "notes": "Extraído do Cronograma TEC3_VC_abr a junho V2.pdf",
+        "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+        "correctedFromNewCronograma": true
       },
       "alerts": [
         {
@@ -1290,7 +1294,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET - Hoje, 23/06/2026, há VC5 - UC 00606 - Desenvolver programas em linguagem estruturada às 20:00.",
+          "text": "CET - Hoje, 23/06/2026, há VC4 - UC 00606 - Desenvolver programas em linguagem estruturada às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "migratedFrom": "cronograma-tec3-vc-abr-junho-v2",
@@ -1309,7 +1313,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET - Daqui a 30 min: VC5 - UC 00606 - Desenvolver programas em linguagem estruturada às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET - Daqui a 30 min: VC4 - UC 00606 - Desenvolver programas em linguagem estruturada às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "migratedFrom": "cronograma-tec3-vc-abr-junho-v2",
@@ -1328,7 +1332,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET - Já passaram 24h do final da aula VC5 - UC 00606 - Desenvolver programas em linguagem estruturada. O teste já deveria estar feito.",
+          "text": "CET - Já passaram 24h do final da aula VC4 - UC 00606 - Desenvolver programas em linguagem estruturada. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "cronograma-tec3-vc-abr-junho-v2",
@@ -1496,6 +1500,2724 @@
           "rule": "24h depois",
           "metadata": {
             "migratedFrom": "cronograma-tec3-vc-abr-junho-v2",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-2014840b-5f48-44e3-9190-934ae6607e3d",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC2 UC00633",
+      "startsAt": "2026-07-01T19:00:00.000Z",
+      "message": "CET - VC2 - UC 00633 - Instalar e parametrizar SO de servidor em 01/07/2026 às 20:00.",
+      "status": "active",
+      "createdAt": "2026-06-09T08:03:25.151Z",
+      "updatedAt": "2026-06-09T08:03:25.151Z",
+      "metadata": {
+        "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W27",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Extraído do Cronograma TEC3_VC_junho a set V2.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-2014840b-5f48-44e3-9190-934ae6607e3d-cet-same-day-17h",
+          "sendAt": "2026-07-01T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Hoje, 01/07/2026, há VC2 - UC 00633 - Instalar e parametrizar SO de servidor às 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-2014840b-5f48-44e3-9190-934ae6607e3d-cet-30-min-before",
+          "sendAt": "2026-07-01T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Daqui a 30 min: VC2 - UC 00633 - Instalar e parametrizar SO de servidor às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-2014840b-5f48-44e3-9190-934ae6607e3d-cet-24h-after",
+          "sendAt": "2026-07-02T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Já passaram 24h do final da aula VC2 - UC 00633 - Instalar e parametrizar SO de servidor. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-8d1cf98e-0985-4dc8-9cf0-047bd076bf0c",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC5 UC00606",
+      "startsAt": "2026-07-02T19:00:00.000Z",
+      "message": "CET - VC5 - UC 00606 - Desenvolver programas em linguagem estruturada em 02/07/2026 às 20:00.",
+      "status": "active",
+      "createdAt": "2026-06-09T08:03:25.151Z",
+      "updatedAt": "2026-06-09T08:03:25.151Z",
+      "metadata": {
+        "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W27",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Extraído do Cronograma TEC3_VC_junho a set V2.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-8d1cf98e-0985-4dc8-9cf0-047bd076bf0c-cet-same-day-17h",
+          "sendAt": "2026-07-02T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Hoje, 02/07/2026, há VC5 - UC 00606 - Desenvolver programas em linguagem estruturada às 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-8d1cf98e-0985-4dc8-9cf0-047bd076bf0c-cet-30-min-before",
+          "sendAt": "2026-07-02T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Daqui a 30 min: VC5 - UC 00606 - Desenvolver programas em linguagem estruturada às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-8d1cf98e-0985-4dc8-9cf0-047bd076bf0c-cet-24h-after",
+          "sendAt": "2026-07-03T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Já passaram 24h do final da aula VC5 - UC 00606 - Desenvolver programas em linguagem estruturada. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-2244f043-69c0-446d-a76b-2b999853b17a",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC0 UC01481",
+      "startsAt": "2026-07-06T19:00:00.000Z",
+      "message": "CET - VC0 - UC 01481 - Desenvolver scripts de cibersegurança em 06/07/2026 às 20:00.",
+      "status": "active",
+      "createdAt": "2026-06-09T08:03:25.151Z",
+      "updatedAt": "2026-06-09T08:03:25.151Z",
+      "metadata": {
+        "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W28",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Extraído do Cronograma TEC3_VC_junho a set V2.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-2244f043-69c0-446d-a76b-2b999853b17a-cet-same-day-17h",
+          "sendAt": "2026-07-06T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Hoje, 06/07/2026, há VC0 - UC 01481 - Desenvolver scripts de cibersegurança às 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-2244f043-69c0-446d-a76b-2b999853b17a-cet-30-min-before",
+          "sendAt": "2026-07-06T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Daqui a 30 min: VC0 - UC 01481 - Desenvolver scripts de cibersegurança às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-9ffce63b-798f-4b97-8759-339bbe04bcb6",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC3 UC00633",
+      "startsAt": "2026-07-08T19:00:00.000Z",
+      "message": "CET - VC3 - UC 00633 - Instalar e parametrizar SO de servidor em 08/07/2026 às 20:00.",
+      "status": "active",
+      "createdAt": "2026-06-09T08:03:25.151Z",
+      "updatedAt": "2026-06-09T08:03:25.151Z",
+      "metadata": {
+        "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W28",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Extraído do Cronograma TEC3_VC_junho a set V2.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-9ffce63b-798f-4b97-8759-339bbe04bcb6-cet-same-day-17h",
+          "sendAt": "2026-07-08T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Hoje, 08/07/2026, há VC3 - UC 00633 - Instalar e parametrizar SO de servidor às 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-9ffce63b-798f-4b97-8759-339bbe04bcb6-cet-30-min-before",
+          "sendAt": "2026-07-08T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Daqui a 30 min: VC3 - UC 00633 - Instalar e parametrizar SO de servidor às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-9ffce63b-798f-4b97-8759-339bbe04bcb6-cet-24h-after",
+          "sendAt": "2026-07-09T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Já passaram 24h do final da aula VC3 - UC 00633 - Instalar e parametrizar SO de servidor. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-73836c9d-9f10-4865-a5b6-12f30e9bad1f",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC0 UC00635",
+      "startsAt": "2026-07-09T19:00:00.000Z",
+      "message": "CET - VC0 - UC 00635 - Configurar serviços de rede em 09/07/2026 às 20:00.",
+      "status": "active",
+      "createdAt": "2026-06-09T08:03:25.151Z",
+      "updatedAt": "2026-06-09T08:03:25.151Z",
+      "metadata": {
+        "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W28",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Extraído do Cronograma TEC3_VC_junho a set V2.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-73836c9d-9f10-4865-a5b6-12f30e9bad1f-cet-same-day-17h",
+          "sendAt": "2026-07-09T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Hoje, 09/07/2026, há VC0 - UC 00635 - Configurar serviços de rede às 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-73836c9d-9f10-4865-a5b6-12f30e9bad1f-cet-30-min-before",
+          "sendAt": "2026-07-09T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Daqui a 30 min: VC0 - UC 00635 - Configurar serviços de rede às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-502dfde7-1bfe-4374-a1c2-1095ad57379e",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC0 UC01482",
+      "startsAt": "2026-07-13T19:00:00.000Z",
+      "message": "CET - VC0 - UC 01482 - Programar scripts de logs em 13/07/2026 às 20:00.",
+      "status": "active",
+      "createdAt": "2026-06-09T08:03:25.151Z",
+      "updatedAt": "2026-06-09T08:03:25.151Z",
+      "metadata": {
+        "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W29",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Extraído do Cronograma TEC3_VC_junho a set V2.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-502dfde7-1bfe-4374-a1c2-1095ad57379e-cet-same-day-17h",
+          "sendAt": "2026-07-13T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Hoje, 13/07/2026, há VC0 - UC 01482 - Programar scripts de logs às 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-502dfde7-1bfe-4374-a1c2-1095ad57379e-cet-30-min-before",
+          "sendAt": "2026-07-13T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Daqui a 30 min: VC0 - UC 01482 - Programar scripts de logs às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-5d1596a7-f42a-4617-947c-f806c2f6ed41",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC4 UC00633",
+      "startsAt": "2026-07-15T19:00:00.000Z",
+      "message": "CET - VC4 - UC 00633 - Instalar e parametrizar SO de servidor em 15/07/2026 às 20:00.",
+      "status": "active",
+      "createdAt": "2026-06-09T08:03:25.151Z",
+      "updatedAt": "2026-06-09T08:03:25.151Z",
+      "metadata": {
+        "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W29",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Extraído do Cronograma TEC3_VC_junho a set V2.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-5d1596a7-f42a-4617-947c-f806c2f6ed41-cet-same-day-17h",
+          "sendAt": "2026-07-15T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Hoje, 15/07/2026, há VC4 - UC 00633 - Instalar e parametrizar SO de servidor às 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-5d1596a7-f42a-4617-947c-f806c2f6ed41-cet-30-min-before",
+          "sendAt": "2026-07-15T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Daqui a 30 min: VC4 - UC 00633 - Instalar e parametrizar SO de servidor às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-5d1596a7-f42a-4617-947c-f806c2f6ed41-cet-24h-after",
+          "sendAt": "2026-07-16T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Já passaram 24h do final da aula VC4 - UC 00633 - Instalar e parametrizar SO de servidor. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-c4a72245-4274-4873-ba73-add77d9e13b3",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC1 UC00635",
+      "startsAt": "2026-07-16T19:00:00.000Z",
+      "message": "CET - VC1 - UC 00635 - Configurar serviços de rede em 16/07/2026 às 20:00.",
+      "status": "active",
+      "createdAt": "2026-06-09T08:03:25.151Z",
+      "updatedAt": "2026-06-09T08:03:25.151Z",
+      "metadata": {
+        "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W29",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Extraído do Cronograma TEC3_VC_junho a set V2.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-c4a72245-4274-4873-ba73-add77d9e13b3-cet-same-day-17h",
+          "sendAt": "2026-07-16T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Hoje, 16/07/2026, há VC1 - UC 00635 - Configurar serviços de rede às 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-c4a72245-4274-4873-ba73-add77d9e13b3-cet-30-min-before",
+          "sendAt": "2026-07-16T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Daqui a 30 min: VC1 - UC 00635 - Configurar serviços de rede às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-c4a72245-4274-4873-ba73-add77d9e13b3-cet-24h-after",
+          "sendAt": "2026-07-17T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Já passaram 24h do final da aula VC1 - UC 00635 - Configurar serviços de rede. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-e7262ea5-315d-4240-89b9-7cb4baeb1fa8",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC0 UC00034",
+      "startsAt": "2026-07-20T19:00:00.000Z",
+      "message": "CET - VC0 - UC 00034 - Trabalhar em equipa em 20/07/2026 às 20:00.",
+      "status": "active",
+      "createdAt": "2026-06-09T08:03:25.151Z",
+      "updatedAt": "2026-06-09T08:03:25.151Z",
+      "metadata": {
+        "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W30",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Extraído do Cronograma TEC3_VC_junho a set V2.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-e7262ea5-315d-4240-89b9-7cb4baeb1fa8-cet-same-day-17h",
+          "sendAt": "2026-07-20T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Hoje, 20/07/2026, há VC0 - UC 00034 - Trabalhar em equipa às 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-e7262ea5-315d-4240-89b9-7cb4baeb1fa8-cet-30-min-before",
+          "sendAt": "2026-07-20T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Daqui a 30 min: VC0 - UC 00034 - Trabalhar em equipa às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-1392039d-ebda-495a-830f-e5df59d29e75",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC5 UC00633",
+      "startsAt": "2026-07-22T19:00:00.000Z",
+      "message": "CET - VC5 - UC 00633 - Instalar e parametrizar SO de servidor em 22/07/2026 às 20:00.",
+      "status": "active",
+      "createdAt": "2026-06-09T08:03:25.151Z",
+      "updatedAt": "2026-06-09T08:03:25.151Z",
+      "metadata": {
+        "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W30",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Extraído do Cronograma TEC3_VC_junho a set V2.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-1392039d-ebda-495a-830f-e5df59d29e75-cet-same-day-17h",
+          "sendAt": "2026-07-22T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Hoje, 22/07/2026, há VC5 - UC 00633 - Instalar e parametrizar SO de servidor às 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-1392039d-ebda-495a-830f-e5df59d29e75-cet-30-min-before",
+          "sendAt": "2026-07-22T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Daqui a 30 min: VC5 - UC 00633 - Instalar e parametrizar SO de servidor às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-1392039d-ebda-495a-830f-e5df59d29e75-cet-24h-after",
+          "sendAt": "2026-07-23T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Já passaram 24h do final da aula VC5 - UC 00633 - Instalar e parametrizar SO de servidor. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-ed10b49c-ba8b-471c-bfa9-6c8687dcf6e9",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC2 UC00635",
+      "startsAt": "2026-07-23T19:00:00.000Z",
+      "message": "CET - VC2 - UC 00635 - Configurar serviços de rede em 23/07/2026 às 20:00.",
+      "status": "active",
+      "createdAt": "2026-06-09T08:03:25.151Z",
+      "updatedAt": "2026-06-09T08:03:25.151Z",
+      "metadata": {
+        "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W30",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Extraído do Cronograma TEC3_VC_junho a set V2.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-ed10b49c-ba8b-471c-bfa9-6c8687dcf6e9-cet-same-day-17h",
+          "sendAt": "2026-07-23T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Hoje, 23/07/2026, há VC2 - UC 00635 - Configurar serviços de rede às 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-ed10b49c-ba8b-471c-bfa9-6c8687dcf6e9-cet-30-min-before",
+          "sendAt": "2026-07-23T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Daqui a 30 min: VC2 - UC 00635 - Configurar serviços de rede às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-ed10b49c-ba8b-471c-bfa9-6c8687dcf6e9-cet-24h-after",
+          "sendAt": "2026-07-24T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Já passaram 24h do final da aula VC2 - UC 00635 - Configurar serviços de rede. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-ead1f12c-03e7-4d07-945d-ad1ee9193ce1",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC1 UC01481",
+      "startsAt": "2026-07-27T19:00:00.000Z",
+      "message": "CET - VC1 - UC 01481 - Desenvolver scripts de cibersegurança em 27/07/2026 às 20:00.",
+      "status": "active",
+      "createdAt": "2026-06-09T08:03:25.151Z",
+      "updatedAt": "2026-06-09T08:03:25.151Z",
+      "metadata": {
+        "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W31",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Extraído do Cronograma TEC3_VC_junho a set V2.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-ead1f12c-03e7-4d07-945d-ad1ee9193ce1-cet-same-day-17h",
+          "sendAt": "2026-07-27T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Hoje, 27/07/2026, há VC1 - UC 01481 - Desenvolver scripts de cibersegurança às 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-ead1f12c-03e7-4d07-945d-ad1ee9193ce1-cet-30-min-before",
+          "sendAt": "2026-07-27T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Daqui a 30 min: VC1 - UC 01481 - Desenvolver scripts de cibersegurança às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-ead1f12c-03e7-4d07-945d-ad1ee9193ce1-cet-24h-after",
+          "sendAt": "2026-07-28T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Já passaram 24h do final da aula VC1 - UC 01481 - Desenvolver scripts de cibersegurança. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-24ba212a-0391-47ce-8101-29c70ee1d1df",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC1 UC00034",
+      "startsAt": "2026-07-28T19:00:00.000Z",
+      "message": "CET - VC1 - UC 00034 - Trabalhar em equipa em 28/07/2026 às 20:00.",
+      "status": "active",
+      "createdAt": "2026-06-09T08:03:25.151Z",
+      "updatedAt": "2026-06-09T08:03:25.151Z",
+      "metadata": {
+        "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W31",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Extraído do Cronograma TEC3_VC_junho a set V2.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-24ba212a-0391-47ce-8101-29c70ee1d1df-cet-same-day-17h",
+          "sendAt": "2026-07-28T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Hoje, 28/07/2026, há VC1 - UC 00034 - Trabalhar em equipa às 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-24ba212a-0391-47ce-8101-29c70ee1d1df-cet-30-min-before",
+          "sendAt": "2026-07-28T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Daqui a 30 min: VC1 - UC 00034 - Trabalhar em equipa às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-24ba212a-0391-47ce-8101-29c70ee1d1df-cet-24h-after",
+          "sendAt": "2026-07-29T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Já passaram 24h do final da aula VC1 - UC 00034 - Trabalhar em equipa. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-002a3ffb-0423-4428-a996-22dcde94efe1",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC6 UC00633",
+      "startsAt": "2026-07-29T19:00:00.000Z",
+      "message": "CET - VC6 - UC 00633 - Instalar e parametrizar SO de servidor em 29/07/2026 às 20:00.",
+      "status": "active",
+      "createdAt": "2026-06-09T08:03:25.151Z",
+      "updatedAt": "2026-06-09T08:03:25.151Z",
+      "metadata": {
+        "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W31",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Extraído do Cronograma TEC3_VC_junho a set V2.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-002a3ffb-0423-4428-a996-22dcde94efe1-cet-same-day-17h",
+          "sendAt": "2026-07-29T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Hoje, 29/07/2026, há VC6 - UC 00633 - Instalar e parametrizar SO de servidor às 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-002a3ffb-0423-4428-a996-22dcde94efe1-cet-30-min-before",
+          "sendAt": "2026-07-29T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Daqui a 30 min: VC6 - UC 00633 - Instalar e parametrizar SO de servidor às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-002a3ffb-0423-4428-a996-22dcde94efe1-cet-24h-after",
+          "sendAt": "2026-07-30T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Já passaram 24h do final da aula VC6 - UC 00633 - Instalar e parametrizar SO de servidor. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-a60feba4-92ae-4e68-8230-ca11f01157a8",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC2 UC00034",
+      "startsAt": "2026-08-03T19:00:00.000Z",
+      "message": "CET - VC2 - UC 00034 - Trabalhar em equipa em 03/08/2026 às 20:00.",
+      "status": "active",
+      "createdAt": "2026-06-09T08:03:25.151Z",
+      "updatedAt": "2026-06-09T08:03:25.151Z",
+      "metadata": {
+        "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W32",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Extraído do Cronograma TEC3_VC_junho a set V2.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-a60feba4-92ae-4e68-8230-ca11f01157a8-cet-same-day-17h",
+          "sendAt": "2026-08-03T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Hoje, 03/08/2026, há VC2 - UC 00034 - Trabalhar em equipa às 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-a60feba4-92ae-4e68-8230-ca11f01157a8-cet-30-min-before",
+          "sendAt": "2026-08-03T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Daqui a 30 min: VC2 - UC 00034 - Trabalhar em equipa às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-a60feba4-92ae-4e68-8230-ca11f01157a8-cet-24h-after",
+          "sendAt": "2026-08-04T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Já passaram 24h do final da aula VC2 - UC 00034 - Trabalhar em equipa. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-4a865050-9c9a-4002-a20a-4445808855c8",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC2 UC01481",
+      "startsAt": "2026-08-04T20:00:00.000Z",
+      "message": "CET - VC2 - UC 01481 - Desenvolver scripts de cibersegurança em 04/08/2026 às 21:00.",
+      "status": "active",
+      "createdAt": "2026-06-09T08:03:25.151Z",
+      "updatedAt": "2026-06-09T08:03:25.151Z",
+      "metadata": {
+        "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W32",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Extraído do Cronograma TEC3_VC_junho a set V2.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-4a865050-9c9a-4002-a20a-4445808855c8-cet-same-day-17h",
+          "sendAt": "2026-08-04T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Hoje, 04/08/2026, há VC2 - UC 01481 - Desenvolver scripts de cibersegurança às 21:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-4a865050-9c9a-4002-a20a-4445808855c8-cet-30-min-before",
+          "sendAt": "2026-08-04T19:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Daqui a 30 min: VC2 - UC 01481 - Desenvolver scripts de cibersegurança às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-4a865050-9c9a-4002-a20a-4445808855c8-cet-24h-after",
+          "sendAt": "2026-08-05T20:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Já passaram 24h do final da aula VC2 - UC 01481 - Desenvolver scripts de cibersegurança. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-90885bf3-ed43-4d18-8a65-64980d6157fc",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC1 UC01482",
+      "startsAt": "2026-08-05T19:00:00.000Z",
+      "message": "CET - VC1 - UC 01482 - Programar scripts de logs em 05/08/2026 às 20:00.",
+      "status": "active",
+      "createdAt": "2026-06-09T08:03:25.151Z",
+      "updatedAt": "2026-06-09T08:03:25.151Z",
+      "metadata": {
+        "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W32",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Extraído do Cronograma TEC3_VC_junho a set V2.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-90885bf3-ed43-4d18-8a65-64980d6157fc-cet-same-day-17h",
+          "sendAt": "2026-08-05T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Hoje, 05/08/2026, há VC1 - UC 01482 - Programar scripts de logs às 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-90885bf3-ed43-4d18-8a65-64980d6157fc-cet-30-min-before",
+          "sendAt": "2026-08-05T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Daqui a 30 min: VC1 - UC 01482 - Programar scripts de logs às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-90885bf3-ed43-4d18-8a65-64980d6157fc-cet-24h-after",
+          "sendAt": "2026-08-06T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Já passaram 24h do final da aula VC1 - UC 01482 - Programar scripts de logs. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-7f2f1be2-c837-4d01-a248-d749ad0e24fa",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC0 UC00616",
+      "startsAt": "2026-08-11T19:00:00.000Z",
+      "message": "CET - VC0 - UC 00616 - Segurança e saúde no trabalho em 11/08/2026 às 20:00.",
+      "status": "active",
+      "createdAt": "2026-06-09T08:03:25.151Z",
+      "updatedAt": "2026-06-09T08:03:25.151Z",
+      "metadata": {
+        "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W33",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Extraído do Cronograma TEC3_VC_junho a set V2.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-7f2f1be2-c837-4d01-a248-d749ad0e24fa-cet-same-day-17h",
+          "sendAt": "2026-08-11T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Hoje, 11/08/2026, há VC0 - UC 00616 - Segurança e saúde no trabalho às 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-7f2f1be2-c837-4d01-a248-d749ad0e24fa-cet-30-min-before",
+          "sendAt": "2026-08-11T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Daqui a 30 min: VC0 - UC 00616 - Segurança e saúde no trabalho às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-4d7506d6-202e-4783-9f98-98c2d29b0a43",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC3 UC01481",
+      "startsAt": "2026-08-11T20:00:00.000Z",
+      "message": "CET - VC3 - UC 01481 - Desenvolver scripts de cibersegurança em 11/08/2026 às 21:00.",
+      "status": "active",
+      "createdAt": "2026-06-09T08:03:25.151Z",
+      "updatedAt": "2026-06-09T08:03:25.151Z",
+      "metadata": {
+        "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W33",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Extraído do Cronograma TEC3_VC_junho a set V2.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-4d7506d6-202e-4783-9f98-98c2d29b0a43-cet-same-day-17h",
+          "sendAt": "2026-08-11T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Hoje, 11/08/2026, há VC3 - UC 01481 - Desenvolver scripts de cibersegurança às 21:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-4d7506d6-202e-4783-9f98-98c2d29b0a43-cet-30-min-before",
+          "sendAt": "2026-08-11T19:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Daqui a 30 min: VC3 - UC 01481 - Desenvolver scripts de cibersegurança às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-4d7506d6-202e-4783-9f98-98c2d29b0a43-cet-24h-after",
+          "sendAt": "2026-08-12T20:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Já passaram 24h do final da aula VC3 - UC 01481 - Desenvolver scripts de cibersegurança. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-a999c118-a3a6-484c-8cac-a9ae5a3c7023",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC2 UC01482",
+      "startsAt": "2026-08-12T20:00:00.000Z",
+      "message": "CET - VC2 - UC 01482 - Programar scripts de logs em 12/08/2026 às 21:00.",
+      "status": "active",
+      "createdAt": "2026-06-09T08:03:25.151Z",
+      "updatedAt": "2026-06-09T08:03:25.151Z",
+      "metadata": {
+        "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W33",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Extraído do Cronograma TEC3_VC_junho a set V2.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-a999c118-a3a6-484c-8cac-a9ae5a3c7023-cet-same-day-17h",
+          "sendAt": "2026-08-12T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Hoje, 12/08/2026, há VC2 - UC 01482 - Programar scripts de logs às 21:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-a999c118-a3a6-484c-8cac-a9ae5a3c7023-cet-30-min-before",
+          "sendAt": "2026-08-12T19:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Daqui a 30 min: VC2 - UC 01482 - Programar scripts de logs às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-a999c118-a3a6-484c-8cac-a9ae5a3c7023-cet-24h-after",
+          "sendAt": "2026-08-13T20:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Já passaram 24h do final da aula VC2 - UC 01482 - Programar scripts de logs. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-61ebcd9d-5d7c-47d1-b5eb-0eeeed88fd15",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC1 UC00616",
+      "startsAt": "2026-09-01T19:00:00.000Z",
+      "message": "CET - VC1 - UC 00616 - Segurança e saúde no trabalho em 01/09/2026 às 20:00.",
+      "status": "active",
+      "createdAt": "2026-06-09T08:03:25.151Z",
+      "updatedAt": "2026-06-09T08:03:25.151Z",
+      "metadata": {
+        "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W36",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Extraído do Cronograma TEC3_VC_junho a set V2.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-61ebcd9d-5d7c-47d1-b5eb-0eeeed88fd15-cet-same-day-17h",
+          "sendAt": "2026-09-01T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Hoje, 01/09/2026, há VC1 - UC 00616 - Segurança e saúde no trabalho às 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-61ebcd9d-5d7c-47d1-b5eb-0eeeed88fd15-cet-30-min-before",
+          "sendAt": "2026-09-01T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Daqui a 30 min: VC1 - UC 00616 - Segurança e saúde no trabalho às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-61ebcd9d-5d7c-47d1-b5eb-0eeeed88fd15-cet-24h-after",
+          "sendAt": "2026-09-02T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Já passaram 24h do final da aula VC1 - UC 00616 - Segurança e saúde no trabalho. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-e8bb4c72-fbcc-49ab-805e-92a79e887ab1",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC0 UC01479",
+      "startsAt": "2026-09-02T19:00:00.000Z",
+      "message": "CET - VC0 - UC 01479 - Implementar mecanismos de proteção em 02/09/2026 às 20:00.",
+      "status": "active",
+      "createdAt": "2026-06-09T08:03:25.151Z",
+      "updatedAt": "2026-06-09T08:03:25.151Z",
+      "metadata": {
+        "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W36",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Extraído do Cronograma TEC3_VC_junho a set V2.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-e8bb4c72-fbcc-49ab-805e-92a79e887ab1-cet-same-day-17h",
+          "sendAt": "2026-09-02T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Hoje, 02/09/2026, há VC0 - UC 01479 - Implementar mecanismos de proteção às 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-e8bb4c72-fbcc-49ab-805e-92a79e887ab1-cet-30-min-before",
+          "sendAt": "2026-09-02T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Daqui a 30 min: VC0 - UC 01479 - Implementar mecanismos de proteção às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-1640c698-f335-47c8-8ccf-996417347569",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC3 UC00635",
+      "startsAt": "2026-09-03T19:00:00.000Z",
+      "message": "CET - VC3 - UC 00635 - Configurar serviços de rede em 03/09/2026 às 20:00.",
+      "status": "active",
+      "createdAt": "2026-06-09T08:03:25.151Z",
+      "updatedAt": "2026-06-09T08:03:25.151Z",
+      "metadata": {
+        "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W36",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Extraído do Cronograma TEC3_VC_junho a set V2.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-1640c698-f335-47c8-8ccf-996417347569-cet-same-day-17h",
+          "sendAt": "2026-09-03T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Hoje, 03/09/2026, há VC3 - UC 00635 - Configurar serviços de rede às 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-1640c698-f335-47c8-8ccf-996417347569-cet-30-min-before",
+          "sendAt": "2026-09-03T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Daqui a 30 min: VC3 - UC 00635 - Configurar serviços de rede às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-1640c698-f335-47c8-8ccf-996417347569-cet-24h-after",
+          "sendAt": "2026-09-04T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Já passaram 24h do final da aula VC3 - UC 00635 - Configurar serviços de rede. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-035b5a2e-bc85-413e-af47-3ac0f941a616",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC3 UC00034",
+      "startsAt": "2026-09-07T19:00:00.000Z",
+      "message": "CET - VC3 - UC 00034 - Trabalhar em equipa em 07/09/2026 às 20:00.",
+      "status": "active",
+      "createdAt": "2026-06-09T08:03:25.151Z",
+      "updatedAt": "2026-06-09T08:03:25.151Z",
+      "metadata": {
+        "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W37",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Extraído do Cronograma TEC3_VC_junho a set V2.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-035b5a2e-bc85-413e-af47-3ac0f941a616-cet-same-day-17h",
+          "sendAt": "2026-09-07T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Hoje, 07/09/2026, há VC3 - UC 00034 - Trabalhar em equipa às 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-035b5a2e-bc85-413e-af47-3ac0f941a616-cet-30-min-before",
+          "sendAt": "2026-09-07T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Daqui a 30 min: VC3 - UC 00034 - Trabalhar em equipa às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-035b5a2e-bc85-413e-af47-3ac0f941a616-cet-24h-after",
+          "sendAt": "2026-09-08T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Já passaram 24h do final da aula VC3 - UC 00034 - Trabalhar em equipa. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-7d787f7f-0181-4772-9226-17c09ca619ad",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC1 UC01479",
+      "startsAt": "2026-09-08T19:00:00.000Z",
+      "message": "CET - VC1 - UC 01479 - Implementar mecanismos de proteção em 08/09/2026 às 20:00.",
+      "status": "active",
+      "createdAt": "2026-06-09T08:03:25.151Z",
+      "updatedAt": "2026-06-09T08:03:25.151Z",
+      "metadata": {
+        "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W37",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Extraído do Cronograma TEC3_VC_junho a set V2.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-7d787f7f-0181-4772-9226-17c09ca619ad-cet-same-day-17h",
+          "sendAt": "2026-09-08T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Hoje, 08/09/2026, há VC1 - UC 01479 - Implementar mecanismos de proteção às 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-7d787f7f-0181-4772-9226-17c09ca619ad-cet-30-min-before",
+          "sendAt": "2026-09-08T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Daqui a 30 min: VC1 - UC 01479 - Implementar mecanismos de proteção às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-7d787f7f-0181-4772-9226-17c09ca619ad-cet-24h-after",
+          "sendAt": "2026-09-09T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Já passaram 24h do final da aula VC1 - UC 01479 - Implementar mecanismos de proteção. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-207b9af2-9949-4f7a-9f0f-4d958b94e491",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC0 UC01484",
+      "startsAt": "2026-09-09T20:00:00.000Z",
+      "message": "CET - VC0 - UC 01484 - Detetar e analisar vulnerabilidades em redes em 09/09/2026 às 21:00.",
+      "status": "active",
+      "createdAt": "2026-06-09T08:03:25.151Z",
+      "updatedAt": "2026-06-09T08:03:25.151Z",
+      "metadata": {
+        "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W37",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Extraído do Cronograma TEC3_VC_junho a set V2.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-207b9af2-9949-4f7a-9f0f-4d958b94e491-cet-same-day-17h",
+          "sendAt": "2026-09-09T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Hoje, 09/09/2026, há VC0 - UC 01484 - Detetar e analisar vulnerabilidades em redes às 21:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-207b9af2-9949-4f7a-9f0f-4d958b94e491-cet-30-min-before",
+          "sendAt": "2026-09-09T19:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Daqui a 30 min: VC0 - UC 01484 - Detetar e analisar vulnerabilidades em redes às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-8da2254f-8890-466b-ae7d-9aeb0471f72e",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC2 UC01479",
+      "startsAt": "2026-09-14T19:00:00.000Z",
+      "message": "CET - VC2 - UC 01479 - Implementar mecanismos de proteção em 14/09/2026 às 20:00.",
+      "status": "active",
+      "createdAt": "2026-06-09T08:03:25.151Z",
+      "updatedAt": "2026-06-09T08:03:25.151Z",
+      "metadata": {
+        "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W38",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Extraído do Cronograma TEC3_VC_junho a set V2.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-8da2254f-8890-466b-ae7d-9aeb0471f72e-cet-same-day-17h",
+          "sendAt": "2026-09-14T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Hoje, 14/09/2026, há VC2 - UC 01479 - Implementar mecanismos de proteção às 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-8da2254f-8890-466b-ae7d-9aeb0471f72e-cet-30-min-before",
+          "sendAt": "2026-09-14T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Daqui a 30 min: VC2 - UC 01479 - Implementar mecanismos de proteção às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-8da2254f-8890-466b-ae7d-9aeb0471f72e-cet-24h-after",
+          "sendAt": "2026-09-15T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Já passaram 24h do final da aula VC2 - UC 01479 - Implementar mecanismos de proteção. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-334ac49e-31c4-4dd1-b421-f28ac223581f",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC4 UC00034",
+      "startsAt": "2026-09-15T19:00:00.000Z",
+      "message": "CET - VC4 - UC 00034 - Trabalhar em equipa em 15/09/2026 às 20:00.",
+      "status": "active",
+      "createdAt": "2026-06-09T08:03:25.151Z",
+      "updatedAt": "2026-06-09T08:03:25.151Z",
+      "metadata": {
+        "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W38",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Extraído do Cronograma TEC3_VC_junho a set V2.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-334ac49e-31c4-4dd1-b421-f28ac223581f-cet-same-day-17h",
+          "sendAt": "2026-09-15T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Hoje, 15/09/2026, há VC4 - UC 00034 - Trabalhar em equipa às 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-334ac49e-31c4-4dd1-b421-f28ac223581f-cet-30-min-before",
+          "sendAt": "2026-09-15T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Daqui a 30 min: VC4 - UC 00034 - Trabalhar em equipa às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-334ac49e-31c4-4dd1-b421-f28ac223581f-cet-24h-after",
+          "sendAt": "2026-09-16T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Já passaram 24h do final da aula VC4 - UC 00034 - Trabalhar em equipa. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-1b7dbe88-2df3-426f-ad8f-b538480efdcf",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC1 UC01484",
+      "startsAt": "2026-09-16T20:00:00.000Z",
+      "message": "CET - VC1 - UC 01484 - Detetar e analisar vulnerabilidades em redes em 16/09/2026 às 21:00.",
+      "status": "active",
+      "createdAt": "2026-06-09T08:03:25.151Z",
+      "updatedAt": "2026-06-09T08:03:25.151Z",
+      "metadata": {
+        "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W38",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Extraído do Cronograma TEC3_VC_junho a set V2.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-1b7dbe88-2df3-426f-ad8f-b538480efdcf-cet-same-day-17h",
+          "sendAt": "2026-09-16T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Hoje, 16/09/2026, há VC1 - UC 01484 - Detetar e analisar vulnerabilidades em redes às 21:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-1b7dbe88-2df3-426f-ad8f-b538480efdcf-cet-30-min-before",
+          "sendAt": "2026-09-16T19:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Daqui a 30 min: VC1 - UC 01484 - Detetar e analisar vulnerabilidades em redes às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-1b7dbe88-2df3-426f-ad8f-b538480efdcf-cet-24h-after",
+          "sendAt": "2026-09-17T20:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Já passaram 24h do final da aula VC1 - UC 01484 - Detetar e analisar vulnerabilidades em redes. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-1a1af5a9-1cfb-4847-9376-86eede0740db",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC2 UC00616",
+      "startsAt": "2026-09-22T19:00:00.000Z",
+      "message": "CET - VC2 - UC 00616 - Segurança e saúde no trabalho em 22/09/2026 às 20:00.",
+      "status": "active",
+      "createdAt": "2026-06-09T08:03:25.151Z",
+      "updatedAt": "2026-06-09T08:03:25.151Z",
+      "metadata": {
+        "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W39",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Extraído do Cronograma TEC3_VC_junho a set V2.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-1a1af5a9-1cfb-4847-9376-86eede0740db-cet-same-day-17h",
+          "sendAt": "2026-09-22T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Hoje, 22/09/2026, há VC2 - UC 00616 - Segurança e saúde no trabalho às 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-1a1af5a9-1cfb-4847-9376-86eede0740db-cet-30-min-before",
+          "sendAt": "2026-09-22T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Daqui a 30 min: VC2 - UC 00616 - Segurança e saúde no trabalho às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-1a1af5a9-1cfb-4847-9376-86eede0740db-cet-24h-after",
+          "sendAt": "2026-09-23T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Já passaram 24h do final da aula VC2 - UC 00616 - Segurança e saúde no trabalho. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-d028fe04-1cf5-49e4-8501-c74d464e0feb",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC2 UC01484",
+      "startsAt": "2026-09-23T20:00:00.000Z",
+      "message": "CET - VC2 - UC 01484 - Detetar e analisar vulnerabilidades em redes em 23/09/2026 às 21:00.",
+      "status": "active",
+      "createdAt": "2026-06-09T08:03:25.151Z",
+      "updatedAt": "2026-06-09T08:03:25.151Z",
+      "metadata": {
+        "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W39",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Extraído do Cronograma TEC3_VC_junho a set V2.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-d028fe04-1cf5-49e4-8501-c74d464e0feb-cet-same-day-17h",
+          "sendAt": "2026-09-23T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Hoje, 23/09/2026, há VC2 - UC 01484 - Detetar e analisar vulnerabilidades em redes às 21:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-d028fe04-1cf5-49e4-8501-c74d464e0feb-cet-30-min-before",
+          "sendAt": "2026-09-23T19:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Daqui a 30 min: VC2 - UC 01484 - Detetar e analisar vulnerabilidades em redes às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-d028fe04-1cf5-49e4-8501-c74d464e0feb-cet-24h-after",
+          "sendAt": "2026-09-24T20:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Já passaram 24h do final da aula VC2 - UC 01484 - Detetar e analisar vulnerabilidades em redes. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-141739ab-4006-4345-9422-939773de4654",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC5 UC00034",
+      "startsAt": "2026-09-24T19:00:00.000Z",
+      "message": "CET - VC5 - UC 00034 - Trabalhar em equipa em 24/09/2026 às 20:00.",
+      "status": "active",
+      "createdAt": "2026-06-09T08:03:25.151Z",
+      "updatedAt": "2026-06-09T08:03:25.151Z",
+      "metadata": {
+        "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W39",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Extraído do Cronograma TEC3_VC_junho a set V2.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-141739ab-4006-4345-9422-939773de4654-cet-same-day-17h",
+          "sendAt": "2026-09-24T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Hoje, 24/09/2026, há VC5 - UC 00034 - Trabalhar em equipa às 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-141739ab-4006-4345-9422-939773de4654-cet-30-min-before",
+          "sendAt": "2026-09-24T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Daqui a 30 min: VC5 - UC 00034 - Trabalhar em equipa às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-141739ab-4006-4345-9422-939773de4654-cet-24h-after",
+          "sendAt": "2026-09-25T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Já passaram 24h do final da aula VC5 - UC 00034 - Trabalhar em equipa. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-4222df7e-cc97-44ec-b7c1-3ce7f8beb784",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC0 UC01480",
+      "startsAt": "2026-09-28T20:00:00.000Z",
+      "message": "CET - VC0 - UC 01480 - Analisar evidências de ataques em 28/09/2026 às 21:00.",
+      "status": "active",
+      "createdAt": "2026-06-09T08:03:25.151Z",
+      "updatedAt": "2026-06-09T08:03:25.151Z",
+      "metadata": {
+        "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W40",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Extraído do Cronograma TEC3_VC_junho a set V2.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-4222df7e-cc97-44ec-b7c1-3ce7f8beb784-cet-same-day-17h",
+          "sendAt": "2026-09-28T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Hoje, 28/09/2026, há VC0 - UC 01480 - Analisar evidências de ataques às 21:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-4222df7e-cc97-44ec-b7c1-3ce7f8beb784-cet-30-min-before",
+          "sendAt": "2026-09-28T19:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Daqui a 30 min: VC0 - UC 01480 - Analisar evidências de ataques às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-826ac380-b613-4794-94f2-97be259ca63f",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC3 UC01479",
+      "startsAt": "2026-09-29T19:00:00.000Z",
+      "message": "CET - VC3 - UC 01479 - Implementar mecanismos de proteção em 29/09/2026 às 20:00.",
+      "status": "active",
+      "createdAt": "2026-06-09T08:03:25.151Z",
+      "updatedAt": "2026-06-09T08:03:25.151Z",
+      "metadata": {
+        "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W40",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Extraído do Cronograma TEC3_VC_junho a set V2.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-826ac380-b613-4794-94f2-97be259ca63f-cet-same-day-17h",
+          "sendAt": "2026-09-29T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Hoje, 29/09/2026, há VC3 - UC 01479 - Implementar mecanismos de proteção às 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-826ac380-b613-4794-94f2-97be259ca63f-cet-30-min-before",
+          "sendAt": "2026-09-29T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Daqui a 30 min: VC3 - UC 01479 - Implementar mecanismos de proteção às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-826ac380-b613-4794-94f2-97be259ca63f-cet-24h-after",
+          "sendAt": "2026-09-30T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Já passaram 24h do final da aula VC3 - UC 01479 - Implementar mecanismos de proteção. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-1feae57e-7c5e-44d2-897c-1c2f28e880dd",
+      "groupJid": null,
+      "courseId": "CET",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC3 UC01484",
+      "startsAt": "2026-09-30T20:00:00.000Z",
+      "message": "CET - VC3 - UC 01484 - Detetar e analisar vulnerabilidades em redes em 30/09/2026 às 21:00.",
+      "status": "active",
+      "createdAt": "2026-06-09T08:03:25.151Z",
+      "updatedAt": "2026-06-09T08:03:25.151Z",
+      "metadata": {
+        "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W40",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Extraído do Cronograma TEC3_VC_junho a set V2.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-1feae57e-7c5e-44d2-897c-1c2f28e880dd-cet-same-day-17h",
+          "sendAt": "2026-09-30T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Hoje, 30/09/2026, há VC3 - UC 01484 - Detetar e analisar vulnerabilidades em redes às 21:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-1feae57e-7c5e-44d2-897c-1c2f28e880dd-cet-30-min-before",
+          "sendAt": "2026-09-30T19:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Daqui a 30 min: VC3 - UC 01484 - Detetar e analisar vulnerabilidades em redes às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-1feae57e-7c5e-44d2-897c-1c2f28e880dd-cet-24h-after",
+          "sendAt": "2026-10-01T20:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Já passaram 24h do final da aula VC3 - UC 01484 - Detetar e analisar vulnerabilidades em redes. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
