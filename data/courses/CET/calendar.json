@@ -3844,11 +3844,11 @@
         "120363407086801381@g.us"
       ],
       "title": "VC2 UC01484",
-      "startsAt": "2026-09-23T20:00:00.000Z",
-      "message": "CET - VC2 - UC 01484 - Detetar e analisar vulnerabilidades em redes em 23/09/2026 às 21:00.",
+      "startsAt": "2026-09-21T20:00:00.000Z",
+      "message": "CET - VC2 - UC 01484 - Detetar e analisar vulnerabilidades em redes em 21/09/2026 às 21:00.",
       "status": "active",
       "createdAt": "2026-06-09T08:03:25.151Z",
-      "updatedAt": "2026-06-09T08:03:25.151Z",
+      "updatedAt": "2026-06-23T19:28:38.000Z",
       "metadata": {
         "source": "Cronograma TEC3_VC_junho a set V2.pdf",
         "originalGroupJid": "120363407086801381@g.us",
@@ -3856,18 +3856,19 @@
         "weekId": "2026-W39",
         "kind": "generic",
         "durationMinutes": 60,
-        "notes": "Extraído do Cronograma TEC3_VC_junho a set V2.pdf"
+        "notes": "Extraído do Cronograma TEC3_VC_junho a set V2.pdf",
+        "rescheduledFrom": "2026-09-23T20:00:00.000Z"
       },
       "alerts": [
         {
           "alertId": "job-evt-d028fe04-1cf5-49e4-8501-c74d464e0feb-cet-same-day-17h",
-          "sendAt": "2026-09-23T16:00:00.000Z",
+          "sendAt": "2026-09-21T16:00:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET - Hoje, 23/09/2026, há VC2 - UC 01484 - Detetar e analisar vulnerabilidades em redes às 21:00.",
+          "text": "CET - Hoje, 21/09/2026, há VC2 - UC 01484 - Detetar e analisar vulnerabilidades em redes às 21:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "source": "Cronograma TEC3_VC_junho a set V2.pdf",
@@ -3880,7 +3881,7 @@
         },
         {
           "alertId": "job-evt-d028fe04-1cf5-49e4-8501-c74d464e0feb-cet-30-min-before",
-          "sendAt": "2026-09-23T19:30:00.000Z",
+          "sendAt": "2026-09-21T19:30:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
@@ -3899,7 +3900,7 @@
         },
         {
           "alertId": "job-evt-d028fe04-1cf5-49e4-8501-c74d464e0feb-cet-24h-after",
-          "sendAt": "2026-09-24T20:00:00.000Z",
+          "sendAt": "2026-09-22T20:00:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
