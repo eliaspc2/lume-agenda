@@ -1,7 +1,7 @@
 import { CalendarStore } from '../calendar/calendar-store.js';
 import { CourseStore } from '../calendar/course-store.js';
 import { GroupStore } from '../calendar/group-store.js';
-import { AlertScheduler } from '../calendar/scheduler.js';
+import { AlertScheduler, WeeklyAgendaScheduler } from '../calendar/scheduler.js';
 import { CodexLlm } from '../assistant/codex-llm.js';
 import { AssistantResponder } from '../assistant/responder.js';
 import { MessageHistoryStore } from '../assistant/message-history-store.js';
@@ -172,6 +172,12 @@ export async function createApp({
     logger,
     maxAlertLatenessMinutes: config.settings.scheduler?.maxAlertLatenessMinutes,
   });
+  const weeklyAgendaScheduler = new WeeklyAgendaScheduler({
+    calendarStore,
+    whatsappGateway,
+    logger,
+    settings: config.settings.scheduler?.weeklyAgenda,
+  });
   const llm = new CodexLlm({
     rootPath: config.paths.root,
     settings: config.settings.assistant?.llm,
@@ -211,6 +217,7 @@ export async function createApp({
     calendarStore,
     whatsappGateway,
     scheduler,
+    weeklyAgendaScheduler,
     responder,
     llm,
     messageHistoryStore,

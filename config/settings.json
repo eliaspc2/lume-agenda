@@ -3,7 +3,13 @@
   "tickIntervalMs": 60000,
   "scheduler": {
     "maxAlertLatenessMinutes": 180,
-    "pastEventRetentionDays": 7
+    "pastEventRetentionDays": 7,
+    "weeklyAgenda": {
+      "enabled": true,
+      "dayOfWeek": 0,
+      "time": "20:00",
+      "includeEmptyGroups": false
+    }
   },
   "whatsapp": {
     "enabled": true,

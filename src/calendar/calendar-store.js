@@ -231,6 +231,28 @@ export class CalendarStore {
       .slice(0, limit);
   }
 
+  async eventsForGroupBetween(groupJid, start, end) {
+    const groups = await this.readGroups();
+    const group = groups.groups.find((candidate) => candidate.jid === groupJid);
+    const groupEvents = (await this.readCalendar(groupJid)).events;
+    const courseEvents = group?.courseId
+      ? (await this.readCourseCalendar(group.courseId)).events.filter((event) => {
+        const targets = event.targetGroupJids ?? [];
+        return targets.length === 0 || targets.includes(groupJid);
+      })
+      : [];
+    const startMs = start.getTime();
+    const endMs = end.getTime();
+
+    return [...groupEvents, ...courseEvents]
+      .filter((event) => event.status === 'active')
+      .filter((event) => {
+        const startsAt = Date.parse(event.startsAt);
+        return startsAt >= startMs && startsAt < endMs;
+      })
+      .sort((left, right) => left.startsAt.localeCompare(right.startsAt));
+  }
+
   async readCalendar(groupJid) {
     return readJson(groupCalendarPath(this.paths, groupJid), EMPTY_CALENDAR);
   }

@@ -6,7 +6,7 @@ import { join } from 'node:path';
 
 import { CalendarStore } from '../src/calendar/calendar-store.js';
 import { GroupStore } from '../src/calendar/group-store.js';
-import { AlertScheduler } from '../src/calendar/scheduler.js';
+import { AlertScheduler, WeeklyAgendaScheduler } from '../src/calendar/scheduler.js';
 import { resolvePaths } from '../src/config/paths.js';
 import { MockWhatsAppGateway } from '../src/whatsapp/mock-gateway.js';
 
@@ -288,6 +288,96 @@ test('next events for a course group include its course calendar', async () => {
     const events = await calendarStore.nextEventsForGroup('120363efa@g.us', new Date('2026-05-19T10:00:00+01:00'));
     assert.equal(events.length, 1);
     assert.equal(events[0].title, 'Aula EFA');
+  } finally {
+    await rm(root, { recursive: true, force: true });
+  }
+});
+
+test('weekly agenda sends a human friendly next-week summary once per group with events on Sunday evening', async () => {
+  const root = await mkdtemp(join(tmpdir(), 'lume-agenda-weekly-'));
+  try {
+    await mkdir(join(root, 'data', 'groups'), { recursive: true });
+    await mkdir(join(root, 'data', 'courses'), { recursive: true });
+    await writeFile(join(root, 'data', 'groups', 'groups.json'), JSON.stringify({ schemaVersion: 1, groups: [] }), 'utf8');
+    await writeFile(
+      join(root, 'data', 'courses', 'courses.json'),
+      JSON.stringify({
+        schemaVersion: 1,
+        courses: [{ courseId: 'CET', name: 'Curso CET', enabled: true }],
+      }),
+      'utf8',
+    );
+    await writeFile(
+      join(root, 'data', 'courses', 'course-units.json'),
+      JSON.stringify({
+        schemaVersion: 1,
+        courses: {
+          CET: {
+            units: {
+              '00634': 'Instalar, configurar e manter SO de cliente',
+              '00606': 'Desenvolver programas em linguagem estruturada',
+            },
+          },
+        },
+      }),
+      'utf8',
+    );
+
+    const paths = resolvePaths(root);
+    const groupStore = new GroupStore(paths);
+    await groupStore.addGroup({ jid: '120363cet@g.us', name: 'CET Cibersegurança', courseId: 'CET' });
+    await groupStore.addGroup({ jid: '120363familia@g.us', name: 'Família GPC' });
+
+    const calendarStore = new CalendarStore(paths);
+    await calendarStore.addEvent({
+      courseId: 'CET',
+      title: 'VC1 UC00634',
+      startsAt: '2026-06-29T20:00:00+01:00',
+      message: 'Aula CET 1',
+      alerts: '30m',
+    });
+    await calendarStore.addEvent({
+      courseId: 'CET',
+      title: 'VC2 UC00606',
+      startsAt: '2026-06-29T21:00:00+01:00',
+      message: 'Aula CET 2',
+      alerts: '30m',
+    });
+    await calendarStore.addEvent({
+      courseId: 'CET',
+      title: 'VC3 UC00634',
+      startsAt: '2026-07-06T20:00:00+01:00',
+      message: 'Fora da semana seguinte',
+      alerts: '30m',
+    });
+
+    const gateway = new MockWhatsAppGateway();
+    const scheduler = new WeeklyAgendaScheduler({
+      calendarStore,
+      whatsappGateway: gateway,
+      logger: silentLogger(),
+    });
+
+    const before = await scheduler.tick(new Date('2026-06-28T19:59:00+01:00'));
+    assert.equal(before.skipped, true);
+    assert.equal(gateway.sent.length, 0);
+
+    const result = await scheduler.tick(new Date('2026-06-28T20:00:00+01:00'));
+    assert.equal(result.sent, 1);
+    assert.equal(gateway.sent.length, 1);
+
+    const cetMessage = gateway.sent.find((message) => message.chatJid === '120363cet@g.us');
+    assert.match(cetMessage.text, /^Boa noite, CET Cibersegurança\./u);
+    assert.match(cetMessage.text, /Agenda da próxima semana \(29\/06 a 05\/07\): 2 eventos\./u);
+    assert.match(cetMessage.text, /Atenção: segunda-feira, 29\/06 tem 2 eventos\./u);
+    assert.match(cetMessage.text, /segunda-feira, 29\/06:\n- 20:00 - VC1 - UC 00634 - Instalar, configurar e manter SO de cliente\n- 21:00 - VC2 - UC 00606 - Desenvolver programas em linguagem estruturada/u);
+    assert.doesNotMatch(cetMessage.text, /Fora da semana seguinte/u);
+
+    assert.equal(gateway.sent.some((message) => message.chatJid === '120363familia@g.us'), false);
+
+    const duplicate = await scheduler.tick(new Date('2026-06-28T20:01:00+01:00'));
+    assert.equal(duplicate.sent, 0);
+    assert.equal(gateway.sent.length, 1);
   } finally {
     await rm(root, { recursive: true, force: true });
   }

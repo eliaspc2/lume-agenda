@@ -10,6 +10,16 @@ const DEFAULT_SETTINGS = {
     enabled: true,
     authDir: 'data/runtime/whatsapp-auth',
   },
+  scheduler: {
+    maxAlertLatenessMinutes: 180,
+    pastEventRetentionDays: 7,
+    weeklyAgenda: {
+      enabled: true,
+      dayOfWeek: 0,
+      time: '20:00',
+      includeEmptyGroups: false,
+    },
+  },
   adminUi: {
     enabled: true,
     host: '127.0.0.1',
@@ -31,6 +41,14 @@ export async function loadAppConfig(rootPath = process.cwd()) {
   settings.whatsapp = {
     ...DEFAULT_SETTINGS.whatsapp,
     ...(settings.whatsapp ?? {}),
+  };
+  settings.scheduler = {
+    ...DEFAULT_SETTINGS.scheduler,
+    ...(settings.scheduler ?? {}),
+    weeklyAgenda: {
+      ...DEFAULT_SETTINGS.scheduler.weeklyAgenda,
+      ...(settings.scheduler?.weeklyAgenda ?? {}),
+    },
   };
   settings.adminUi = {
     ...DEFAULT_SETTINGS.adminUi,

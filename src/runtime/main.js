@@ -15,10 +15,12 @@ const prunePastEvents = async () => {
 
 await prunePastEvents();
 void app.scheduler.tick().catch((error) => console.error('[scheduler] initial tick failed', error));
+void app.weeklyAgendaScheduler.tick().catch((error) => console.error('[weekly-agenda] initial tick failed', error));
 
 setInterval(() => {
   void prunePastEvents().catch((error) => console.error('[calendar] prune failed', error));
   void app.scheduler.tick().catch((error) => console.error('[scheduler] tick failed', error));
+  void app.weeklyAgendaScheduler.tick().catch((error) => console.error('[weekly-agenda] tick failed', error));
 }, app.config.settings.tickIntervalMs);
 
 console.log('[lume-agenda] running');
