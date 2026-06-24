@@ -47,6 +47,79 @@ test('scheduler sends pending due alerts once', async () => {
   }
 });
 
+test('scheduler waits when WhatsApp is not ready instead of failing due alerts', async () => {
+  const root = await mkdtemp(join(tmpdir(), 'lume-agenda-not-ready-'));
+  try {
+    await mkdir(join(root, 'data', 'groups'), { recursive: true });
+    await writeFile(join(root, 'data', 'groups', 'groups.json'), JSON.stringify({ schemaVersion: 1, groups: [] }), 'utf8');
+
+    const paths = resolvePaths(root);
+    const groupStore = new GroupStore(paths);
+    await groupStore.addGroup({ jid: '120363@g.us', name: 'Turma' });
+
+    const calendarStore = new CalendarStore(paths);
+    await calendarStore.addEvent({
+      groupJid: '120363@g.us',
+      title: 'Aula',
+      startsAt: '2026-05-20T10:00:00+01:00',
+      message: 'Lembrete',
+      alerts: '30m',
+    });
+
+    const gateway = new MockWhatsAppGateway();
+    gateway.connectionState = { ...gateway.connectionState, state: 'connecting' };
+    const scheduler = new AlertScheduler({ calendarStore, whatsappGateway: gateway, logger: silentLogger() });
+    const result = await scheduler.tick(new Date('2026-05-20T09:30:00+01:00'));
+
+    assert.equal(result.skipped, true);
+    assert.equal(result.reason, 'whatsapp_not_ready');
+    assert.equal(gateway.sent.length, 0);
+
+    const stored = await calendarStore.readCalendar('120363@g.us');
+    assert.equal(stored.events[0].alerts[0].status, 'pending');
+  } finally {
+    await rm(root, { recursive: true, force: true });
+  }
+});
+
+test('scheduler leaves alerts pending when WhatsApp closes during send', async () => {
+  const root = await mkdtemp(join(tmpdir(), 'lume-agenda-closed-send-'));
+  try {
+    await mkdir(join(root, 'data', 'groups'), { recursive: true });
+    await writeFile(join(root, 'data', 'groups', 'groups.json'), JSON.stringify({ schemaVersion: 1, groups: [] }), 'utf8');
+
+    const paths = resolvePaths(root);
+    const groupStore = new GroupStore(paths);
+    await groupStore.addGroup({ jid: '120363@g.us', name: 'Turma' });
+
+    const calendarStore = new CalendarStore(paths);
+    await calendarStore.addEvent({
+      groupJid: '120363@g.us',
+      title: 'Aula',
+      startsAt: '2026-05-20T10:00:00+01:00',
+      message: 'Lembrete',
+      alerts: '30m',
+    });
+
+    const gateway = new MockWhatsAppGateway();
+    gateway.sendText = async () => {
+      throw new Error('Connection Closed');
+    };
+    const scheduler = new AlertScheduler({ calendarStore, whatsappGateway: gateway, logger: silentLogger() });
+    const result = await scheduler.tick(new Date('2026-05-20T09:30:00+01:00'));
+
+    assert.equal(result.sent, 0);
+    assert.equal(result.failed, 0);
+    assert.equal(result.retryable, 1);
+
+    const stored = await calendarStore.readCalendar('120363@g.us');
+    assert.equal(stored.events[0].alerts[0].status, 'pending');
+    assert.equal(stored.events[0].alerts[0].failedAt, null);
+  } finally {
+    await rm(root, { recursive: true, force: true });
+  }
+});
+
 test('scheduler sends image alert when event has image metadata', async () => {
   const root = await mkdtemp(join(tmpdir(), 'lume-agenda-image-alert-'));
   try {

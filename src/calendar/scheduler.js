@@ -17,9 +17,17 @@ export class AlertScheduler {
       return { skipped: true, sent: 0, failed: 0 };
     }
 
+    if (!isGatewayReady(this.whatsappGateway)) {
+      this.logger.warn?.('[scheduler] skipped: WhatsApp not ready', {
+        state: this.whatsappGateway.getConnectionState?.().state ?? null,
+      });
+      return { skipped: true, sent: 0, failed: 0, reason: 'whatsapp_not_ready' };
+    }
+
     this.running = true;
     let sent = 0;
     let failed = 0;
+    let retryable = 0;
 
     try {
       const dueAlerts = await this.calendarStore.dueAlerts(now);
@@ -52,13 +60,24 @@ export class AlertScheduler {
           sent += 1;
           this.logger.info?.('[scheduler] sent', { groupJid: group.jid, eventId: event.eventId, alertId: alert.alertId });
         } catch (error) {
+          if (isTransientConnectionError(error)) {
+            retryable += 1;
+            this.logger.warn?.('[scheduler] retry later', {
+              groupJid: group.jid,
+              eventId: event.eventId,
+              alertId: alert.alertId,
+              error,
+            });
+            continue;
+          }
+
           await this.calendarStore.markAlertFailed(ownerId, event.eventId, alert.alertId, error, now, ownerType);
           failed += 1;
           this.logger.error?.('[scheduler] failed', { groupJid: group.jid, eventId: event.eventId, alertId: alert.alertId, error });
         }
       }
 
-      return { skipped: false, sent, failed };
+      return { skipped: false, sent, failed, retryable };
     } finally {
       this.running = false;
     }
@@ -67,6 +86,18 @@ export class AlertScheduler {
   isStale(alert, now) {
     return now.getTime() - Date.parse(alert.sendAt) > this.maxAlertLatenessMs;
   }
+}
+
+function isGatewayReady(whatsappGateway) {
+  const state = whatsappGateway.getConnectionState?.().state;
+  return !state || state === 'open' || state === 'mock';
+}
+
+function isTransientConnectionError(error) {
+  const message = error instanceof Error ? error.message : String(error);
+  const statusCode = error?.output?.statusCode;
+  return statusCode === 428
+    || /connection closed|socket is not connected|not connected|timed out waiting for message/iu.test(message);
 }
 
 export class WeeklyAgendaScheduler {
