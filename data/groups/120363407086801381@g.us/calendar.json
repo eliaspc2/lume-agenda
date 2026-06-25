@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "events": [
+    {
+      "eventId": "evt-cet-team-lunch-2026-06-27",
+      "groupJid": "120363407086801381@g.us",
+      "courseId": null,
+      "targetGroupJids": [],
+      "title": "Almoço de equipa - Restaurante O Cardoso",
+      "startsAt": "2026-06-27T12:00:00.000Z",
+      "message": "CET Cibersegurança - Almoço de equipa no sábado, 27/06/2026, às 13:00, no restaurante O Cardoso, em Vila Real.",
+      "status": "active",
+      "createdAt": "2026-06-25T14:31:41.000Z",
+      "updatedAt": "2026-06-25T14:31:41.000Z",
+      "metadata": {
+        "kind": "team_lunch",
+        "location": "Restaurante O Cardoso, Vila Real",
+        "notes": "Almoço de equipa do grupo CET."
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-cet-team-lunch-2026-06-27-day-before",
+          "sendAt": "2026-06-26T12:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Cibersegurança - Amanhã, 27/06/2026, há almoço de equipa às 13:00 no restaurante O Cardoso, em Vila Real.",
+          "rule": "1 dia antes",
+          "metadata": {
+            "ruleId": "team-lunch-day-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-cet-team-lunch-2026-06-27-30-min-before",
+          "sendAt": "2026-06-27T11:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Cibersegurança - Daqui a 30 min: almoço de equipa às 13:00 no restaurante O Cardoso, em Vila Real.",
+          "rule": "30 min antes",
+          "metadata": {
+            "ruleId": "team-lunch-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        }
+      ]
+    }
+  ]
+}
