@@ -2512,11 +2512,11 @@
         "120363402446203704@g.us"
       ],
       "title": "VC6 - 10792",
-      "startsAt": "2026-06-30T15:00:00.000Z",
-      "message": "EFA - VC6 - UFCD 10792 - Programação ASP.Net Core MVC em 30/06/2026 às 16:00.",
+      "startsAt": "2026-07-01T15:00:00.000Z",
+      "message": "EFA - VC6 - UFCD 10792 - Programação ASP.Net Core MVC em 01/07/2026 às 16:00. Última VC desta UFCD.",
       "status": "active",
       "createdAt": "2026-05-20T18:44:23.193Z",
-      "updatedAt": "2026-05-20T18:44:23.193Z",
+      "updatedAt": "2026-06-27T06:31:09.000Z",
       "metadata": {
         "source": "Cronograma EFA 1ª Edição Programador.pdf",
         "originalGroupJid": "120363402446203704@g.us",
@@ -2524,18 +2524,18 @@
         "weekId": "2026-W27",
         "kind": "generic",
         "durationMinutes": 60,
-        "notes": ""
+        "notes": "Alterada de 30/06/2026 para 01/07/2026 por indisponibilidade do formador. Última VC desta UFCD."
       },
       "alerts": [
         {
           "alertId": "job-evt-0e299443-6c6a-4dd0-b242-17b9d09cff19-efa-day-before-20h",
-          "sendAt": "2026-06-29T19:00:00.000Z",
+          "sendAt": "2026-06-30T19:00:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "EFA - Amanhã, 30/06/2026, há VC6 - UFCD 10792 - Programação ASP.Net Core MVC às 16:00.",
+          "text": "EFA - Amanhã, 01/07/2026, há VC6 - UFCD 10792 - Programação ASP.Net Core MVC às 16:00. Será a última VC desta UFCD.",
           "rule": "20:00 no dia anterior",
           "metadata": {
             "source": "Cronograma EFA 1ª Edição Programador.pdf",
@@ -2548,13 +2548,13 @@
         },
         {
           "alertId": "job-evt-0e299443-6c6a-4dd0-b242-17b9d09cff19-efa-30-min-before",
-          "sendAt": "2026-06-30T14:30:00.000Z",
+          "sendAt": "2026-07-01T14:30:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "EFA - Daqui a 30 min: VC6 - UFCD 10792 - Programação ASP.Net Core MVC às 16:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
+          "text": "EFA - Daqui a 30 min: última VC da UFCD 10792 - Programação ASP.Net Core MVC, às 16:00.\\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma EFA 1ª Edição Programador.pdf",
@@ -2567,7 +2567,7 @@
         },
         {
           "alertId": "job-evt-0e299443-6c6a-4dd0-b242-17b9d09cff19-efa-24h-after",
-          "sendAt": "2026-07-01T15:00:00.000Z",
+          "sendAt": "2026-07-02T15:00:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
@@ -2883,4 +2883,4 @@
       ]
     }
   ]
-}
+}\n
