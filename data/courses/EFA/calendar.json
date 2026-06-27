@@ -2554,7 +2554,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "EFA - Daqui a 30 min: última VC da UFCD 10792 - Programação ASP.Net Core MVC, às 16:00.\\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
+          "text": "EFA - Daqui a 30 min: última VC da UFCD 10792 - Programação ASP.Net Core MVC, às 16:00.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma EFA 1ª Edição Programador.pdf",
@@ -2883,4 +2883,4 @@
       ]
     }
   ]
-}\n
+}
