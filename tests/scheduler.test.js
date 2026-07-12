@@ -366,7 +366,7 @@ test('next events for a course group include its course calendar', async () => {
   }
 });
 
-test('weekly agenda sends a human friendly next-week summary once per group with events on Sunday evening', async () => {
+test('weekly agenda sends a human friendly next-week summary once per group with events on Friday at 22:00', async () => {
   const root = await mkdtemp(join(tmpdir(), 'lume-agenda-weekly-'));
   try {
     await mkdir(join(root, 'data', 'groups'), { recursive: true });
@@ -431,11 +431,11 @@ test('weekly agenda sends a human friendly next-week summary once per group with
       logger: silentLogger(),
     });
 
-    const before = await scheduler.tick(new Date('2026-06-28T19:59:00+01:00'));
+    const before = await scheduler.tick(new Date('2026-06-26T21:59:00+01:00'));
     assert.equal(before.skipped, true);
     assert.equal(gateway.sent.length, 0);
 
-    const result = await scheduler.tick(new Date('2026-06-28T20:00:00+01:00'));
+    const result = await scheduler.tick(new Date('2026-06-26T22:00:00+01:00'));
     assert.equal(result.sent, 1);
     assert.equal(gateway.sent.length, 1);
 
@@ -448,7 +448,7 @@ test('weekly agenda sends a human friendly next-week summary once per group with
 
     assert.equal(gateway.sent.some((message) => message.chatJid === '120363familia@g.us'), false);
 
-    const duplicate = await scheduler.tick(new Date('2026-06-28T20:01:00+01:00'));
+    const duplicate = await scheduler.tick(new Date('2026-06-26T22:01:00+01:00'));
     assert.equal(duplicate.sent, 0);
     assert.equal(gateway.sent.length, 1);
   } finally {

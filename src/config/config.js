@@ -15,8 +15,8 @@ const DEFAULT_SETTINGS = {
     pastEventRetentionDays: 7,
     weeklyAgenda: {
       enabled: true,
-      dayOfWeek: 0,
-      time: '20:00',
+      dayOfWeek: 5,
+      time: '22:00',
       includeEmptyGroups: false,
     },
   },

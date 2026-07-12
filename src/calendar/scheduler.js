@@ -114,8 +114,8 @@ export class WeeklyAgendaScheduler {
     this.logger = logger;
     this.settings = {
       enabled: true,
-      dayOfWeek: 0,
-      time: '20:00',
+      dayOfWeek: 5,
+      time: '22:00',
       includeEmptyGroups: false,
       ...(settings ?? {}),
     };
