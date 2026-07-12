@@ -8,7 +8,7 @@ const EMPTY_MEMORY = {
 };
 
 const DEFAULT_SETTINGS = {
-  enabled: true,
+  enabled: false,
   batchSize: 100,
   maxNotesPerPerson: 20,
 };

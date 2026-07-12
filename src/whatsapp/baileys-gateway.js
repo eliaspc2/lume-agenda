@@ -4,6 +4,7 @@ import {
   makeWASocket,
   useMultiFileAuthState,
 } from '@whiskeysockets/baileys';
+import { createHash } from 'node:crypto';
 import { readFile, rm } from 'node:fs/promises';
 import QRCode from 'qrcode';
 
@@ -58,14 +59,15 @@ export class BaileysGateway {
       throw new Error('WhatsApp socket is not connected.');
     }
 
+    const messageId = resolveMessageId(input);
     const result = await this.socket.sendMessage(
       input.chatJid,
       { text: input.text },
-      input.messageId ? { messageId: input.messageId } : undefined,
+      messageId ? { messageId } : undefined,
     );
 
     return {
-      messageId: result?.key?.id ?? input.messageId ?? `wa_${Date.now()}`,
+      messageId: result?.key?.id ?? messageId ?? `wa_${Date.now()}`,
       chatJid: input.chatJid,
       acceptedAt: new Date().toISOString(),
       idempotencyKey: input.idempotencyKey,
@@ -78,6 +80,7 @@ export class BaileysGateway {
     }
 
     const image = input.imageUrl ? { url: input.imageUrl } : await readFile(input.imagePath);
+    const messageId = resolveMessageId(input);
     const result = await this.socket.sendMessage(
       input.chatJid,
       {
@@ -85,11 +88,11 @@ export class BaileysGateway {
         caption: input.caption ?? input.text ?? '',
         mimetype: input.mimetype ?? guessImageMimeType(input.imagePath ?? input.imageUrl),
       },
-      input.messageId ? { messageId: input.messageId } : undefined,
+      messageId ? { messageId } : undefined,
     );
 
     return {
-      messageId: result?.key?.id ?? input.messageId ?? `wa_img_${Date.now()}`,
+      messageId: result?.key?.id ?? messageId ?? `wa_img_${Date.now()}`,
       chatJid: input.chatJid,
       acceptedAt: new Date().toISOString(),
       idempotencyKey: input.idempotencyKey,
@@ -207,7 +210,10 @@ export class BaileysGateway {
       }
     });
 
-    socket.ev.on('messages.upsert', ({ messages }) => {
+    socket.ev.on('messages.upsert', ({ messages, type }) => {
+      if (type !== 'notify') {
+        return;
+      }
       for (const raw of messages) {
         this.recordDebugEvent('messages.upsert', raw);
         const normalized = normalizeInbound(raw);
@@ -320,4 +326,15 @@ function guessImageMimeType(value) {
     return 'image/gif';
   }
   return 'image/jpeg';
+}
+
+function resolveMessageId(input) {
+  if (input.messageId) {
+    return input.messageId;
+  }
+  if (!input.idempotencyKey) {
+    return null;
+  }
+
+  return `3EB0${createHash('sha256').update(String(input.idempotencyKey)).digest('hex').slice(0, 36).toUpperCase()}`;
 }

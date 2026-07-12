@@ -277,8 +277,14 @@ function formatWeeklyEventTitle({ event, group, courseUnits }) {
 function isWeeklyAgendaDue(now, settings) {
   const local = lisbonDateParts(now);
   const [hour, minute] = parseLocalTime(settings.time ?? '20:00');
-  return local.weekday === (settings.dayOfWeek ?? 0)
-    && (local.hour > hour || (local.hour === hour && local.minute >= minute));
+  const configuredDay = settings.dayOfWeek ?? 0;
+  const daysSinceScheduledTime = (local.weekday - configuredDay + 7) % 7;
+  if (daysSinceScheduledTime === 0) {
+    return local.hour > hour || (local.hour === hour && local.minute >= minute);
+  }
+
+  // A Friday digest still describes the coming Monday-Sunday window on Saturday and Sunday.
+  return configuredDay === 5 && daysSinceScheduledTime <= 2;
 }
 
 function nextLisbonWeekWindow(now) {

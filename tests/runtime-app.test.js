@@ -75,6 +75,33 @@ test('app logs ignored private messages from non-admin senders', async () => {
   )), true);
 });
 
+test('app processes an inbound WhatsApp message only once', async () => {
+  const root = await createRuntimeFixture();
+  const gateway = new MockWhatsAppGateway();
+  const app = await createApp({
+    rootPath: root,
+    gateway,
+    logger: silentLogger(),
+    presenceOfflineDelayMsProvider: () => 0,
+    sleep: async () => {},
+  });
+  const message = {
+    messageId: 'msg-duplicate',
+    key: { id: 'msg-duplicate', remoteJid: '351964947689@s.whatsapp.net', fromMe: false },
+    chatJid: '351964947689@s.whatsapp.net',
+    participantJid: '351964947689@s.whatsapp.net',
+    fromMe: false,
+    text: 'status',
+    timestamp: '2026-05-18T12:00:00.000Z',
+  };
+
+  await app.start();
+  await Promise.all([gateway.emitInbound(message), gateway.emitInbound(message)]);
+
+  assert.equal(gateway.sent.length, 1);
+  assert.equal(app.activityLog.list().some((entry) => entry.type === 'whatsapp.inbound_duplicate'), true);
+});
+
 test('authorized group messages are read with online/offline presence even when ignored', async () => {
   const root = await createRuntimeFixture();
   const gateway = new MockWhatsAppGateway();

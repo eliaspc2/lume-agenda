@@ -1,4 +1,4 @@
-import { readJson, writeJson } from '../storage/json-store.js';
+import { readJson, updateJson } from '../storage/json-store.js';
 
 const EMPTY_HISTORY = {
   schemaVersion: 1,
@@ -14,21 +14,22 @@ export class MessageHistoryStore {
   }
 
   async record(input) {
-    const history = await this.read();
-    history.messages.push({
-      direction: input.direction,
-      chatJid: input.chatJid,
-      participantJid: input.participantJid ?? null,
-      messageId: input.messageId ?? null,
-      text: input.text,
-      timestamp: input.timestamp ?? new Date().toISOString(),
-      metadata: input.metadata ?? {},
+    await updateJson(this.path, EMPTY_HISTORY, (history) => {
+      history.messages.push({
+        direction: input.direction,
+        chatJid: input.chatJid,
+        participantJid: input.participantJid ?? null,
+        messageId: input.messageId ?? null,
+        text: input.text,
+        timestamp: input.timestamp ?? new Date().toISOString(),
+        metadata: input.metadata ?? {},
+      });
+      history.messages = history.messages
+        .filter((message) => message.chatJid && message.text)
+        .sort((left, right) => left.timestamp.localeCompare(right.timestamp))
+        .slice(-this.maxStoredMessages);
+      return history;
     });
-    history.messages = history.messages
-      .filter((message) => message.chatJid && message.text)
-      .sort((left, right) => left.timestamp.localeCompare(right.timestamp))
-      .slice(-this.maxStoredMessages);
-    await writeJson(this.path, history);
   }
 
   async contextForChat(chatJid, now = new Date()) {

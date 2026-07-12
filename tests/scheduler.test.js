@@ -456,6 +456,38 @@ test('weekly agenda sends a human friendly next-week summary once per group with
   }
 });
 
+test('weekly agenda recovers on Saturday after a missed Friday schedule', async () => {
+  const root = await mkdtemp(join(tmpdir(), 'lume-agenda-weekly-recovery-'));
+  try {
+    await mkdir(join(root, 'data', 'groups', '120363cet@g.us'), { recursive: true });
+    await mkdir(join(root, 'data', 'courses'), { recursive: true });
+    await writeFile(join(root, 'data', 'groups', 'groups.json'), JSON.stringify({
+      schemaVersion: 1,
+      groups: [{ jid: '120363cet@g.us', name: 'CET Cibersegurança', enabled: true, courseId: null }],
+    }), 'utf8');
+    await writeFile(join(root, 'data', 'groups', '120363cet@g.us', 'calendar.json'), JSON.stringify({
+      schemaVersion: 1,
+      events: [{ eventId: 'event-1', title: 'Sessão', startsAt: '2026-06-29T20:00:00+01:00', status: 'active', alerts: [] }],
+    }), 'utf8');
+    await writeFile(join(root, 'data', 'courses', 'courses.json'), JSON.stringify({ schemaVersion: 1, courses: [] }), 'utf8');
+    await writeFile(join(root, 'data', 'courses', 'course-units.json'), JSON.stringify({ schemaVersion: 1, courses: {} }), 'utf8');
+
+    const paths = resolvePaths(root);
+    const gateway = new MockWhatsAppGateway();
+    const scheduler = new WeeklyAgendaScheduler({
+      calendarStore: new CalendarStore(paths),
+      whatsappGateway: gateway,
+      logger: silentLogger(),
+    });
+
+    const result = await scheduler.tick(new Date('2026-06-27T10:00:00+01:00'));
+    assert.equal(result.sent, 1);
+    assert.equal(gateway.sent.length, 1);
+  } finally {
+    await rm(root, { recursive: true, force: true });
+  }
+});
+
 function silentLogger() {
   return {
     info() {},

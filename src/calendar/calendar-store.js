@@ -2,7 +2,7 @@ import { randomUUID } from 'node:crypto';
 
 import { courseCalendarPath, groupCalendarPath } from '../config/paths.js';
 import { buildDefaultAlertMessage } from '../assistant/response-style.js';
-import { readJson, writeJson } from '../storage/json-store.js';
+import { readJson, updateJson, writeJson } from '../storage/json-store.js';
 import { buildStandardAlertText, loadCourseUnits, shouldKeepAlertForEvent } from './alert-text.js';
 import { buildAlertSendAt, buildPolicyAlertSendAt, ensureValidDate, parseAlertTokens } from './time.js';
 
@@ -26,9 +26,6 @@ export class CalendarStore {
 
   async addEvent(input) {
     ensureValidDate(input.startsAt, 'startsAt');
-    const calendar = input.courseId
-      ? await this.readCourseCalendar(input.courseId)
-      : await this.readCalendar(input.groupJid);
     const eventId = input.eventId ?? `event_${randomUUID()}`;
     const message = input.message?.trim() || buildDefaultAlertMessage({
       title: input.title,
@@ -81,13 +78,11 @@ export class CalendarStore {
       });
     }
 
-    calendar.events.push(event);
-    calendar.events.sort((left, right) => left.startsAt.localeCompare(right.startsAt));
-    if (input.courseId) {
-      await this.writeCourseCalendar(input.courseId, calendar);
-    } else {
-      await this.writeCalendar(input.groupJid, calendar);
-    }
+    await this.mutateCalendar(input.courseId ?? input.groupJid, input.courseId ? 'course' : 'group', (calendar) => {
+      calendar.events.push(event);
+      calendar.events.sort((left, right) => left.startsAt.localeCompare(right.startsAt));
+      return calendar;
+    });
     return event;
   }
 
@@ -283,42 +278,42 @@ export class CalendarStore {
   }
 
   async updateAlert(ownerId, eventId, alertId, update, ownerType = 'group') {
-    const calendar = ownerType === 'course' ? await this.readCourseCalendar(ownerId) : await this.readCalendar(ownerId);
-    const event = calendar.events.find((candidate) => candidate.eventId === eventId);
-    if (!event) {
-      throw new Error(`Unknown event: ${eventId}`);
-    }
+    let result = null;
+    await this.mutateCalendar(ownerId, ownerType, (calendar) => {
+      const event = calendar.events.find((candidate) => candidate.eventId === eventId);
+      if (!event) {
+        throw new Error(`Unknown event: ${eventId}`);
+      }
 
-    const index = event.alerts.findIndex((candidate) => candidate.alertId === alertId);
-    if (index < 0) {
-      throw new Error(`Unknown alert: ${alertId}`);
-    }
+      const index = event.alerts.findIndex((candidate) => candidate.alertId === alertId);
+      if (index < 0) {
+        throw new Error(`Unknown alert: ${alertId}`);
+      }
 
-    event.alerts[index] = update(event.alerts[index]);
-    event.updatedAt = new Date().toISOString();
-    if (ownerType === 'course') {
-      await this.writeCourseCalendar(ownerId, calendar);
-    } else {
-      await this.writeCalendar(ownerId, calendar);
-    }
-    return event.alerts[index];
+      event.alerts[index] = update(event.alerts[index]);
+      event.updatedAt = new Date().toISOString();
+      result = event.alerts[index];
+      return calendar;
+    });
+    return result;
   }
 
   async pruneCalendar({ ownerId, ownerType, cutoff }) {
-    const calendar = ownerType === 'course' ? await this.readCourseCalendar(ownerId) : await this.readCalendar(ownerId);
-    const before = calendar.events.length;
-    calendar.events = calendar.events.filter((event) => Date.parse(event.startsAt) >= cutoff);
-    const removed = before - calendar.events.length;
-
-    if (removed > 0) {
-      if (ownerType === 'course') {
-        await this.writeCourseCalendar(ownerId, calendar);
-      } else {
-        await this.writeCalendar(ownerId, calendar);
-      }
-    }
-
+    let removed = 0;
+    await this.mutateCalendar(ownerId, ownerType, (calendar) => {
+      const before = calendar.events.length;
+      calendar.events = calendar.events.filter((event) => Date.parse(event.startsAt) >= cutoff);
+      removed = before - calendar.events.length;
+      return calendar;
+    });
     return removed;
+  }
+
+  async mutateCalendar(ownerId, ownerType, update) {
+    const path = ownerType === 'course'
+      ? courseCalendarPath(this.paths, ownerId)
+      : groupCalendarPath(this.paths, ownerId);
+    return updateJson(path, EMPTY_CALENDAR, update);
   }
 }
 

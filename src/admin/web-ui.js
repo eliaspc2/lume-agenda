@@ -7,6 +7,8 @@ import { normaliseAdminIdentifiers } from '../config/config.js';
 import { renderPage } from './page.js';
 import { buildStatus } from './status.js';
 
+const MAX_JSON_BODY_BYTES = 12 * 1024 * 1024;
+
 export function startAdminUi(app, { logger = console } = {}) {
   const settings = app.config.settings.adminUi ?? {};
   if (settings.enabled === false) {
@@ -16,7 +18,8 @@ export function startAdminUi(app, { logger = console } = {}) {
   const server = createServer((request, response) => {
     void handleRequest({ app, request, response }).catch((error) => {
       logger.error?.('[admin-ui] request failed', error);
-      sendJson(response, 500, { error: 'internal_error', message: error.message });
+      const status = error.code === 'body_too_large' ? 413 : 500;
+      sendJson(response, status, { error: error.code ?? 'internal_error', message: error.message });
     });
   });
 
@@ -342,8 +345,22 @@ const PUBLIC_ASSET_TYPES = new Map([
 ]);
 
 async function readJsonBody(request) {
+  const contentLength = Number(request.headers['content-length'] ?? 0);
+  if (Number.isFinite(contentLength) && contentLength > MAX_JSON_BODY_BYTES) {
+    const error = new Error(`Request body exceeds ${MAX_JSON_BODY_BYTES} bytes`);
+    error.code = 'body_too_large';
+    throw error;
+  }
+
   const chunks = [];
+  let size = 0;
   for await (const chunk of request) {
+    size += chunk.length;
+    if (size > MAX_JSON_BODY_BYTES) {
+      const error = new Error(`Request body exceeds ${MAX_JSON_BODY_BYTES} bytes`);
+      error.code = 'body_too_large';
+      throw error;
+    }
     chunks.push(chunk);
   }
   const text = Buffer.concat(chunks).toString('utf8');

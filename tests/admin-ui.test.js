@@ -72,6 +72,13 @@ test('admin UI serves status, activity log and direct Codex chat', async () => {
     });
     assert.equal(crossOriginPost.status, 403);
 
+    const oversizedRequest = await fetch(`${baseUrl}/api/codex-chat`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ message: 'x'.repeat(12 * 1024 * 1024) }),
+    });
+    assert.equal(oversizedRequest.status, 413);
+
     const disabledCodex = await fetch(`${baseUrl}/api/codex-chat`, {
       method: 'POST',
       headers: { 'content-type': 'application/json' },

@@ -98,6 +98,24 @@ test('gateway sends local image with caption', async () => {
   }
 });
 
+test('gateway derives a stable WhatsApp message id from an idempotency key', async () => {
+  const calls = [];
+  const gateway = new BaileysGateway({ authDir: '/tmp/lume-agenda-unused', logger: silentLogger() });
+  gateway.socket = {
+    async sendMessage(_chatJid, _payload, options) {
+      calls.push(options);
+      return { key: { id: options.messageId } };
+    },
+  };
+
+  const first = await gateway.sendText({ chatJid: '120363@g.us', text: 'Aviso', idempotencyKey: 'alert:group' });
+  const second = await gateway.sendText({ chatJid: '120363@g.us', text: 'Aviso', idempotencyKey: 'alert:group' });
+
+  assert.match(first.messageId, /^3EB0[A-F0-9]{36}$/u);
+  assert.equal(first.messageId, second.messageId);
+  assert.equal(calls[0].messageId, calls[1].messageId);
+});
+
 function silentLogger() {
   return {
     info() {},

@@ -6,10 +6,10 @@ import { join } from 'node:path';
 
 import { RelationshipMemoryStore } from '../src/assistant/relationship-memory-store.js';
 
-test('relationship memory stays off unless enabled by flag', async () => {
+test('relationship memory stays off unless explicitly enabled', async () => {
   const store = new RelationshipMemoryStore({
     paths: await createPaths(),
-    settings: { enabled: false, batchSize: 1 },
+    settings: { batchSize: 1 },
   });
 
   const result = await store.observeGroupMessage({

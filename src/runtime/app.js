@@ -16,6 +16,55 @@ import { ActivityLog } from './activity-log.js';
 const randomOfflineDelayMs = () => 2500 + Math.floor(Math.random() * 5000);
 const delay = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
+function createInboundDeliveryQueue({ activityLog, logger, maxSeenMessages = 5_000 }) {
+  const seenMessages = new Map();
+  const chatQueues = new Map();
+
+  function remember(message) {
+    const key = `${message.chatJid}:${message.messageId}`;
+    if (seenMessages.has(key)) {
+      activityLog.append('whatsapp.inbound_duplicate', {
+        chatJid: message.chatJid,
+        messageId: message.messageId,
+      });
+      return false;
+    }
+
+    seenMessages.set(key, Date.now());
+    while (seenMessages.size > maxSeenMessages) {
+      seenMessages.delete(seenMessages.keys().next().value);
+    }
+    return true;
+  }
+
+  return {
+    enqueue(message, handler) {
+      if (!message?.chatJid || !message?.messageId || !remember(message)) {
+        return Promise.resolve();
+      }
+
+      const previous = chatQueues.get(message.chatJid) ?? Promise.resolve();
+      const queued = previous.catch((error) => {
+        logger.warn?.('[assistant] previous inbound processing failed', { chatJid: message.chatJid, error });
+      }).then(() => handler(message));
+      chatQueues.set(message.chatJid, queued);
+      void queued.finally(() => {
+        if (chatQueues.get(message.chatJid) === queued) {
+          chatQueues.delete(message.chatJid);
+        }
+      }).catch((error) => {
+        logger.error?.('[assistant] inbound processing failed', { chatJid: message.chatJid, messageId: message.messageId, error });
+        activityLog.append('assistant.processing_failed', {
+          chatJid: message.chatJid,
+          messageId: message.messageId,
+          error: error instanceof Error ? error.message : String(error),
+        });
+      });
+      return queued;
+    },
+  };
+}
+
 async function runGatewayAction(action, logger, label, details) {
   try {
     await action?.();
@@ -209,6 +258,7 @@ export async function createApp({
       idempotencyKey: `approval-group:${Date.now()}`,
     }),
   });
+  const inboundQueue = createInboundDeliveryQueue({ activityLog, logger });
 
   return {
     config,
@@ -231,7 +281,7 @@ export async function createApp({
         llmEnabled: llm.enabled,
       });
       await whatsappGateway.start();
-      whatsappGateway.subscribeInbound(async (message) => {
+      const processInbound = async (message) => {
         activityLog.append('whatsapp.inbound', {
           chatJid: message.chatJid,
           participantJid: message.participantJid,
@@ -365,6 +415,9 @@ export async function createApp({
             sleep,
           });
         }
+      };
+      whatsappGateway.subscribeInbound((message) => {
+        return inboundQueue.enqueue(message, processInbound);
       });
     },
   };
