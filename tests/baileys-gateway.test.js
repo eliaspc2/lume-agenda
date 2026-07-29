@@ -116,6 +116,29 @@ test('gateway derives a stable WhatsApp message id from an idempotency key', asy
   assert.equal(calls[0].messageId, calls[1].messageId);
 });
 
+test('gateway watchdog forces a reconnect after a stalled connection', async () => {
+  const warnings = [];
+  const gateway = new BaileysGateway({
+    authDir: '/tmp/lume-agenda-unused',
+    logger: { ...silentLogger(), warn(message, details) { warnings.push({ message, details }); } },
+    connectionStallTimeoutMs: 1,
+    watchdogIntervalMs: 1,
+  });
+  let ended = false;
+  gateway.started = true;
+  gateway.connectionState = 'connecting';
+  gateway.lastUpdatedAt = new Date(Date.now() - 100).toISOString();
+  gateway.socket = { end() { ended = true; } };
+  gateway.scheduleReconnect = () => {};
+
+  gateway.startWatchdog();
+  await new Promise((resolve) => setTimeout(resolve, 10));
+  await gateway.stop();
+
+  assert.equal(ended, true);
+  assert.equal(warnings[0]?.message, '[whatsapp] connection stalled; forcing reconnect');
+});
+
 function silentLogger() {
   return {
     info() {},

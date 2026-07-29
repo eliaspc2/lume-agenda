@@ -9,7 +9,7 @@ import { readFile, rm } from 'node:fs/promises';
 import QRCode from 'qrcode';
 
 export class BaileysGateway {
-  constructor({ authDir, logger = console }) {
+  constructor({ authDir, logger = console, connectionStallTimeoutMs = 60000, watchdogIntervalMs = 10000 }) {
     this.authDir = authDir;
     this.logger = logger;
     this.inboundListeners = new Set();
@@ -23,6 +23,11 @@ export class BaileysGateway {
     this.lastQrDataUrl = null;
     this.lastDisconnectStatusCode = null;
     this.lastUpdatedAt = null;
+    this.connectionStallTimeoutMs = connectionStallTimeoutMs;
+    this.watchdogIntervalMs = watchdogIntervalMs;
+    this.watchdogTimer = null;
+    this.reconnectTimer = null;
+    this.connectGeneration = 0;
   }
 
   async start() {
@@ -31,11 +36,17 @@ export class BaileysGateway {
     }
 
     this.started = true;
+    this.startWatchdog();
     await this.connect();
   }
 
   async stop() {
     this.started = false;
+    this.connectGeneration += 1;
+    clearTimeout(this.reconnectTimer);
+    this.reconnectTimer = null;
+    clearInterval(this.watchdogTimer);
+    this.watchdogTimer = null;
     this.socket?.end?.();
     this.socket = null;
     this.connectionState = 'stopped';
@@ -159,10 +170,18 @@ export class BaileysGateway {
   }
 
   async connect() {
+    if (!this.started) {
+      return;
+    }
+
+    const generation = ++this.connectGeneration;
     this.connectionState = 'connecting';
     this.lastUpdatedAt = new Date().toISOString();
     const { state, saveCreds } = await useMultiFileAuthState(this.authDir);
     const { version } = await fetchLatestBaileysVersion();
+    if (!this.started || generation !== this.connectGeneration) {
+      return;
+    }
     const socket = makeWASocket({
       auth: state,
       version,
@@ -193,6 +212,9 @@ export class BaileysGateway {
       }
 
       if (update.connection === 'close') {
+        if (this.socket !== socket) {
+          return;
+        }
         const statusCode = update.lastDisconnect?.error?.output?.statusCode;
         const shouldReconnect = this.started && statusCode !== DisconnectReason.loggedOut;
         this.lastDisconnectStatusCode = statusCode ?? null;
@@ -201,11 +223,7 @@ export class BaileysGateway {
         this.logger.warn('[whatsapp] closed', { statusCode, shouldReconnect });
 
         if (shouldReconnect) {
-          setTimeout(() => {
-            if (this.started) {
-              void this.connect().catch((error) => this.logger.error('[whatsapp] reconnect failed', error));
-            }
-          }, 5000);
+          this.scheduleReconnect();
         }
       }
     });
@@ -226,6 +244,54 @@ export class BaileysGateway {
         }
       }
     });
+  }
+
+  startWatchdog() {
+    if (this.watchdogTimer) {
+      return;
+    }
+
+    this.watchdogTimer = setInterval(() => {
+      if (!this.started || this.connectionState !== 'connecting' || !this.lastUpdatedAt) {
+        return;
+      }
+
+      const ageMs = Date.now() - Date.parse(this.lastUpdatedAt);
+      if (ageMs < this.connectionStallTimeoutMs) {
+        return;
+      }
+
+      const stalledSocket = this.socket;
+      this.logger.warn('[whatsapp] connection stalled; forcing reconnect', { ageMs });
+      this.connectGeneration += 1;
+      this.socket = null;
+      stalledSocket?.end?.();
+      this.connectionState = 'closed';
+      this.lastUpdatedAt = new Date().toISOString();
+      this.scheduleReconnect();
+    }, this.watchdogIntervalMs);
+
+    this.watchdogTimer.unref?.();
+  }
+
+  scheduleReconnect() {
+    if (!this.started || this.reconnectTimer) {
+      return;
+    }
+
+    this.reconnectTimer = setTimeout(() => {
+      this.reconnectTimer = null;
+      if (!this.started) {
+        return;
+      }
+
+      void this.connect().catch((error) => {
+        this.logger.error('[whatsapp] reconnect failed', error);
+        this.scheduleReconnect();
+      });
+    }, 5000);
+
+    this.reconnectTimer.unref?.();
   }
 
   getDebugEvents() {
