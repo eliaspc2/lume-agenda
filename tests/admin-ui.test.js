@@ -61,6 +61,14 @@ test('admin UI serves status, activity log and direct Codex chat', async () => {
     assert.equal(status.assistant.llmEnabled, false);
     assert.equal(status.whatsapp.connection.state, 'open');
 
+    const directMessage = await (await fetch(`${baseUrl}/api/send-message`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ chatJid: '120363@g.us', text: 'Aviso técnico' }),
+    })).json();
+    assert.equal(directMessage.result.chatJid, '120363@g.us');
+    assert.equal(gateway.sent.at(-1).text, 'Aviso técnico');
+
     const logs = await (await fetch(`${baseUrl}/api/logs`)).json();
     assert.equal(logs.entries.some((entry) => entry.type === 'whatsapp.inbound' && entry.text === 'lume status'), true);
     assert.equal(logs.entries.some((entry) => entry.type === 'assistant.decision' && entry.allowed === true), true);

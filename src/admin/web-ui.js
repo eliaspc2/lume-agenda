@@ -107,6 +107,29 @@ async function handleRequest({ app, request, response }) {
     return;
   }
 
+  if (request.method === 'POST' && url.pathname === '/api/send-message') {
+    const body = await readJsonBody(request);
+    const chatJid = String(body.chatJid ?? '').trim();
+    const text = String(body.text ?? '').trim();
+    const state = app.whatsappGateway.getConnectionState?.().state;
+    if (!chatJid || !text) {
+      sendJson(response, 400, { error: 'invalid_message' });
+      return;
+    }
+    if (state && state !== 'open' && state !== 'mock') {
+      sendJson(response, 503, { error: 'whatsapp_not_ready', state });
+      return;
+    }
+
+    const result = await app.whatsappGateway.sendText({
+      chatJid,
+      text,
+      idempotencyKey: body.idempotencyKey ?? `admin-message:${Date.now()}:${chatJid}`,
+    });
+    sendJson(response, 200, { result });
+    return;
+  }
+
   if (request.method === 'POST' && url.pathname === '/api/admin') {
     const body = await readJsonBody(request);
     const identifiers = String(body.identifiers ?? '').trim();
