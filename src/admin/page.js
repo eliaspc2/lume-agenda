@@ -25,6 +25,7 @@ export function renderPage() {
       <button class="secondary" id="refreshBtn">Atualizar</button>
     </div>
   </header>
+  <div id="systemAlert" class="system-alert" role="status" aria-live="polite" hidden></div>
   <main>
     <div class="stack">
       <section>

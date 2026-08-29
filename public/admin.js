@@ -53,6 +53,7 @@ function renderAdmin(status) {
 }
 
 function renderStatus(status, { groups = true, admin = true, statusBox = true, whatsapp = true, chrome = true } = {}) {
+  renderSystemAlert(status.whatsapp);
   if (chrome) renderChromeStatus(status);
   if (statusBox) renderStatusBox(status);
   if (whatsapp) renderWhatsAppSession(status.whatsapp);
@@ -60,6 +61,39 @@ function renderStatus(status, { groups = true, admin = true, statusBox = true, w
   if (groups && !document.activeElement?.closest('#groupsBody')) {
     renderGroups(status.groups);
   }
+}
+
+function renderSystemAlert(whatsapp) {
+  const element = $('systemAlert');
+  const state = whatsapp?.connection?.state;
+  const messages = {
+    logged_out: {
+      title: 'WhatsApp precisa de ser configurado novamente.',
+      detail: 'A sessão terminou e o Lume não consegue receber mensagens nem enviar alertas.',
+      action: ' Clica em “Configurar / trocar WhatsApp” para gerar um novo QR.'
+    },
+    qr: {
+      title: 'WhatsApp aguarda emparelhamento.',
+      detail: 'Lê o QR apresentado na secção WhatsApp com o telemóvel do Lume.'
+    },
+    connecting: {
+      title: 'WhatsApp está a ligar.',
+      detail: 'Os envios ficam suspensos até a ligação ficar disponível.'
+    },
+    closed: {
+      title: 'WhatsApp está desligado.',
+      detail: 'O Lume tentará recuperar a ligação automaticamente.'
+    },
+  };
+  const message = messages[state];
+  if (!message) {
+    element.hidden = true;
+    element.textContent = '';
+    return;
+  }
+  element.className = 'system-alert ' + (state === 'logged_out' || state === 'qr' ? 'critical' : 'warning');
+  element.innerHTML = '<strong>' + escapeHtml(message.title) + '</strong> ' + escapeHtml(message.detail + (message.action || ''));
+  element.hidden = false;
 }
 
 function renderLogs(logs) {

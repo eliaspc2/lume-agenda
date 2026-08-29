@@ -41,6 +41,7 @@ test('admin UI serves status, activity log and direct Codex chat', async () => {
     assert.match(html, /Lume Agenda/u);
     assert.match(html, /Configurar \/ trocar WhatsApp/u);
     assert.match(html, /Falar com Codex/u);
+    assert.match(html, /id="systemAlert"/u);
     assert.match(html, /\/assets\/favicon-64\.png/u);
     assert.match(html, /\/assets\/admin\.css/u);
     assert.match(html, /\/assets\/admin\.js/u);
