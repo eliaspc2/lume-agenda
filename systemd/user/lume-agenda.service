@@ -8,7 +8,7 @@ StartLimitIntervalSec=0
 Type=simple
 WorkingDirectory=/home/eliaspc/Documentos/Git/lume-agenda
 Environment=NODE_ENV=production
-ExecStart=/usr/bin/systemd-inhibit --what=sleep:idle --who=LumeAgenda "--why=Keep WhatsApp scheduler online" --mode=block /home/eliaspc/.local/node-v24-current/bin/node /home/eliaspc/Documentos/Git/lume-agenda/src/runtime/main.js
+ExecStart=/usr/bin/systemd-inhibit --what=idle --who=LumeAgenda "--why=Keep WhatsApp scheduler online" --mode=block /home/eliaspc/.local/node-v24-current/bin/node /home/eliaspc/Documentos/Git/lume-agenda/src/runtime/main.js
 Restart=always
 RestartSec=10
 
