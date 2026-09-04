@@ -14,6 +14,7 @@ export class MockWhatsAppGateway {
       updatedAt: null,
       authDir: null,
     };
+    this.participatingGroups = [];
   }
 
   async start() {
@@ -102,6 +103,10 @@ export class MockWhatsAppGateway {
 
   async getSelfJids() {
     return [this.selfJid];
+  }
+
+  async listParticipatingGroups() {
+    return [...this.participatingGroups];
   }
 
   getConnectionState() {

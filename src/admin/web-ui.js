@@ -62,6 +62,33 @@ async function handleRequest({ app, request, response }) {
     return;
   }
 
+  if (request.method === 'POST' && url.pathname === '/api/groups/sync') {
+    if (typeof app.whatsappGateway.listParticipatingGroups !== 'function') {
+      sendJson(response, 400, { error: 'unsupported_gateway' });
+      return;
+    }
+
+    const discovered = await app.whatsappGateway.listParticipatingGroups();
+    const knownJids = new Set((await app.groupStore.listGroups()).map((group) => group.jid));
+    const added = [];
+    for (const group of discovered) {
+      if (knownJids.has(group.jid)) {
+        continue;
+      }
+      added.push(await app.groupStore.addGroup({
+        jid: group.jid,
+        name: group.name,
+        enabled: false,
+      }));
+    }
+    app.activityLog?.append('groups.synced', {
+      discoveredCount: discovered.length,
+      added: added.map((group) => ({ jid: group.jid, name: group.name })),
+    });
+    sendJson(response, 200, { status: await buildStatus(app), added });
+    return;
+  }
+
   if (request.method === 'POST' && url.pathname === '/api/toggle') {
     const body = await readJsonBody(request);
     await applyToggle(app, body);

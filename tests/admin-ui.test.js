@@ -11,6 +11,9 @@ import { MockWhatsAppGateway } from '../src/whatsapp/mock-gateway.js';
 test('admin UI serves status, activity log and direct Codex chat', async () => {
   const root = await createAdminUiFixture();
   const gateway = new MockWhatsAppGateway();
+  gateway.participatingGroups = [
+    { jid: '120363new@g.us', name: 'CET Ciencia Dados' },
+  ];
   const app = await createApp({ rootPath: root, gateway, logger: silentLogger() });
   await app.start();
   await gateway.emitInbound({
@@ -61,6 +64,17 @@ test('admin UI serves status, activity log and direct Codex chat', async () => {
     assert.equal(status.groups[0].authorized, true);
     assert.equal(status.assistant.llmEnabled, false);
     assert.equal(status.whatsapp.connection.state, 'open');
+
+    const syncResult = await (await fetch(`${baseUrl}/api/groups/sync`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: '{}',
+    })).json();
+    assert.deepEqual(syncResult.added.map(({ jid, name, enabled }) => ({ jid, name, enabled })), [
+      { jid: '120363new@g.us', name: 'CET Ciencia Dados', enabled: false },
+    ]);
+    assert.equal(syncResult.status.groups.find((group) => group.jid === '120363new@g.us').authorized, false);
+    assert.equal(JSON.parse(await readFile(join(root, 'data', 'groups', '120363new@g.us', 'calendar.json'), 'utf8')).events.length, 0);
 
     const directMessage = await (await fetch(`${baseUrl}/api/send-message`, {
       method: 'POST',
@@ -130,9 +144,13 @@ test('admin UI serves status, activity log and direct Codex chat', async () => {
       headers: { 'content-type': 'application/json' },
       body: JSON.stringify({ jid: '120363@g.us', name: 'Turma Nova', courseId: 'EFA' }),
     })).json();
-    assert.equal(groupUpdate.groups[0].name, 'Turma Nova');
-    assert.equal(groupUpdate.groups[0].courseId, null);
-    assert.equal(JSON.parse(await readFile(join(root, 'data', 'groups', 'groups.json'), 'utf8')).groups[0].courseId, null);
+    assert.equal(groupUpdate.groups.find((group) => group.jid === '120363@g.us').name, 'Turma Nova');
+    assert.equal(groupUpdate.groups.find((group) => group.jid === '120363@g.us').courseId, null);
+    assert.equal(
+      JSON.parse(await readFile(join(root, 'data', 'groups', 'groups.json'), 'utf8'))
+        .groups.find((group) => group.jid === '120363@g.us').courseId,
+      null,
+    );
 
     const llmToggle = await (await fetch(`${baseUrl}/api/toggle`, {
       method: 'POST',
@@ -164,7 +182,7 @@ test('admin UI serves status, activity log and direct Codex chat', async () => {
       headers: { 'content-type': 'application/json' },
       body: JSON.stringify({ target: 'group-authorized', jid: '120363@g.us', enabled: false }),
     })).json();
-    assert.equal(authToggle.groups[0].authorized, false);
+    assert.equal(authToggle.groups.find((group) => group.jid === '120363@g.us').authorized, false);
     assert.deepEqual(JSON.parse(await readFile(join(root, 'config', 'settings.json'), 'utf8')).assistant.authorizedGroupJids, ['999@g.us']);
 
     const activeToggle = await (await fetch(`${baseUrl}/api/toggle`, {
@@ -172,8 +190,12 @@ test('admin UI serves status, activity log and direct Codex chat', async () => {
       headers: { 'content-type': 'application/json' },
       body: JSON.stringify({ target: 'group-enabled', jid: '120363@g.us', enabled: false }),
     })).json();
-    assert.equal(activeToggle.groups[0].enabled, false);
-    assert.equal(JSON.parse(await readFile(join(root, 'data', 'groups', 'groups.json'), 'utf8')).groups[0].enabled, false);
+    assert.equal(activeToggle.groups.find((group) => group.jid === '120363@g.us').enabled, false);
+    assert.equal(
+      JSON.parse(await readFile(join(root, 'data', 'groups', 'groups.json'), 'utf8'))
+        .groups.find((group) => group.jid === '120363@g.us').enabled,
+      false,
+    );
   } finally {
     await closeServer(server);
   }

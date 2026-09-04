@@ -158,6 +158,18 @@ export class BaileysGateway {
     return this.selfJids;
   }
 
+  async listParticipatingGroups() {
+    if (!this.socket?.groupFetchAllParticipating) {
+      return [];
+    }
+
+    const groups = await this.socket.groupFetchAllParticipating();
+    return Object.values(groups ?? {}).map((group) => ({
+      jid: normaliseJid(group.id),
+      name: String(group.subject ?? group.id ?? '').trim(),
+    })).filter((group) => group.jid && group.name);
+  }
+
   getConnectionState() {
     return {
       state: this.connectionState,

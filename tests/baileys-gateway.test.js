@@ -22,6 +22,21 @@ test('gateway can mark WhatsApp message keys as read', async () => {
   assert.deepEqual(calls, [[key]]);
 });
 
+test('gateway lists participating WhatsApp groups', async () => {
+  const gateway = new BaileysGateway({ authDir: '/tmp/lume-agenda-unused', logger: silentLogger() });
+  gateway.socket = {
+    async groupFetchAllParticipating() {
+      return {
+        '120363001@g.us': { id: '120363001@g.us', subject: 'CET Ciencia Dados' },
+      };
+    },
+  };
+
+  assert.deepEqual(await gateway.listParticipatingGroups(), [
+    { jid: '120363001@g.us', name: 'CET Ciencia Dados' },
+  ]);
+});
+
 test('gateway ignores incomplete message keys when marking as read', async () => {
   const gateway = new BaileysGateway({ authDir: '/tmp/lume-agenda-unused', logger: silentLogger() });
 

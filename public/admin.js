@@ -140,6 +140,15 @@ async function refresh({ full = false } = {}) {
   await Promise.all([refreshStatus({ full }), refreshLogs()]);
 }
 
+async function syncGroups() {
+  const result = await json('/api/groups/sync', {
+    method: 'POST',
+    headers: { 'content-type': 'application/json' },
+    body: '{}',
+  });
+  await renderMutationResult(result.status);
+}
+
 async function renderMutationResult(status) {
   renderStatus(status, { groups: true, admin: true, statusBox: true, whatsapp: true, chrome: true });
   await refreshLogs();
@@ -395,7 +404,7 @@ function indent(text, spaces) {
   return String(text).split('\\n').map((line) => prefix + line).join('\\n');
 }
 
-$('refreshBtn').addEventListener('click', () => refresh({ full: true }));
+$('refreshBtn').addEventListener('click', () => syncGroups());
 $('waState').addEventListener('click', (event) => toggle('whatsapp', $('waState').dataset.enabled !== 'true', null, event.currentTarget));
 $('llmState').addEventListener('click', (event) => toggle('llm', $('llmState').dataset.enabled !== 'true', null, event.currentTarget));
 $('waReconnectBtn').addEventListener('click', () => updateWhatsAppSession('reconnect'));
