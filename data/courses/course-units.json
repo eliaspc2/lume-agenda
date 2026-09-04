@@ -100,6 +100,43 @@
         "00616": "Segurança e saúde no trabalho",
         "00599": "Inglês na informática"
       }
+    },
+    "CET-DADOS": {
+      "meetUrl": null,
+      "unitLabel": "UFCD",
+      "units": {
+        "10672": "Introdução à utilização e proteção dos dados pessoais",
+        "9950": "Conceitos fundamentais de programação",
+        "10788": "Fundamentos da linguagem SQL",
+        "5409": "Engenharia de software",
+        "10796": "Gestão de informação",
+        "10795": "Segurança no desenvolvimento de software",
+        "9188": "Fundamentos de cibersegurança",
+        "10797": "Gestão e armazenamento de dados",
+        "5144": "Língua inglesa no quotidiano",
+        "5745": "Inglês técnico",
+        "10798": "Ingestão de dados",
+        "10799": "Modelação de dados",
+        "10805": "Programação em Python",
+        "11003": "Governança de dados",
+        "9187": "Legislação, segurança e privacidade",
+        "10800": "Transformação de dados",
+        "10806": "Linguagens de scripting e linha de comandos",
+        "10807": "Princípios básicos da análise exploratória de dados",
+        "10808": "Limpeza e transformação de dados em Python",
+        "0683": "Ética e deontologia profissionais",
+        "10801": "Visualização de dados",
+        "7825": "Empresa - estrutura organizacional",
+        "10802": "Storytelling com dados",
+        "10809": "Visualização de dados em Python",
+        "10810": "Fundamentos do desenvolvimento de modelos analíticos em Python",
+        "10803": "Análise avançada de dados",
+        "10811": "Projeto de análise de dados",
+        "2166": "Estatística aplicada à gestão",
+        "5064": "Matemática",
+        "5143": "Língua portuguesa - escrita de textos",
+        "10804": "Projeto de business intelligence"
+      }
     }
   }
 }

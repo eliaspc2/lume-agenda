@@ -31,6 +31,7 @@ Calendários principais:
 
 - `data/courses/EFA/calendar.json`
 - `data/courses/CET-CIBER/calendar.json`
+- `data/courses/CET-DADOS/calendar.json`
 
 Calendários específicos de grupos:
 
@@ -109,6 +110,7 @@ Links padrão ficam em `data/courses/course-units.json`:
 
 - EFA: `courses.EFA.meetUrl`
 - CET-CIBER: `courses.CET-CIBER.meetUrl`
+- CET-DADOS: `courses.CET-DADOS.meetUrl` (pode ficar vazio até o admin fornecer o link da turma)
 
 Se uma aula tiver link próprio, usar:
 

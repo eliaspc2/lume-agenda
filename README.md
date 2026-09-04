@@ -80,6 +80,7 @@ Regras-base ja configuradas:
 
 - `EFA`: alerta no dia anterior as 20:00
 - `CET`: alerta no proprio dia as 17:00
+- `CET-CIBER` e `CET-DADOS`: calendarios independentes, ambos com alerta no proprio dia as 17:00
 
 Ver calendarios principais:
 

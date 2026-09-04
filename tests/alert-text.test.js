@@ -88,6 +88,25 @@ test('standard CET alerts preserve leading zero UC codes', () => {
   );
 });
 
+test('standard alerts respect a course-specific unit label', () => {
+  const text = buildStandardAlertText({
+    courseId: 'CET-DADOS',
+    event: { title: 'VC0 UFCD10672', startsAt: '2026-09-08T19:00:00.000Z', metadata: {} },
+    alert: { rule: '17:00 no proprio dia' },
+    courseUnits: {
+      courses: {
+        'CET-DADOS': {
+          name: 'CET Ciência de Dados',
+          unitLabel: 'UFCD',
+          units: { '10672': 'Introdução à utilização e proteção dos dados pessoais' },
+        },
+      },
+    },
+  });
+
+  assert.match(text, /VC0 - UFCD 10672 - Introdução/u);
+});
+
 test('event-specific Meet link overrides the course link', () => {
   const event = {
     title: 'VC0 UC00602',

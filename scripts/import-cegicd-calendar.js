@@ -1,0 +1,293 @@
+#!/usr/bin/env node
+import { createHash } from 'node:crypto';
+
+import { buildStandardAlertText } from '../src/calendar/alert-text.js';
+import { resolvePaths } from '../src/config/paths.js';
+import { readJson, writeJson } from '../src/storage/json-store.js';
+
+process.env.TZ = 'Europe/Lisbon';
+
+const COURSE_ID = 'CET-DADOS';
+const SOURCE = 'Cronograma geral CEGICD 4-2026 TEC.pdf';
+const EXPECTED_EVENT_COUNT = 137;
+const SCHEDULE = `
+2026-09-08 20:00 10672
+2026-09-10 20:00 10788
+2026-09-10 21:00 9950
+2026-09-15 20:00 10788
+2026-09-16 20:00 9950
+2026-09-21 21:00 10788
+2026-09-22 20:00 10672
+2026-09-22 21:00 9950
+2026-09-25 21:00 10788
+2026-09-28 21:00 9950
+2026-10-02 21:00 10788
+2026-10-06 19:00 5409
+2026-10-06 20:00 10672
+2026-10-07 19:00 10796
+2026-10-08 19:00 9950
+2026-10-13 19:00 5409
+2026-10-13 21:00 9950
+2026-10-14 19:00 10796
+2026-10-20 19:00 9950
+2026-10-21 19:00 10796
+2026-10-23 19:00 5409
+2026-10-26 21:00 9950
+2026-10-28 19:00 10796
+2026-10-30 19:00 5409
+2026-11-02 20:00 9950
+2026-11-03 21:00 10797
+2026-11-04 19:00 10795
+2026-11-04 21:00 9188
+2026-11-10 19:00 9950
+2026-11-10 21:00 10797
+2026-11-11 19:00 10795
+2026-11-11 20:00 9188
+2026-11-16 21:00 10797
+2026-11-18 19:00 10795
+2026-11-18 20:00 9188
+2026-11-20 21:00 10797
+2026-11-25 19:00 10795
+2026-11-25 21:00 10797
+2026-11-26 21:00 9188
+2026-11-30 19:00 5144
+2026-11-30 20:00 10805
+2026-12-02 21:00 10797
+2026-12-07 19:00 5144
+2026-12-07 20:00 10805
+2026-12-09 21:00 10797
+2026-12-14 20:00 10805
+2026-12-15 21:00 10797
+2026-12-21 19:00 5144
+2026-12-21 20:00 10805
+2026-12-28 19:00 5144
+2026-12-28 20:00 10805
+2027-01-04 20:00 10805
+2027-01-05 20:00 10798
+2027-01-06 20:00 10799
+2027-01-11 20:00 10805
+2027-01-12 20:00 10798
+2027-01-14 20:00 10799
+2027-01-18 20:00 10805
+2027-01-20 20:00 10798
+2027-01-21 20:00 10799
+2027-01-27 20:00 10798
+2027-01-28 20:00 10799
+2027-02-01 19:00 9187
+2027-02-03 19:00 11003
+2027-02-12 19:00 9187
+2027-02-12 20:00 11003
+2027-02-19 19:00 11003
+2027-02-22 19:00 9187
+2027-02-26 19:00 11003
+2027-03-01 21:00 10800
+2027-03-03 19:00 10806
+2027-03-08 21:00 10800
+2027-03-11 19:00 10806
+2027-03-18 21:00 10800
+2027-03-19 19:00 10806
+2027-03-22 21:00 10807
+2027-03-25 19:00 10806
+2027-03-25 21:00 10800
+2027-03-31 20:00 0683
+2027-04-01 19:00 10808
+2027-04-01 20:00 10807
+2027-04-08 19:00 10808
+2027-04-08 20:00 10807
+2027-04-12 20:00 0683
+2027-04-15 19:00 10808
+2027-04-15 20:00 10807
+2027-04-19 20:00 10801
+2027-04-22 19:00 10808
+2027-04-23 20:00 0683
+2027-04-26 20:00 10801
+2027-04-28 20:00 7825
+2027-04-28 21:00 10802
+2027-05-03 20:00 10801
+2027-05-05 21:00 10802
+2027-05-06 20:00 7825
+2027-05-12 21:00 10802
+2027-05-13 20:00 7825
+2027-05-13 21:00 10801
+2027-05-19 20:00 10809
+2027-05-19 21:00 10802
+2027-05-20 20:00 7825
+2027-05-25 20:00 10809
+2027-05-25 21:00 10810
+2027-06-01 21:00 10802
+2027-06-02 20:00 10809
+2027-06-02 21:00 10810
+2027-06-08 20:00 10809
+2027-06-08 21:00 10810
+2027-06-09 21:00 10802
+2027-06-15 21:00 10803
+2027-06-16 21:00 10802
+2027-06-21 20:00 2166
+2027-06-21 21:00 10803
+2027-06-28 21:00 10803
+2027-06-30 20:00 2166
+2027-07-08 21:00 10803
+2027-07-12 19:00 5064
+2027-07-12 20:00 2166
+2027-07-19 19:00 5064
+2027-07-21 20:00 2166
+2027-07-26 19:00 5064
+2027-08-02 20:00 2166
+2027-08-11 20:00 2166
+2027-08-16 19:00 5064
+2027-08-23 19:00 5064
+2027-08-30 19:00 5064
+2027-09-01 21:00 10804
+2027-09-02 19:00 5143
+2027-09-08 20:00 5143
+2027-09-08 21:00 10804
+2027-09-15 21:00 10804
+2027-09-16 21:00 5143
+2027-09-21 21:00 10804
+2027-09-23 21:00 5143
+2027-09-29 21:00 10804
+2027-10-13 21:00 10804
+2027-10-20 21:00 10804
+`;
+
+const paths = resolvePaths(process.cwd());
+const courseUnits = await readJson(`${paths.courseRoot}/course-units.json`, { courses: {} });
+const courseInfo = (await readJson(`${paths.courseRoot}/courses.json`, { courses: [] }))
+  .courses.find((course) => course.courseId === COURSE_ID);
+const calendarPath = `${paths.courseRoot}/${COURSE_ID}/calendar.json`;
+const existingCalendar = await readJson(calendarPath, { schemaVersion: 1, events: [] });
+const existingById = new Map(existingCalendar.events.map((event) => [event.eventId, event]));
+const rows = SCHEDULE.trim().split('\n').map(parseScheduleRow).sort((left, right) => left.local.localeCompare(right.local));
+
+if (rows.length !== EXPECTED_EVENT_COUNT) {
+  throw new Error(`Expected ${EXPECTED_EVENT_COUNT} events, found ${rows.length}.`);
+}
+
+const vcByUnit = new Map();
+const generatedAt = new Date().toISOString();
+const events = rows.map(({ local, unitCode }) => {
+  const visit = vcByUnit.get(unitCode) ?? 0;
+  vcByUnit.set(unitCode, visit + 1);
+  const event = buildEvent({ local, unitCode, visit, generatedAt, courseUnits, courseInfo });
+  return preserveDeliveryHistory(event, existingById.get(event.eventId));
+});
+
+await writeJson(calendarPath, { schemaVersion: 1, events });
+process.stdout.write(`Imported ${events.length} ${COURSE_ID} events from ${SOURCE}.\n`);
+
+function parseScheduleRow(line) {
+  const match = /^(\d{4}-\d{2}-\d{2})\s+(\d{2}:\d{2})\s+(\d{4,5})$/u.exec(line.trim());
+  if (!match) {
+    throw new Error(`Invalid schedule row: ${line}`);
+  }
+  return { local: `${match[1]}T${match[2]}:00`, unitCode: match[3] };
+}
+
+function buildEvent({ local, unitCode, visit, generatedAt, courseUnits, courseInfo }) {
+  const startsAt = new Date(local);
+  const stableKey = `${COURSE_ID}:${local}:${unitCode}`;
+  const eventId = `evt-${stableId(stableKey)}`;
+  const title = `VC${visit} UFCD${unitCode}`;
+  const metadata = {
+    source: SOURCE,
+    sourceCourseCode: 'CEGICD 4-2026 TEC',
+    weekId: isoWeekId(startsAt),
+  };
+  const event = {
+    eventId,
+    groupJid: null,
+    courseId: COURSE_ID,
+    targetGroupJids: [],
+    title,
+    startsAt: startsAt.toISOString(),
+    message: '',
+    status: 'active',
+    createdAt: generatedAt,
+    updatedAt: generatedAt,
+    metadata,
+    alerts: [],
+  };
+
+  event.alerts = [
+    buildAlert(event, 'same-day-17h', atLocalTime(startsAt, 17, 0), '17:00 no proprio dia', courseUnits, courseInfo),
+    buildAlert(event, '30-min-before', new Date(startsAt.getTime() - 30 * 60_000), '30 min antes', courseUnits, courseInfo),
+    ...(visit > 0
+      ? [buildAlert(event, '24h-after', new Date(startsAt.getTime() + 24 * 60 * 60_000), '24h depois', courseUnits, courseInfo)]
+      : []),
+  ];
+  event.message = buildStandardAlertText({
+    courseId: COURSE_ID,
+    event,
+    alert: { rule: 'evento' },
+    courseUnits,
+    courseInfo,
+  });
+  return event;
+}
+
+function buildAlert(event, suffix, sendAt, rule, courseUnits, courseInfo) {
+  const alert = {
+    alertId: `job-${event.eventId}-${suffix}`,
+    sendAt: sendAt.toISOString(),
+    status: 'pending',
+    sentAt: null,
+    failedAt: null,
+    error: null,
+    whatsAppMessageId: null,
+    text: '',
+    rule,
+    metadata: {
+      source: SOURCE,
+      ruleId: `cet-dados-${suffix}`,
+    },
+  };
+  alert.text = buildStandardAlertText({ courseId: COURSE_ID, event, alert, courseUnits, courseInfo });
+  return alert;
+}
+
+function preserveDeliveryHistory(event, existing) {
+  if (!existing) {
+    return event;
+  }
+
+  const existingAlerts = new Map((existing.alerts ?? []).map((alert) => [alert.alertId, alert]));
+  return {
+    ...event,
+    createdAt: existing.createdAt ?? event.createdAt,
+    updatedAt: existing.updatedAt ?? event.updatedAt,
+    alerts: event.alerts.map((alert) => {
+      const previous = existingAlerts.get(alert.alertId);
+      if (!previous) {
+        return alert;
+      }
+      return {
+        ...alert,
+        status: previous.status,
+        sentAt: previous.sentAt ?? null,
+        failedAt: previous.failedAt ?? null,
+        error: previous.error ?? null,
+        whatsAppMessageId: previous.whatsAppMessageId ?? null,
+      };
+    }),
+  };
+}
+
+function atLocalTime(date, hours, minutes) {
+  const value = new Date(date);
+  value.setHours(hours, minutes, 0, 0);
+  return value;
+}
+
+function stableId(value) {
+  const hex = createHash('sha256').update(value).digest('hex').slice(0, 32);
+  return `${hex.slice(0, 8)}-${hex.slice(8, 12)}-${hex.slice(12, 16)}-${hex.slice(16, 20)}-${hex.slice(20)}`;
+}
+
+function isoWeekId(date) {
+  const local = new Date(date.getFullYear(), date.getMonth(), date.getDate());
+  const weekday = local.getDay() || 7;
+  local.setDate(local.getDate() + 4 - weekday);
+  const yearStart = new Date(local.getFullYear(), 0, 1);
+  const week = Math.ceil((((local - yearStart) / 86_400_000) + 1) / 7);
+  return `${local.getFullYear()}-W${String(week).padStart(2, '0')}`;
+}

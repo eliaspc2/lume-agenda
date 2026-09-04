@@ -20,6 +20,16 @@
         "time": "17:00",
         "label": "Proprio dia as 17:00"
       }
+    },
+    {
+      "courseId": "CET-DADOS",
+      "name": "CET Ciência de Dados",
+      "enabled": true,
+      "defaultAlertPolicy": {
+        "kind": "same_day_time",
+        "time": "17:00",
+        "label": "Proprio dia as 17:00"
+      }
     }
   ]
 }

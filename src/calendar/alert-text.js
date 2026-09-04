@@ -65,7 +65,7 @@ export function buildEventLabel({ courseId, title, course }) {
     return title;
   }
 
-  const prefix = courseId === 'EFA' ? 'UFCD' : 'UC';
+  const prefix = course.unitLabel || (courseId === 'EFA' ? 'UFCD' : 'UC');
   const session = title
     .slice(0, unit.index)
     .replace(/\s*[-–—]\s*$/u, '')

@@ -21,12 +21,18 @@
     "port": 3177
   },
   "assistant": {
-    "nameTags": ["@lume", "lume", "@lumehub", "lumehub"],
+    "nameTags": [
+      "@lume",
+      "lume",
+      "@lumehub",
+      "lumehub"
+    ],
     "authorizedGroupJids": [
-      "120363407930749323@g.us",
-      "120363407086801381@g.us",
+      "120363046242336098@g.us",
       "120363402446203704@g.us",
-      "120363046242336098@g.us"
+      "120363407086801381@g.us",
+      "120363407930749323@g.us",
+      "120363430138897302@g.us"
     ],
     "maxGroupEvents": 5,
     "llm": {

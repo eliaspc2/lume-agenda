@@ -8,6 +8,7 @@ Groups:
 data/courses/courses.json
 data/courses/EFA/calendar.json
 data/courses/CET-CIBER/calendar.json
+data/courses/CET-DADOS/calendar.json
 data/groups/groups.json
 data/groups/<group-jid>/prompt.md
 data/groups/<group-jid>/calendar.json
@@ -17,6 +18,7 @@ Current primary course calendars:
 
 - `EFA`
 - `CET-CIBER`
+- `CET-DADOS`
 
 Future CET groups must receive their own course id and calendar, instead of sharing `CET-CIBER`, when their schedules are independent.
 
