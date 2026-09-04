@@ -477,9 +477,14 @@ export class AssistantResponder {
         ['Grupos', this.config.paths.groupsPath],
         ['Cursos', `${this.config.paths.courseRoot}/courses.json`],
         ['Equivalências UC/UFCD', `${this.config.paths.courseRoot}/course-units.json`],
-        ['Calendário EFA', `${this.config.paths.courseRoot}/EFA/calendar.json`],
-        ['Calendário CET', `${this.config.paths.courseRoot}/CET/calendar.json`],
       ];
+      const courses = await readOptionalJson(`${this.config.paths.courseRoot}/courses.json`);
+      for (const course of courses?.courses ?? []) {
+        files.push([
+          `Calendário do curso ${course.name ?? course.courseId}`,
+          `${this.config.paths.courseRoot}/${course.courseId}/calendar.json`,
+        ]);
+      }
       const groups = await this.groupStore.listGroups();
       for (const configuredGroup of groups.filter((candidate) => !candidate.courseId)) {
         files.push([

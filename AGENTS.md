@@ -30,17 +30,17 @@ Ler estes ficheiros antes de alterar comportamento:
 Calendários principais:
 
 - `data/courses/EFA/calendar.json`
-- `data/courses/CET/calendar.json`
+- `data/courses/CET-CIBER/calendar.json`
 
 Calendários específicos de grupos:
 
 - `data/groups/<group-jid>/calendar.json`
 
-Cada grupo deve ter sempre um calendário próprio nesta localização, mesmo que também esteja associado a um calendário de curso como `EFA` ou `CET`. Para o utilizador, o nome desse calendário é o nome do grupo. Exemplos:
+Cada grupo deve ter sempre um calendário próprio nesta localização, mesmo que também esteja associado a um calendário de curso como `EFA`, `CET-CIBER` ou outro CET futuro. Para o utilizador, o nome desse calendário é o nome do grupo. Exemplos:
 
 - “calendário da família” -> grupo `Família GPC`;
 - “calendário dos videojogos” -> grupo `Videojogos FMC 01`;
-- “calendário do CET” pode referir o grupo `CET Cibersegurança` ou o curso `CET`; se houver ambiguidade operacional, confirmar antes de alterar.
+- “calendário do CET” pode referir o grupo `CET Cibersegurança`, o curso `CET-CIBER` ou um CET futuro; se houver ambiguidade operacional, confirmar antes de alterar.
 
 Quando entrar um grupo novo:
 
@@ -74,7 +74,7 @@ Imagens para anexos WhatsApp:
 Preferir usar a CLI quando for suficiente:
 
 ```bash
-npm run cli -- event add --course CET --title "VC2 UC00606" --at "2026-06-02T20:00:00+01:00"
+npm run cli -- event add --course CET-CIBER --title "VC2 UC00606" --at "2026-06-02T20:00:00+01:00"
 ```
 
 Para integrações em lote, é aceitável editar `data/courses/<CURSO>/calendar.json`, desde que:
@@ -96,7 +96,7 @@ Para integrações em lote, é aceitável editar `data/courses/<CURSO>/calendar.
 - `VC0`, `PRA` e `AS` não levam alerta 24h depois.
 - `AS` é prazo final, não aula: usar mensagem de prazo no próprio dia.
 
-### CET
+### CET / CET-CIBER
 
 - Aulas normais: alerta no próprio dia às 17:00.
 - Todas as aulas normais: alerta 30 minutos antes com link Meet do CET.
@@ -108,7 +108,7 @@ Para integrações em lote, é aceitável editar `data/courses/<CURSO>/calendar.
 Links padrão ficam em `data/courses/course-units.json`:
 
 - EFA: `courses.EFA.meetUrl`
-- CET: `courses.CET.meetUrl`
+- CET-CIBER: `courses.CET-CIBER.meetUrl`
 
 Se uma aula tiver link próprio, usar:
 

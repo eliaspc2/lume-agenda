@@ -68,6 +68,38 @@
         "00616": "Segurança e saúde no trabalho",
         "00599": "Inglês na informática"
       }
+    },
+    "CET-CIBER": {
+      "meetUrl": "https://meet.google.com/aep-ejqq-rbz",
+      "unitLabel": "UC",
+      "units": {
+        "00245": "Desenvolver algoritmos",
+        "00606": "Desenvolver programas em linguagem estruturada",
+        "00602": "Modelar bases de dados relacionais",
+        "00598": "Efetuar operações e cálculos matemáticos aplicados",
+        "01477": "Aplicar métodos estatísticos",
+        "00631": "Planear e instalar a infraestrutura de redes locais",
+        "01478": "Configurar redes de computadores",
+        "00635": "Configurar serviços de rede",
+        "00634": "Instalar, configurar e manter SO de cliente",
+        "00633": "Instalar e parametrizar SO de servidor",
+        "01479": "Implementar mecanismos de proteção",
+        "01484": "Detetar e analisar vulnerabilidades em redes",
+        "01486": "Gerir sistemas IDS",
+        "00613": "Gerir políticas de segurança",
+        "01488": "Gerir segurança da informação e criptografia",
+        "01476": "Implementar legislação de cibersegurança",
+        "01480": "Analisar evidências de ataques",
+        "01483": "Detetar vulnerabilidades em web",
+        "01487": "Simular cenários de ciberdefesa",
+        "01481": "Desenvolver scripts de cibersegurança",
+        "01482": "Programar scripts de logs",
+        "01485": "Ferramentas de análise e recolha de logs",
+        "00033": "Comunicar em contexto profissional",
+        "00034": "Trabalhar em equipa",
+        "00616": "Segurança e saúde no trabalho",
+        "00599": "Inglês na informática"
+      }
     }
   }
 }

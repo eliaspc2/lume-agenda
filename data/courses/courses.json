@@ -12,7 +12,7 @@
       }
     },
     {
-      "courseId": "CET",
+      "courseId": "CET-CIBER",
       "name": "CET Cibersegurança",
       "enabled": true,
       "defaultAlertPolicy": {
