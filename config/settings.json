@@ -21,6 +21,10 @@
     "port": 3177
   },
   "assistant": {
+    "adminIdentity": {
+      "name": "André Elias",
+      "role": "criador e autoridade final do Lume"
+    },
     "nameTags": [
       "@lume",
       "lume",

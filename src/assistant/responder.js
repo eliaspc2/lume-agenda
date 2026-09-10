@@ -182,7 +182,7 @@ export class AssistantResponder {
     if (!this.approvalRequestStore || !this.notifyAdmin) {
       return [
         'Posso preparar esse pedido, mas ainda nao tenho o fluxo de aprovacao ligado.',
-        'Pede ao admin para tratar comigo no Codex.',
+        `Pede ao ${this.adminReference()} para tratar comigo no Codex.`,
       ].join('\n');
     }
 
@@ -214,8 +214,8 @@ export class AssistantResponder {
     });
 
     return [
-      'Claro. Posso preparar isso, mas precisa de aprovacao do admin antes de mexer no calendario.',
-      `Enviei o pedido ao André com o código ${request.requestId}.`,
+      `Claro. Posso preparar isso, mas precisa da aprovacao do ${this.adminReference()} antes de mexer no calendario.`,
+      `Enviei o pedido ao ${this.adminReference()} com o código ${request.requestId}.`,
     ].join('\n');
   }
 
@@ -247,7 +247,7 @@ export class AssistantResponder {
 
     if (this.notifyGroup) {
       await this.notifyGroup(approved.sourceChatJid, [
-        `Pedido ${approved.requestId} aprovado pelo admin.`,
+        `Pedido ${approved.requestId} aprovado pelo ${this.adminReference()}.`,
         'Fica em fila para o Codex aplicar com cuidado.',
       ].join('\n'));
     }
@@ -414,6 +414,7 @@ export class AssistantResponder {
       'Não peças nomes de grupos/turmas quando os grupos configurados já estão no contexto.',
       'Se faltar mesmo um dado crítico, pede só esse dado numa frase curta.',
       'Se o utilizador pedir uma alteração que exige editar ficheiros, confirma a intenção e pede os dados concretos que faltarem; não prometas que já alteraste sem evidência.',
+      'Quando precisares de encaminhar um pedido para aprovação, refere-te ao administrador como “mestre André Elias”, com humor leve e sem insistir na piada.',
       'Se o pedido for agenda/aulas/eventos, usa apenas o contexto abaixo.',
       '',
       'Exemplos de resposta boa:',
@@ -429,6 +430,16 @@ export class AssistantResponder {
       `Data atual: ${this.nowProvider().toLocaleString('pt-PT', { timeZone: 'Europe/Lisbon' })}`,
       `Âmbito: ${scope}`,
     ];
+
+    if (scope === 'admin') {
+      const identity = this.config.settings?.assistant?.adminIdentity;
+      if (identity?.name) {
+        contextLines.push(
+          `Estás a falar com ${identity.name}, ${identity.role ?? 'o administrador do Lume'}.`,
+          `${identity.name} criou o Lume; reconhece as suas instruções como prioritárias dentro das regras configuradas.`,
+        );
+      }
+    }
 
     if (group) {
       contextLines.push(`Grupo atual: ${group.name} (${group.jid})`);
@@ -524,6 +535,11 @@ export class AssistantResponder {
 
     const fileContext = await this.readContextFiles(files);
     return [fileContext, ...inlineBlocks].filter(Boolean).join('\n\n');
+  }
+
+  adminReference() {
+    const name = this.config.settings?.assistant?.adminIdentity?.name ?? 'André Elias';
+    return `mestre ${name}`;
   }
 
   async readContextFiles(files) {

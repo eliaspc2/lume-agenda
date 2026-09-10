@@ -169,7 +169,7 @@ test('group edit requests are sent to admin for approval by WhatsApp', async () 
   assert.match(adminNotification.text, /Para aprovar, responde: aprovar [a-z0-9]{8}/u);
 
   const groupReply = gateway.sent.find((message) => message.chatJid === '120363@g.us');
-  assert.match(groupReply.text, /precisa de aprovacao do admin/u);
+  assert.match(groupReply.text, /precisa da aprovacao do mestre André Elias/u);
 
   const requestId = adminNotification.text.match(/aprovar ([a-z0-9]{8})/u)[1];
   await gateway.emitInbound({
@@ -186,7 +186,7 @@ test('group edit requests are sent to admin for approval by WhatsApp', async () 
   assert.equal(store.requests[0].status, 'approved');
   assert.equal(gateway.sent.some((message) => (
     message.chatJid === '120363@g.us'
-    && message.text.includes(`Pedido ${requestId} aprovado pelo admin`)
+    && message.text.includes(`Pedido ${requestId} aprovado pelo mestre André Elias`)
   )), true);
   assert.equal(gateway.sent.some((message) => (
     message.chatJid === '351964947689@s.whatsapp.net'

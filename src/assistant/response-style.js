@@ -31,7 +31,7 @@ export function formatEventLine(event) {
 export function buildGeneralGroupReply(groupName) {
   return [
     `Estou por aqui no ${groupName}.`,
-    'Posso consultar a agenda deste grupo e responder com leveza dentro do contexto permitido. Alteracoes ao calendario ficam para o admin.',
+    'Posso consultar a agenda deste grupo e responder com leveza dentro do contexto permitido. Alteracoes ao calendario ficam para o mestre André Elias.',
   ].join('\n');
 }
 

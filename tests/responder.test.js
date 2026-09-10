@@ -65,6 +65,38 @@ test('LLM prompt tells the assistant to avoid meta replies and answer the latest
   assert.match(calls[0], /Responde primeiro à última mensagem recebida/u);
   assert.match(calls[0], /Exemplos proibidos/u);
   assert.match(calls[0], /O Codex tem de confirmar isso no código/u);
+  assert.match(calls[0], /mestre André Elias/u);
+});
+
+test('admin prompt identifies the Lume creator and final authority', async () => {
+  const calls = [];
+  const responder = new AssistantResponder({
+    config: {
+      settings: {
+        assistant: {
+          maxGroupEvents: 5,
+          adminIdentity: {
+            name: 'André Elias',
+            role: 'criador e autoridade final do Lume',
+          },
+        },
+      },
+    },
+    groupStore: { async listGroups() { return []; } },
+    calendarStore: { async nextEventsForGroup() { return []; } },
+    llm: {
+      enabled: true,
+      async generate(prompt) {
+        calls.push(prompt);
+        return 'Percebido.';
+      },
+    },
+  });
+
+  await responder.buildAdminReply({ text: 'olá' });
+
+  assert.match(calls[0], /Estás a falar com André Elias, criador e autoridade final do Lume/u);
+  assert.match(calls[0], /André Elias criou o Lume/u);
 });
 
 test('weird meta LLM replies are rejected and use a clear fallback', async () => {
