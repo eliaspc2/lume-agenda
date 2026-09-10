@@ -11,21 +11,22 @@
       "message": "CET Ciência de Dados - VC0 - UFCD 10672 - Introdução à utilização e proteção dos dados pessoais em 08/09/2026 às 20:00.",
       "status": "active",
       "createdAt": "2026-09-04T11:55:12.770Z",
-      "updatedAt": "2026-09-04T11:55:12.770Z",
+      "updatedAt": "2026-09-08T18:30:35.730Z",
       "metadata": {
         "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
         "sourceCourseCode": "CEGICD 4-2026 TEC",
-        "weekId": "2026-W37"
+        "weekId": "2026-W37",
+        "meetUrl": "https://meet.google.com/fzf-ddiq-utw"
       },
       "alerts": [
         {
           "alertId": "job-evt-9554e885-77f1-0949-4b2d-cd3655e459f3-same-day-16h",
           "sendAt": "2026-09-08T15:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
+          "status": "sent",
+          "sentAt": "2026-09-08T15:00:31.812Z",
           "failedAt": null,
           "error": null,
-          "whatsAppMessageId": null,
+          "whatsAppMessageId": "3EB04C19A196C3875A021B28E20078731FE5D7A1",
           "text": "CET Ciência de Dados - Hoje, 08/09/2026, há VC0 - UFCD 10672 - Introdução à utilização e proteção dos dados pessoais às 20:00.",
           "rule": "16:00 no proprio dia",
           "metadata": {
@@ -36,11 +37,11 @@
         {
           "alertId": "job-evt-9554e885-77f1-0949-4b2d-cd3655e459f3-30-min-before",
           "sendAt": "2026-09-08T18:30:00.000Z",
-          "status": "pending",
-          "sentAt": null,
+          "status": "sent",
+          "sentAt": "2026-09-08T18:30:34.346Z",
           "failedAt": null,
           "error": null,
-          "whatsAppMessageId": null,
+          "whatsAppMessageId": "3EB03A852EA18FF2C30A907B051FE22A13E4C925",
           "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10672 - Introdução à utilização e proteção dos dados pessoais às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
           "rule": "30 min antes",
           "metadata": {
@@ -64,7 +65,8 @@
       "metadata": {
         "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
         "sourceCourseCode": "CEGICD 4-2026 TEC",
-        "weekId": "2026-W37"
+        "weekId": "2026-W37",
+        "meetUrl": "https://meet.google.com/qtq-bevm-tbz"
       },
       "alerts": [
         {
@@ -90,7 +92,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10788 - Fundamentos da linguagem SQL às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10788 - Fundamentos da linguagem SQL às 20:00.\nLink: https://meet.google.com/qtq-bevm-tbz",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -139,7 +141,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 9950 - Conceitos fundamentais de programação às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 9950 - Conceitos fundamentais de programação às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -162,7 +164,8 @@
       "metadata": {
         "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
         "sourceCourseCode": "CEGICD 4-2026 TEC",
-        "weekId": "2026-W38"
+        "weekId": "2026-W38",
+        "meetUrl": "https://meet.google.com/qtq-bevm-tbz"
       },
       "alerts": [
         {
@@ -188,7 +191,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10788 - Fundamentos da linguagem SQL às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10788 - Fundamentos da linguagem SQL às 20:00.\nLink: https://meet.google.com/qtq-bevm-tbz",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -252,7 +255,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 9950 - Conceitos fundamentais de programação às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 9950 - Conceitos fundamentais de programação às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -290,7 +293,8 @@
       "metadata": {
         "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
         "sourceCourseCode": "CEGICD 4-2026 TEC",
-        "weekId": "2026-W39"
+        "weekId": "2026-W39",
+        "meetUrl": "https://meet.google.com/qtq-bevm-tbz"
       },
       "alerts": [
         {
@@ -316,7 +320,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10788 - Fundamentos da linguagem SQL às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10788 - Fundamentos da linguagem SQL às 21:00.\nLink: https://meet.google.com/qtq-bevm-tbz",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -354,7 +358,8 @@
       "metadata": {
         "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
         "sourceCourseCode": "CEGICD 4-2026 TEC",
-        "weekId": "2026-W39"
+        "weekId": "2026-W39",
+        "meetUrl": "https://meet.google.com/fzf-ddiq-utw"
       },
       "alerts": [
         {
@@ -444,7 +449,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 9950 - Conceitos fundamentais de programação às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 9950 - Conceitos fundamentais de programação às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -482,7 +487,8 @@
       "metadata": {
         "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
         "sourceCourseCode": "CEGICD 4-2026 TEC",
-        "weekId": "2026-W39"
+        "weekId": "2026-W39",
+        "meetUrl": "https://meet.google.com/qtq-bevm-tbz"
       },
       "alerts": [
         {
@@ -508,7 +514,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10788 - Fundamentos da linguagem SQL às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10788 - Fundamentos da linguagem SQL às 21:00.\nLink: https://meet.google.com/qtq-bevm-tbz",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -572,7 +578,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 9950 - Conceitos fundamentais de programação às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 9950 - Conceitos fundamentais de programação às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -610,7 +616,8 @@
       "metadata": {
         "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
         "sourceCourseCode": "CEGICD 4-2026 TEC",
-        "weekId": "2026-W40"
+        "weekId": "2026-W40",
+        "meetUrl": "https://meet.google.com/qtq-bevm-tbz"
       },
       "alerts": [
         {
@@ -636,7 +643,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC4 - UFCD 10788 - Fundamentos da linguagem SQL às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC4 - UFCD 10788 - Fundamentos da linguagem SQL às 21:00.\nLink: https://meet.google.com/qtq-bevm-tbz",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -700,7 +707,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 5409 - Engenharia de software às 19:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 5409 - Engenharia de software às 19:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -723,7 +730,8 @@
       "metadata": {
         "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
         "sourceCourseCode": "CEGICD 4-2026 TEC",
-        "weekId": "2026-W41"
+        "weekId": "2026-W41",
+        "meetUrl": "https://meet.google.com/fzf-ddiq-utw"
       },
       "alerts": [
         {
@@ -813,7 +821,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10796 - Gestão de informação às 19:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10796 - Gestão de informação às 19:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -862,7 +870,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC4 - UFCD 9950 - Conceitos fundamentais de programação às 19:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC4 - UFCD 9950 - Conceitos fundamentais de programação às 19:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -926,7 +934,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 5409 - Engenharia de software às 19:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 5409 - Engenharia de software às 19:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -990,7 +998,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC5 - UFCD 9950 - Conceitos fundamentais de programação às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC5 - UFCD 9950 - Conceitos fundamentais de programação às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1054,7 +1062,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10796 - Gestão de informação às 19:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10796 - Gestão de informação às 19:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1118,7 +1126,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC6 - UFCD 9950 - Conceitos fundamentais de programação às 19:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC6 - UFCD 9950 - Conceitos fundamentais de programação às 19:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1182,7 +1190,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10796 - Gestão de informação às 19:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10796 - Gestão de informação às 19:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1246,7 +1254,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 5409 - Engenharia de software às 19:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 5409 - Engenharia de software às 19:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1310,7 +1318,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC7 - UFCD 9950 - Conceitos fundamentais de programação às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC7 - UFCD 9950 - Conceitos fundamentais de programação às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1374,7 +1382,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10796 - Gestão de informação às 19:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10796 - Gestão de informação às 19:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1438,7 +1446,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 5409 - Engenharia de software às 19:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 5409 - Engenharia de software às 19:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1502,7 +1510,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC8 - UFCD 9950 - Conceitos fundamentais de programação às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC8 - UFCD 9950 - Conceitos fundamentais de programação às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1566,7 +1574,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10797 - Gestão e armazenamento de dados às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10797 - Gestão e armazenamento de dados às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1615,7 +1623,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10795 - Segurança no desenvolvimento de software às 19:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10795 - Segurança no desenvolvimento de software às 19:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1664,7 +1672,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 9188 - Fundamentos de cibersegurança às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 9188 - Fundamentos de cibersegurança às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1713,7 +1721,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC9 - UFCD 9950 - Conceitos fundamentais de programação às 19:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC9 - UFCD 9950 - Conceitos fundamentais de programação às 19:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1777,7 +1785,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10797 - Gestão e armazenamento de dados às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10797 - Gestão e armazenamento de dados às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1841,7 +1849,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10795 - Segurança no desenvolvimento de software às 19:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10795 - Segurança no desenvolvimento de software às 19:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1905,7 +1913,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 9188 - Fundamentos de cibersegurança às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 9188 - Fundamentos de cibersegurança às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1969,7 +1977,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10797 - Gestão e armazenamento de dados às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10797 - Gestão e armazenamento de dados às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2033,7 +2041,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10795 - Segurança no desenvolvimento de software às 19:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10795 - Segurança no desenvolvimento de software às 19:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2097,7 +2105,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 9188 - Fundamentos de cibersegurança às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 9188 - Fundamentos de cibersegurança às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2161,7 +2169,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10797 - Gestão e armazenamento de dados às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10797 - Gestão e armazenamento de dados às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2225,7 +2233,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10795 - Segurança no desenvolvimento de software às 19:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10795 - Segurança no desenvolvimento de software às 19:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2289,7 +2297,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC4 - UFCD 10797 - Gestão e armazenamento de dados às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC4 - UFCD 10797 - Gestão e armazenamento de dados às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2353,7 +2361,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 9188 - Fundamentos de cibersegurança às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 9188 - Fundamentos de cibersegurança às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2417,7 +2425,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 5144 - Língua inglesa no quotidiano às 19:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 5144 - Língua inglesa no quotidiano às 19:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2466,7 +2474,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10805 - Programação em Python às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10805 - Programação em Python às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2515,7 +2523,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC5 - UFCD 10797 - Gestão e armazenamento de dados às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC5 - UFCD 10797 - Gestão e armazenamento de dados às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2579,7 +2587,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 5144 - Língua inglesa no quotidiano às 19:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 5144 - Língua inglesa no quotidiano às 19:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2643,7 +2651,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10805 - Programação em Python às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10805 - Programação em Python às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2707,7 +2715,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC6 - UFCD 10797 - Gestão e armazenamento de dados às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC6 - UFCD 10797 - Gestão e armazenamento de dados às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2771,7 +2779,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10805 - Programação em Python às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10805 - Programação em Python às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2835,7 +2843,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC7 - UFCD 10797 - Gestão e armazenamento de dados às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC7 - UFCD 10797 - Gestão e armazenamento de dados às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2899,7 +2907,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 5144 - Língua inglesa no quotidiano às 19:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 5144 - Língua inglesa no quotidiano às 19:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2963,7 +2971,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10805 - Programação em Python às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10805 - Programação em Python às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3027,7 +3035,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 5144 - Língua inglesa no quotidiano às 19:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 5144 - Língua inglesa no quotidiano às 19:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3091,7 +3099,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC4 - UFCD 10805 - Programação em Python às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC4 - UFCD 10805 - Programação em Python às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3155,7 +3163,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC5 - UFCD 10805 - Programação em Python às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC5 - UFCD 10805 - Programação em Python às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3219,7 +3227,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10798 - Ingestão de dados às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10798 - Ingestão de dados às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3268,7 +3276,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10799 - Modelação de dados às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10799 - Modelação de dados às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3317,7 +3325,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC6 - UFCD 10805 - Programação em Python às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC6 - UFCD 10805 - Programação em Python às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3381,7 +3389,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10798 - Ingestão de dados às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10798 - Ingestão de dados às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3445,7 +3453,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10799 - Modelação de dados às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10799 - Modelação de dados às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3509,7 +3517,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC7 - UFCD 10805 - Programação em Python às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC7 - UFCD 10805 - Programação em Python às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3573,7 +3581,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10798 - Ingestão de dados às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10798 - Ingestão de dados às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3637,7 +3645,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10799 - Modelação de dados às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10799 - Modelação de dados às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3701,7 +3709,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10798 - Ingestão de dados às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10798 - Ingestão de dados às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3765,7 +3773,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10799 - Modelação de dados às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10799 - Modelação de dados às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3829,7 +3837,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 9187 - Legislação, segurança e privacidade às 19:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 9187 - Legislação, segurança e privacidade às 19:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3878,7 +3886,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 11003 - Governança de dados às 19:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 11003 - Governança de dados às 19:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3927,7 +3935,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 9187 - Legislação, segurança e privacidade às 19:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 9187 - Legislação, segurança e privacidade às 19:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3991,7 +3999,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 11003 - Governança de dados às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 11003 - Governança de dados às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4055,7 +4063,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 11003 - Governança de dados às 19:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 11003 - Governança de dados às 19:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4119,7 +4127,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 9187 - Legislação, segurança e privacidade às 19:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 9187 - Legislação, segurança e privacidade às 19:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4183,7 +4191,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 11003 - Governança de dados às 19:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 11003 - Governança de dados às 19:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4247,7 +4255,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10800 - Transformação de dados às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10800 - Transformação de dados às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4296,7 +4304,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10806 - Linguagens de scripting e linha de comandos às 19:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10806 - Linguagens de scripting e linha de comandos às 19:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4345,7 +4353,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10800 - Transformação de dados às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10800 - Transformação de dados às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4409,7 +4417,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10806 - Linguagens de scripting e linha de comandos às 19:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10806 - Linguagens de scripting e linha de comandos às 19:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4473,7 +4481,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10800 - Transformação de dados às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10800 - Transformação de dados às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4537,7 +4545,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10806 - Linguagens de scripting e linha de comandos às 19:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10806 - Linguagens de scripting e linha de comandos às 19:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4601,7 +4609,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10807 - Princípios básicos da análise exploratória de dados às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10807 - Princípios básicos da análise exploratória de dados às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4650,7 +4658,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10806 - Linguagens de scripting e linha de comandos às 19:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10806 - Linguagens de scripting e linha de comandos às 19:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4714,7 +4722,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10800 - Transformação de dados às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10800 - Transformação de dados às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4778,7 +4786,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 0683 - Ética e deontologia profissionais às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 0683 - Ética e deontologia profissionais às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4827,7 +4835,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10808 - Limpeza e transformação de dados em Python às 19:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10808 - Limpeza e transformação de dados em Python às 19:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4876,7 +4884,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10807 - Princípios básicos da análise exploratória de dados às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10807 - Princípios básicos da análise exploratória de dados às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4940,7 +4948,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10808 - Limpeza e transformação de dados em Python às 19:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10808 - Limpeza e transformação de dados em Python às 19:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5004,7 +5012,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10807 - Princípios básicos da análise exploratória de dados às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10807 - Princípios básicos da análise exploratória de dados às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5068,7 +5076,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 0683 - Ética e deontologia profissionais às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 0683 - Ética e deontologia profissionais às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5132,7 +5140,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10808 - Limpeza e transformação de dados em Python às 19:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10808 - Limpeza e transformação de dados em Python às 19:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5196,7 +5204,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10807 - Princípios básicos da análise exploratória de dados às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10807 - Princípios básicos da análise exploratória de dados às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5260,7 +5268,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10801 - Visualização de dados às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10801 - Visualização de dados às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5309,7 +5317,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10808 - Limpeza e transformação de dados em Python às 19:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10808 - Limpeza e transformação de dados em Python às 19:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5373,7 +5381,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 0683 - Ética e deontologia profissionais às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 0683 - Ética e deontologia profissionais às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5437,7 +5445,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10801 - Visualização de dados às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10801 - Visualização de dados às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5501,7 +5509,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 7825 - Empresa - estrutura organizacional às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 7825 - Empresa - estrutura organizacional às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5550,7 +5558,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10802 - Storytelling com dados às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10802 - Storytelling com dados às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5599,7 +5607,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10801 - Visualização de dados às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10801 - Visualização de dados às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5663,7 +5671,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10802 - Storytelling com dados às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10802 - Storytelling com dados às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5727,7 +5735,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 7825 - Empresa - estrutura organizacional às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 7825 - Empresa - estrutura organizacional às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5791,7 +5799,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10802 - Storytelling com dados às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10802 - Storytelling com dados às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5855,7 +5863,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 7825 - Empresa - estrutura organizacional às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 7825 - Empresa - estrutura organizacional às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5919,7 +5927,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10801 - Visualização de dados às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10801 - Visualização de dados às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5983,7 +5991,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10809 - Visualização de dados em Python às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10809 - Visualização de dados em Python às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6032,7 +6040,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10802 - Storytelling com dados às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10802 - Storytelling com dados às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6096,7 +6104,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 7825 - Empresa - estrutura organizacional às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 7825 - Empresa - estrutura organizacional às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6160,7 +6168,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10809 - Visualização de dados em Python às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10809 - Visualização de dados em Python às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6224,7 +6232,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10810 - Fundamentos do desenvolvimento de modelos analíticos em Python às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10810 - Fundamentos do desenvolvimento de modelos analíticos em Python às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6273,7 +6281,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC4 - UFCD 10802 - Storytelling com dados às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC4 - UFCD 10802 - Storytelling com dados às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6337,7 +6345,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10809 - Visualização de dados em Python às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10809 - Visualização de dados em Python às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6401,7 +6409,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10810 - Fundamentos do desenvolvimento de modelos analíticos em Python às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10810 - Fundamentos do desenvolvimento de modelos analíticos em Python às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6465,7 +6473,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10809 - Visualização de dados em Python às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10809 - Visualização de dados em Python às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6529,7 +6537,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10810 - Fundamentos do desenvolvimento de modelos analíticos em Python às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10810 - Fundamentos do desenvolvimento de modelos analíticos em Python às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6593,7 +6601,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC5 - UFCD 10802 - Storytelling com dados às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC5 - UFCD 10802 - Storytelling com dados às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6657,7 +6665,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10803 - Análise avançada de dados às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10803 - Análise avançada de dados às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6706,7 +6714,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC6 - UFCD 10802 - Storytelling com dados às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC6 - UFCD 10802 - Storytelling com dados às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6770,7 +6778,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 2166 - Estatística aplicada à gestão às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 2166 - Estatística aplicada à gestão às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6819,7 +6827,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10803 - Análise avançada de dados às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10803 - Análise avançada de dados às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6883,7 +6891,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10803 - Análise avançada de dados às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10803 - Análise avançada de dados às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6947,7 +6955,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 2166 - Estatística aplicada à gestão às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 2166 - Estatística aplicada à gestão às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7011,7 +7019,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10803 - Análise avançada de dados às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10803 - Análise avançada de dados às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7075,7 +7083,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 5064 - Matemática às 19:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 5064 - Matemática às 19:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7124,7 +7132,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 2166 - Estatística aplicada à gestão às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 2166 - Estatística aplicada à gestão às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7188,7 +7196,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 5064 - Matemática às 19:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 5064 - Matemática às 19:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7252,7 +7260,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 2166 - Estatística aplicada à gestão às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 2166 - Estatística aplicada à gestão às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7316,7 +7324,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 5064 - Matemática às 19:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 5064 - Matemática às 19:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7380,7 +7388,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC4 - UFCD 2166 - Estatística aplicada à gestão às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC4 - UFCD 2166 - Estatística aplicada à gestão às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7444,7 +7452,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC5 - UFCD 2166 - Estatística aplicada à gestão às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC5 - UFCD 2166 - Estatística aplicada à gestão às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7508,7 +7516,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 5064 - Matemática às 19:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 5064 - Matemática às 19:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7572,7 +7580,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC4 - UFCD 5064 - Matemática às 19:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC4 - UFCD 5064 - Matemática às 19:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7636,7 +7644,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC5 - UFCD 5064 - Matemática às 19:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC5 - UFCD 5064 - Matemática às 19:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7700,7 +7708,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10804 - Projeto de business intelligence às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10804 - Projeto de business intelligence às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7749,7 +7757,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 5143 - Língua portuguesa - escrita de textos às 19:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 5143 - Língua portuguesa - escrita de textos às 19:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7798,7 +7806,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 5143 - Língua portuguesa - escrita de textos às 20:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 5143 - Língua portuguesa - escrita de textos às 20:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7862,7 +7870,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10804 - Projeto de business intelligence às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10804 - Projeto de business intelligence às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7926,7 +7934,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10804 - Projeto de business intelligence às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10804 - Projeto de business intelligence às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7990,7 +7998,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 5143 - Língua portuguesa - escrita de textos às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 5143 - Língua portuguesa - escrita de textos às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -8054,7 +8062,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10804 - Projeto de business intelligence às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10804 - Projeto de business intelligence às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -8118,7 +8126,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 5143 - Língua portuguesa - escrita de textos às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 5143 - Língua portuguesa - escrita de textos às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -8182,7 +8190,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC4 - UFCD 10804 - Projeto de business intelligence às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC4 - UFCD 10804 - Projeto de business intelligence às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -8246,7 +8254,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC5 - UFCD 10804 - Projeto de business intelligence às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC5 - UFCD 10804 - Projeto de business intelligence às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -8310,7 +8318,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC6 - UFCD 10804 - Projeto de business intelligence às 21:00.\nLink: https://meet.google.com/fzf-ddiq-utw",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC6 - UFCD 10804 - Projeto de business intelligence às 21:00.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",

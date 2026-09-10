@@ -152,6 +152,7 @@ const SCHEDULE = `
 
 const paths = resolvePaths(process.cwd());
 const courseUnits = await readJson(`${paths.courseRoot}/course-units.json`, { courses: {} });
+const unitMeetUrls = courseUnits.courses?.[COURSE_ID]?.meetUrlsByUnit ?? {};
 const courseInfo = (await readJson(`${paths.courseRoot}/courses.json`, { courses: [] }))
   .courses.find((course) => course.courseId === COURSE_ID);
 const calendarPath = `${paths.courseRoot}/${COURSE_ID}/calendar.json`;
@@ -168,7 +169,7 @@ const generatedAt = new Date().toISOString();
 const events = rows.map(({ local, unitCode }) => {
   const visit = vcByUnit.get(unitCode) ?? 0;
   vcByUnit.set(unitCode, visit + 1);
-  const event = buildEvent({ local, unitCode, visit, generatedAt, courseUnits, courseInfo });
+  const event = buildEvent({ local, unitCode, visit, generatedAt, courseUnits, courseInfo, unitMeetUrls });
   return preserveDeliveryHistory(event, existingById.get(event.eventId));
 });
 
@@ -183,7 +184,7 @@ function parseScheduleRow(line) {
   return { local: `${match[1]}T${match[2]}:00`, unitCode: match[3] };
 }
 
-function buildEvent({ local, unitCode, visit, generatedAt, courseUnits, courseInfo }) {
+function buildEvent({ local, unitCode, visit, generatedAt, courseUnits, courseInfo, unitMeetUrls }) {
   const startsAt = new Date(local);
   const stableKey = `${COURSE_ID}:${local}:${unitCode}`;
   const eventId = `evt-${stableId(stableKey)}`;
@@ -192,6 +193,9 @@ function buildEvent({ local, unitCode, visit, generatedAt, courseUnits, courseIn
     source: SOURCE,
     sourceCourseCode: 'CEGICD 4-2026 TEC',
     weekId: isoWeekId(startsAt),
+    ...(unitMeetUrls[unitCode]
+      ? { meetUrl: unitMeetUrls[unitCode] }
+      : {}),
   };
   const event = {
     eventId,
