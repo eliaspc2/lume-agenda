@@ -10,6 +10,7 @@ export class CodexLlm {
     this.logger = logger;
     this.enabled = settings.enabled === true;
     this.codexPath = settings.codexPath ?? '/usr/local/bin/codex';
+    this.model = settings.model?.trim() || null;
     this.timeoutMs = settings.timeoutMs ?? 60_000;
     this.sandbox = settings.sandbox ?? 'read-only';
   }
@@ -35,6 +36,9 @@ export class CodexLlm {
       this.rootPath,
       '-',
     ];
+    if (this.model) {
+      args.splice(1, 0, '--model', this.model);
+    }
 
     try {
       const output = await runProcess(this.codexPath, args, {

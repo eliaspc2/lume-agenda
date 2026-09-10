@@ -39,6 +39,7 @@
       "enabled": true,
       "provider": "codex-cli",
       "codexPath": "/home/eliaspc/.local/bin/codex",
+      "model": "gpt-5.6-luna",
       "timeoutMs": 60000,
       "sandbox": "read-only"
     },
