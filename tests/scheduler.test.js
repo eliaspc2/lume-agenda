@@ -366,6 +366,54 @@ test('next events for a course group include its course calendar', async () => {
   }
 });
 
+test('course alerts can preserve explicitly configured custom text', async () => {
+  const root = await mkdtemp(join(tmpdir(), 'lume-agenda-custom-course-alert-'));
+  try {
+    await mkdir(join(root, 'data', 'groups'), { recursive: true });
+    await mkdir(join(root, 'data', 'courses', 'CET-DADOS'), { recursive: true });
+    await writeFile(join(root, 'data', 'groups', 'groups.json'), JSON.stringify({ schemaVersion: 1, groups: [] }), 'utf8');
+    await writeFile(
+      join(root, 'data', 'courses', 'courses.json'),
+      JSON.stringify({ schemaVersion: 1, courses: [{ courseId: 'CET-DADOS', name: 'CET Dados', enabled: true }] }),
+      'utf8',
+    );
+    await writeFile(
+      join(root, 'data', 'courses', 'CET-DADOS', 'calendar.json'),
+      JSON.stringify({
+        schemaVersion: 1,
+        events: [{
+          eventId: 'event-module-opening',
+          groupJid: null,
+          courseId: 'CET-DADOS',
+          targetGroupJids: [],
+          title: 'Abertura do módulo 2 da UFCD 10672',
+          startsAt: '2026-09-16T08:00:00+01:00',
+          status: 'active',
+          metadata: { source: 'manual' },
+          alerts: [{
+            alertId: 'alert-module-opening',
+            sendAt: '2026-09-16T08:00:00+01:00',
+            status: 'pending',
+            text: 'CET Dados - Abre o módulo 2 da UFCD 10672.',
+            metadata: { useCustomText: true },
+          }],
+        }],
+      }),
+      'utf8',
+    );
+
+    const paths = resolvePaths(root);
+    const groupStore = new GroupStore(paths);
+    await groupStore.addGroup({ jid: '120363dados@g.us', name: 'CET Dados', courseId: 'CET-DADOS' });
+
+    const due = await new CalendarStore(paths).dueAlerts(new Date('2026-09-16T08:00:00+01:00'));
+    assert.equal(due.length, 1);
+    assert.equal(due[0].alert.text, 'CET Dados - Abre o módulo 2 da UFCD 10672.');
+  } finally {
+    await rm(root, { recursive: true, force: true });
+  }
+});
+
 test('weekly agenda sends a human friendly next-week summary once per group with events on Friday at 22:00', async () => {
   const root = await mkdtemp(join(tmpdir(), 'lume-agenda-weekly-'));
   try {

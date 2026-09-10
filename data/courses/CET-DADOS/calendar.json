@@ -217,6 +217,43 @@
       ]
     },
     {
+      "eventId": "evt-manual-cet-dados-10672-module-2-opening",
+      "groupJid": null,
+      "courseId": "CET-DADOS",
+      "targetGroupJids": [],
+      "title": "Abertura do módulo 2 - UFCD 10672",
+      "startsAt": "2026-09-16T07:00:00.000Z",
+      "message": "CET Ciência de Dados - Hoje, às 08:00, abre o módulo 2 da UFCD 10672 - Introdução à utilização e proteção dos dados pessoais.",
+      "status": "active",
+      "createdAt": "2026-09-10T12:01:21.037Z",
+      "updatedAt": "2026-09-10T12:01:21.037Z",
+      "metadata": {
+        "source": "manual",
+        "kind": "module-opening",
+        "unitCode": "10672",
+        "module": 2,
+        "weekId": "2026-W38"
+      },
+      "alerts": [
+        {
+          "alertId": "alert-manual-cet-dados-10672-module-2-opening",
+          "sendAt": "2026-09-16T07:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Hoje, às 08:00, abre o módulo 2 da UFCD 10672 - Introdução à utilização e proteção dos dados pessoais.",
+          "rule": "na hora da abertura",
+          "metadata": {
+            "source": "manual",
+            "ruleId": "module-opening-at-start",
+            "useCustomText": true
+          }
+        }
+      ]
+    },
+    {
       "eventId": "evt-b6a2ccd4-bd64-ccaf-787a-180d192839d4",
       "groupJid": null,
       "courseId": "CET-DADOS",
@@ -602,6 +639,43 @@
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-24h-after"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-manual-cet-dados-10672-module-4-opening",
+      "groupJid": null,
+      "courseId": "CET-DADOS",
+      "targetGroupJids": [],
+      "title": "Abertura do módulo 4 - UFCD 10672",
+      "startsAt": "2026-09-30T07:00:00.000Z",
+      "message": "CET Ciência de Dados - Hoje, às 08:00, abre o módulo 4 da UFCD 10672 - Introdução à utilização e proteção dos dados pessoais.",
+      "status": "active",
+      "createdAt": "2026-09-10T12:01:21.037Z",
+      "updatedAt": "2026-09-10T12:01:21.037Z",
+      "metadata": {
+        "source": "manual",
+        "kind": "module-opening",
+        "unitCode": "10672",
+        "module": 4,
+        "weekId": "2026-W40"
+      },
+      "alerts": [
+        {
+          "alertId": "alert-manual-cet-dados-10672-module-4-opening",
+          "sendAt": "2026-09-30T07:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Hoje, às 08:00, abre o módulo 4 da UFCD 10672 - Introdução à utilização e proteção dos dados pessoais.",
+          "rule": "na hora da abertura",
+          "metadata": {
+            "source": "manual",
+            "ruleId": "module-opening-at-start",
+            "useCustomText": true
           }
         }
       ]

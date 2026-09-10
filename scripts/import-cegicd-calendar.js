@@ -166,15 +166,18 @@ if (rows.length !== EXPECTED_EVENT_COUNT) {
 
 const vcByUnit = new Map();
 const generatedAt = new Date().toISOString();
-const events = rows.map(({ local, unitCode }) => {
+const scheduledEvents = rows.map(({ local, unitCode }) => {
   const visit = vcByUnit.get(unitCode) ?? 0;
   vcByUnit.set(unitCode, visit + 1);
   const event = buildEvent({ local, unitCode, visit, generatedAt, courseUnits, courseInfo, unitMeetUrls });
   return preserveDeliveryHistory(event, existingById.get(event.eventId));
 });
+const manualEvents = existingCalendar.events.filter((event) => event.metadata?.source !== SOURCE);
+const events = [...scheduledEvents, ...manualEvents]
+  .sort((left, right) => left.startsAt.localeCompare(right.startsAt));
 
 await writeJson(calendarPath, { schemaVersion: 1, events });
-process.stdout.write(`Imported ${events.length} ${COURSE_ID} events from ${SOURCE}.\n`);
+process.stdout.write(`Imported ${scheduledEvents.length} scheduled ${COURSE_ID} events and retained ${manualEvents.length} manual events.\n`);
 
 function parseScheduleRow(line) {
   const match = /^(\d{4}-\d{2}-\d{2})\s+(\d{2}:\d{2})\s+(\d{4,5})$/u.exec(line.trim());

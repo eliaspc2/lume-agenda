@@ -139,7 +139,9 @@ export class CalendarStore {
                 event,
                 alert: {
                   ...alert,
-                  text: buildStandardAlertText({ courseId: course.courseId, event, alert, courseUnits, courseInfo: targetCourseInfo }),
+                  text: alert.metadata?.useCustomText === true
+                    ? alert.text
+                    : buildStandardAlertText({ courseId: course.courseId, event, alert, courseUnits, courseInfo: targetCourseInfo }),
                 },
               });
             }
