@@ -4243,13 +4243,13 @@
       "createdAt": "2026-09-15T11:59:11.583Z",
       "updatedAt": "2026-09-15T11:59:11.583Z",
       "metadata": {
-        "source": "Cronograma out a dez 2026.pdf",
+        "source": "Cronograma out a de 2026_v2.pdf",
         "originalGroupJid": "120363407086801381@g.us",
         "originalGroupLabel": "CET Cibersegurança",
         "weekId": "2026-W41",
         "kind": "generic",
         "durationMinutes": 60,
-        "notes": "Extraído do Cronograma out a dez 2026.pdf"
+        "notes": "Extraído do Cronograma out a de 2026_v2.pdf"
       },
       "alerts": [
         {
@@ -4263,7 +4263,7 @@
           "text": "CET Cibersegurança - Hoje, 06/10/2026, há VC3 - UC 00616 - Segurança e saúde no trabalho às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -4282,7 +4282,7 @@
           "text": "CET Cibersegurança - Daqui a 30 min: VC3 - UC 00616 - Segurança e saúde no trabalho às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -4301,7 +4301,7 @@
           "text": "CET Cibersegurança - Já passaram 24h do final da aula VC3 - UC 00616 - Segurança e saúde no trabalho. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -4325,13 +4325,13 @@
       "createdAt": "2026-09-15T11:59:11.583Z",
       "updatedAt": "2026-09-15T11:59:11.583Z",
       "metadata": {
-        "source": "Cronograma out a dez 2026.pdf",
+        "source": "Cronograma out a de 2026_v2.pdf",
         "originalGroupJid": "120363407086801381@g.us",
         "originalGroupLabel": "CET Cibersegurança",
         "weekId": "2026-W41",
         "kind": "generic",
         "durationMinutes": 60,
-        "notes": "Extraído do Cronograma out a dez 2026.pdf"
+        "notes": "Extraído do Cronograma out a de 2026_v2.pdf"
       },
       "alerts": [
         {
@@ -4345,7 +4345,7 @@
           "text": "CET Cibersegurança - Hoje, 08/10/2026, há VC3 - UC 01482 - Programar scripts de logs às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -4364,7 +4364,7 @@
           "text": "CET Cibersegurança - Daqui a 30 min: VC3 - UC 01482 - Programar scripts de logs às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -4383,7 +4383,7 @@
           "text": "CET Cibersegurança - Já passaram 24h do final da aula VC3 - UC 01482 - Programar scripts de logs. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -4407,13 +4407,13 @@
       "createdAt": "2026-09-15T11:59:11.583Z",
       "updatedAt": "2026-09-15T11:59:11.583Z",
       "metadata": {
-        "source": "Cronograma out a dez 2026.pdf",
+        "source": "Cronograma out a de 2026_v2.pdf",
         "originalGroupJid": "120363407086801381@g.us",
         "originalGroupLabel": "CET Cibersegurança",
         "weekId": "2026-W41",
         "kind": "generic",
         "durationMinutes": 60,
-        "notes": "Extraído do Cronograma out a dez 2026.pdf"
+        "notes": "Extraído do Cronograma out a de 2026_v2.pdf"
       },
       "alerts": [
         {
@@ -4427,7 +4427,7 @@
           "text": "CET Cibersegurança - Hoje, 08/10/2026, há VC0 - UC 01483 - Detetar vulnerabilidades em web às 21:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -4446,7 +4446,7 @@
           "text": "CET Cibersegurança - Daqui a 30 min: VC0 - UC 01483 - Detetar vulnerabilidades em web às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -4470,13 +4470,13 @@
       "createdAt": "2026-09-15T11:59:11.583Z",
       "updatedAt": "2026-09-15T11:59:11.583Z",
       "metadata": {
-        "source": "Cronograma out a dez 2026.pdf",
+        "source": "Cronograma out a de 2026_v2.pdf",
         "originalGroupJid": "120363407086801381@g.us",
         "originalGroupLabel": "CET Cibersegurança",
         "weekId": "2026-W42",
         "kind": "generic",
         "durationMinutes": 60,
-        "notes": "Extraído do Cronograma out a dez 2026.pdf"
+        "notes": "Extraído do Cronograma out a de 2026_v2.pdf"
       },
       "alerts": [
         {
@@ -4490,7 +4490,7 @@
           "text": "CET Cibersegurança - Hoje, 13/10/2026, há VC1 - UC 01480 - Analisar evidências de ataques às 21:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -4509,7 +4509,7 @@
           "text": "CET Cibersegurança - Daqui a 30 min: VC1 - UC 01480 - Analisar evidências de ataques às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -4528,7 +4528,7 @@
           "text": "CET Cibersegurança - Já passaram 24h do final da aula VC1 - UC 01480 - Analisar evidências de ataques. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -4552,13 +4552,13 @@
       "createdAt": "2026-09-15T11:59:11.583Z",
       "updatedAt": "2026-09-15T11:59:11.583Z",
       "metadata": {
-        "source": "Cronograma out a dez 2026.pdf",
+        "source": "Cronograma out a de 2026_v2.pdf",
         "originalGroupJid": "120363407086801381@g.us",
         "originalGroupLabel": "CET Cibersegurança",
         "weekId": "2026-W42",
         "kind": "generic",
         "durationMinutes": 60,
-        "notes": "Extraído do Cronograma out a dez 2026.pdf"
+        "notes": "Extraído do Cronograma out a de 2026_v2.pdf"
       },
       "alerts": [
         {
@@ -4572,7 +4572,7 @@
           "text": "CET Cibersegurança - Hoje, 14/10/2026, há VC4 - UC 01482 - Programar scripts de logs às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -4591,7 +4591,7 @@
           "text": "CET Cibersegurança - Daqui a 30 min: VC4 - UC 01482 - Programar scripts de logs às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -4610,7 +4610,7 @@
           "text": "CET Cibersegurança - Já passaram 24h do final da aula VC4 - UC 01482 - Programar scripts de logs. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -4621,40 +4621,40 @@
       ]
     },
     {
-      "eventId": "evt-a6ca6131c6e58cd4966c21fd164927ef",
+      "eventId": "evt-e9f65be426979f71df6c91247191c329",
       "groupJid": null,
       "courseId": "CET-CIBER",
       "targetGroupJids": [
         "120363407086801381@g.us"
       ],
       "title": "VC2 UC01480",
-      "startsAt": "2026-10-20T20:00:00.000Z",
-      "message": "CET Cibersegurança - VC2 - UC 01480 - Analisar evidências de ataques em 20/10/2026 às 21:00.",
+      "startsAt": "2026-10-19T20:00:00.000Z",
+      "message": "CET Cibersegurança - VC2 - UC 01480 - Analisar evidências de ataques em 19/10/2026 às 21:00.",
       "status": "active",
-      "createdAt": "2026-09-15T11:59:11.583Z",
-      "updatedAt": "2026-09-15T11:59:11.583Z",
+      "createdAt": "2026-09-18T16:12:57.722Z",
+      "updatedAt": "2026-09-18T16:12:57.722Z",
       "metadata": {
-        "source": "Cronograma out a dez 2026.pdf",
+        "source": "Cronograma out a de 2026_v2.pdf",
         "originalGroupJid": "120363407086801381@g.us",
         "originalGroupLabel": "CET Cibersegurança",
         "weekId": "2026-W43",
         "kind": "generic",
         "durationMinutes": 60,
-        "notes": "Extraído do Cronograma out a dez 2026.pdf"
+        "notes": "Extraído do Cronograma out a de 2026_v2.pdf"
       },
       "alerts": [
         {
-          "alertId": "job-evt-a6ca6131c6e58cd4966c21fd164927ef-cet-same-day-17h",
-          "sendAt": "2026-10-20T16:00:00.000Z",
+          "alertId": "job-evt-e9f65be426979f71df6c91247191c329-cet-same-day-17h",
+          "sendAt": "2026-10-19T16:00:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Hoje, 20/10/2026, há VC2 - UC 01480 - Analisar evidências de ataques às 21:00.",
+          "text": "CET Cibersegurança - Hoje, 19/10/2026, há VC2 - UC 01480 - Analisar evidências de ataques às 21:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -4663,8 +4663,8 @@
           }
         },
         {
-          "alertId": "job-evt-a6ca6131c6e58cd4966c21fd164927ef-cet-30-min-before",
-          "sendAt": "2026-10-20T19:30:00.000Z",
+          "alertId": "job-evt-e9f65be426979f71df6c91247191c329-cet-30-min-before",
+          "sendAt": "2026-10-19T19:30:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
@@ -4673,7 +4673,7 @@
           "text": "CET Cibersegurança - Daqui a 30 min: VC2 - UC 01480 - Analisar evidências de ataques às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -4682,8 +4682,8 @@
           }
         },
         {
-          "alertId": "job-evt-a6ca6131c6e58cd4966c21fd164927ef-cet-24h-after",
-          "sendAt": "2026-10-21T20:00:00.000Z",
+          "alertId": "job-evt-e9f65be426979f71df6c91247191c329-cet-24h-after",
+          "sendAt": "2026-10-20T20:00:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
@@ -4692,7 +4692,7 @@
           "text": "CET Cibersegurança - Já passaram 24h do final da aula VC2 - UC 01480 - Analisar evidências de ataques. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -4716,13 +4716,13 @@
       "createdAt": "2026-09-15T11:59:11.583Z",
       "updatedAt": "2026-09-15T11:59:11.583Z",
       "metadata": {
-        "source": "Cronograma out a dez 2026.pdf",
+        "source": "Cronograma out a de 2026_v2.pdf",
         "originalGroupJid": "120363407086801381@g.us",
         "originalGroupLabel": "CET Cibersegurança",
         "weekId": "2026-W43",
         "kind": "generic",
         "durationMinutes": 60,
-        "notes": "Extraído do Cronograma out a dez 2026.pdf"
+        "notes": "Extraído do Cronograma out a de 2026_v2.pdf"
       },
       "alerts": [
         {
@@ -4736,7 +4736,7 @@
           "text": "CET Cibersegurança - Hoje, 21/10/2026, há VC5 - UC 01482 - Programar scripts de logs às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -4755,7 +4755,7 @@
           "text": "CET Cibersegurança - Daqui a 30 min: VC5 - UC 01482 - Programar scripts de logs às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -4774,7 +4774,7 @@
           "text": "CET Cibersegurança - Já passaram 24h do final da aula VC5 - UC 01482 - Programar scripts de logs. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -4798,13 +4798,13 @@
       "createdAt": "2026-09-15T11:59:11.583Z",
       "updatedAt": "2026-09-15T11:59:11.583Z",
       "metadata": {
-        "source": "Cronograma out a dez 2026.pdf",
+        "source": "Cronograma out a de 2026_v2.pdf",
         "originalGroupJid": "120363407086801381@g.us",
         "originalGroupLabel": "CET Cibersegurança",
         "weekId": "2026-W44",
         "kind": "generic",
         "durationMinutes": 60,
-        "notes": "Extraído do Cronograma out a dez 2026.pdf"
+        "notes": "Extraído do Cronograma out a de 2026_v2.pdf"
       },
       "alerts": [
         {
@@ -4818,7 +4818,7 @@
           "text": "CET Cibersegurança - Hoje, 27/10/2026, há VC3 - UC 01480 - Analisar evidências de ataques às 21:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -4837,7 +4837,7 @@
           "text": "CET Cibersegurança - Daqui a 30 min: VC3 - UC 01480 - Analisar evidências de ataques às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -4856,7 +4856,7 @@
           "text": "CET Cibersegurança - Já passaram 24h do final da aula VC3 - UC 01480 - Analisar evidências de ataques. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -4880,13 +4880,13 @@
       "createdAt": "2026-09-15T11:59:11.583Z",
       "updatedAt": "2026-09-15T11:59:11.583Z",
       "metadata": {
-        "source": "Cronograma out a dez 2026.pdf",
+        "source": "Cronograma out a de 2026_v2.pdf",
         "originalGroupJid": "120363407086801381@g.us",
         "originalGroupLabel": "CET Cibersegurança",
         "weekId": "2026-W44",
         "kind": "generic",
         "durationMinutes": 60,
-        "notes": "Extraído do Cronograma out a dez 2026.pdf"
+        "notes": "Extraído do Cronograma out a de 2026_v2.pdf"
       },
       "alerts": [
         {
@@ -4900,7 +4900,7 @@
           "text": "CET Cibersegurança - Hoje, 28/10/2026, há VC1 - UC 01483 - Detetar vulnerabilidades em web às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -4919,7 +4919,7 @@
           "text": "CET Cibersegurança - Daqui a 30 min: VC1 - UC 01483 - Detetar vulnerabilidades em web às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -4938,7 +4938,7 @@
           "text": "CET Cibersegurança - Já passaram 24h do final da aula VC1 - UC 01483 - Detetar vulnerabilidades em web. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -4962,13 +4962,13 @@
       "createdAt": "2026-09-15T11:59:11.583Z",
       "updatedAt": "2026-09-15T11:59:11.583Z",
       "metadata": {
-        "source": "Cronograma out a dez 2026.pdf",
+        "source": "Cronograma out a de 2026_v2.pdf",
         "originalGroupJid": "120363407086801381@g.us",
         "originalGroupLabel": "CET Cibersegurança",
         "weekId": "2026-W45",
         "kind": "generic",
         "durationMinutes": 60,
-        "notes": "Extraído do Cronograma out a dez 2026.pdf"
+        "notes": "Extraído do Cronograma out a de 2026_v2.pdf"
       },
       "alerts": [
         {
@@ -4982,7 +4982,7 @@
           "text": "CET Cibersegurança - Hoje, 03/11/2026, há VC4 - UC 01480 - Analisar evidências de ataques às 21:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5001,7 +5001,7 @@
           "text": "CET Cibersegurança - Daqui a 30 min: VC4 - UC 01480 - Analisar evidências de ataques às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5020,7 +5020,7 @@
           "text": "CET Cibersegurança - Já passaram 24h do final da aula VC4 - UC 01480 - Analisar evidências de ataques. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5044,13 +5044,13 @@
       "createdAt": "2026-09-15T11:59:11.583Z",
       "updatedAt": "2026-09-15T11:59:11.583Z",
       "metadata": {
-        "source": "Cronograma out a dez 2026.pdf",
+        "source": "Cronograma out a de 2026_v2.pdf",
         "originalGroupJid": "120363407086801381@g.us",
         "originalGroupLabel": "CET Cibersegurança",
         "weekId": "2026-W45",
         "kind": "generic",
         "durationMinutes": 60,
-        "notes": "Extraído do Cronograma out a dez 2026.pdf"
+        "notes": "Extraído do Cronograma out a de 2026_v2.pdf"
       },
       "alerts": [
         {
@@ -5064,7 +5064,7 @@
           "text": "CET Cibersegurança - Hoje, 04/11/2026, há VC2 - UC 01483 - Detetar vulnerabilidades em web às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5083,7 +5083,7 @@
           "text": "CET Cibersegurança - Daqui a 30 min: VC2 - UC 01483 - Detetar vulnerabilidades em web às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5102,7 +5102,7 @@
           "text": "CET Cibersegurança - Já passaram 24h do final da aula VC2 - UC 01483 - Detetar vulnerabilidades em web. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5126,13 +5126,13 @@
       "createdAt": "2026-09-15T11:59:11.583Z",
       "updatedAt": "2026-09-15T11:59:11.583Z",
       "metadata": {
-        "source": "Cronograma out a dez 2026.pdf",
+        "source": "Cronograma out a de 2026_v2.pdf",
         "originalGroupJid": "120363407086801381@g.us",
         "originalGroupLabel": "CET Cibersegurança",
         "weekId": "2026-W45",
         "kind": "generic",
         "durationMinutes": 60,
-        "notes": "Extraído do Cronograma out a dez 2026.pdf"
+        "notes": "Extraído do Cronograma out a de 2026_v2.pdf"
       },
       "alerts": [
         {
@@ -5146,7 +5146,7 @@
           "text": "CET Cibersegurança - Hoje, 06/11/2026, há VC0 - UC 01486 - Gerir sistemas IDS às 21:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5165,7 +5165,7 @@
           "text": "CET Cibersegurança - Daqui a 30 min: VC0 - UC 01486 - Gerir sistemas IDS às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5189,13 +5189,13 @@
       "createdAt": "2026-09-15T11:59:11.583Z",
       "updatedAt": "2026-09-15T11:59:11.583Z",
       "metadata": {
-        "source": "Cronograma out a dez 2026.pdf",
+        "source": "Cronograma out a de 2026_v2.pdf",
         "originalGroupJid": "120363407086801381@g.us",
         "originalGroupLabel": "CET Cibersegurança",
         "weekId": "2026-W46",
         "kind": "generic",
         "durationMinutes": 60,
-        "notes": "Extraído do Cronograma out a dez 2026.pdf"
+        "notes": "Extraído do Cronograma out a de 2026_v2.pdf"
       },
       "alerts": [
         {
@@ -5209,7 +5209,7 @@
           "text": "CET Cibersegurança - Hoje, 11/11/2026, há VC3 - UC 01483 - Detetar vulnerabilidades em web às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5228,7 +5228,7 @@
           "text": "CET Cibersegurança - Daqui a 30 min: VC3 - UC 01483 - Detetar vulnerabilidades em web às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5247,7 +5247,7 @@
           "text": "CET Cibersegurança - Já passaram 24h do final da aula VC3 - UC 01483 - Detetar vulnerabilidades em web. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5271,13 +5271,13 @@
       "createdAt": "2026-09-15T11:59:11.583Z",
       "updatedAt": "2026-09-15T11:59:11.583Z",
       "metadata": {
-        "source": "Cronograma out a dez 2026.pdf",
+        "source": "Cronograma out a de 2026_v2.pdf",
         "originalGroupJid": "120363407086801381@g.us",
         "originalGroupLabel": "CET Cibersegurança",
         "weekId": "2026-W47",
         "kind": "generic",
         "durationMinutes": 60,
-        "notes": "Extraído do Cronograma out a dez 2026.pdf"
+        "notes": "Extraído do Cronograma out a de 2026_v2.pdf"
       },
       "alerts": [
         {
@@ -5291,7 +5291,7 @@
           "text": "CET Cibersegurança - Hoje, 18/11/2026, há VC4 - UC 01483 - Detetar vulnerabilidades em web às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5310,7 +5310,7 @@
           "text": "CET Cibersegurança - Daqui a 30 min: VC4 - UC 01483 - Detetar vulnerabilidades em web às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5329,7 +5329,7 @@
           "text": "CET Cibersegurança - Já passaram 24h do final da aula VC4 - UC 01483 - Detetar vulnerabilidades em web. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5353,13 +5353,13 @@
       "createdAt": "2026-09-15T11:59:11.583Z",
       "updatedAt": "2026-09-15T11:59:11.583Z",
       "metadata": {
-        "source": "Cronograma out a dez 2026.pdf",
+        "source": "Cronograma out a de 2026_v2.pdf",
         "originalGroupJid": "120363407086801381@g.us",
         "originalGroupLabel": "CET Cibersegurança",
         "weekId": "2026-W47",
         "kind": "generic",
         "durationMinutes": 60,
-        "notes": "Extraído do Cronograma out a dez 2026.pdf"
+        "notes": "Extraído do Cronograma out a de 2026_v2.pdf"
       },
       "alerts": [
         {
@@ -5373,7 +5373,7 @@
           "text": "CET Cibersegurança - Hoje, 19/11/2026, há VC5 - UC 01480 - Analisar evidências de ataques às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5392,7 +5392,7 @@
           "text": "CET Cibersegurança - Daqui a 30 min: VC5 - UC 01480 - Analisar evidências de ataques às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5411,7 +5411,7 @@
           "text": "CET Cibersegurança - Já passaram 24h do final da aula VC5 - UC 01480 - Analisar evidências de ataques. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5435,13 +5435,13 @@
       "createdAt": "2026-09-15T11:59:11.583Z",
       "updatedAt": "2026-09-15T11:59:11.583Z",
       "metadata": {
-        "source": "Cronograma out a dez 2026.pdf",
+        "source": "Cronograma out a de 2026_v2.pdf",
         "originalGroupJid": "120363407086801381@g.us",
         "originalGroupLabel": "CET Cibersegurança",
         "weekId": "2026-W47",
         "kind": "generic",
         "durationMinutes": 60,
-        "notes": "Extraído do Cronograma out a dez 2026.pdf"
+        "notes": "Extraído do Cronograma out a de 2026_v2.pdf"
       },
       "alerts": [
         {
@@ -5455,7 +5455,7 @@
           "text": "CET Cibersegurança - Hoje, 19/11/2026, há VC1 - UC 01486 - Gerir sistemas IDS às 21:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5474,7 +5474,7 @@
           "text": "CET Cibersegurança - Daqui a 30 min: VC1 - UC 01486 - Gerir sistemas IDS às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5493,7 +5493,7 @@
           "text": "CET Cibersegurança - Já passaram 24h do final da aula VC1 - UC 01486 - Gerir sistemas IDS. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5517,13 +5517,13 @@
       "createdAt": "2026-09-15T11:59:11.583Z",
       "updatedAt": "2026-09-15T11:59:11.583Z",
       "metadata": {
-        "source": "Cronograma out a dez 2026.pdf",
+        "source": "Cronograma out a de 2026_v2.pdf",
         "originalGroupJid": "120363407086801381@g.us",
         "originalGroupLabel": "CET Cibersegurança",
         "weekId": "2026-W48",
         "kind": "generic",
         "durationMinutes": 60,
-        "notes": "Extraído do Cronograma out a dez 2026.pdf"
+        "notes": "Extraído do Cronograma out a de 2026_v2.pdf"
       },
       "alerts": [
         {
@@ -5537,7 +5537,7 @@
           "text": "CET Cibersegurança - Hoje, 23/11/2026, há VC6 - UC 01480 - Analisar evidências de ataques às 21:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5556,7 +5556,7 @@
           "text": "CET Cibersegurança - Daqui a 30 min: VC6 - UC 01480 - Analisar evidências de ataques às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5575,7 +5575,7 @@
           "text": "CET Cibersegurança - Já passaram 24h do final da aula VC6 - UC 01480 - Analisar evidências de ataques. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5599,13 +5599,13 @@
       "createdAt": "2026-09-15T11:59:11.583Z",
       "updatedAt": "2026-09-15T11:59:11.583Z",
       "metadata": {
-        "source": "Cronograma out a dez 2026.pdf",
+        "source": "Cronograma out a de 2026_v2.pdf",
         "originalGroupJid": "120363407086801381@g.us",
         "originalGroupLabel": "CET Cibersegurança",
         "weekId": "2026-W48",
         "kind": "generic",
         "durationMinutes": 60,
-        "notes": "Extraído do Cronograma out a dez 2026.pdf"
+        "notes": "Extraído do Cronograma out a de 2026_v2.pdf"
       },
       "alerts": [
         {
@@ -5619,7 +5619,7 @@
           "text": "CET Cibersegurança - Hoje, 24/11/2026, há VC5 - UC 01483 - Detetar vulnerabilidades em web às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5638,7 +5638,7 @@
           "text": "CET Cibersegurança - Daqui a 30 min: VC5 - UC 01483 - Detetar vulnerabilidades em web às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5657,7 +5657,7 @@
           "text": "CET Cibersegurança - Já passaram 24h do final da aula VC5 - UC 01483 - Detetar vulnerabilidades em web. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5681,13 +5681,13 @@
       "createdAt": "2026-09-15T11:59:11.583Z",
       "updatedAt": "2026-09-15T11:59:11.583Z",
       "metadata": {
-        "source": "Cronograma out a dez 2026.pdf",
+        "source": "Cronograma out a de 2026_v2.pdf",
         "originalGroupJid": "120363407086801381@g.us",
         "originalGroupLabel": "CET Cibersegurança",
         "weekId": "2026-W48",
         "kind": "generic",
         "durationMinutes": 60,
-        "notes": "Extraído do Cronograma out a dez 2026.pdf"
+        "notes": "Extraído do Cronograma out a de 2026_v2.pdf"
       },
       "alerts": [
         {
@@ -5701,7 +5701,7 @@
           "text": "CET Cibersegurança - Hoje, 24/11/2026, há VC2 - UC 01486 - Gerir sistemas IDS às 21:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5720,7 +5720,7 @@
           "text": "CET Cibersegurança - Daqui a 30 min: VC2 - UC 01486 - Gerir sistemas IDS às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5739,7 +5739,7 @@
           "text": "CET Cibersegurança - Já passaram 24h do final da aula VC2 - UC 01486 - Gerir sistemas IDS. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5763,13 +5763,13 @@
       "createdAt": "2026-09-15T11:59:11.583Z",
       "updatedAt": "2026-09-15T11:59:11.583Z",
       "metadata": {
-        "source": "Cronograma out a dez 2026.pdf",
+        "source": "Cronograma out a de 2026_v2.pdf",
         "originalGroupJid": "120363407086801381@g.us",
         "originalGroupLabel": "CET Cibersegurança",
         "weekId": "2026-W49",
         "kind": "generic",
         "durationMinutes": 60,
-        "notes": "Extraído do Cronograma out a dez 2026.pdf"
+        "notes": "Extraído do Cronograma out a de 2026_v2.pdf"
       },
       "alerts": [
         {
@@ -5783,7 +5783,7 @@
           "text": "CET Cibersegurança - Hoje, 02/12/2026, há VC0 - UC 01485 - Ferramentas de análise e recolha de logs às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5802,7 +5802,7 @@
           "text": "CET Cibersegurança - Daqui a 30 min: VC0 - UC 01485 - Ferramentas de análise e recolha de logs às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5826,13 +5826,13 @@
       "createdAt": "2026-09-15T11:59:11.583Z",
       "updatedAt": "2026-09-15T11:59:11.583Z",
       "metadata": {
-        "source": "Cronograma out a dez 2026.pdf",
+        "source": "Cronograma out a de 2026_v2.pdf",
         "originalGroupJid": "120363407086801381@g.us",
         "originalGroupLabel": "CET Cibersegurança",
         "weekId": "2026-W49",
         "kind": "generic",
         "durationMinutes": 60,
-        "notes": "Extraído do Cronograma out a dez 2026.pdf"
+        "notes": "Extraído do Cronograma out a de 2026_v2.pdf"
       },
       "alerts": [
         {
@@ -5846,7 +5846,7 @@
           "text": "CET Cibersegurança - Hoje, 02/12/2026, há VC3 - UC 01486 - Gerir sistemas IDS às 21:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5865,7 +5865,7 @@
           "text": "CET Cibersegurança - Daqui a 30 min: VC3 - UC 01486 - Gerir sistemas IDS às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5884,7 +5884,7 @@
           "text": "CET Cibersegurança - Já passaram 24h do final da aula VC3 - UC 01486 - Gerir sistemas IDS. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5908,13 +5908,13 @@
       "createdAt": "2026-09-15T11:59:11.583Z",
       "updatedAt": "2026-09-15T11:59:11.583Z",
       "metadata": {
-        "source": "Cronograma out a dez 2026.pdf",
+        "source": "Cronograma out a de 2026_v2.pdf",
         "originalGroupJid": "120363407086801381@g.us",
         "originalGroupLabel": "CET Cibersegurança",
         "weekId": "2026-W49",
         "kind": "generic",
         "durationMinutes": 60,
-        "notes": "Extraído do Cronograma out a dez 2026.pdf"
+        "notes": "Extraído do Cronograma out a de 2026_v2.pdf"
       },
       "alerts": [
         {
@@ -5928,7 +5928,7 @@
           "text": "CET Cibersegurança - Hoje, 03/12/2026, há VC3 - UC 01486 - Gerir sistemas IDS às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5947,7 +5947,7 @@
           "text": "CET Cibersegurança - Daqui a 30 min: VC3 - UC 01486 - Gerir sistemas IDS às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5966,7 +5966,7 @@
           "text": "CET Cibersegurança - Já passaram 24h do final da aula VC3 - UC 01486 - Gerir sistemas IDS. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5990,13 +5990,13 @@
       "createdAt": "2026-09-15T11:59:11.583Z",
       "updatedAt": "2026-09-15T11:59:11.583Z",
       "metadata": {
-        "source": "Cronograma out a dez 2026.pdf",
+        "source": "Cronograma out a de 2026_v2.pdf",
         "originalGroupJid": "120363407086801381@g.us",
         "originalGroupLabel": "CET Cibersegurança",
         "weekId": "2026-W50",
         "kind": "generic",
         "durationMinutes": 60,
-        "notes": "Extraído do Cronograma out a dez 2026.pdf"
+        "notes": "Extraído do Cronograma out a de 2026_v2.pdf"
       },
       "alerts": [
         {
@@ -6010,7 +6010,7 @@
           "text": "CET Cibersegurança - Hoje, 09/12/2026, há VC1 - UC 01485 - Ferramentas de análise e recolha de logs às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -6029,7 +6029,7 @@
           "text": "CET Cibersegurança - Daqui a 30 min: VC1 - UC 01485 - Ferramentas de análise e recolha de logs às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -6048,7 +6048,7 @@
           "text": "CET Cibersegurança - Já passaram 24h do final da aula VC1 - UC 01485 - Ferramentas de análise e recolha de logs. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -6072,13 +6072,13 @@
       "createdAt": "2026-09-15T11:59:11.583Z",
       "updatedAt": "2026-09-15T11:59:11.583Z",
       "metadata": {
-        "source": "Cronograma out a dez 2026.pdf",
+        "source": "Cronograma out a de 2026_v2.pdf",
         "originalGroupJid": "120363407086801381@g.us",
         "originalGroupLabel": "CET Cibersegurança",
         "weekId": "2026-W50",
         "kind": "generic",
         "durationMinutes": 60,
-        "notes": "Extraído do Cronograma out a dez 2026.pdf"
+        "notes": "Extraído do Cronograma out a de 2026_v2.pdf"
       },
       "alerts": [
         {
@@ -6092,7 +6092,7 @@
           "text": "CET Cibersegurança - Hoje, 10/12/2026, há VC4 - UC 01486 - Gerir sistemas IDS às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -6111,7 +6111,7 @@
           "text": "CET Cibersegurança - Daqui a 30 min: VC4 - UC 01486 - Gerir sistemas IDS às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -6130,7 +6130,7 @@
           "text": "CET Cibersegurança - Já passaram 24h do final da aula VC4 - UC 01486 - Gerir sistemas IDS. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -6154,13 +6154,13 @@
       "createdAt": "2026-09-15T11:59:11.583Z",
       "updatedAt": "2026-09-15T11:59:11.583Z",
       "metadata": {
-        "source": "Cronograma out a dez 2026.pdf",
+        "source": "Cronograma out a de 2026_v2.pdf",
         "originalGroupJid": "120363407086801381@g.us",
         "originalGroupLabel": "CET Cibersegurança",
         "weekId": "2026-W51",
         "kind": "generic",
         "durationMinutes": 60,
-        "notes": "Extraído do Cronograma out a dez 2026.pdf"
+        "notes": "Extraído do Cronograma out a de 2026_v2.pdf"
       },
       "alerts": [
         {
@@ -6174,7 +6174,7 @@
           "text": "CET Cibersegurança - Hoje, 15/12/2026, há VC5 - UC 01486 - Gerir sistemas IDS às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -6193,7 +6193,7 @@
           "text": "CET Cibersegurança - Daqui a 30 min: VC5 - UC 01486 - Gerir sistemas IDS às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -6212,7 +6212,7 @@
           "text": "CET Cibersegurança - Já passaram 24h do final da aula VC5 - UC 01486 - Gerir sistemas IDS. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -6236,13 +6236,13 @@
       "createdAt": "2026-09-15T11:59:11.583Z",
       "updatedAt": "2026-09-15T11:59:11.583Z",
       "metadata": {
-        "source": "Cronograma out a dez 2026.pdf",
+        "source": "Cronograma out a de 2026_v2.pdf",
         "originalGroupJid": "120363407086801381@g.us",
         "originalGroupLabel": "CET Cibersegurança",
         "weekId": "2026-W51",
         "kind": "generic",
         "durationMinutes": 60,
-        "notes": "Extraído do Cronograma out a dez 2026.pdf"
+        "notes": "Extraído do Cronograma out a de 2026_v2.pdf"
       },
       "alerts": [
         {
@@ -6256,7 +6256,7 @@
           "text": "CET Cibersegurança - Hoje, 16/12/2026, há VC2 - UC 01485 - Ferramentas de análise e recolha de logs às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -6275,7 +6275,7 @@
           "text": "CET Cibersegurança - Daqui a 30 min: VC2 - UC 01485 - Ferramentas de análise e recolha de logs às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -6294,7 +6294,7 @@
           "text": "CET Cibersegurança - Já passaram 24h do final da aula VC2 - UC 01485 - Ferramentas de análise e recolha de logs. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -6318,13 +6318,13 @@
       "createdAt": "2026-09-15T11:59:11.583Z",
       "updatedAt": "2026-09-15T11:59:11.583Z",
       "metadata": {
-        "source": "Cronograma out a dez 2026.pdf",
+        "source": "Cronograma out a de 2026_v2.pdf",
         "originalGroupJid": "120363407086801381@g.us",
         "originalGroupLabel": "CET Cibersegurança",
         "weekId": "2026-W52",
         "kind": "generic",
         "durationMinutes": 60,
-        "notes": "Extraído do Cronograma out a dez 2026.pdf"
+        "notes": "Extraído do Cronograma out a de 2026_v2.pdf"
       },
       "alerts": [
         {
@@ -6338,7 +6338,7 @@
           "text": "CET Cibersegurança - Hoje, 22/12/2026, há VC6 - UC 01486 - Gerir sistemas IDS às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -6357,7 +6357,7 @@
           "text": "CET Cibersegurança - Daqui a 30 min: VC6 - UC 01486 - Gerir sistemas IDS às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -6376,7 +6376,7 @@
           "text": "CET Cibersegurança - Já passaram 24h do final da aula VC6 - UC 01486 - Gerir sistemas IDS. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -6400,13 +6400,13 @@
       "createdAt": "2026-09-15T11:59:11.583Z",
       "updatedAt": "2026-09-15T11:59:11.583Z",
       "metadata": {
-        "source": "Cronograma out a dez 2026.pdf",
+        "source": "Cronograma out a de 2026_v2.pdf",
         "originalGroupJid": "120363407086801381@g.us",
         "originalGroupLabel": "CET Cibersegurança",
         "weekId": "2026-W52",
         "kind": "generic",
         "durationMinutes": 60,
-        "notes": "Extraído do Cronograma out a dez 2026.pdf"
+        "notes": "Extraído do Cronograma out a de 2026_v2.pdf"
       },
       "alerts": [
         {
@@ -6420,7 +6420,7 @@
           "text": "CET Cibersegurança - Hoje, 23/12/2026, há VC3 - UC 01485 - Ferramentas de análise e recolha de logs às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -6439,7 +6439,7 @@
           "text": "CET Cibersegurança - Daqui a 30 min: VC3 - UC 01485 - Ferramentas de análise e recolha de logs às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -6458,7 +6458,7 @@
           "text": "CET Cibersegurança - Já passaram 24h do final da aula VC3 - UC 01485 - Ferramentas de análise e recolha de logs. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
-            "source": "Cronograma out a dez 2026.pdf",
+            "source": "Cronograma out a de 2026_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,

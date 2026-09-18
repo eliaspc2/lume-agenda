@@ -6,7 +6,8 @@ import { resolvePaths } from '../src/config/paths.js';
 import { readJson, writeJson } from '../src/storage/json-store.js';
 
 const COURSE_ID = 'CET-CIBER';
-const SOURCE = 'Cronograma out a dez 2026.pdf';
+const SOURCE = 'Cronograma out a de 2026_v2.pdf';
+const REPLACED_SOURCES = new Set(['Cronograma out a dez 2026.pdf', SOURCE]);
 const GROUP_JID = '120363407086801381@g.us';
 const SCHEDULE = `
 2026-10-06 20:00 VC3 00616
@@ -14,7 +15,7 @@ const SCHEDULE = `
 2026-10-08 21:00 VC0 01483
 2026-10-13 21:00 VC1 01480
 2026-10-14 20:00 VC4 01482
-2026-10-20 21:00 VC2 01480
+2026-10-19 21:00 VC2 01480
 2026-10-21 20:00 VC5 01482
 2026-10-27 21:00 VC3 01480
 2026-10-28 20:00 VC1 01483
@@ -53,7 +54,7 @@ const scheduledEvents = SCHEDULE.trim()
   .map(parseRow)
   .map((row) => buildEvent(row, courseUnits, courseInfo, generatedAt))
   .map((event) => preserveDeliveryHistory(event, existingById.get(event.eventId)));
-const retainedEvents = calendar.events.filter((event) => event.metadata?.source !== SOURCE);
+const retainedEvents = calendar.events.filter((event) => !REPLACED_SOURCES.has(event.metadata?.source));
 const events = [...retainedEvents, ...scheduledEvents]
   .sort((left, right) => left.startsAt.localeCompare(right.startsAt));
 
