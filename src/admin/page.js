@@ -26,6 +26,16 @@ export function renderPage() {
     </div>
   </header>
   <div id="systemAlert" class="system-alert" role="status" aria-live="polite" hidden></div>
+  <section class="weekly-agenda" aria-labelledby="weeklyAgendaTitle">
+    <div class="weekly-agenda-heading">
+      <div>
+        <h2 id="weeklyAgendaTitle">Agenda da semana</h2>
+        <p id="weeklyAgendaRange" class="row-muted"></p>
+      </div>
+      <span id="weeklyAgendaCount" class="agenda-count"></span>
+    </div>
+    <div id="weeklyAgenda" class="weekly-agenda-days" aria-live="polite"></div>
+  </section>
   <main>
     <div class="stack">
       <section>

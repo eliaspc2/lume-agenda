@@ -5,6 +5,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 
 import { startAdminUi } from '../src/admin/web-ui.js';
+import { buildStatus } from '../src/admin/status.js';
 import { createApp } from '../src/runtime/app.js';
 import { MockWhatsAppGateway } from '../src/whatsapp/mock-gateway.js';
 
@@ -16,6 +17,18 @@ test('admin UI serves status, activity log and direct Codex chat', async () => {
   ];
   const app = await createApp({ rootPath: root, gateway, logger: silentLogger() });
   await app.start();
+  const weeklyStatus = await buildStatus(app, { now: new Date('2026-05-20T10:00:00.000Z') });
+  assert.equal(weeklyStatus.weeklyAgenda.startDate, '2026-05-18');
+  assert.equal(weeklyStatus.weeklyAgenda.endDate, '2026-05-24');
+  assert.deepEqual(weeklyStatus.weeklyAgenda.events.map((event) => ({
+    title: event.title,
+    label: event.label,
+    groupNames: event.groupNames,
+  })), [{
+    title: 'Sessão própria',
+    label: 'Sessão própria',
+    groupNames: ['Turma'],
+  }]);
   await gateway.emitInbound({
     messageId: 'msg-1',
     chatJid: '120363@g.us',
@@ -44,6 +57,8 @@ test('admin UI serves status, activity log and direct Codex chat', async () => {
     assert.match(html, /Lume Agenda/u);
     assert.match(html, /Configurar \/ trocar WhatsApp/u);
     assert.match(html, /Falar com Codex/u);
+    assert.match(html, /Agenda da semana/u);
+    assert.match(html, /id="weeklyAgenda"/u);
     assert.match(html, /id="systemAlert"/u);
     assert.match(html, /\/assets\/favicon-64\.png/u);
     assert.match(html, /\/assets\/admin\.css/u);
@@ -64,6 +79,8 @@ test('admin UI serves status, activity log and direct Codex chat', async () => {
     assert.equal(status.groups[0].authorized, true);
     assert.equal(status.assistant.llmEnabled, false);
     assert.equal(status.whatsapp.connection.state, 'open');
+    assert.match(status.weeklyAgenda.startDate, /^\d{4}-\d{2}-\d{2}$/u);
+    assert.match(status.weeklyAgenda.endDate, /^\d{4}-\d{2}-\d{2}$/u);
 
     const syncResult = await (await fetch(`${baseUrl}/api/groups/sync`, {
       method: 'POST',

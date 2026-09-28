@@ -54,6 +54,7 @@ function renderAdmin(status) {
 
 function renderStatus(status, { groups = true, admin = true, statusBox = true, whatsapp = true, chrome = true } = {}) {
   renderSystemAlert(status.whatsapp);
+  renderWeeklyAgenda(status.weeklyAgenda);
   if (chrome) renderChromeStatus(status);
   if (statusBox) renderStatusBox(status);
   if (whatsapp) renderWhatsAppSession(status.whatsapp);
@@ -61,6 +62,67 @@ function renderStatus(status, { groups = true, admin = true, statusBox = true, w
   if (groups && !document.activeElement?.closest('#groupsBody')) {
     renderGroups(status.groups);
   }
+}
+
+function renderWeeklyAgenda(agenda) {
+  const range = agenda || { startDate: '', endDate: '', events: [] };
+  const eventsByDate = new Map();
+  for (const event of range.events || []) {
+    const items = eventsByDate.get(event.date) || [];
+    items.push(event);
+    eventsByDate.set(event.date, items);
+  }
+
+  const days = weekDates(range.startDate);
+  $('weeklyAgendaRange').textContent = days.length
+    ? formatWeekRange(days[0], days.at(-1))
+    : 'Semana atual';
+  $('weeklyAgendaCount').textContent = (range.events || []).length
+    ? `${range.events.length} evento${range.events.length === 1 ? '' : 's'}`
+    : 'Sem eventos';
+  $('weeklyAgenda').innerHTML = days.map((date) => {
+    const events = eventsByDate.get(date) || [];
+    return '<article class="agenda-day' + (isToday(date) ? ' today' : '') + '">'
+      + '<h3>' + escapeHtml(formatDay(date)) + '</h3>'
+      + (events.length
+        ? '<div class="agenda-events">' + events.map((event) => '<div class="agenda-event">'
+          + '<time>' + escapeHtml(formatTime(event.startsAt)) + '</time>'
+          + '<strong>' + escapeHtml(event.label || event.title) + '</strong>'
+          + '<span>' + escapeHtml((event.groupNames || []).join(', ')) + '</span>'
+          + '</div>').join('') + '</div>'
+        : '<p class="agenda-empty">Sem eventos</p>')
+      + '</article>';
+  }).join('');
+}
+
+function weekDates(startDate) {
+  if (!/^\d{4}-\d{2}-\d{2}$/u.test(startDate || '')) return [];
+  return Array.from({ length: 7 }, (_, index) => {
+    const date = new Date(`${startDate}T12:00:00Z`);
+    date.setUTCDate(date.getUTCDate() + index);
+    return date.toISOString().slice(0, 10);
+  });
+}
+
+function formatWeekRange(start, end) {
+  const formatter = new Intl.DateTimeFormat('pt-PT', { day: 'numeric', month: 'short' });
+  return `${formatter.format(new Date(`${start}T12:00:00Z`))} - ${formatter.format(new Date(`${end}T12:00:00Z`))}`;
+}
+
+function formatDay(date) {
+  return new Intl.DateTimeFormat('pt-PT', { weekday: 'short', day: 'numeric' })
+    .format(new Date(`${date}T12:00:00Z`))
+    .replace('.', '');
+}
+
+function formatTime(value) {
+  return new Intl.DateTimeFormat('pt-PT', {
+    timeZone: 'Europe/Lisbon', hour: '2-digit', minute: '2-digit', hour12: false,
+  }).format(new Date(value));
+}
+
+function isToday(date) {
+  return new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Lisbon' }).format(new Date()) === date;
 }
 
 function renderSystemAlert(whatsapp) {
