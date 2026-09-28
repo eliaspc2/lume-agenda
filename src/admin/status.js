@@ -51,7 +51,7 @@ export async function buildStatus(app, { now = new Date() } = {}) {
   };
 }
 
-async function buildWeeklyAgenda(app, groups, courses, now = new Date()) {
+export async function buildWeeklyAgenda(app, groups, courses, now = new Date()) {
   const { startDate, endDate } = currentWeekDates(now);
   const courseById = new Map(courses.map((course) => [course.courseId, course]));
   const courseUnits = await loadCourseUnits(app.config.paths);

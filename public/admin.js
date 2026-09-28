@@ -5,6 +5,23 @@ let chatMessages = [];
 let latestLogs = [];
 let statusRefreshInFlight = false;
 let logRefreshInFlight = false;
+let selectedWeekStart = null;
+let currentWeekStart = null;
+let agendaRequest = 0;
+const pages = new Set(['agenda', 'groups', 'chat', 'system', 'activity']);
+
+function showPage(page) {
+  page = pages.has(page) ? page : 'agenda';
+  for (const button of document.querySelectorAll('[data-page]')) {
+    const active = button.dataset.page === page;
+    button.classList.toggle('active', active);
+    if (active) button.setAttribute('aria-current', 'page');
+    else button.removeAttribute('aria-current');
+  }
+  for (const pane of document.querySelectorAll('[data-view]')) {
+    pane.classList.toggle('active', pane.dataset.view === page);
+  }
+}
 
 async function json(path, options) {
   const response = await fetch(path, options);
@@ -54,7 +71,11 @@ function renderAdmin(status) {
 
 function renderStatus(status, { groups = true, admin = true, statusBox = true, whatsapp = true, chrome = true } = {}) {
   renderSystemAlert(status.whatsapp);
-  renderWeeklyAgenda(status.weeklyAgenda);
+  currentWeekStart = status.weeklyAgenda?.startDate || null;
+  if (!selectedWeekStart || selectedWeekStart === currentWeekStart) {
+    selectedWeekStart = currentWeekStart;
+    renderWeeklyAgenda(status.weeklyAgenda);
+  }
   if (chrome) renderChromeStatus(status);
   if (statusBox) renderStatusBox(status);
   if (whatsapp) renderWhatsAppSession(status.whatsapp);
@@ -66,6 +87,7 @@ function renderStatus(status, { groups = true, admin = true, statusBox = true, w
 
 function renderWeeklyAgenda(agenda) {
   const range = agenda || { startDate: '', endDate: '', events: [] };
+  $('agendaTodayBtn').disabled = range.startDate === currentWeekStart;
   const eventsByDate = new Map();
   for (const event of range.events || []) {
     const items = eventsByDate.get(event.date) || [];
@@ -93,6 +115,32 @@ function renderWeeklyAgenda(agenda) {
         : '<p class="agenda-empty">Sem eventos</p>')
       + '</article>';
   }).join('');
+}
+
+async function showWeek(startDate) {
+  const request = ++agendaRequest;
+  selectedWeekStart = startDate;
+  $('weeklyAgendaRange').textContent = 'A carregar...';
+  $('agendaPrevBtn').disabled = true;
+  $('agendaNextBtn').disabled = true;
+  try {
+    const agenda = await json('/api/weekly-agenda?week=' + encodeURIComponent(startDate));
+    if (request === agendaRequest) renderWeeklyAgenda(agenda);
+  } catch (error) {
+    if (request === agendaRequest) $('weeklyAgendaRange').textContent = 'Não foi possível carregar esta semana.';
+  } finally {
+    if (request === agendaRequest) {
+      $('agendaPrevBtn').disabled = false;
+      $('agendaNextBtn').disabled = false;
+    }
+  }
+}
+
+function moveWeek(days) {
+  if (!selectedWeekStart) return;
+  const date = new Date(`${selectedWeekStart}T12:00:00Z`);
+  date.setUTCDate(date.getUTCDate() + days);
+  void showWeek(date.toISOString().slice(0, 10));
 }
 
 function weekDates(startDate) {
@@ -467,6 +515,17 @@ function indent(text, spaces) {
 }
 
 $('refreshBtn').addEventListener('click', () => syncGroups());
+document.querySelector('.page-nav').addEventListener('click', (event) => {
+  const button = event.target.closest('[data-page]');
+  if (button) location.hash = button.dataset.page;
+});
+window.addEventListener('hashchange', () => showPage(location.hash.slice(1)));
+showPage(location.hash.slice(1));
+$('agendaPrevBtn').addEventListener('click', () => moveWeek(-7));
+$('agendaNextBtn').addEventListener('click', () => moveWeek(7));
+$('agendaTodayBtn').addEventListener('click', () => {
+  if (currentWeekStart) void showWeek(currentWeekStart);
+});
 $('waState').addEventListener('click', (event) => toggle('whatsapp', $('waState').dataset.enabled !== 'true', null, event.currentTarget));
 $('llmState').addEventListener('click', (event) => toggle('llm', $('llmState').dataset.enabled !== 'true', null, event.currentTarget));
 $('waReconnectBtn').addEventListener('click', () => updateWhatsAppSession('reconnect'));

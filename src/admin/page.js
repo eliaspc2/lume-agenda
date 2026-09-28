@@ -8,7 +8,7 @@ export function renderPage() {
   <link rel="icon" href="/assets/favicon.ico" sizes="any">
   <link rel="icon" href="/assets/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/admin.css">
+  <link rel="stylesheet" href="/assets/admin.css?v=2">
 </head>
 <body>
   <header>
@@ -26,23 +26,35 @@ export function renderPage() {
     </div>
   </header>
   <div id="systemAlert" class="system-alert" role="status" aria-live="polite" hidden></div>
-  <section class="weekly-agenda" aria-labelledby="weeklyAgendaTitle">
+  <nav class="page-nav" aria-label="Navegação principal">
+    <button type="button" class="page-nav-button active" data-page="agenda" aria-current="page">Agenda</button>
+    <button type="button" class="page-nav-button" data-page="groups">Grupos</button>
+    <button type="button" class="page-nav-button" data-page="chat">Codex</button>
+    <button type="button" class="page-nav-button" data-page="system">Sistema</button>
+    <button type="button" class="page-nav-button" data-page="activity">Atividade</button>
+  </nav>
+  <section class="weekly-agenda view-pane active" data-view="agenda" aria-labelledby="weeklyAgendaTitle">
     <div class="weekly-agenda-heading">
       <div>
         <h2 id="weeklyAgendaTitle">Agenda da semana</h2>
         <p id="weeklyAgendaRange" class="row-muted"></p>
       </div>
-      <span id="weeklyAgendaCount" class="agenda-count"></span>
+      <div class="weekly-agenda-controls">
+        <span id="weeklyAgendaCount" class="agenda-count"></span>
+        <button id="agendaPrevBtn" class="secondary agenda-nav" type="button" aria-label="Semana anterior" title="Semana anterior">‹</button>
+        <button id="agendaTodayBtn" class="secondary agenda-today" type="button">Hoje</button>
+        <button id="agendaNextBtn" class="secondary agenda-nav" type="button" aria-label="Semana seguinte" title="Semana seguinte">›</button>
+      </div>
     </div>
     <div id="weeklyAgenda" class="weekly-agenda-days" aria-live="polite"></div>
   </section>
   <main>
     <div class="stack">
-      <section>
+      <section class="view-pane" data-view="system">
         <h2>Estado</h2>
         <div class="body"><dl class="kv" id="statusBox"></dl></div>
       </section>
-      <section>
+      <section class="view-pane" data-view="system">
         <h2>WhatsApp</h2>
         <div class="body">
           <div id="whatsappBox"></div>
@@ -53,7 +65,7 @@ export function renderPage() {
           <div id="waSessionState" class="row-muted" style="margin-top:8px"></div>
         </div>
       </section>
-      <section>
+      <section class="view-pane" data-view="system">
         <h2>Admin</h2>
         <div class="body">
           <div id="adminBox"></div>
@@ -66,14 +78,14 @@ export function renderPage() {
       </section>
     </div>
     <div class="stack">
-      <section>
+      <section class="view-pane" data-view="groups">
         <h2>Grupos</h2>
         <div class="body table-wrap" style="padding:0"><table class="groups-table">
           <thead><tr><th>Nome usado nas mensagens</th><th>JID</th><th>Guardar</th><th>Autorizado</th><th>Ativo</th></tr></thead>
           <tbody id="groupsBody"></tbody>
         </table></div>
       </section>
-      <section>
+      <section class="view-pane" data-view="chat">
         <h2>Falar com Codex</h2>
         <div class="body">
           <div id="chatThread" class="chat-thread">
@@ -90,7 +102,7 @@ export function renderPage() {
           <div id="chatState" class="row-muted" style="margin-top:8px"></div>
         </div>
       </section>
-      <section>
+      <section class="view-pane" data-view="activity">
         <h2>Log de atividade</h2>
         <div class="body" style="padding-bottom:0">
           <div class="actions" style="margin-top:0">
@@ -102,7 +114,7 @@ export function renderPage() {
       </section>
     </div>
   </main>
-  <script src="/assets/admin.js" defer></script>
+  <script src="/assets/admin.js?v=2" defer></script>
 </body>
 </html>`;
 }

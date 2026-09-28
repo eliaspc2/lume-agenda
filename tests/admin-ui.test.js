@@ -59,6 +59,14 @@ test('admin UI serves status, activity log and direct Codex chat', async () => {
     assert.match(html, /Falar com Codex/u);
     assert.match(html, /Agenda da semana/u);
     assert.match(html, /id="weeklyAgenda"/u);
+    assert.match(html, /id="agendaPrevBtn"/u);
+    assert.match(html, /id="agendaNextBtn"/u);
+    assert.match(html, /id="agendaTodayBtn"/u);
+    assert.match(html, /data-page="agenda"/u);
+    assert.match(html, /data-page="groups"/u);
+    assert.match(html, /data-page="chat"/u);
+    assert.match(html, /data-page="system"/u);
+    assert.match(html, /data-page="activity"/u);
     assert.match(html, /id="systemAlert"/u);
     assert.match(html, /\/assets\/favicon-64\.png/u);
     assert.match(html, /\/assets\/admin\.css/u);
@@ -81,6 +89,14 @@ test('admin UI serves status, activity log and direct Codex chat', async () => {
     assert.equal(status.whatsapp.connection.state, 'open');
     assert.match(status.weeklyAgenda.startDate, /^\d{4}-\d{2}-\d{2}$/u);
     assert.match(status.weeklyAgenda.endDate, /^\d{4}-\d{2}-\d{2}$/u);
+
+    const selectedWeek = await (await fetch(`${baseUrl}/api/weekly-agenda?week=2026-05-20`)).json();
+    assert.equal(selectedWeek.startDate, '2026-05-18');
+    assert.equal(selectedWeek.endDate, '2026-05-24');
+    assert.deepEqual(selectedWeek.events.map((event) => event.title), ['Sessão própria']);
+    const followingWeek = await (await fetch(`${baseUrl}/api/weekly-agenda?week=2026-05-27`)).json();
+    assert.equal(followingWeek.startDate, '2026-05-25');
+    assert.equal(followingWeek.events.length, 0);
 
     const syncResult = await (await fetch(`${baseUrl}/api/groups/sync`, {
       method: 'POST',

@@ -5,7 +5,7 @@ import { join, normalize } from 'node:path';
 import { readJson, writeJson, writeText } from '../storage/json-store.js';
 import { normaliseAdminIdentifiers } from '../config/config.js';
 import { renderPage } from './page.js';
-import { buildStatus } from './status.js';
+import { buildStatus, buildWeeklyAgenda } from './status.js';
 
 const MAX_JSON_BODY_BYTES = 12 * 1024 * 1024;
 
@@ -52,6 +52,18 @@ async function handleRequest({ app, request, response }) {
 
   if (request.method === 'GET' && url.pathname === '/api/status') {
     sendJson(response, 200, await buildStatus(app));
+    return;
+  }
+
+  if (request.method === 'GET' && url.pathname === '/api/weekly-agenda') {
+    const week = url.searchParams.get('week');
+    if (!/^\d{4}-\d{2}-\d{2}$/u.test(week ?? '') || !Number.isFinite(Date.parse(`${week}T12:00:00Z`))) {
+      sendJson(response, 400, { error: 'invalid_week' });
+      return;
+    }
+    const now = new Date(`${week}T12:00:00Z`);
+    const agenda = await buildWeeklyAgenda(app, await app.groupStore.listGroups(), await app.courseStore.listCourses(), now);
+    sendJson(response, 200, agenda);
     return;
   }
 
@@ -373,7 +385,7 @@ async function servePublicAsset(app, response, pathname, method = 'GET') {
 
   try {
     const content = await readFile(assetPath);
-    response.writeHead(200, { 'content-type': PUBLIC_ASSET_TYPES.get(assetName), 'cache-control': 'public, max-age=3600' });
+    response.writeHead(200, { 'content-type': PUBLIC_ASSET_TYPES.get(assetName), 'cache-control': assetName === 'admin.css' || assetName === 'admin.js' ? 'no-cache' : 'public, max-age=3600' });
     response.end(method === 'HEAD' ? undefined : content);
   } catch (error) {
     if (error.code === 'ENOENT') {
