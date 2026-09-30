@@ -860,55 +860,6 @@
       ]
     },
     {
-      "eventId": "evt-4187da19-ecfd-c524-5da6-88b90c6fcd49",
-      "groupJid": null,
-      "courseId": "CET-DADOS",
-      "targetGroupJids": [],
-      "title": "VC0 UFCD10796",
-      "startsAt": "2026-10-07T18:00:00.000Z",
-      "message": "CET Ciência de Dados - VC0 - UFCD 10796 - Gestão de informação em 07/10/2026 às 19:00.",
-      "status": "active",
-      "createdAt": "2026-09-04T11:55:12.770Z",
-      "updatedAt": "2026-09-04T11:55:12.770Z",
-      "metadata": {
-        "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
-        "sourceCourseCode": "CEGICD 4-2026 TEC",
-        "weekId": "2026-W41"
-      },
-      "alerts": [
-        {
-          "alertId": "job-evt-4187da19-ecfd-c524-5da6-88b90c6fcd49-same-day-16h",
-          "sendAt": "2026-10-07T15:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 07/10/2026, há VC0 - UFCD 10796 - Gestão de informação às 19:00.",
-          "rule": "16:00 no proprio dia",
-          "metadata": {
-            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
-            "ruleId": "cet-dados-same-day-16h"
-          }
-        },
-        {
-          "alertId": "job-evt-4187da19-ecfd-c524-5da6-88b90c6fcd49-30-min-before",
-          "sendAt": "2026-10-07T17:30:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10796 - Gestão de informação às 19:00.",
-          "rule": "30 min antes",
-          "metadata": {
-            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
-            "ruleId": "cet-dados-30-min-before"
-          }
-        }
-      ]
-    },
-    {
       "eventId": "evt-6247e3be-7109-06f9-8c30-b44a64a97df9",
       "groupJid": null,
       "courseId": "CET-DADOS",
@@ -969,6 +920,58 @@
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-24h-after"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-714cef38-0f77-88e3-0f9e-2988c3feccd6",
+      "groupJid": null,
+      "courseId": "CET-DADOS",
+      "targetGroupJids": [],
+      "title": "VC0 UFCD10796",
+      "startsAt": "2026-10-09T20:00:00.000Z",
+      "message": "CET Ciência de Dados - VC0 - UFCD 10796 - Gestão de informação em 09/10/2026 às 21:00.",
+      "status": "active",
+      "createdAt": "2026-09-30T08:46:28.035Z",
+      "updatedAt": "2026-09-30T08:46:28.035Z",
+      "metadata": {
+        "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+        "sourceCourseCode": "CEGICD 4-2026 TEC",
+        "weekId": "2026-W41",
+        "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 30-09-2026.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-714cef38-0f77-88e3-0f9e-2988c3feccd6-same-day-16h",
+          "sendAt": "2026-10-09T15:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Hoje, 09/10/2026, há VC0 - UFCD 10796 - Gestão de informação às 21:00.",
+          "rule": "16:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "ruleId": "cet-dados-same-day-16h",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 30-09-2026.pdf"
+          }
+        },
+        {
+          "alertId": "job-evt-714cef38-0f77-88e3-0f9e-2988c3feccd6-30-min-before",
+          "sendAt": "2026-10-09T19:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10796 - Gestão de informação às 21:00.",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "ruleId": "cet-dados-30-min-before",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 30-09-2026.pdf"
           }
         }
       ]
@@ -3754,6 +3757,58 @@
       ]
     },
     {
+      "eventId": "evt-3027b80d-1260-7bd7-74a3-8f448845ebe8",
+      "groupJid": null,
+      "courseId": "CET-DADOS",
+      "targetGroupJids": [],
+      "title": "VC0 UFCD5745",
+      "startsAt": "2027-01-25T19:00:00.000Z",
+      "message": "CET Ciência de Dados - VC0 - UFCD 5745 - Inglês técnico em 25/01/2027 às 19:00.",
+      "status": "active",
+      "createdAt": "2026-09-30T08:46:28.035Z",
+      "updatedAt": "2026-09-30T08:46:28.035Z",
+      "metadata": {
+        "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+        "sourceCourseCode": "CEGICD 4-2026 TEC",
+        "weekId": "2027-W04",
+        "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 30-09-2026.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-3027b80d-1260-7bd7-74a3-8f448845ebe8-same-day-16h",
+          "sendAt": "2027-01-25T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Hoje, 25/01/2027, há VC0 - UFCD 5745 - Inglês técnico às 19:00.",
+          "rule": "16:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "ruleId": "cet-dados-same-day-16h",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 30-09-2026.pdf"
+          }
+        },
+        {
+          "alertId": "job-evt-3027b80d-1260-7bd7-74a3-8f448845ebe8-30-min-before",
+          "sendAt": "2027-01-25T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 5745 - Inglês técnico às 19:00.",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "ruleId": "cet-dados-30-min-before",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 30-09-2026.pdf"
+          }
+        }
+      ]
+    },
+    {
       "eventId": "evt-b95b42bf-83d9-46fc-9e7e-5d18ede96efb",
       "groupJid": null,
       "courseId": "CET-DADOS",
@@ -3926,6 +3981,74 @@
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-3a46c6c2-f790-342c-99c2-4d65d7b6be10",
+      "groupJid": null,
+      "courseId": "CET-DADOS",
+      "targetGroupJids": [],
+      "title": "VC1 UFCD5745",
+      "startsAt": "2027-02-02T19:00:00.000Z",
+      "message": "CET Ciência de Dados - VC1 - UFCD 5745 - Inglês técnico em 02/02/2027 às 19:00.",
+      "status": "active",
+      "createdAt": "2026-09-30T08:46:28.035Z",
+      "updatedAt": "2026-09-30T08:46:28.035Z",
+      "metadata": {
+        "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+        "sourceCourseCode": "CEGICD 4-2026 TEC",
+        "weekId": "2027-W05",
+        "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 30-09-2026.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-3a46c6c2-f790-342c-99c2-4d65d7b6be10-same-day-16h",
+          "sendAt": "2027-02-02T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Hoje, 02/02/2027, há VC1 - UFCD 5745 - Inglês técnico às 19:00.",
+          "rule": "16:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "ruleId": "cet-dados-same-day-16h",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 30-09-2026.pdf"
+          }
+        },
+        {
+          "alertId": "job-evt-3a46c6c2-f790-342c-99c2-4d65d7b6be10-30-min-before",
+          "sendAt": "2027-02-02T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 5745 - Inglês técnico às 19:00.",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "ruleId": "cet-dados-30-min-before",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 30-09-2026.pdf"
+          }
+        },
+        {
+          "alertId": "job-evt-3a46c6c2-f790-342c-99c2-4d65d7b6be10-24h-after",
+          "sendAt": "2027-02-03T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Já passaram 24h do final da aula VC1 - UFCD 5745 - Inglês técnico. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "ruleId": "cet-dados-24h-after",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 30-09-2026.pdf"
           }
         }
       ]
@@ -4108,6 +4231,74 @@
       ]
     },
     {
+      "eventId": "evt-1540725e-8502-2d27-37ef-6ac72ab74bc9",
+      "groupJid": null,
+      "courseId": "CET-DADOS",
+      "targetGroupJids": [],
+      "title": "VC2 UFCD5745",
+      "startsAt": "2027-02-15T19:00:00.000Z",
+      "message": "CET Ciência de Dados - VC2 - UFCD 5745 - Inglês técnico em 15/02/2027 às 19:00.",
+      "status": "active",
+      "createdAt": "2026-09-30T08:46:28.035Z",
+      "updatedAt": "2026-09-30T08:46:28.035Z",
+      "metadata": {
+        "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+        "sourceCourseCode": "CEGICD 4-2026 TEC",
+        "weekId": "2027-W07",
+        "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 30-09-2026.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-1540725e-8502-2d27-37ef-6ac72ab74bc9-same-day-16h",
+          "sendAt": "2027-02-15T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Hoje, 15/02/2027, há VC2 - UFCD 5745 - Inglês técnico às 19:00.",
+          "rule": "16:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "ruleId": "cet-dados-same-day-16h",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 30-09-2026.pdf"
+          }
+        },
+        {
+          "alertId": "job-evt-1540725e-8502-2d27-37ef-6ac72ab74bc9-30-min-before",
+          "sendAt": "2027-02-15T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 5745 - Inglês técnico às 19:00.",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "ruleId": "cet-dados-30-min-before",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 30-09-2026.pdf"
+          }
+        },
+        {
+          "alertId": "job-evt-1540725e-8502-2d27-37ef-6ac72ab74bc9-24h-after",
+          "sendAt": "2027-02-16T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Já passaram 24h do final da aula VC2 - UFCD 5745 - Inglês técnico. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "ruleId": "cet-dados-24h-after",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 30-09-2026.pdf"
+          }
+        }
+      ]
+    },
+    {
       "eventId": "evt-db1a541c-0b1e-b272-cf1b-215d6f498153",
       "groupJid": null,
       "courseId": "CET-DADOS",
@@ -4236,6 +4427,74 @@
       ]
     },
     {
+      "eventId": "evt-b09a1c06-c239-3040-dc22-f4df2afe5f14",
+      "groupJid": null,
+      "courseId": "CET-DADOS",
+      "targetGroupJids": [],
+      "title": "VC3 UFCD5745",
+      "startsAt": "2027-02-23T20:00:00.000Z",
+      "message": "CET Ciência de Dados - VC3 - UFCD 5745 - Inglês técnico em 23/02/2027 às 20:00.",
+      "status": "active",
+      "createdAt": "2026-09-30T08:46:28.035Z",
+      "updatedAt": "2026-09-30T08:46:28.035Z",
+      "metadata": {
+        "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+        "sourceCourseCode": "CEGICD 4-2026 TEC",
+        "weekId": "2027-W08",
+        "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 30-09-2026.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-b09a1c06-c239-3040-dc22-f4df2afe5f14-same-day-16h",
+          "sendAt": "2027-02-23T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Hoje, 23/02/2027, há VC3 - UFCD 5745 - Inglês técnico às 20:00.",
+          "rule": "16:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "ruleId": "cet-dados-same-day-16h",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 30-09-2026.pdf"
+          }
+        },
+        {
+          "alertId": "job-evt-b09a1c06-c239-3040-dc22-f4df2afe5f14-30-min-before",
+          "sendAt": "2027-02-23T19:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 5745 - Inglês técnico às 20:00.",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "ruleId": "cet-dados-30-min-before",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 30-09-2026.pdf"
+          }
+        },
+        {
+          "alertId": "job-evt-b09a1c06-c239-3040-dc22-f4df2afe5f14-24h-after",
+          "sendAt": "2027-02-24T20:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Já passaram 24h do final da aula VC3 - UFCD 5745 - Inglês técnico. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "ruleId": "cet-dados-24h-after",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 30-09-2026.pdf"
+          }
+        }
+      ]
+    },
+    {
       "eventId": "evt-9327674c-601c-fe76-80ac-1f4db329e8b4",
       "groupJid": null,
       "courseId": "CET-DADOS",
@@ -4295,6 +4554,74 @@
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-24h-after"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-167ac39a-b4f2-a514-2b11-fbac2cede7e3",
+      "groupJid": null,
+      "courseId": "CET-DADOS",
+      "targetGroupJids": [],
+      "title": "VC4 UFCD5745",
+      "startsAt": "2027-03-01T19:00:00.000Z",
+      "message": "CET Ciência de Dados - VC4 - UFCD 5745 - Inglês técnico em 01/03/2027 às 19:00.",
+      "status": "active",
+      "createdAt": "2026-09-30T08:46:28.035Z",
+      "updatedAt": "2026-09-30T08:46:28.035Z",
+      "metadata": {
+        "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+        "sourceCourseCode": "CEGICD 4-2026 TEC",
+        "weekId": "2027-W09",
+        "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 30-09-2026.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-167ac39a-b4f2-a514-2b11-fbac2cede7e3-same-day-16h",
+          "sendAt": "2027-03-01T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Hoje, 01/03/2027, há VC4 - UFCD 5745 - Inglês técnico às 19:00.",
+          "rule": "16:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "ruleId": "cet-dados-same-day-16h",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 30-09-2026.pdf"
+          }
+        },
+        {
+          "alertId": "job-evt-167ac39a-b4f2-a514-2b11-fbac2cede7e3-30-min-before",
+          "sendAt": "2027-03-01T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC4 - UFCD 5745 - Inglês técnico às 19:00.",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "ruleId": "cet-dados-30-min-before",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 30-09-2026.pdf"
+          }
+        },
+        {
+          "alertId": "job-evt-167ac39a-b4f2-a514-2b11-fbac2cede7e3-24h-after",
+          "sendAt": "2027-03-02T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Já passaram 24h do final da aula VC4 - UFCD 5745 - Inglês técnico. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "ruleId": "cet-dados-24h-after",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 30-09-2026.pdf"
           }
         }
       ]
@@ -4521,6 +4848,74 @@
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-24h-after"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-60829112-7436-2208-751e-958800729d33",
+      "groupJid": null,
+      "courseId": "CET-DADOS",
+      "targetGroupJids": [],
+      "title": "VC5 UFCD5745",
+      "startsAt": "2027-03-15T19:00:00.000Z",
+      "message": "CET Ciência de Dados - VC5 - UFCD 5745 - Inglês técnico em 15/03/2027 às 19:00.",
+      "status": "active",
+      "createdAt": "2026-09-30T08:46:28.035Z",
+      "updatedAt": "2026-09-30T08:46:28.035Z",
+      "metadata": {
+        "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+        "sourceCourseCode": "CEGICD 4-2026 TEC",
+        "weekId": "2027-W11",
+        "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 30-09-2026.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-60829112-7436-2208-751e-958800729d33-same-day-16h",
+          "sendAt": "2027-03-15T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Hoje, 15/03/2027, há VC5 - UFCD 5745 - Inglês técnico às 19:00.",
+          "rule": "16:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "ruleId": "cet-dados-same-day-16h",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 30-09-2026.pdf"
+          }
+        },
+        {
+          "alertId": "job-evt-60829112-7436-2208-751e-958800729d33-30-min-before",
+          "sendAt": "2027-03-15T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC5 - UFCD 5745 - Inglês técnico às 19:00.",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "ruleId": "cet-dados-30-min-before",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 30-09-2026.pdf"
+          }
+        },
+        {
+          "alertId": "job-evt-60829112-7436-2208-751e-958800729d33-24h-after",
+          "sendAt": "2027-03-16T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Já passaram 24h do final da aula VC5 - UFCD 5745 - Inglês técnico. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "ruleId": "cet-dados-24h-after",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 30-09-2026.pdf"
           }
         }
       ]

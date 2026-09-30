@@ -9,7 +9,8 @@ process.env.TZ = 'Europe/Lisbon';
 
 const COURSE_ID = 'CET-DADOS';
 const SOURCE = 'Cronograma geral CEGICD 4-2026 TEC.pdf';
-const EXPECTED_EVENT_COUNT = 137;
+const SOURCE_REVISION = 'Cronograma geral CEGICD 4-2026 TEC 30-09-2026.pdf';
+const EXPECTED_EVENT_COUNT = 143;
 const SCHEDULE = `
 2026-09-08 20:00 10672
 2026-09-10 20:00 10788
@@ -24,8 +25,8 @@ const SCHEDULE = `
 2026-10-02 21:00 10788
 2026-10-06 19:00 5409
 2026-10-06 20:00 10672
-2026-10-07 19:00 10796
 2026-10-08 19:00 9950
+2026-10-09 21:00 10796
 2026-10-13 19:00 5409
 2026-10-13 21:00 9950
 2026-10-14 19:00 10796
@@ -71,19 +72,25 @@ const SCHEDULE = `
 2027-01-18 20:00 10805
 2027-01-20 20:00 10798
 2027-01-21 20:00 10799
+2027-01-25 19:00 5745
 2027-01-27 20:00 10798
 2027-01-28 20:00 10799
 2027-02-01 19:00 9187
+2027-02-02 19:00 5745
 2027-02-03 19:00 11003
 2027-02-12 19:00 9187
 2027-02-12 20:00 11003
+2027-02-15 19:00 5745
 2027-02-19 19:00 11003
 2027-02-22 19:00 9187
+2027-02-23 20:00 5745
 2027-02-26 19:00 11003
+2027-03-01 19:00 5745
 2027-03-01 21:00 10800
 2027-03-03 19:00 10806
 2027-03-08 21:00 10800
 2027-03-11 19:00 10806
+2027-03-15 19:00 5745
 2027-03-18 21:00 10800
 2027-03-19 19:00 10806
 2027-03-22 21:00 10807
@@ -169,15 +176,22 @@ const generatedAt = new Date().toISOString();
 const scheduledEvents = rows.map(({ local, unitCode }) => {
   const visit = vcByUnit.get(unitCode) ?? 0;
   vcByUnit.set(unitCode, visit + 1);
-  const event = buildEvent({ local, unitCode, visit, generatedAt, courseUnits, courseInfo, unitMeetUrls });
-  return preserveDeliveryHistory(event, existingById.get(event.eventId));
+  return buildEvent({ local, unitCode, visit, generatedAt, courseUnits, courseInfo, unitMeetUrls });
 });
-const manualEvents = existingCalendar.events.filter((event) => event.metadata?.source !== SOURCE);
-const events = [...scheduledEvents, ...manualEvents]
+const scheduledIds = new Set(scheduledEvents.map((event) => event.eventId));
+const now = new Date();
+const removed = existingCalendar.events.filter((event) =>
+  event.metadata?.source === SOURCE && !scheduledIds.has(event.eventId) && new Date(event.startsAt) > now);
+if (removed.some((event) => event.alerts.some((alert) => alert.status === 'sent'))) {
+  throw new Error('A removed future event has sent alerts; reconcile it manually before importing.');
+}
+const retainedEvents = existingCalendar.events.filter((event) => !removed.includes(event));
+const additions = scheduledEvents.filter((event) => !existingById.has(event.eventId) && new Date(event.startsAt) > now);
+const events = [...retainedEvents, ...additions]
   .sort((left, right) => left.startsAt.localeCompare(right.startsAt));
 
 await writeJson(calendarPath, { schemaVersion: 1, events });
-process.stdout.write(`Imported ${scheduledEvents.length} scheduled ${COURSE_ID} events and retained ${manualEvents.length} manual events.\n`);
+process.stdout.write(`Added ${additions.length} events, removed ${removed.length} superseded events, retained ${retainedEvents.length} existing events.\n`);
 
 function parseScheduleRow(line) {
   const match = /^(\d{4}-\d{2}-\d{2})\s+(\d{2}:\d{2})\s+(\d{4,5})$/u.exec(line.trim());
@@ -194,6 +208,7 @@ function buildEvent({ local, unitCode, visit, generatedAt, courseUnits, courseIn
   const title = `VC${visit} UFCD${unitCode}`;
   const metadata = {
     source: SOURCE,
+    sourceRevision: SOURCE_REVISION,
     sourceCourseCode: 'CEGICD 4-2026 TEC',
     weekId: isoWeekId(startsAt),
     ...(unitMeetUrls[unitCode]
@@ -245,38 +260,12 @@ function buildAlert(event, suffix, sendAt, rule, courseUnits, courseInfo) {
     rule,
     metadata: {
       source: SOURCE,
+      sourceRevision: SOURCE_REVISION,
       ruleId: `cet-dados-${suffix}`,
     },
   };
   alert.text = buildStandardAlertText({ courseId: COURSE_ID, event, alert, courseUnits, courseInfo });
   return alert;
-}
-
-function preserveDeliveryHistory(event, existing) {
-  if (!existing) {
-    return event;
-  }
-
-  const existingAlerts = new Map((existing.alerts ?? []).map((alert) => [alert.alertId, alert]));
-  return {
-    ...event,
-    createdAt: existing.createdAt ?? event.createdAt,
-    updatedAt: existing.updatedAt ?? event.updatedAt,
-    alerts: event.alerts.map((alert) => {
-      const previous = existingAlerts.get(alert.alertId);
-      if (!previous) {
-        return alert;
-      }
-      return {
-        ...alert,
-        status: previous.status,
-        sentAt: previous.sentAt ?? null,
-        failedAt: previous.failedAt ?? null,
-        error: previous.error ?? null,
-        whatsAppMessageId: previous.whatsAppMessageId ?? null,
-      };
-    }),
-  };
 }
 
 function atLocalTime(date, hours, minutes) {
