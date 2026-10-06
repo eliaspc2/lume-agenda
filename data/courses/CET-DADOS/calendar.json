@@ -1172,6 +1172,45 @@
       ]
     },
     {
+      "eventId": "evt-manual-cet-dados-5409-module-3-opening",
+      "groupJid": null,
+      "courseId": "CET-DADOS",
+      "targetGroupJids": [],
+      "title": "Abertura do módulo 3 - Modelação de Sistemas - UFCD 5409",
+      "startsAt": "2026-10-19T19:00:00.000Z",
+      "message": "CET Ciência de Dados - Hoje, às 20:00, abre o módulo 3 - Modelação de Sistemas, da UFCD 5409 - Engenharia de software.\nAcesso: https://ava.tecnisign.pt/course/section.php?id=4953",
+      "status": "active",
+      "createdAt": "2026-10-06T18:25:30.000Z",
+      "updatedAt": "2026-10-06T18:25:30.000Z",
+      "metadata": {
+        "source": "manual",
+        "kind": "module-opening",
+        "unitCode": "5409",
+        "module": 3,
+        "moduleName": "Modelação de Sistemas",
+        "weekId": "2026-W43",
+        "url": "https://ava.tecnisign.pt/course/section.php?id=4953"
+      },
+      "alerts": [
+        {
+          "alertId": "alert-manual-cet-dados-5409-module-3-opening",
+          "sendAt": "2026-10-19T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Hoje, às 20:00, abre o módulo 3 - Modelação de Sistemas, da UFCD 5409 - Engenharia de software.\nAcesso: https://ava.tecnisign.pt/course/section.php?id=4953",
+          "rule": "na hora da abertura",
+          "metadata": {
+            "source": "manual",
+            "ruleId": "module-opening-at-start",
+            "useCustomText": true
+          }
+        }
+      ]
+    },
+    {
       "eventId": "evt-c04983fa-dbda-41d4-3372-926b59ac0278",
       "groupJid": null,
       "courseId": "CET-DADOS",
