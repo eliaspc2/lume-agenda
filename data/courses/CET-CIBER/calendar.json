@@ -3756,88 +3756,6 @@
       ]
     },
     {
-      "eventId": "evt-1a1af5a9-1cfb-4847-9376-86eede0740db",
-      "groupJid": null,
-      "courseId": "CET-CIBER",
-      "targetGroupJids": [
-        "120363407086801381@g.us"
-      ],
-      "title": "VC2 UC00616",
-      "startsAt": "2026-09-22T19:00:00.000Z",
-      "message": "CET - VC2 - UC 00616 - Segurança e saúde no trabalho em 22/09/2026 às 20:00.",
-      "status": "active",
-      "createdAt": "2026-06-09T08:03:25.151Z",
-      "updatedAt": "2026-06-09T08:03:25.151Z",
-      "metadata": {
-        "source": "Cronograma TEC3_VC_junho a set V2.pdf",
-        "originalGroupJid": "120363407086801381@g.us",
-        "originalGroupLabel": "CET Cibersegurança",
-        "weekId": "2026-W39",
-        "kind": "generic",
-        "durationMinutes": 60,
-        "notes": "Extraído do Cronograma TEC3_VC_junho a set V2.pdf"
-      },
-      "alerts": [
-        {
-          "alertId": "job-evt-1a1af5a9-1cfb-4847-9376-86eede0740db-cet-same-day-17h",
-          "sendAt": "2026-09-22T16:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "text": "CET - Hoje, 22/09/2026, há VC2 - UC 00616 - Segurança e saúde no trabalho às 20:00.",
-          "rule": "17:00 no proprio dia",
-          "metadata": {
-            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
-            "originalStatus": "pending",
-            "preparedAt": null,
-            "attempts": 0,
-            "ruleId": "cet-same-day-17h",
-            "ruleType": "fixed_local_time"
-          }
-        },
-        {
-          "alertId": "job-evt-1a1af5a9-1cfb-4847-9376-86eede0740db-cet-30-min-before",
-          "sendAt": "2026-09-22T18:30:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "text": "CET - Daqui a 30 min: VC2 - UC 00616 - Segurança e saúde no trabalho às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
-          "rule": "30 min antes",
-          "metadata": {
-            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
-            "originalStatus": "pending",
-            "preparedAt": null,
-            "attempts": 0,
-            "ruleId": "cet-30-min-before",
-            "ruleType": "relative_before_event"
-          }
-        },
-        {
-          "alertId": "job-evt-1a1af5a9-1cfb-4847-9376-86eede0740db-cet-24h-after",
-          "sendAt": "2026-09-23T19:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "text": "CET - Já passaram 24h do final da aula VC2 - UC 00616 - Segurança e saúde no trabalho. O teste já deveria estar feito.",
-          "rule": "24h depois",
-          "metadata": {
-            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
-            "originalStatus": "pending",
-            "preparedAt": null,
-            "attempts": 0,
-            "ruleId": "cet-24h-after",
-            "ruleType": "relative_after_event"
-          }
-        }
-      ]
-    },
-    {
       "eventId": "evt-d028fe04-1cf5-49e4-8501-c74d464e0feb",
       "groupJid": null,
       "courseId": "CET-CIBER",
@@ -3908,6 +3826,88 @@
           "error": null,
           "whatsAppMessageId": null,
           "text": "CET - Já passaram 24h do final da aula VC2 - UC 01484 - Detetar e analisar vulnerabilidades em redes. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_after_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-1a1af5a9-1cfb-4847-9376-86eede0740db",
+      "groupJid": null,
+      "courseId": "CET-CIBER",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC2 UC00616",
+      "startsAt": "2026-09-22T19:00:00.000Z",
+      "message": "CET - VC2 - UC 00616 - Segurança e saúde no trabalho em 22/09/2026 às 20:00.",
+      "status": "active",
+      "createdAt": "2026-06-09T08:03:25.151Z",
+      "updatedAt": "2026-06-09T08:03:25.151Z",
+      "metadata": {
+        "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W39",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Extraído do Cronograma TEC3_VC_junho a set V2.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-1a1af5a9-1cfb-4847-9376-86eede0740db-cet-same-day-17h",
+          "sendAt": "2026-09-22T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Hoje, 22/09/2026, há VC2 - UC 00616 - Segurança e saúde no trabalho às 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-1a1af5a9-1cfb-4847-9376-86eede0740db-cet-30-min-before",
+          "sendAt": "2026-09-22T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Daqui a 30 min: VC2 - UC 00616 - Segurança e saúde no trabalho às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_junho a set V2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_before_event"
+          }
+        },
+        {
+          "alertId": "job-evt-1a1af5a9-1cfb-4847-9376-86eede0740db-cet-24h-after",
+          "sendAt": "2026-09-23T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET - Já passaram 24h do final da aula VC2 - UC 00616 - Segurança e saúde no trabalho. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "source": "Cronograma TEC3_VC_junho a set V2.pdf",
@@ -4785,6 +4785,69 @@
       ]
     },
     {
+      "eventId": "evt-dddcced8ebafc7b2cf8ba917ebde4588",
+      "groupJid": null,
+      "courseId": "CET-CIBER",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC0 UC00613",
+      "startsAt": "2026-10-26T20:00:00.000Z",
+      "message": "CET Cibersegurança - VC0 - UC 00613 - Gerir políticas de segurança em 26/10/2026 às 20:00.",
+      "status": "active",
+      "createdAt": "2026-10-07T17:00:35.869Z",
+      "updatedAt": "2026-10-07T17:00:35.869Z",
+      "metadata": {
+        "source": "Cronograma out a dez 2026 v3.pdf",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W44",
+        "kind": "generic",
+        "durationMinutes": 120,
+        "notes": "Extraído do Cronograma out a dez 2026 v3.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-dddcced8ebafc7b2cf8ba917ebde4588-cet-same-day-17h",
+          "sendAt": "2026-10-26T17:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Cibersegurança - Hoje, 26/10/2026, há VC0 - UC 00613 - Gerir políticas de segurança às 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma out a dez 2026 v3.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-dddcced8ebafc7b2cf8ba917ebde4588-cet-30-min-before",
+          "sendAt": "2026-10-26T19:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Cibersegurança - Daqui a 30 min: VC0 - UC 00613 - Gerir políticas de segurança às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma out a dez 2026 v3.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_to_event"
+          }
+        }
+      ]
+    },
+    {
       "eventId": "evt-b21a84a7a8b2a3f63162263e2f5f1df5",
       "groupJid": null,
       "courseId": "CET-CIBER",
@@ -5113,40 +5176,40 @@
       ]
     },
     {
-      "eventId": "evt-c8117a9319b7fdb47cd153db31ef6751",
+      "eventId": "evt-b7295f4f33f2b729b04afead36ea79a5",
       "groupJid": null,
       "courseId": "CET-CIBER",
       "targetGroupJids": [
         "120363407086801381@g.us"
       ],
       "title": "VC0 UC01486",
-      "startsAt": "2026-11-06T21:00:00.000Z",
-      "message": "CET Cibersegurança - VC0 - UC 01486 - Gerir sistemas IDS em 06/11/2026 às 21:00.",
+      "startsAt": "2026-11-06T20:00:00.000Z",
+      "message": "CET Cibersegurança - VC0 - UC 01486 - Gerir sistemas IDS em 06/11/2026 às 20:00.",
       "status": "active",
-      "createdAt": "2026-09-15T11:59:11.583Z",
-      "updatedAt": "2026-09-15T11:59:11.583Z",
+      "createdAt": "2026-10-07T17:00:35.869Z",
+      "updatedAt": "2026-10-07T17:00:35.869Z",
       "metadata": {
-        "source": "Cronograma out a de 2026_v2.pdf",
+        "source": "Cronograma out a dez 2026 v3.pdf",
         "originalGroupJid": "120363407086801381@g.us",
         "originalGroupLabel": "CET Cibersegurança",
         "weekId": "2026-W45",
         "kind": "generic",
-        "durationMinutes": 60,
-        "notes": "Extraído do Cronograma out a de 2026_v2.pdf"
+        "durationMinutes": 120,
+        "notes": "Extraído do Cronograma out a dez 2026 v3.pdf"
       },
       "alerts": [
         {
-          "alertId": "job-evt-c8117a9319b7fdb47cd153db31ef6751-cet-same-day-17h",
+          "alertId": "job-evt-b7295f4f33f2b729b04afead36ea79a5-cet-same-day-17h",
           "sendAt": "2026-11-06T17:00:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Hoje, 06/11/2026, há VC0 - UC 01486 - Gerir sistemas IDS às 21:00.",
+          "text": "CET Cibersegurança - Hoje, 06/11/2026, há VC0 - UC 01486 - Gerir sistemas IDS às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
-            "source": "Cronograma out a de 2026_v2.pdf",
+            "source": "Cronograma out a dez 2026 v3.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5155,21 +5218,103 @@
           }
         },
         {
-          "alertId": "job-evt-c8117a9319b7fdb47cd153db31ef6751-cet-30-min-before",
-          "sendAt": "2026-11-06T20:30:00.000Z",
+          "alertId": "job-evt-b7295f4f33f2b729b04afead36ea79a5-cet-30-min-before",
+          "sendAt": "2026-11-06T19:30:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Daqui a 30 min: VC0 - UC 01486 - Gerir sistemas IDS às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET Cibersegurança - Daqui a 30 min: VC0 - UC 01486 - Gerir sistemas IDS às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
-            "source": "Cronograma out a de 2026_v2.pdf",
+            "source": "Cronograma out a dez 2026 v3.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
             "ruleId": "cet-30-min-before",
+            "ruleType": "relative_to_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-b8c4a86f933f10a8ac09bac299adce5e",
+      "groupJid": null,
+      "courseId": "CET-CIBER",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC1 UC00613",
+      "startsAt": "2026-11-09T20:00:00.000Z",
+      "message": "CET Cibersegurança - VC1 - UC 00613 - Gerir políticas de segurança em 09/11/2026 às 20:00.",
+      "status": "active",
+      "createdAt": "2026-10-07T17:00:35.869Z",
+      "updatedAt": "2026-10-07T17:00:35.869Z",
+      "metadata": {
+        "source": "Cronograma out a dez 2026 v3.pdf",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W46",
+        "kind": "generic",
+        "durationMinutes": 120,
+        "notes": "Extraído do Cronograma out a dez 2026 v3.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-b8c4a86f933f10a8ac09bac299adce5e-cet-same-day-17h",
+          "sendAt": "2026-11-09T17:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Cibersegurança - Hoje, 09/11/2026, há VC1 - UC 00613 - Gerir políticas de segurança às 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma out a dez 2026 v3.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-b8c4a86f933f10a8ac09bac299adce5e-cet-30-min-before",
+          "sendAt": "2026-11-09T19:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Cibersegurança - Daqui a 30 min: VC1 - UC 00613 - Gerir políticas de segurança às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma out a dez 2026 v3.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_to_event"
+          }
+        },
+        {
+          "alertId": "job-evt-b8c4a86f933f10a8ac09bac299adce5e-cet-24h-after",
+          "sendAt": "2026-11-10T22:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC1 - UC 00613 - Gerir políticas de segurança. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma out a dez 2026 v3.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-24h-after",
             "ruleType": "relative_to_event"
           }
         }
@@ -5813,88 +5958,6 @@
       ]
     },
     {
-      "eventId": "evt-bb9e5dd18a4de1394789217b2ababf5e",
-      "groupJid": null,
-      "courseId": "CET-CIBER",
-      "targetGroupJids": [
-        "120363407086801381@g.us"
-      ],
-      "title": "VC3 UC01486",
-      "startsAt": "2026-12-02T21:00:00.000Z",
-      "message": "CET Cibersegurança - VC3 - UC 01486 - Gerir sistemas IDS em 02/12/2026 às 21:00.",
-      "status": "active",
-      "createdAt": "2026-09-15T11:59:11.583Z",
-      "updatedAt": "2026-09-15T11:59:11.583Z",
-      "metadata": {
-        "source": "Cronograma out a de 2026_v2.pdf",
-        "originalGroupJid": "120363407086801381@g.us",
-        "originalGroupLabel": "CET Cibersegurança",
-        "weekId": "2026-W49",
-        "kind": "generic",
-        "durationMinutes": 60,
-        "notes": "Extraído do Cronograma out a de 2026_v2.pdf"
-      },
-      "alerts": [
-        {
-          "alertId": "job-evt-bb9e5dd18a4de1394789217b2ababf5e-cet-same-day-17h",
-          "sendAt": "2026-12-02T17:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Hoje, 02/12/2026, há VC3 - UC 01486 - Gerir sistemas IDS às 21:00.",
-          "rule": "17:00 no proprio dia",
-          "metadata": {
-            "source": "Cronograma out a de 2026_v2.pdf",
-            "originalStatus": "pending",
-            "preparedAt": null,
-            "attempts": 0,
-            "ruleId": "cet-same-day-17h",
-            "ruleType": "fixed_local_time"
-          }
-        },
-        {
-          "alertId": "job-evt-bb9e5dd18a4de1394789217b2ababf5e-cet-30-min-before",
-          "sendAt": "2026-12-02T20:30:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Daqui a 30 min: VC3 - UC 01486 - Gerir sistemas IDS às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
-          "rule": "30 min antes",
-          "metadata": {
-            "source": "Cronograma out a de 2026_v2.pdf",
-            "originalStatus": "pending",
-            "preparedAt": null,
-            "attempts": 0,
-            "ruleId": "cet-30-min-before",
-            "ruleType": "relative_to_event"
-          }
-        },
-        {
-          "alertId": "job-evt-bb9e5dd18a4de1394789217b2ababf5e-cet-24h-after",
-          "sendAt": "2026-12-03T21:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC3 - UC 01486 - Gerir sistemas IDS. O teste já deveria estar feito.",
-          "rule": "24h depois",
-          "metadata": {
-            "source": "Cronograma out a de 2026_v2.pdf",
-            "originalStatus": "pending",
-            "preparedAt": null,
-            "attempts": 0,
-            "ruleId": "cet-24h-after",
-            "ruleType": "relative_to_event"
-          }
-        }
-      ]
-    },
-    {
       "eventId": "evt-34106b2289ff6a9798047c246f529f27",
       "groupJid": null,
       "courseId": "CET-CIBER",
@@ -5908,13 +5971,13 @@
       "createdAt": "2026-09-15T11:59:11.583Z",
       "updatedAt": "2026-09-15T11:59:11.583Z",
       "metadata": {
-        "source": "Cronograma out a de 2026_v2.pdf",
+        "source": "Cronograma out a dez 2026 v3.pdf",
         "originalGroupJid": "120363407086801381@g.us",
         "originalGroupLabel": "CET Cibersegurança",
         "weekId": "2026-W49",
         "kind": "generic",
-        "durationMinutes": 60,
-        "notes": "Extraído do Cronograma out a de 2026_v2.pdf"
+        "durationMinutes": 120,
+        "notes": "Extraído do Cronograma out a dez 2026 v3.pdf"
       },
       "alerts": [
         {
@@ -5928,7 +5991,7 @@
           "text": "CET Cibersegurança - Hoje, 03/12/2026, há VC3 - UC 01486 - Gerir sistemas IDS às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
-            "source": "Cronograma out a de 2026_v2.pdf",
+            "source": "Cronograma out a dez 2026 v3.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5947,7 +6010,7 @@
           "text": "CET Cibersegurança - Daqui a 30 min: VC3 - UC 01486 - Gerir sistemas IDS às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
-            "source": "Cronograma out a de 2026_v2.pdf",
+            "source": "Cronograma out a dez 2026 v3.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5957,7 +6020,7 @@
         },
         {
           "alertId": "job-evt-34106b2289ff6a9798047c246f529f27-cet-24h-after",
-          "sendAt": "2026-12-04T20:00:00.000Z",
+          "sendAt": "2026-12-04T22:00:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
@@ -5966,7 +6029,7 @@
           "text": "CET Cibersegurança - Já passaram 24h do final da aula VC3 - UC 01486 - Gerir sistemas IDS. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
-            "source": "Cronograma out a de 2026_v2.pdf",
+            "source": "Cronograma out a dez 2026 v3.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -6072,13 +6135,13 @@
       "createdAt": "2026-09-15T11:59:11.583Z",
       "updatedAt": "2026-09-15T11:59:11.583Z",
       "metadata": {
-        "source": "Cronograma out a de 2026_v2.pdf",
+        "source": "Cronograma out a dez 2026 v3.pdf",
         "originalGroupJid": "120363407086801381@g.us",
         "originalGroupLabel": "CET Cibersegurança",
         "weekId": "2026-W50",
         "kind": "generic",
-        "durationMinutes": 60,
-        "notes": "Extraído do Cronograma out a de 2026_v2.pdf"
+        "durationMinutes": 120,
+        "notes": "Extraído do Cronograma out a dez 2026 v3.pdf"
       },
       "alerts": [
         {
@@ -6092,7 +6155,7 @@
           "text": "CET Cibersegurança - Hoje, 10/12/2026, há VC4 - UC 01486 - Gerir sistemas IDS às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
-            "source": "Cronograma out a de 2026_v2.pdf",
+            "source": "Cronograma out a dez 2026 v3.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -6111,7 +6174,7 @@
           "text": "CET Cibersegurança - Daqui a 30 min: VC4 - UC 01486 - Gerir sistemas IDS às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
-            "source": "Cronograma out a de 2026_v2.pdf",
+            "source": "Cronograma out a dez 2026 v3.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -6121,7 +6184,7 @@
         },
         {
           "alertId": "job-evt-3aa17fc222d6f10e14ad492d95b5c870-cet-24h-after",
-          "sendAt": "2026-12-11T20:00:00.000Z",
+          "sendAt": "2026-12-11T22:00:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
@@ -6130,7 +6193,7 @@
           "text": "CET Cibersegurança - Já passaram 24h do final da aula VC4 - UC 01486 - Gerir sistemas IDS. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
-            "source": "Cronograma out a de 2026_v2.pdf",
+            "source": "Cronograma out a dez 2026 v3.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -6154,13 +6217,13 @@
       "createdAt": "2026-09-15T11:59:11.583Z",
       "updatedAt": "2026-09-15T11:59:11.583Z",
       "metadata": {
-        "source": "Cronograma out a de 2026_v2.pdf",
+        "source": "Cronograma out a dez 2026 v3.pdf",
         "originalGroupJid": "120363407086801381@g.us",
         "originalGroupLabel": "CET Cibersegurança",
         "weekId": "2026-W51",
         "kind": "generic",
-        "durationMinutes": 60,
-        "notes": "Extraído do Cronograma out a de 2026_v2.pdf"
+        "durationMinutes": 120,
+        "notes": "Extraído do Cronograma out a dez 2026 v3.pdf"
       },
       "alerts": [
         {
@@ -6174,7 +6237,7 @@
           "text": "CET Cibersegurança - Hoje, 15/12/2026, há VC5 - UC 01486 - Gerir sistemas IDS às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
-            "source": "Cronograma out a de 2026_v2.pdf",
+            "source": "Cronograma out a dez 2026 v3.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -6193,7 +6256,7 @@
           "text": "CET Cibersegurança - Daqui a 30 min: VC5 - UC 01486 - Gerir sistemas IDS às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
-            "source": "Cronograma out a de 2026_v2.pdf",
+            "source": "Cronograma out a dez 2026 v3.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -6203,7 +6266,7 @@
         },
         {
           "alertId": "job-evt-bb192a708681c7b152a7894d403bcca6-cet-24h-after",
-          "sendAt": "2026-12-16T20:00:00.000Z",
+          "sendAt": "2026-12-16T22:00:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
@@ -6212,7 +6275,7 @@
           "text": "CET Cibersegurança - Já passaram 24h do final da aula VC5 - UC 01486 - Gerir sistemas IDS. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
-            "source": "Cronograma out a de 2026_v2.pdf",
+            "source": "Cronograma out a dez 2026 v3.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -6318,13 +6381,13 @@
       "createdAt": "2026-09-15T11:59:11.583Z",
       "updatedAt": "2026-09-15T11:59:11.583Z",
       "metadata": {
-        "source": "Cronograma out a de 2026_v2.pdf",
+        "source": "Cronograma out a dez 2026 v3.pdf",
         "originalGroupJid": "120363407086801381@g.us",
         "originalGroupLabel": "CET Cibersegurança",
         "weekId": "2026-W52",
         "kind": "generic",
-        "durationMinutes": 60,
-        "notes": "Extraído do Cronograma out a de 2026_v2.pdf"
+        "durationMinutes": 120,
+        "notes": "Extraído do Cronograma out a dez 2026 v3.pdf"
       },
       "alerts": [
         {
@@ -6338,7 +6401,7 @@
           "text": "CET Cibersegurança - Hoje, 22/12/2026, há VC6 - UC 01486 - Gerir sistemas IDS às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
-            "source": "Cronograma out a de 2026_v2.pdf",
+            "source": "Cronograma out a dez 2026 v3.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -6357,7 +6420,7 @@
           "text": "CET Cibersegurança - Daqui a 30 min: VC6 - UC 01486 - Gerir sistemas IDS às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
-            "source": "Cronograma out a de 2026_v2.pdf",
+            "source": "Cronograma out a dez 2026 v3.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -6367,7 +6430,7 @@
         },
         {
           "alertId": "job-evt-54c7cbcdff807249b59ead985caa86cb-cet-24h-after",
-          "sendAt": "2026-12-23T20:00:00.000Z",
+          "sendAt": "2026-12-23T22:00:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
@@ -6376,7 +6439,7 @@
           "text": "CET Cibersegurança - Já passaram 24h do final da aula VC6 - UC 01486 - Gerir sistemas IDS. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
-            "source": "Cronograma out a de 2026_v2.pdf",
+            "source": "Cronograma out a dez 2026 v3.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,

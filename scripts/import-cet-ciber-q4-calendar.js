@@ -6,8 +6,8 @@ import { resolvePaths } from '../src/config/paths.js';
 import { readJson, writeJson } from '../src/storage/json-store.js';
 
 const COURSE_ID = 'CET-CIBER';
-const SOURCE = 'Cronograma out a de 2026_v2.pdf';
-const REPLACED_SOURCES = new Set(['Cronograma out a dez 2026.pdf', SOURCE]);
+const SOURCE = 'Cronograma out a dez 2026 v3.pdf';
+const REPLACED_SOURCES = new Set(['Cronograma out a dez 2026.pdf', 'Cronograma out a de 2026_v2.pdf', SOURCE]);
 const GROUP_JID = '120363407086801381@g.us';
 const SCHEDULE = `
 2026-10-06 20:00 VC3 00616
@@ -17,11 +17,13 @@ const SCHEDULE = `
 2026-10-14 20:00 VC4 01482
 2026-10-19 21:00 VC2 01480
 2026-10-21 20:00 VC5 01482
+2026-10-26 20:00 VC0 00613 120
 2026-10-27 21:00 VC3 01480
 2026-10-28 20:00 VC1 01483
 2026-11-03 21:00 VC4 01480
 2026-11-04 20:00 VC2 01483
-2026-11-06 21:00 VC0 01486
+2026-11-06 20:00 VC0 01486 120
+2026-11-09 20:00 VC1 00613 120
 2026-11-11 20:00 VC3 01483
 2026-11-18 20:00 VC4 01483
 2026-11-19 20:00 VC5 01480
@@ -30,13 +32,12 @@ const SCHEDULE = `
 2026-11-24 20:00 VC5 01483
 2026-11-24 21:00 VC2 01486
 2026-12-02 20:00 VC0 01485
-2026-12-02 21:00 VC3 01486
-2026-12-03 20:00 VC3 01486
+2026-12-03 20:00 VC3 01486 120
 2026-12-09 20:00 VC1 01485
-2026-12-10 20:00 VC4 01486
-2026-12-15 20:00 VC5 01486
+2026-12-10 20:00 VC4 01486 120
+2026-12-15 20:00 VC5 01486 120
 2026-12-16 20:00 VC2 01485
-2026-12-22 20:00 VC6 01486
+2026-12-22 20:00 VC6 01486 120
 2026-12-23 20:00 VC3 01485
 `;
 
@@ -53,21 +54,33 @@ const scheduledEvents = SCHEDULE.trim()
   .split('\n')
   .map(parseRow)
   .map((row) => buildEvent(row, courseUnits, courseInfo, generatedAt))
-  .map((event) => preserveDeliveryHistory(event, existingById.get(event.eventId)));
-const retainedEvents = calendar.events.filter((event) => !REPLACED_SOURCES.has(event.metadata?.source));
-const events = [...retainedEvents, ...scheduledEvents]
+  .map((event) => {
+    const existing = existingById.get(event.eventId);
+    if (existing && existing.metadata?.durationMinutes === event.metadata.durationMinutes) return existing;
+    return preserveDeliveryHistory(event, existing);
+  });
+const scheduledIds = new Set(scheduledEvents.map((event) => event.eventId));
+const now = new Date();
+const removed = calendar.events.filter((event) => REPLACED_SOURCES.has(event.metadata?.source)
+  && !scheduledIds.has(event.eventId) && new Date(event.startsAt) > now);
+if (removed.some((event) => event.alerts.some((alert) => alert.status === 'sent'))) {
+  throw new Error('A removed future event has sent alerts; reconcile manually before importing.');
+}
+const retainedEvents = calendar.events.filter((event) => !scheduledIds.has(event.eventId) && !removed.includes(event));
+const futureOrExistingEvents = scheduledEvents.filter((event) => existingById.has(event.eventId) || new Date(event.startsAt) > now);
+const events = [...retainedEvents, ...futureOrExistingEvents]
   .sort((left, right) => left.startsAt.localeCompare(right.startsAt));
 
 await writeJson(calendarPath, { schemaVersion: 1, events });
 process.stdout.write(`Imported ${scheduledEvents.length} CET Cibersegurança events and retained ${retainedEvents.length} existing events.\n`);
 
 function parseRow(line) {
-  const match = /^(\d{4}-\d{2}-\d{2})\s+(\d{2}:\d{2})\s+(VC\d+)\s+(\d{5})$/u.exec(line.trim());
+  const match = /^(\d{4}-\d{2}-\d{2})\s+(\d{2}:\d{2})\s+(VC\d+)\s+(\d{5})(?:\s+(120))?$/u.exec(line.trim());
   if (!match) throw new Error(`Invalid schedule row: ${line}`);
-  return { date: match[1], time: match[2], visit: match[3], unitCode: match[4] };
+  return { date: match[1], time: match[2], visit: match[3], unitCode: match[4], durationMinutes: Number(match[5] ?? 60) };
 }
 
-function buildEvent({ date, time, visit, unitCode }, courseUnits, courseInfo, generatedAt) {
+function buildEvent({ date, time, visit, unitCode, durationMinutes }, courseUnits, courseInfo, generatedAt) {
   const startsAt = localDate(date, time);
   const eventId = `evt-${stableId(`${COURSE_ID}:${date}:${time}:${visit}:${unitCode}`)}`;
   const event = {
@@ -87,7 +100,7 @@ function buildEvent({ date, time, visit, unitCode }, courseUnits, courseInfo, ge
       originalGroupLabel: 'CET Cibersegurança',
       weekId: isoWeekId(startsAt),
       kind: 'generic',
-      durationMinutes: 60,
+      durationMinutes,
       notes: `Extraído do ${SOURCE}`,
     },
     alerts: [],
@@ -97,7 +110,7 @@ function buildEvent({ date, time, visit, unitCode }, courseUnits, courseInfo, ge
     buildAlert(event, 'same-day-17h', atLocalTime(startsAt, 17, 0), '17:00 no proprio dia', courseUnits, courseInfo),
     buildAlert(event, '30-min-before', new Date(startsAt.getTime() - 30 * 60_000), '30 min antes', courseUnits, courseInfo),
     ...(visitNumber > 0
-      ? [buildAlert(event, '24h-after', new Date(startsAt.getTime() + 24 * 60 * 60_000), '24h depois', courseUnits, courseInfo)]
+      ? [buildAlert(event, '24h-after', new Date(startsAt.getTime() + (24 * 60 + durationMinutes) * 60_000), '24h depois', courseUnits, courseInfo)]
       : []),
   ];
   event.message = buildStandardAlertText({ courseId: COURSE_ID, event, alert: { rule: 'evento' }, courseUnits, courseInfo });
