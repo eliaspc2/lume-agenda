@@ -4457,6 +4457,88 @@
       ]
     },
     {
+      "eventId": "evt-dc73121374a0332cc402d1dc5722c13d",
+      "groupJid": null,
+      "courseId": "CET-CIBER",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC4 UC01482",
+      "startsAt": "2026-10-12T19:00:00.000Z",
+      "message": "CET Cibersegurança - VC4 - UC 01482 - Programar scripts de logs em 12/10/2026 às 20:00.",
+      "status": "active",
+      "createdAt": "2026-10-07T17:02:04.655Z",
+      "updatedAt": "2026-10-07T17:02:04.655Z",
+      "metadata": {
+        "source": "Cronograma out a dez 2026_v4.pdf",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W42",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Extraído do Cronograma out a dez 2026_v4.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-dc73121374a0332cc402d1dc5722c13d-cet-same-day-17h",
+          "sendAt": "2026-10-12T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Cibersegurança - Hoje, 12/10/2026, há VC4 - UC 01482 - Programar scripts de logs às 20:00.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma out a dez 2026_v4.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-dc73121374a0332cc402d1dc5722c13d-cet-30-min-before",
+          "sendAt": "2026-10-12T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Cibersegurança - Daqui a 30 min: VC4 - UC 01482 - Programar scripts de logs às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma out a dez 2026_v4.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-30-min-before",
+            "ruleType": "relative_to_event"
+          }
+        },
+        {
+          "alertId": "job-evt-dc73121374a0332cc402d1dc5722c13d-cet-24h-after",
+          "sendAt": "2026-10-13T20:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC4 - UC 01482 - Programar scripts de logs. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma out a dez 2026_v4.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-24h-after",
+            "ruleType": "relative_to_event"
+          }
+        }
+      ]
+    },
+    {
       "eventId": "evt-845b4f05e0dca72ad2bd6caeaa047ff6",
       "groupJid": null,
       "courseId": "CET-CIBER",
@@ -4526,88 +4608,6 @@
           "error": null,
           "whatsAppMessageId": null,
           "text": "CET Cibersegurança - Já passaram 24h do final da aula VC1 - UC 01480 - Analisar evidências de ataques. O teste já deveria estar feito.",
-          "rule": "24h depois",
-          "metadata": {
-            "source": "Cronograma out a de 2026_v2.pdf",
-            "originalStatus": "pending",
-            "preparedAt": null,
-            "attempts": 0,
-            "ruleId": "cet-24h-after",
-            "ruleType": "relative_to_event"
-          }
-        }
-      ]
-    },
-    {
-      "eventId": "evt-6a6b3c88fb18a7a5ac7b3d39d7cd2686",
-      "groupJid": null,
-      "courseId": "CET-CIBER",
-      "targetGroupJids": [
-        "120363407086801381@g.us"
-      ],
-      "title": "VC4 UC01482",
-      "startsAt": "2026-10-14T19:00:00.000Z",
-      "message": "CET Cibersegurança - VC4 - UC 01482 - Programar scripts de logs em 14/10/2026 às 20:00.",
-      "status": "active",
-      "createdAt": "2026-09-15T11:59:11.583Z",
-      "updatedAt": "2026-09-15T11:59:11.583Z",
-      "metadata": {
-        "source": "Cronograma out a de 2026_v2.pdf",
-        "originalGroupJid": "120363407086801381@g.us",
-        "originalGroupLabel": "CET Cibersegurança",
-        "weekId": "2026-W42",
-        "kind": "generic",
-        "durationMinutes": 60,
-        "notes": "Extraído do Cronograma out a de 2026_v2.pdf"
-      },
-      "alerts": [
-        {
-          "alertId": "job-evt-6a6b3c88fb18a7a5ac7b3d39d7cd2686-cet-same-day-17h",
-          "sendAt": "2026-10-14T16:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Hoje, 14/10/2026, há VC4 - UC 01482 - Programar scripts de logs às 20:00.",
-          "rule": "17:00 no proprio dia",
-          "metadata": {
-            "source": "Cronograma out a de 2026_v2.pdf",
-            "originalStatus": "pending",
-            "preparedAt": null,
-            "attempts": 0,
-            "ruleId": "cet-same-day-17h",
-            "ruleType": "fixed_local_time"
-          }
-        },
-        {
-          "alertId": "job-evt-6a6b3c88fb18a7a5ac7b3d39d7cd2686-cet-30-min-before",
-          "sendAt": "2026-10-14T18:30:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Daqui a 30 min: VC4 - UC 01482 - Programar scripts de logs às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
-          "rule": "30 min antes",
-          "metadata": {
-            "source": "Cronograma out a de 2026_v2.pdf",
-            "originalStatus": "pending",
-            "preparedAt": null,
-            "attempts": 0,
-            "ruleId": "cet-30-min-before",
-            "ruleType": "relative_to_event"
-          }
-        },
-        {
-          "alertId": "job-evt-6a6b3c88fb18a7a5ac7b3d39d7cd2686-cet-24h-after",
-          "sendAt": "2026-10-15T19:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC4 - UC 01482 - Programar scripts de logs. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
