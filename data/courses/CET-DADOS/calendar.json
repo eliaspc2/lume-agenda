@@ -886,7 +886,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 08/10/2026, há VC4 - UFCD 9950 - Conceitos fundamentais de programação (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 08/10/2026, há VC4 - UFCD 9950 - Conceitos fundamentais de programação (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -901,7 +901,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC4 - UFCD 9950 - Conceitos fundamentais de programação (aula de 1 hora) às 19:00.\nLink: https://meet.google.com/idf-szqi-axn",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC4 - UFCD 9950 - Conceitos fundamentais de programação (aula de 1 hora) às *19:00*.\nLink: https://meet.google.com/idf-szqi-axn",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -951,7 +951,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 09/10/2026, há VC0 - UFCD 10796 - Gestão de informação (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 09/10/2026, há VC0 - UFCD 10796 - Gestão de informação (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -967,7 +967,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10796 - Gestão de informação (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10796 - Gestão de informação (aula de 1 hora) às *21:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1003,7 +1003,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 13/10/2026, há VC1 - UFCD 5409 - Engenharia de software (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 13/10/2026, há VC1 - UFCD 5409 - Engenharia de software (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1018,7 +1018,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 5409 - Engenharia de software (aula de 1 hora) às 19:00.\nLink: https://meet.google.com/rfy-nbcg-kye",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 5409 - Engenharia de software (aula de 1 hora) às *19:00*.\nLink: https://meet.google.com/rfy-nbcg-kye",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1068,7 +1068,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 13/10/2026, há VC5 - UFCD 9950 - Conceitos fundamentais de programação (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 13/10/2026, há VC5 - UFCD 9950 - Conceitos fundamentais de programação (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1083,7 +1083,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC5 - UFCD 9950 - Conceitos fundamentais de programação (aula de 1 hora) às 21:00.\nLink: https://meet.google.com/idf-szqi-axn",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC5 - UFCD 9950 - Conceitos fundamentais de programação (aula de 1 hora) às *21:00*.\nLink: https://meet.google.com/idf-szqi-axn",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1132,7 +1132,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 14/10/2026, há VC1 - UFCD 10796 - Gestão de informação (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 14/10/2026, há VC1 - UFCD 10796 - Gestão de informação (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1147,7 +1147,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10796 - Gestão de informação (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10796 - Gestão de informação (aula de 1 hora) às *19:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1200,7 +1200,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, às 20:00, abre o módulo 3 - Modelação de Sistemas, da UFCD 5409 - Engenharia de software.\nAcesso: https://ava.tecnisign.pt/course/section.php?id=4953",
+          "text": "CET Ciência de Dados - Hoje, às *20:00*, abre o módulo 3 - Modelação de Sistemas, da UFCD 5409 - Engenharia de software.\nAcesso: https://ava.tecnisign.pt/course/section.php?id=4953",
           "rule": "na hora da abertura",
           "metadata": {
             "source": "manual",
@@ -1236,7 +1236,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 20/10/2026, há VC6 - UFCD 9950 - Conceitos fundamentais de programação (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 20/10/2026, há VC6 - UFCD 9950 - Conceitos fundamentais de programação (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1251,7 +1251,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC6 - UFCD 9950 - Conceitos fundamentais de programação (aula de 1 hora) às 19:00.\nLink: https://meet.google.com/idf-szqi-axn",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC6 - UFCD 9950 - Conceitos fundamentais de programação (aula de 1 hora) às *19:00*.\nLink: https://meet.google.com/idf-szqi-axn",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1300,7 +1300,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 21/10/2026, há VC2 - UFCD 10796 - Gestão de informação (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 21/10/2026, há VC2 - UFCD 10796 - Gestão de informação (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1315,7 +1315,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10796 - Gestão de informação (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10796 - Gestão de informação (aula de 1 hora) às *19:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1365,7 +1365,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 23/10/2026, há VC2 - UFCD 5409 - Engenharia de software (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 23/10/2026, há VC2 - UFCD 5409 - Engenharia de software (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1380,7 +1380,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 5409 - Engenharia de software (aula de 1 hora) às 19:00.\nLink: https://meet.google.com/rfy-nbcg-kye",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 5409 - Engenharia de software (aula de 1 hora) às *19:00*.\nLink: https://meet.google.com/rfy-nbcg-kye",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1430,7 +1430,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 26/10/2026, há VC7 - UFCD 9950 - Conceitos fundamentais de programação (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 26/10/2026, há VC7 - UFCD 9950 - Conceitos fundamentais de programação (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1445,7 +1445,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC7 - UFCD 9950 - Conceitos fundamentais de programação (aula de 1 hora) às 21:00.\nLink: https://meet.google.com/idf-szqi-axn",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC7 - UFCD 9950 - Conceitos fundamentais de programação (aula de 1 hora) às *21:00*.\nLink: https://meet.google.com/idf-szqi-axn",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1494,7 +1494,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 28/10/2026, há VC3 - UFCD 10796 - Gestão de informação (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 28/10/2026, há VC3 - UFCD 10796 - Gestão de informação (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1509,7 +1509,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10796 - Gestão de informação (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10796 - Gestão de informação (aula de 1 hora) às *19:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1559,7 +1559,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 30/10/2026, há VC3 - UFCD 5409 - Engenharia de software (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 30/10/2026, há VC3 - UFCD 5409 - Engenharia de software (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1574,7 +1574,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 5409 - Engenharia de software (aula de 1 hora) às 19:00.\nLink: https://meet.google.com/rfy-nbcg-kye",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 5409 - Engenharia de software (aula de 1 hora) às *19:00*.\nLink: https://meet.google.com/rfy-nbcg-kye",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1624,7 +1624,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 02/11/2026, há VC8 - UFCD 9950 - Conceitos fundamentais de programação (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 02/11/2026, há VC8 - UFCD 9950 - Conceitos fundamentais de programação (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1639,7 +1639,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC8 - UFCD 9950 - Conceitos fundamentais de programação (aula de 1 hora) às 20:00.\nLink: https://meet.google.com/idf-szqi-axn",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC8 - UFCD 9950 - Conceitos fundamentais de programação (aula de 1 hora) às *20:00*.\nLink: https://meet.google.com/idf-szqi-axn",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1688,7 +1688,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 03/11/2026, há VC0 - UFCD 10797 - Gestão e armazenamento de dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 03/11/2026, há VC0 - UFCD 10797 - Gestão e armazenamento de dados (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1703,7 +1703,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10797 - Gestão e armazenamento de dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10797 - Gestão e armazenamento de dados (aula de 1 hora) às *21:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1737,7 +1737,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 04/11/2026, há VC0 - UFCD 10795 - Segurança no desenvolvimento de software (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 04/11/2026, há VC0 - UFCD 10795 - Segurança no desenvolvimento de software (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1752,7 +1752,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10795 - Segurança no desenvolvimento de software (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10795 - Segurança no desenvolvimento de software (aula de 1 hora) às *19:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1786,7 +1786,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 04/11/2026, há VC0 - UFCD 9188 - Fundamentos de cibersegurança (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 04/11/2026, há VC0 - UFCD 9188 - Fundamentos de cibersegurança (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1801,7 +1801,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 9188 - Fundamentos de cibersegurança (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 9188 - Fundamentos de cibersegurança (aula de 1 hora) às *21:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1836,7 +1836,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 10/11/2026, há VC9 - UFCD 9950 - Conceitos fundamentais de programação (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 10/11/2026, há VC9 - UFCD 9950 - Conceitos fundamentais de programação (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1851,7 +1851,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC9 - UFCD 9950 - Conceitos fundamentais de programação (aula de 1 hora) às 19:00.\nLink: https://meet.google.com/idf-szqi-axn",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC9 - UFCD 9950 - Conceitos fundamentais de programação (aula de 1 hora) às *19:00*.\nLink: https://meet.google.com/idf-szqi-axn",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1900,7 +1900,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 10/11/2026, há VC1 - UFCD 10797 - Gestão e armazenamento de dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 10/11/2026, há VC1 - UFCD 10797 - Gestão e armazenamento de dados (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1915,7 +1915,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10797 - Gestão e armazenamento de dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10797 - Gestão e armazenamento de dados (aula de 1 hora) às *21:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1964,7 +1964,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 11/11/2026, há VC1 - UFCD 10795 - Segurança no desenvolvimento de software (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 11/11/2026, há VC1 - UFCD 10795 - Segurança no desenvolvimento de software (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1979,7 +1979,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10795 - Segurança no desenvolvimento de software (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10795 - Segurança no desenvolvimento de software (aula de 1 hora) às *19:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2028,7 +2028,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 11/11/2026, há VC1 - UFCD 9188 - Fundamentos de cibersegurança (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 11/11/2026, há VC1 - UFCD 9188 - Fundamentos de cibersegurança (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2043,7 +2043,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 9188 - Fundamentos de cibersegurança (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 9188 - Fundamentos de cibersegurança (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2092,7 +2092,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 16/11/2026, há VC2 - UFCD 10797 - Gestão e armazenamento de dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 16/11/2026, há VC2 - UFCD 10797 - Gestão e armazenamento de dados (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2107,7 +2107,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10797 - Gestão e armazenamento de dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10797 - Gestão e armazenamento de dados (aula de 1 hora) às *21:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2156,7 +2156,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 18/11/2026, há VC2 - UFCD 10795 - Segurança no desenvolvimento de software (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 18/11/2026, há VC2 - UFCD 10795 - Segurança no desenvolvimento de software (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2171,7 +2171,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10795 - Segurança no desenvolvimento de software (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10795 - Segurança no desenvolvimento de software (aula de 1 hora) às *19:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2220,7 +2220,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 18/11/2026, há VC2 - UFCD 9188 - Fundamentos de cibersegurança (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 18/11/2026, há VC2 - UFCD 9188 - Fundamentos de cibersegurança (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2235,7 +2235,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 9188 - Fundamentos de cibersegurança (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 9188 - Fundamentos de cibersegurança (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2284,7 +2284,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 20/11/2026, há VC3 - UFCD 10797 - Gestão e armazenamento de dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 20/11/2026, há VC3 - UFCD 10797 - Gestão e armazenamento de dados (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2299,7 +2299,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10797 - Gestão e armazenamento de dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10797 - Gestão e armazenamento de dados (aula de 1 hora) às *21:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2348,7 +2348,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 25/11/2026, há VC3 - UFCD 10795 - Segurança no desenvolvimento de software (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 25/11/2026, há VC3 - UFCD 10795 - Segurança no desenvolvimento de software (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2363,7 +2363,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10795 - Segurança no desenvolvimento de software (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10795 - Segurança no desenvolvimento de software (aula de 1 hora) às *19:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2412,7 +2412,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 25/11/2026, há VC4 - UFCD 10797 - Gestão e armazenamento de dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 25/11/2026, há VC4 - UFCD 10797 - Gestão e armazenamento de dados (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2427,7 +2427,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC4 - UFCD 10797 - Gestão e armazenamento de dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC4 - UFCD 10797 - Gestão e armazenamento de dados (aula de 1 hora) às *21:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2476,7 +2476,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 26/11/2026, há VC3 - UFCD 9188 - Fundamentos de cibersegurança (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 26/11/2026, há VC3 - UFCD 9188 - Fundamentos de cibersegurança (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2491,7 +2491,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 9188 - Fundamentos de cibersegurança (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 9188 - Fundamentos de cibersegurança (aula de 1 hora) às *21:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2540,7 +2540,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 30/11/2026, há VC0 - UFCD 5144 - Língua inglesa no quotidiano (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 30/11/2026, há VC0 - UFCD 5144 - Língua inglesa no quotidiano (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2555,7 +2555,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 5144 - Língua inglesa no quotidiano (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 5144 - Língua inglesa no quotidiano (aula de 1 hora) às *19:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2589,7 +2589,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 30/11/2026, há VC0 - UFCD 10805 - Programação em Python (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 30/11/2026, há VC0 - UFCD 10805 - Programação em Python (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2604,7 +2604,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10805 - Programação em Python (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10805 - Programação em Python (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2638,7 +2638,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 02/12/2026, há VC5 - UFCD 10797 - Gestão e armazenamento de dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 02/12/2026, há VC5 - UFCD 10797 - Gestão e armazenamento de dados (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2653,7 +2653,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC5 - UFCD 10797 - Gestão e armazenamento de dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC5 - UFCD 10797 - Gestão e armazenamento de dados (aula de 1 hora) às *21:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2702,7 +2702,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 07/12/2026, há VC1 - UFCD 5144 - Língua inglesa no quotidiano (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 07/12/2026, há VC1 - UFCD 5144 - Língua inglesa no quotidiano (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2717,7 +2717,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 5144 - Língua inglesa no quotidiano (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 5144 - Língua inglesa no quotidiano (aula de 1 hora) às *19:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2766,7 +2766,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 07/12/2026, há VC1 - UFCD 10805 - Programação em Python (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 07/12/2026, há VC1 - UFCD 10805 - Programação em Python (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2781,7 +2781,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10805 - Programação em Python (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10805 - Programação em Python (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2830,7 +2830,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 09/12/2026, há VC6 - UFCD 10797 - Gestão e armazenamento de dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 09/12/2026, há VC6 - UFCD 10797 - Gestão e armazenamento de dados (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2845,7 +2845,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC6 - UFCD 10797 - Gestão e armazenamento de dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC6 - UFCD 10797 - Gestão e armazenamento de dados (aula de 1 hora) às *21:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2894,7 +2894,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 14/12/2026, há VC2 - UFCD 10805 - Programação em Python (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 14/12/2026, há VC2 - UFCD 10805 - Programação em Python (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2909,7 +2909,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10805 - Programação em Python (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10805 - Programação em Python (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2958,7 +2958,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 15/12/2026, há VC7 - UFCD 10797 - Gestão e armazenamento de dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 15/12/2026, há VC7 - UFCD 10797 - Gestão e armazenamento de dados (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -2973,7 +2973,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC7 - UFCD 10797 - Gestão e armazenamento de dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC7 - UFCD 10797 - Gestão e armazenamento de dados (aula de 1 hora) às *21:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3022,7 +3022,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 21/12/2026, há VC2 - UFCD 5144 - Língua inglesa no quotidiano (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 21/12/2026, há VC2 - UFCD 5144 - Língua inglesa no quotidiano (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3037,7 +3037,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 5144 - Língua inglesa no quotidiano (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 5144 - Língua inglesa no quotidiano (aula de 1 hora) às *19:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3086,7 +3086,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 21/12/2026, há VC3 - UFCD 10805 - Programação em Python (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 21/12/2026, há VC3 - UFCD 10805 - Programação em Python (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3101,7 +3101,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10805 - Programação em Python (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10805 - Programação em Python (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3150,7 +3150,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 28/12/2026, há VC3 - UFCD 5144 - Língua inglesa no quotidiano (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 28/12/2026, há VC3 - UFCD 5144 - Língua inglesa no quotidiano (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3165,7 +3165,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 5144 - Língua inglesa no quotidiano (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 5144 - Língua inglesa no quotidiano (aula de 1 hora) às *19:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3214,7 +3214,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 28/12/2026, há VC4 - UFCD 10805 - Programação em Python (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 28/12/2026, há VC4 - UFCD 10805 - Programação em Python (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3229,7 +3229,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC4 - UFCD 10805 - Programação em Python (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC4 - UFCD 10805 - Programação em Python (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3278,7 +3278,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 04/01/2027, há VC5 - UFCD 10805 - Programação em Python (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 04/01/2027, há VC5 - UFCD 10805 - Programação em Python (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3293,7 +3293,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC5 - UFCD 10805 - Programação em Python (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC5 - UFCD 10805 - Programação em Python (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3342,7 +3342,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 05/01/2027, há VC0 - UFCD 10798 - Ingestão de dados (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 05/01/2027, há VC0 - UFCD 10798 - Ingestão de dados (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3357,7 +3357,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10798 - Ingestão de dados (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10798 - Ingestão de dados (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3391,7 +3391,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 06/01/2027, há VC0 - UFCD 10799 - Modelação de dados (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 06/01/2027, há VC0 - UFCD 10799 - Modelação de dados (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3406,7 +3406,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10799 - Modelação de dados (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10799 - Modelação de dados (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3440,7 +3440,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 11/01/2027, há VC6 - UFCD 10805 - Programação em Python (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 11/01/2027, há VC6 - UFCD 10805 - Programação em Python (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3455,7 +3455,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC6 - UFCD 10805 - Programação em Python (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC6 - UFCD 10805 - Programação em Python (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3504,7 +3504,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 12/01/2027, há VC1 - UFCD 10798 - Ingestão de dados (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 12/01/2027, há VC1 - UFCD 10798 - Ingestão de dados (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3519,7 +3519,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10798 - Ingestão de dados (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10798 - Ingestão de dados (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3568,7 +3568,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 14/01/2027, há VC1 - UFCD 10799 - Modelação de dados (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 14/01/2027, há VC1 - UFCD 10799 - Modelação de dados (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3583,7 +3583,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10799 - Modelação de dados (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10799 - Modelação de dados (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3632,7 +3632,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 18/01/2027, há VC7 - UFCD 10805 - Programação em Python (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 18/01/2027, há VC7 - UFCD 10805 - Programação em Python (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3647,7 +3647,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC7 - UFCD 10805 - Programação em Python (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC7 - UFCD 10805 - Programação em Python (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3696,7 +3696,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 20/01/2027, há VC2 - UFCD 10798 - Ingestão de dados (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 20/01/2027, há VC2 - UFCD 10798 - Ingestão de dados (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3711,7 +3711,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10798 - Ingestão de dados (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10798 - Ingestão de dados (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3760,7 +3760,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 21/01/2027, há VC2 - UFCD 10799 - Modelação de dados (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 21/01/2027, há VC2 - UFCD 10799 - Modelação de dados (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3775,7 +3775,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10799 - Modelação de dados (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10799 - Modelação de dados (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3825,7 +3825,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 25/01/2027, há VC0 - UFCD 5745 - Inglês técnico (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 25/01/2027, há VC0 - UFCD 5745 - Inglês técnico (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3841,7 +3841,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 5745 - Inglês técnico (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 5745 - Inglês técnico (aula de 1 hora) às *19:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3876,7 +3876,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 27/01/2027, há VC3 - UFCD 10798 - Ingestão de dados (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 27/01/2027, há VC3 - UFCD 10798 - Ingestão de dados (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3891,7 +3891,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10798 - Ingestão de dados (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10798 - Ingestão de dados (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3940,7 +3940,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 28/01/2027, há VC3 - UFCD 10799 - Modelação de dados (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 28/01/2027, há VC3 - UFCD 10799 - Modelação de dados (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -3955,7 +3955,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10799 - Modelação de dados (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10799 - Modelação de dados (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4004,7 +4004,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 01/02/2027, há VC0 - UFCD 9187 - Legislação, segurança e privacidade (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 01/02/2027, há VC0 - UFCD 9187 - Legislação, segurança e privacidade (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4019,7 +4019,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 9187 - Legislação, segurança e privacidade (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 9187 - Legislação, segurança e privacidade (aula de 1 hora) às *19:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4054,7 +4054,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 02/02/2027, há VC1 - UFCD 5745 - Inglês técnico (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 02/02/2027, há VC1 - UFCD 5745 - Inglês técnico (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4070,7 +4070,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 5745 - Inglês técnico (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 5745 - Inglês técnico (aula de 1 hora) às *19:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4121,7 +4121,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 03/02/2027, há VC0 - UFCD 11003 - Governança de dados (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 03/02/2027, há VC0 - UFCD 11003 - Governança de dados (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4136,7 +4136,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 11003 - Governança de dados (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 11003 - Governança de dados (aula de 1 hora) às *19:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4170,7 +4170,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 12/02/2027, há VC1 - UFCD 9187 - Legislação, segurança e privacidade (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 12/02/2027, há VC1 - UFCD 9187 - Legislação, segurança e privacidade (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4185,7 +4185,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 9187 - Legislação, segurança e privacidade (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 9187 - Legislação, segurança e privacidade (aula de 1 hora) às *19:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4234,7 +4234,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 12/02/2027, há VC1 - UFCD 11003 - Governança de dados (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 12/02/2027, há VC1 - UFCD 11003 - Governança de dados (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4249,7 +4249,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 11003 - Governança de dados (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 11003 - Governança de dados (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4299,7 +4299,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 15/02/2027, há VC2 - UFCD 5745 - Inglês técnico (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 15/02/2027, há VC2 - UFCD 5745 - Inglês técnico (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4315,7 +4315,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 5745 - Inglês técnico (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 5745 - Inglês técnico (aula de 1 hora) às *19:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4366,7 +4366,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 19/02/2027, há VC2 - UFCD 11003 - Governança de dados (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 19/02/2027, há VC2 - UFCD 11003 - Governança de dados (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4381,7 +4381,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 11003 - Governança de dados (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 11003 - Governança de dados (aula de 1 hora) às *19:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4430,7 +4430,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 22/02/2027, há VC2 - UFCD 9187 - Legislação, segurança e privacidade (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 22/02/2027, há VC2 - UFCD 9187 - Legislação, segurança e privacidade (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4445,7 +4445,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 9187 - Legislação, segurança e privacidade (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 9187 - Legislação, segurança e privacidade (aula de 1 hora) às *19:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4495,7 +4495,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 23/02/2027, há VC3 - UFCD 5745 - Inglês técnico (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 23/02/2027, há VC3 - UFCD 5745 - Inglês técnico (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4511,7 +4511,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 5745 - Inglês técnico (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 5745 - Inglês técnico (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4562,7 +4562,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 26/02/2027, há VC3 - UFCD 11003 - Governança de dados (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 26/02/2027, há VC3 - UFCD 11003 - Governança de dados (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4577,7 +4577,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 11003 - Governança de dados (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 11003 - Governança de dados (aula de 1 hora) às *19:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4627,7 +4627,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 01/03/2027, há VC4 - UFCD 5745 - Inglês técnico (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 01/03/2027, há VC4 - UFCD 5745 - Inglês técnico (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4643,7 +4643,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC4 - UFCD 5745 - Inglês técnico (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC4 - UFCD 5745 - Inglês técnico (aula de 1 hora) às *19:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4694,7 +4694,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 01/03/2027, há VC0 - UFCD 10800 - Transformação de dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 01/03/2027, há VC0 - UFCD 10800 - Transformação de dados (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4709,7 +4709,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10800 - Transformação de dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10800 - Transformação de dados (aula de 1 hora) às *21:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4743,7 +4743,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 03/03/2027, há VC0 - UFCD 10806 - Linguagens de scripting e linha de comandos (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 03/03/2027, há VC0 - UFCD 10806 - Linguagens de scripting e linha de comandos (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4758,7 +4758,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10806 - Linguagens de scripting e linha de comandos (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10806 - Linguagens de scripting e linha de comandos (aula de 1 hora) às *19:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4792,7 +4792,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 08/03/2027, há VC1 - UFCD 10800 - Transformação de dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 08/03/2027, há VC1 - UFCD 10800 - Transformação de dados (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4807,7 +4807,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10800 - Transformação de dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10800 - Transformação de dados (aula de 1 hora) às *21:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4856,7 +4856,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 11/03/2027, há VC1 - UFCD 10806 - Linguagens de scripting e linha de comandos (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 11/03/2027, há VC1 - UFCD 10806 - Linguagens de scripting e linha de comandos (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4871,7 +4871,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10806 - Linguagens de scripting e linha de comandos (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10806 - Linguagens de scripting e linha de comandos (aula de 1 hora) às *19:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4921,7 +4921,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 15/03/2027, há VC5 - UFCD 5745 - Inglês técnico (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 15/03/2027, há VC5 - UFCD 5745 - Inglês técnico (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4937,7 +4937,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC5 - UFCD 5745 - Inglês técnico (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC5 - UFCD 5745 - Inglês técnico (aula de 1 hora) às *19:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -4988,7 +4988,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 18/03/2027, há VC2 - UFCD 10800 - Transformação de dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 18/03/2027, há VC2 - UFCD 10800 - Transformação de dados (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5003,7 +5003,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10800 - Transformação de dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10800 - Transformação de dados (aula de 1 hora) às *21:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5052,7 +5052,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 19/03/2027, há VC2 - UFCD 10806 - Linguagens de scripting e linha de comandos (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 19/03/2027, há VC2 - UFCD 10806 - Linguagens de scripting e linha de comandos (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5067,7 +5067,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10806 - Linguagens de scripting e linha de comandos (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10806 - Linguagens de scripting e linha de comandos (aula de 1 hora) às *19:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5116,7 +5116,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 22/03/2027, há VC0 - UFCD 10807 - Princípios básicos da análise exploratória de dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 22/03/2027, há VC0 - UFCD 10807 - Princípios básicos da análise exploratória de dados (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5131,7 +5131,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10807 - Princípios básicos da análise exploratória de dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10807 - Princípios básicos da análise exploratória de dados (aula de 1 hora) às *21:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5165,7 +5165,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 25/03/2027, há VC3 - UFCD 10806 - Linguagens de scripting e linha de comandos (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 25/03/2027, há VC3 - UFCD 10806 - Linguagens de scripting e linha de comandos (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5180,7 +5180,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10806 - Linguagens de scripting e linha de comandos (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10806 - Linguagens de scripting e linha de comandos (aula de 1 hora) às *19:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5229,7 +5229,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 25/03/2027, há VC3 - UFCD 10800 - Transformação de dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 25/03/2027, há VC3 - UFCD 10800 - Transformação de dados (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5244,7 +5244,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10800 - Transformação de dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10800 - Transformação de dados (aula de 1 hora) às *21:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5293,7 +5293,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 31/03/2027, há VC0 - UFCD 0683 - Ética e deontologia profissionais (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 31/03/2027, há VC0 - UFCD 0683 - Ética e deontologia profissionais (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5308,7 +5308,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 0683 - Ética e deontologia profissionais (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 0683 - Ética e deontologia profissionais (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5342,7 +5342,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 01/04/2027, há VC0 - UFCD 10808 - Limpeza e transformação de dados em Python (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 01/04/2027, há VC0 - UFCD 10808 - Limpeza e transformação de dados em Python (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5357,7 +5357,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10808 - Limpeza e transformação de dados em Python (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10808 - Limpeza e transformação de dados em Python (aula de 1 hora) às *19:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5391,7 +5391,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 01/04/2027, há VC1 - UFCD 10807 - Princípios básicos da análise exploratória de dados (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 01/04/2027, há VC1 - UFCD 10807 - Princípios básicos da análise exploratória de dados (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5406,7 +5406,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10807 - Princípios básicos da análise exploratória de dados (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10807 - Princípios básicos da análise exploratória de dados (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5455,7 +5455,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 08/04/2027, há VC1 - UFCD 10808 - Limpeza e transformação de dados em Python (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 08/04/2027, há VC1 - UFCD 10808 - Limpeza e transformação de dados em Python (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5470,7 +5470,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10808 - Limpeza e transformação de dados em Python (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10808 - Limpeza e transformação de dados em Python (aula de 1 hora) às *19:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5519,7 +5519,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 08/04/2027, há VC2 - UFCD 10807 - Princípios básicos da análise exploratória de dados (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 08/04/2027, há VC2 - UFCD 10807 - Princípios básicos da análise exploratória de dados (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5534,7 +5534,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10807 - Princípios básicos da análise exploratória de dados (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10807 - Princípios básicos da análise exploratória de dados (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5583,7 +5583,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 12/04/2027, há VC1 - UFCD 0683 - Ética e deontologia profissionais (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 12/04/2027, há VC1 - UFCD 0683 - Ética e deontologia profissionais (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5598,7 +5598,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 0683 - Ética e deontologia profissionais (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 0683 - Ética e deontologia profissionais (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5647,7 +5647,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 15/04/2027, há VC2 - UFCD 10808 - Limpeza e transformação de dados em Python (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 15/04/2027, há VC2 - UFCD 10808 - Limpeza e transformação de dados em Python (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5662,7 +5662,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10808 - Limpeza e transformação de dados em Python (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10808 - Limpeza e transformação de dados em Python (aula de 1 hora) às *19:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5711,7 +5711,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 15/04/2027, há VC3 - UFCD 10807 - Princípios básicos da análise exploratória de dados (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 15/04/2027, há VC3 - UFCD 10807 - Princípios básicos da análise exploratória de dados (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5726,7 +5726,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10807 - Princípios básicos da análise exploratória de dados (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10807 - Princípios básicos da análise exploratória de dados (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5775,7 +5775,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 19/04/2027, há VC0 - UFCD 10801 - Visualização de dados (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 19/04/2027, há VC0 - UFCD 10801 - Visualização de dados (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5790,7 +5790,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10801 - Visualização de dados (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10801 - Visualização de dados (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5824,7 +5824,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 22/04/2027, há VC3 - UFCD 10808 - Limpeza e transformação de dados em Python (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 22/04/2027, há VC3 - UFCD 10808 - Limpeza e transformação de dados em Python (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5839,7 +5839,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10808 - Limpeza e transformação de dados em Python (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10808 - Limpeza e transformação de dados em Python (aula de 1 hora) às *19:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5888,7 +5888,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 23/04/2027, há VC2 - UFCD 0683 - Ética e deontologia profissionais (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 23/04/2027, há VC2 - UFCD 0683 - Ética e deontologia profissionais (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5903,7 +5903,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 0683 - Ética e deontologia profissionais (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 0683 - Ética e deontologia profissionais (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5952,7 +5952,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 26/04/2027, há VC1 - UFCD 10801 - Visualização de dados (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 26/04/2027, há VC1 - UFCD 10801 - Visualização de dados (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -5967,7 +5967,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10801 - Visualização de dados (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10801 - Visualização de dados (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6016,7 +6016,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 28/04/2027, há VC0 - UFCD 7825 - Empresa - estrutura organizacional (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 28/04/2027, há VC0 - UFCD 7825 - Empresa - estrutura organizacional (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6031,7 +6031,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 7825 - Empresa - estrutura organizacional (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 7825 - Empresa - estrutura organizacional (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6065,7 +6065,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 28/04/2027, há VC0 - UFCD 10802 - Storytelling com dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 28/04/2027, há VC0 - UFCD 10802 - Storytelling com dados (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6080,7 +6080,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10802 - Storytelling com dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10802 - Storytelling com dados (aula de 1 hora) às *21:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6114,7 +6114,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 03/05/2027, há VC2 - UFCD 10801 - Visualização de dados (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 03/05/2027, há VC2 - UFCD 10801 - Visualização de dados (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6129,7 +6129,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10801 - Visualização de dados (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10801 - Visualização de dados (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6178,7 +6178,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 05/05/2027, há VC1 - UFCD 10802 - Storytelling com dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 05/05/2027, há VC1 - UFCD 10802 - Storytelling com dados (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6193,7 +6193,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10802 - Storytelling com dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10802 - Storytelling com dados (aula de 1 hora) às *21:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6242,7 +6242,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 06/05/2027, há VC1 - UFCD 7825 - Empresa - estrutura organizacional (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 06/05/2027, há VC1 - UFCD 7825 - Empresa - estrutura organizacional (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6257,7 +6257,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 7825 - Empresa - estrutura organizacional (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 7825 - Empresa - estrutura organizacional (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6306,7 +6306,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 12/05/2027, há VC2 - UFCD 10802 - Storytelling com dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 12/05/2027, há VC2 - UFCD 10802 - Storytelling com dados (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6321,7 +6321,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10802 - Storytelling com dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10802 - Storytelling com dados (aula de 1 hora) às *21:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6370,7 +6370,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 13/05/2027, há VC2 - UFCD 7825 - Empresa - estrutura organizacional (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 13/05/2027, há VC2 - UFCD 7825 - Empresa - estrutura organizacional (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6385,7 +6385,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 7825 - Empresa - estrutura organizacional (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 7825 - Empresa - estrutura organizacional (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6434,7 +6434,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 13/05/2027, há VC3 - UFCD 10801 - Visualização de dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 13/05/2027, há VC3 - UFCD 10801 - Visualização de dados (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6449,7 +6449,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10801 - Visualização de dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10801 - Visualização de dados (aula de 1 hora) às *21:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6498,7 +6498,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 19/05/2027, há VC0 - UFCD 10809 - Visualização de dados em Python (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 19/05/2027, há VC0 - UFCD 10809 - Visualização de dados em Python (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6513,7 +6513,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10809 - Visualização de dados em Python (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10809 - Visualização de dados em Python (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6547,7 +6547,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 19/05/2027, há VC3 - UFCD 10802 - Storytelling com dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 19/05/2027, há VC3 - UFCD 10802 - Storytelling com dados (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6562,7 +6562,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10802 - Storytelling com dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10802 - Storytelling com dados (aula de 1 hora) às *21:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6611,7 +6611,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 20/05/2027, há VC3 - UFCD 7825 - Empresa - estrutura organizacional (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 20/05/2027, há VC3 - UFCD 7825 - Empresa - estrutura organizacional (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6626,7 +6626,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 7825 - Empresa - estrutura organizacional (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 7825 - Empresa - estrutura organizacional (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6675,7 +6675,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 25/05/2027, há VC1 - UFCD 10809 - Visualização de dados em Python (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 25/05/2027, há VC1 - UFCD 10809 - Visualização de dados em Python (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6690,7 +6690,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10809 - Visualização de dados em Python (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10809 - Visualização de dados em Python (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6739,7 +6739,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 25/05/2027, há VC0 - UFCD 10810 - Fundamentos do desenvolvimento de modelos analíticos em Python (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 25/05/2027, há VC0 - UFCD 10810 - Fundamentos do desenvolvimento de modelos analíticos em Python (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6754,7 +6754,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10810 - Fundamentos do desenvolvimento de modelos analíticos em Python (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10810 - Fundamentos do desenvolvimento de modelos analíticos em Python (aula de 1 hora) às *21:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6788,7 +6788,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 01/06/2027, há VC4 - UFCD 10802 - Storytelling com dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 01/06/2027, há VC4 - UFCD 10802 - Storytelling com dados (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6803,7 +6803,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC4 - UFCD 10802 - Storytelling com dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC4 - UFCD 10802 - Storytelling com dados (aula de 1 hora) às *21:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6852,7 +6852,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 02/06/2027, há VC2 - UFCD 10809 - Visualização de dados em Python (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 02/06/2027, há VC2 - UFCD 10809 - Visualização de dados em Python (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6867,7 +6867,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10809 - Visualização de dados em Python (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10809 - Visualização de dados em Python (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6916,7 +6916,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 02/06/2027, há VC1 - UFCD 10810 - Fundamentos do desenvolvimento de modelos analíticos em Python (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 02/06/2027, há VC1 - UFCD 10810 - Fundamentos do desenvolvimento de modelos analíticos em Python (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6931,7 +6931,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10810 - Fundamentos do desenvolvimento de modelos analíticos em Python (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10810 - Fundamentos do desenvolvimento de modelos analíticos em Python (aula de 1 hora) às *21:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6980,7 +6980,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 08/06/2027, há VC3 - UFCD 10809 - Visualização de dados em Python (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 08/06/2027, há VC3 - UFCD 10809 - Visualização de dados em Python (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -6995,7 +6995,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10809 - Visualização de dados em Python (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10809 - Visualização de dados em Python (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7044,7 +7044,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 08/06/2027, há VC2 - UFCD 10810 - Fundamentos do desenvolvimento de modelos analíticos em Python (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 08/06/2027, há VC2 - UFCD 10810 - Fundamentos do desenvolvimento de modelos analíticos em Python (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7059,7 +7059,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10810 - Fundamentos do desenvolvimento de modelos analíticos em Python (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10810 - Fundamentos do desenvolvimento de modelos analíticos em Python (aula de 1 hora) às *21:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7108,7 +7108,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 09/06/2027, há VC5 - UFCD 10802 - Storytelling com dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 09/06/2027, há VC5 - UFCD 10802 - Storytelling com dados (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7123,7 +7123,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC5 - UFCD 10802 - Storytelling com dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC5 - UFCD 10802 - Storytelling com dados (aula de 1 hora) às *21:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7172,7 +7172,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 15/06/2027, há VC0 - UFCD 10803 - Análise avançada de dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 15/06/2027, há VC0 - UFCD 10803 - Análise avançada de dados (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7187,7 +7187,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10803 - Análise avançada de dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10803 - Análise avançada de dados (aula de 1 hora) às *21:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7221,7 +7221,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 16/06/2027, há VC6 - UFCD 10802 - Storytelling com dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 16/06/2027, há VC6 - UFCD 10802 - Storytelling com dados (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7236,7 +7236,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC6 - UFCD 10802 - Storytelling com dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC6 - UFCD 10802 - Storytelling com dados (aula de 1 hora) às *21:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7285,7 +7285,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 21/06/2027, há VC0 - UFCD 2166 - Estatística aplicada à gestão (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 21/06/2027, há VC0 - UFCD 2166 - Estatística aplicada à gestão (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7300,7 +7300,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 2166 - Estatística aplicada à gestão (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 2166 - Estatística aplicada à gestão (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7334,7 +7334,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 21/06/2027, há VC1 - UFCD 10803 - Análise avançada de dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 21/06/2027, há VC1 - UFCD 10803 - Análise avançada de dados (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7349,7 +7349,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10803 - Análise avançada de dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10803 - Análise avançada de dados (aula de 1 hora) às *21:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7398,7 +7398,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 28/06/2027, há VC2 - UFCD 10803 - Análise avançada de dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 28/06/2027, há VC2 - UFCD 10803 - Análise avançada de dados (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7413,7 +7413,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10803 - Análise avançada de dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10803 - Análise avançada de dados (aula de 1 hora) às *21:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7462,7 +7462,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 30/06/2027, há VC1 - UFCD 2166 - Estatística aplicada à gestão (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 30/06/2027, há VC1 - UFCD 2166 - Estatística aplicada à gestão (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7477,7 +7477,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 2166 - Estatística aplicada à gestão (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 2166 - Estatística aplicada à gestão (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7526,7 +7526,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 08/07/2027, há VC3 - UFCD 10803 - Análise avançada de dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 08/07/2027, há VC3 - UFCD 10803 - Análise avançada de dados (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7541,7 +7541,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10803 - Análise avançada de dados (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10803 - Análise avançada de dados (aula de 1 hora) às *21:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7590,7 +7590,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 12/07/2027, há VC0 - UFCD 5064 - Matemática (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 12/07/2027, há VC0 - UFCD 5064 - Matemática (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7605,7 +7605,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 5064 - Matemática (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 5064 - Matemática (aula de 1 hora) às *19:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7639,7 +7639,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 12/07/2027, há VC2 - UFCD 2166 - Estatística aplicada à gestão (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 12/07/2027, há VC2 - UFCD 2166 - Estatística aplicada à gestão (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7654,7 +7654,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 2166 - Estatística aplicada à gestão (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 2166 - Estatística aplicada à gestão (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7703,7 +7703,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 19/07/2027, há VC1 - UFCD 5064 - Matemática (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 19/07/2027, há VC1 - UFCD 5064 - Matemática (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7718,7 +7718,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 5064 - Matemática (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 5064 - Matemática (aula de 1 hora) às *19:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7767,7 +7767,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 21/07/2027, há VC3 - UFCD 2166 - Estatística aplicada à gestão (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 21/07/2027, há VC3 - UFCD 2166 - Estatística aplicada à gestão (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7782,7 +7782,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 2166 - Estatística aplicada à gestão (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 2166 - Estatística aplicada à gestão (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7831,7 +7831,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 26/07/2027, há VC2 - UFCD 5064 - Matemática (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 26/07/2027, há VC2 - UFCD 5064 - Matemática (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7846,7 +7846,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 5064 - Matemática (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 5064 - Matemática (aula de 1 hora) às *19:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7895,7 +7895,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 02/08/2027, há VC4 - UFCD 2166 - Estatística aplicada à gestão (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 02/08/2027, há VC4 - UFCD 2166 - Estatística aplicada à gestão (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7910,7 +7910,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC4 - UFCD 2166 - Estatística aplicada à gestão (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC4 - UFCD 2166 - Estatística aplicada à gestão (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7959,7 +7959,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 11/08/2027, há VC5 - UFCD 2166 - Estatística aplicada à gestão (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 11/08/2027, há VC5 - UFCD 2166 - Estatística aplicada à gestão (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -7974,7 +7974,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC5 - UFCD 2166 - Estatística aplicada à gestão (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC5 - UFCD 2166 - Estatística aplicada à gestão (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -8023,7 +8023,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 16/08/2027, há VC3 - UFCD 5064 - Matemática (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 16/08/2027, há VC3 - UFCD 5064 - Matemática (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -8038,7 +8038,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 5064 - Matemática (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 5064 - Matemática (aula de 1 hora) às *19:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -8087,7 +8087,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 23/08/2027, há VC4 - UFCD 5064 - Matemática (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 23/08/2027, há VC4 - UFCD 5064 - Matemática (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -8102,7 +8102,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC4 - UFCD 5064 - Matemática (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC4 - UFCD 5064 - Matemática (aula de 1 hora) às *19:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -8151,7 +8151,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 30/08/2027, há VC5 - UFCD 5064 - Matemática (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 30/08/2027, há VC5 - UFCD 5064 - Matemática (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -8166,7 +8166,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC5 - UFCD 5064 - Matemática (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC5 - UFCD 5064 - Matemática (aula de 1 hora) às *19:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -8215,7 +8215,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 01/09/2027, há VC0 - UFCD 10804 - Projeto de business intelligence (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 01/09/2027, há VC0 - UFCD 10804 - Projeto de business intelligence (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -8230,7 +8230,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10804 - Projeto de business intelligence (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10804 - Projeto de business intelligence (aula de 1 hora) às *21:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -8264,7 +8264,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 02/09/2027, há VC0 - UFCD 5143 - Língua portuguesa - escrita de textos (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Hoje, 02/09/2027, há VC0 - UFCD 5143 - Língua portuguesa - escrita de textos (aula de 1 hora) às *19:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -8279,7 +8279,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 5143 - Língua portuguesa - escrita de textos (aula de 1 hora) às 19:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 5143 - Língua portuguesa - escrita de textos (aula de 1 hora) às *19:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -8313,7 +8313,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 08/09/2027, há VC1 - UFCD 5143 - Língua portuguesa - escrita de textos (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Hoje, 08/09/2027, há VC1 - UFCD 5143 - Língua portuguesa - escrita de textos (aula de 1 hora) às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -8328,7 +8328,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 5143 - Língua portuguesa - escrita de textos (aula de 1 hora) às 20:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 5143 - Língua portuguesa - escrita de textos (aula de 1 hora) às *20:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -8377,7 +8377,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 08/09/2027, há VC1 - UFCD 10804 - Projeto de business intelligence (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 08/09/2027, há VC1 - UFCD 10804 - Projeto de business intelligence (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -8392,7 +8392,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10804 - Projeto de business intelligence (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10804 - Projeto de business intelligence (aula de 1 hora) às *21:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -8441,7 +8441,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 15/09/2027, há VC2 - UFCD 10804 - Projeto de business intelligence (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 15/09/2027, há VC2 - UFCD 10804 - Projeto de business intelligence (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -8456,7 +8456,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10804 - Projeto de business intelligence (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10804 - Projeto de business intelligence (aula de 1 hora) às *21:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -8505,7 +8505,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 16/09/2027, há VC2 - UFCD 5143 - Língua portuguesa - escrita de textos (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 16/09/2027, há VC2 - UFCD 5143 - Língua portuguesa - escrita de textos (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -8520,7 +8520,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 5143 - Língua portuguesa - escrita de textos (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 5143 - Língua portuguesa - escrita de textos (aula de 1 hora) às *21:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -8569,7 +8569,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 21/09/2027, há VC3 - UFCD 10804 - Projeto de business intelligence (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 21/09/2027, há VC3 - UFCD 10804 - Projeto de business intelligence (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -8584,7 +8584,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10804 - Projeto de business intelligence (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10804 - Projeto de business intelligence (aula de 1 hora) às *21:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -8633,7 +8633,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 23/09/2027, há VC3 - UFCD 5143 - Língua portuguesa - escrita de textos (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 23/09/2027, há VC3 - UFCD 5143 - Língua portuguesa - escrita de textos (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -8648,7 +8648,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 5143 - Língua portuguesa - escrita de textos (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 5143 - Língua portuguesa - escrita de textos (aula de 1 hora) às *21:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -8697,7 +8697,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 29/09/2027, há VC4 - UFCD 10804 - Projeto de business intelligence (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 29/09/2027, há VC4 - UFCD 10804 - Projeto de business intelligence (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -8712,7 +8712,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC4 - UFCD 10804 - Projeto de business intelligence (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC4 - UFCD 10804 - Projeto de business intelligence (aula de 1 hora) às *21:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -8761,7 +8761,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 13/10/2027, há VC5 - UFCD 10804 - Projeto de business intelligence (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 13/10/2027, há VC5 - UFCD 10804 - Projeto de business intelligence (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -8776,7 +8776,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC5 - UFCD 10804 - Projeto de business intelligence (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC5 - UFCD 10804 - Projeto de business intelligence (aula de 1 hora) às *21:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -8825,7 +8825,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 20/10/2027, há VC6 - UFCD 10804 - Projeto de business intelligence (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Hoje, 20/10/2027, há VC6 - UFCD 10804 - Projeto de business intelligence (aula de 1 hora) às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -8840,7 +8840,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC6 - UFCD 10804 - Projeto de business intelligence (aula de 1 hora) às 21:00.",
+          "text": "CET Ciência de Dados - Daqui a 30 min: VC6 - UFCD 10804 - Projeto de business intelligence (aula de 1 hora) às *21:00*.",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",

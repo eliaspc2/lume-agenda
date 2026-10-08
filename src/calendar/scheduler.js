@@ -256,7 +256,7 @@ async function buildWeeklyAgendaText({ group, events, window, courseUnits }) {
     lines.push('');
     lines.push(`${day.label}:`);
     for (const event of day.events) {
-      lines.push(`- ${formatLisbonTime(event.startsAt)} - ${formatWeeklyEventTitle({ event, group, courseUnits })}${buildClassDurationLabel(event)}`);
+      lines.push(`- *${formatLisbonTime(event.startsAt)}* - ${formatWeeklyEventTitle({ event, group, courseUnits })}${buildClassDurationLabel(event)}`);
     }
   }
 

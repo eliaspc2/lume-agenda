@@ -14,6 +14,7 @@ Este ficheiro e a regra editorial para criar e normalizar os alertas seguintes d
 - Usar sempre: `<CURSO> - <mensagem>`.
 - Expandir o evento para: `<VCx> - <UFCD/UC> <codigo> - <designacao>`.
 - Incluir hora local de Lisboa no formato `HH:MM`.
+- Os horarios devem aparecer a negrito no WhatsApp: `*HH:MM*`, incluindo no resumo semanal.
 - Todos os alertas de aulas devem indicar a duracao: `aula de 1 hora` ou `aula de 2 horas`, de acordo com `metadata.durationMinutes`. VCs sem duracao explicita usam 60 minutos.
 
 ## 1 dia antes

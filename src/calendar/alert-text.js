@@ -18,7 +18,7 @@ export function buildStandardAlertText({ courseId, event, alert, courseUnits, co
   const eventLabel = buildEventLabel({ courseId, title: event.title, course })
     + buildClassDurationLabel(event);
   const date = formatDate(startsAt);
-  const time = formatTime(startsAt);
+  const time = `*${formatTime(startsAt)}*`;
 
   if (isAssessmentEvent(event)) {
     return `${courseName} - Acabou o prazo de ${eventLabel}. Tem de estar tudo feito HOJE.`;
