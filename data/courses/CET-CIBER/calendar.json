@@ -4413,7 +4413,8 @@
         "weekId": "2026-W41",
         "kind": "generic",
         "durationMinutes": 60,
-        "notes": "Extraído do Cronograma out a de 2026_v2.pdf"
+        "notes": "Extraído do Cronograma out a de 2026_v2.pdf",
+        "meetUrl": "https://meet.google.com/ccx-tmad-edv"
       },
       "alerts": [
         {
@@ -4443,7 +4444,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Daqui a 30 min: VC0 - UC 01483 - Detetar vulnerabilidades em web (aula de 1 hora) às *21:00*.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET Cibersegurança - Daqui a 30 min: VC0 - UC 01483 - Detetar vulnerabilidades em web (aula de 1 hora) às *21:00*.\nLink: https://meet.google.com/ccx-tmad-edv",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
