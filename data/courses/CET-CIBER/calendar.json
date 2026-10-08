@@ -4342,7 +4342,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Hoje, 08/10/2026, há VC3 - UC 01482 - Programar scripts de logs às 20:00.",
+          "text": "CET Cibersegurança - Hoje, 08/10/2026, há VC3 - UC 01482 - Programar scripts de logs (aula de 1 hora) às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -4361,7 +4361,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Daqui a 30 min: VC3 - UC 01482 - Programar scripts de logs às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET Cibersegurança - Daqui a 30 min: VC3 - UC 01482 - Programar scripts de logs (aula de 1 hora) às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -4380,7 +4380,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC3 - UC 01482 - Programar scripts de logs. O teste já deveria estar feito.",
+          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC3 - UC 01482 - Programar scripts de logs (aula de 1 hora). O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -4424,7 +4424,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Hoje, 08/10/2026, há VC0 - UC 01483 - Detetar vulnerabilidades em web às 21:00.",
+          "text": "CET Cibersegurança - Hoje, 08/10/2026, há VC0 - UC 01483 - Detetar vulnerabilidades em web (aula de 1 hora) às 21:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -4443,7 +4443,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Daqui a 30 min: VC0 - UC 01483 - Detetar vulnerabilidades em web às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET Cibersegurança - Daqui a 30 min: VC0 - UC 01483 - Detetar vulnerabilidades em web (aula de 1 hora) às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -4487,7 +4487,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Hoje, 12/10/2026, há VC4 - UC 01482 - Programar scripts de logs às 20:00.",
+          "text": "CET Cibersegurança - Hoje, 12/10/2026, há VC4 - UC 01482 - Programar scripts de logs (aula de 1 hora) às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "source": "Cronograma out a dez 2026_v4.pdf",
@@ -4506,7 +4506,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Daqui a 30 min: VC4 - UC 01482 - Programar scripts de logs às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET Cibersegurança - Daqui a 30 min: VC4 - UC 01482 - Programar scripts de logs (aula de 1 hora) às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma out a dez 2026_v4.pdf",
@@ -4525,7 +4525,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC4 - UC 01482 - Programar scripts de logs. O teste já deveria estar feito.",
+          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC4 - UC 01482 - Programar scripts de logs (aula de 1 hora). O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "source": "Cronograma out a dez 2026_v4.pdf",
@@ -4569,7 +4569,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Hoje, 13/10/2026, há VC1 - UC 01480 - Analisar evidências de ataques às 21:00.",
+          "text": "CET Cibersegurança - Hoje, 13/10/2026, há VC1 - UC 01480 - Analisar evidências de ataques (aula de 1 hora) às 21:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -4588,7 +4588,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Daqui a 30 min: VC1 - UC 01480 - Analisar evidências de ataques às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET Cibersegurança - Daqui a 30 min: VC1 - UC 01480 - Analisar evidências de ataques (aula de 1 hora) às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -4607,7 +4607,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC1 - UC 01480 - Analisar evidências de ataques. O teste já deveria estar feito.",
+          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC1 - UC 01480 - Analisar evidências de ataques (aula de 1 hora). O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -4651,7 +4651,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Hoje, 14/10/2026, há VC4 - UC 01484 - Detetar e analisar vulnerabilidades em redes às 21:00.",
+          "text": "CET Cibersegurança - Hoje, 14/10/2026, há VC4 - UC 01484 - Detetar e analisar vulnerabilidades em redes (aula de 1 hora) às 21:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "source": "Cronograma out. a de. 2026_v5.pdf",
@@ -4670,7 +4670,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Daqui a 30 min: VC4 - UC 01484 - Detetar e analisar vulnerabilidades em redes às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET Cibersegurança - Daqui a 30 min: VC4 - UC 01484 - Detetar e analisar vulnerabilidades em redes (aula de 1 hora) às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma out. a de. 2026_v5.pdf",
@@ -4689,7 +4689,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC4 - UC 01484 - Detetar e analisar vulnerabilidades em redes. O teste já deveria estar feito.",
+          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC4 - UC 01484 - Detetar e analisar vulnerabilidades em redes (aula de 1 hora). O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "source": "Cronograma out. a de. 2026_v5.pdf",
@@ -4733,7 +4733,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Hoje, 19/10/2026, há VC2 - UC 01480 - Analisar evidências de ataques às 21:00.",
+          "text": "CET Cibersegurança - Hoje, 19/10/2026, há VC2 - UC 01480 - Analisar evidências de ataques (aula de 1 hora) às 21:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -4752,7 +4752,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Daqui a 30 min: VC2 - UC 01480 - Analisar evidências de ataques às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET Cibersegurança - Daqui a 30 min: VC2 - UC 01480 - Analisar evidências de ataques (aula de 1 hora) às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -4771,7 +4771,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC2 - UC 01480 - Analisar evidências de ataques. O teste já deveria estar feito.",
+          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC2 - UC 01480 - Analisar evidências de ataques (aula de 1 hora). O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -4815,7 +4815,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Hoje, 21/10/2026, há VC5 - UC 01482 - Programar scripts de logs às 20:00.",
+          "text": "CET Cibersegurança - Hoje, 21/10/2026, há VC5 - UC 01482 - Programar scripts de logs (aula de 1 hora) às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -4834,7 +4834,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Daqui a 30 min: VC5 - UC 01482 - Programar scripts de logs às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET Cibersegurança - Daqui a 30 min: VC5 - UC 01482 - Programar scripts de logs (aula de 1 hora) às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -4853,7 +4853,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC5 - UC 01482 - Programar scripts de logs. O teste já deveria estar feito.",
+          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC5 - UC 01482 - Programar scripts de logs (aula de 1 hora). O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -4897,7 +4897,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Hoje, 21/10/2026, há VC5 - UC 01484 - Detetar e analisar vulnerabilidades em redes às 21:00.",
+          "text": "CET Cibersegurança - Hoje, 21/10/2026, há VC5 - UC 01484 - Detetar e analisar vulnerabilidades em redes (aula de 1 hora) às 21:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "source": "Cronograma out. a de. 2026_v5.pdf",
@@ -4916,7 +4916,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Daqui a 30 min: VC5 - UC 01484 - Detetar e analisar vulnerabilidades em redes às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET Cibersegurança - Daqui a 30 min: VC5 - UC 01484 - Detetar e analisar vulnerabilidades em redes (aula de 1 hora) às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma out. a de. 2026_v5.pdf",
@@ -4935,7 +4935,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC5 - UC 01484 - Detetar e analisar vulnerabilidades em redes. O teste já deveria estar feito.",
+          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC5 - UC 01484 - Detetar e analisar vulnerabilidades em redes (aula de 1 hora). O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "source": "Cronograma out. a de. 2026_v5.pdf",
@@ -5042,7 +5042,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Hoje, 27/10/2026, há VC3 - UC 01480 - Analisar evidências de ataques às 21:00.",
+          "text": "CET Cibersegurança - Hoje, 27/10/2026, há VC3 - UC 01480 - Analisar evidências de ataques (aula de 1 hora) às 21:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -5061,7 +5061,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Daqui a 30 min: VC3 - UC 01480 - Analisar evidências de ataques às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET Cibersegurança - Daqui a 30 min: VC3 - UC 01480 - Analisar evidências de ataques (aula de 1 hora) às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -5080,7 +5080,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC3 - UC 01480 - Analisar evidências de ataques. O teste já deveria estar feito.",
+          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC3 - UC 01480 - Analisar evidências de ataques (aula de 1 hora). O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -5124,7 +5124,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Hoje, 28/10/2026, há VC1 - UC 01483 - Detetar vulnerabilidades em web às 20:00.",
+          "text": "CET Cibersegurança - Hoje, 28/10/2026, há VC1 - UC 01483 - Detetar vulnerabilidades em web (aula de 1 hora) às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -5143,7 +5143,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Daqui a 30 min: VC1 - UC 01483 - Detetar vulnerabilidades em web às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET Cibersegurança - Daqui a 30 min: VC1 - UC 01483 - Detetar vulnerabilidades em web (aula de 1 hora) às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -5162,7 +5162,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC1 - UC 01483 - Detetar vulnerabilidades em web. O teste já deveria estar feito.",
+          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC1 - UC 01483 - Detetar vulnerabilidades em web (aula de 1 hora). O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -5206,7 +5206,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Hoje, 28/10/2026, há VC6 - UC 01484 - Detetar e analisar vulnerabilidades em redes às 21:00.",
+          "text": "CET Cibersegurança - Hoje, 28/10/2026, há VC6 - UC 01484 - Detetar e analisar vulnerabilidades em redes (aula de 1 hora) às 21:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "source": "Cronograma out. a de. 2026_v5.pdf",
@@ -5225,7 +5225,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Daqui a 30 min: VC6 - UC 01484 - Detetar e analisar vulnerabilidades em redes às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET Cibersegurança - Daqui a 30 min: VC6 - UC 01484 - Detetar e analisar vulnerabilidades em redes (aula de 1 hora) às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma out. a de. 2026_v5.pdf",
@@ -5244,7 +5244,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC6 - UC 01484 - Detetar e analisar vulnerabilidades em redes. O teste já deveria estar feito.",
+          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC6 - UC 01484 - Detetar e analisar vulnerabilidades em redes (aula de 1 hora). O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "source": "Cronograma out. a de. 2026_v5.pdf",
@@ -5288,7 +5288,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Hoje, 03/11/2026, há VC4 - UC 01480 - Analisar evidências de ataques às 21:00.",
+          "text": "CET Cibersegurança - Hoje, 03/11/2026, há VC4 - UC 01480 - Analisar evidências de ataques (aula de 1 hora) às 21:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -5307,7 +5307,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Daqui a 30 min: VC4 - UC 01480 - Analisar evidências de ataques às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET Cibersegurança - Daqui a 30 min: VC4 - UC 01480 - Analisar evidências de ataques (aula de 1 hora) às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -5326,7 +5326,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC4 - UC 01480 - Analisar evidências de ataques. O teste já deveria estar feito.",
+          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC4 - UC 01480 - Analisar evidências de ataques (aula de 1 hora). O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -5370,7 +5370,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Hoje, 04/11/2026, há VC2 - UC 01483 - Detetar vulnerabilidades em web às 20:00.",
+          "text": "CET Cibersegurança - Hoje, 04/11/2026, há VC2 - UC 01483 - Detetar vulnerabilidades em web (aula de 1 hora) às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -5389,7 +5389,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Daqui a 30 min: VC2 - UC 01483 - Detetar vulnerabilidades em web às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET Cibersegurança - Daqui a 30 min: VC2 - UC 01483 - Detetar vulnerabilidades em web (aula de 1 hora) às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -5408,7 +5408,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC2 - UC 01483 - Detetar vulnerabilidades em web. O teste já deveria estar feito.",
+          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC2 - UC 01483 - Detetar vulnerabilidades em web (aula de 1 hora). O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -5452,7 +5452,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Hoje, 06/11/2026, há VC0 - UC 01486 - Gerir sistemas IDS às 21:00.",
+          "text": "CET Cibersegurança - Hoje, 06/11/2026, há VC0 - UC 01486 - Gerir sistemas IDS (aula de 1 hora) às 21:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "source": "Cronograma out. a de. 2026_v5.pdf",
@@ -5471,7 +5471,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Daqui a 30 min: VC0 - UC 01486 - Gerir sistemas IDS às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET Cibersegurança - Daqui a 30 min: VC0 - UC 01486 - Gerir sistemas IDS (aula de 1 hora) às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma out. a de. 2026_v5.pdf",
@@ -5597,7 +5597,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Hoje, 11/11/2026, há VC3 - UC 01483 - Detetar vulnerabilidades em web às 20:00.",
+          "text": "CET Cibersegurança - Hoje, 11/11/2026, há VC3 - UC 01483 - Detetar vulnerabilidades em web (aula de 1 hora) às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -5616,7 +5616,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Daqui a 30 min: VC3 - UC 01483 - Detetar vulnerabilidades em web às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET Cibersegurança - Daqui a 30 min: VC3 - UC 01483 - Detetar vulnerabilidades em web (aula de 1 hora) às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -5635,7 +5635,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC3 - UC 01483 - Detetar vulnerabilidades em web. O teste já deveria estar feito.",
+          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC3 - UC 01483 - Detetar vulnerabilidades em web (aula de 1 hora). O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -5679,7 +5679,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Hoje, 18/11/2026, há VC4 - UC 01483 - Detetar vulnerabilidades em web às 20:00.",
+          "text": "CET Cibersegurança - Hoje, 18/11/2026, há VC4 - UC 01483 - Detetar vulnerabilidades em web (aula de 1 hora) às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -5698,7 +5698,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Daqui a 30 min: VC4 - UC 01483 - Detetar vulnerabilidades em web às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET Cibersegurança - Daqui a 30 min: VC4 - UC 01483 - Detetar vulnerabilidades em web (aula de 1 hora) às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -5717,7 +5717,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC4 - UC 01483 - Detetar vulnerabilidades em web. O teste já deveria estar feito.",
+          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC4 - UC 01483 - Detetar vulnerabilidades em web (aula de 1 hora). O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -5761,7 +5761,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Hoje, 19/11/2026, há VC5 - UC 01480 - Analisar evidências de ataques às 20:00.",
+          "text": "CET Cibersegurança - Hoje, 19/11/2026, há VC5 - UC 01480 - Analisar evidências de ataques (aula de 1 hora) às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -5780,7 +5780,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Daqui a 30 min: VC5 - UC 01480 - Analisar evidências de ataques às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET Cibersegurança - Daqui a 30 min: VC5 - UC 01480 - Analisar evidências de ataques (aula de 1 hora) às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -5799,7 +5799,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC5 - UC 01480 - Analisar evidências de ataques. O teste já deveria estar feito.",
+          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC5 - UC 01480 - Analisar evidências de ataques (aula de 1 hora). O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -5843,7 +5843,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Hoje, 19/11/2026, há VC1 - UC 01486 - Gerir sistemas IDS às 21:00.",
+          "text": "CET Cibersegurança - Hoje, 19/11/2026, há VC1 - UC 01486 - Gerir sistemas IDS (aula de 1 hora) às 21:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -5862,7 +5862,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Daqui a 30 min: VC1 - UC 01486 - Gerir sistemas IDS às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET Cibersegurança - Daqui a 30 min: VC1 - UC 01486 - Gerir sistemas IDS (aula de 1 hora) às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -5881,7 +5881,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC1 - UC 01486 - Gerir sistemas IDS. O teste já deveria estar feito.",
+          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC1 - UC 01486 - Gerir sistemas IDS (aula de 1 hora). O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -5925,7 +5925,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Hoje, 23/11/2026, há VC6 - UC 01480 - Analisar evidências de ataques às 21:00.",
+          "text": "CET Cibersegurança - Hoje, 23/11/2026, há VC6 - UC 01480 - Analisar evidências de ataques (aula de 1 hora) às 21:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -5944,7 +5944,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Daqui a 30 min: VC6 - UC 01480 - Analisar evidências de ataques às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET Cibersegurança - Daqui a 30 min: VC6 - UC 01480 - Analisar evidências de ataques (aula de 1 hora) às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -5963,7 +5963,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC6 - UC 01480 - Analisar evidências de ataques. O teste já deveria estar feito.",
+          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC6 - UC 01480 - Analisar evidências de ataques (aula de 1 hora). O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -6007,7 +6007,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Hoje, 24/11/2026, há VC5 - UC 01483 - Detetar vulnerabilidades em web às 20:00.",
+          "text": "CET Cibersegurança - Hoje, 24/11/2026, há VC5 - UC 01483 - Detetar vulnerabilidades em web (aula de 1 hora) às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -6026,7 +6026,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Daqui a 30 min: VC5 - UC 01483 - Detetar vulnerabilidades em web às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET Cibersegurança - Daqui a 30 min: VC5 - UC 01483 - Detetar vulnerabilidades em web (aula de 1 hora) às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -6045,7 +6045,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC5 - UC 01483 - Detetar vulnerabilidades em web. O teste já deveria estar feito.",
+          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC5 - UC 01483 - Detetar vulnerabilidades em web (aula de 1 hora). O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -6089,7 +6089,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Hoje, 24/11/2026, há VC2 - UC 01486 - Gerir sistemas IDS às 21:00.",
+          "text": "CET Cibersegurança - Hoje, 24/11/2026, há VC2 - UC 01486 - Gerir sistemas IDS (aula de 1 hora) às 21:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -6108,7 +6108,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Daqui a 30 min: VC2 - UC 01486 - Gerir sistemas IDS às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET Cibersegurança - Daqui a 30 min: VC2 - UC 01486 - Gerir sistemas IDS (aula de 1 hora) às 21:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -6127,7 +6127,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC2 - UC 01486 - Gerir sistemas IDS. O teste já deveria estar feito.",
+          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC2 - UC 01486 - Gerir sistemas IDS (aula de 1 hora). O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -6171,7 +6171,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Hoje, 02/12/2026, há VC0 - UC 01485 - Ferramentas de análise e recolha de logs às 20:00.",
+          "text": "CET Cibersegurança - Hoje, 02/12/2026, há VC0 - UC 01485 - Ferramentas de análise e recolha de logs (aula de 1 hora) às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -6190,7 +6190,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Daqui a 30 min: VC0 - UC 01485 - Ferramentas de análise e recolha de logs às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET Cibersegurança - Daqui a 30 min: VC0 - UC 01485 - Ferramentas de análise e recolha de logs (aula de 1 hora) às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -6316,7 +6316,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Hoje, 09/12/2026, há VC1 - UC 01485 - Ferramentas de análise e recolha de logs às 20:00.",
+          "text": "CET Cibersegurança - Hoje, 09/12/2026, há VC1 - UC 01485 - Ferramentas de análise e recolha de logs (aula de 1 hora) às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -6335,7 +6335,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Daqui a 30 min: VC1 - UC 01485 - Ferramentas de análise e recolha de logs às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET Cibersegurança - Daqui a 30 min: VC1 - UC 01485 - Ferramentas de análise e recolha de logs (aula de 1 hora) às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -6354,7 +6354,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC1 - UC 01485 - Ferramentas de análise e recolha de logs. O teste já deveria estar feito.",
+          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC1 - UC 01485 - Ferramentas de análise e recolha de logs (aula de 1 hora). O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -6562,7 +6562,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Hoje, 16/12/2026, há VC2 - UC 01485 - Ferramentas de análise e recolha de logs às 20:00.",
+          "text": "CET Cibersegurança - Hoje, 16/12/2026, há VC2 - UC 01485 - Ferramentas de análise e recolha de logs (aula de 1 hora) às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -6581,7 +6581,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Daqui a 30 min: VC2 - UC 01485 - Ferramentas de análise e recolha de logs às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET Cibersegurança - Daqui a 30 min: VC2 - UC 01485 - Ferramentas de análise e recolha de logs (aula de 1 hora) às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -6600,7 +6600,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC2 - UC 01485 - Ferramentas de análise e recolha de logs. O teste já deveria estar feito.",
+          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC2 - UC 01485 - Ferramentas de análise e recolha de logs (aula de 1 hora). O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -6726,7 +6726,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Hoje, 23/12/2026, há VC3 - UC 01485 - Ferramentas de análise e recolha de logs às 20:00.",
+          "text": "CET Cibersegurança - Hoje, 23/12/2026, há VC3 - UC 01485 - Ferramentas de análise e recolha de logs (aula de 1 hora) às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -6745,7 +6745,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Daqui a 30 min: VC3 - UC 01485 - Ferramentas de análise e recolha de logs às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET Cibersegurança - Daqui a 30 min: VC3 - UC 01485 - Ferramentas de análise e recolha de logs (aula de 1 hora) às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
@@ -6764,7 +6764,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC3 - UC 01485 - Ferramentas de análise e recolha de logs. O teste já deveria estar feito.",
+          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC3 - UC 01485 - Ferramentas de análise e recolha de logs (aula de 1 hora). O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",

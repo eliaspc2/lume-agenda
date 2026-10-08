@@ -1,7 +1,7 @@
 import { isAbsolute, resolve } from 'node:path';
 
 import { readJson, writeJson } from '../storage/json-store.js';
-import { buildEventLabel, loadCourseUnits } from './alert-text.js';
+import { buildClassDurationLabel, buildEventLabel, loadCourseUnits } from './alert-text.js';
 
 export class AlertScheduler {
   constructor({ calendarStore, whatsappGateway, logger = console, maxAlertLatenessMinutes = 180 }) {
@@ -256,7 +256,7 @@ async function buildWeeklyAgendaText({ group, events, window, courseUnits }) {
     lines.push('');
     lines.push(`${day.label}:`);
     for (const event of day.events) {
-      lines.push(`- ${formatLisbonTime(event.startsAt)} - ${formatWeeklyEventTitle({ event, group, courseUnits })}`);
+      lines.push(`- ${formatLisbonTime(event.startsAt)} - ${formatWeeklyEventTitle({ event, group, courseUnits })}${buildClassDurationLabel(event)}`);
     }
   }
 

@@ -16,7 +16,7 @@ export function buildStandardAlertText({ courseId, event, alert, courseUnits, co
   const courseName = courseInfo?.name || course.name || courseId;
   const startsAt = new Date(event.startsAt);
   const eventLabel = buildEventLabel({ courseId, title: event.title, course })
-    + (event.metadata?.durationMinutes === 120 ? ' (aula de 2 horas)' : '');
+    + buildClassDurationLabel(event);
   const date = formatDate(startsAt);
   const time = formatTime(startsAt);
 
@@ -43,6 +43,14 @@ export function buildStandardAlertText({ courseId, event, alert, courseUnits, co
   }
 
   return `${courseName} - ${eventLabel} em ${date} às ${time}.`;
+}
+
+export function buildClassDurationLabel(event) {
+  const minutes = event.metadata?.durationMinutes
+    ?? (/^\s*(?:VC|CV)\d+\b/iu.test(event.title) ? 60 : null);
+  if (!Number.isFinite(minutes) || minutes <= 0) return '';
+  const hours = minutes / 60;
+  return ` (aula de ${hours} ${hours === 1 ? 'hora' : 'horas'})`;
 }
 
 export function shouldKeepAlertForEvent(event, alert) {
