@@ -940,7 +940,8 @@
         "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
         "sourceCourseCode": "CEGICD 4-2026 TEC",
         "weekId": "2026-W41",
-        "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 30-09-2026.pdf"
+        "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 30-09-2026.pdf",
+        "meetUrl": "https://meet.google.com/wna-ptha-efu"
       },
       "alerts": [
         {
@@ -967,7 +968,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC0 - UFCD 10796 - Gestão de informação (aula de 1 hora) às *21:00*.",
+          "text": "CET-DADOS - Daqui a 30 min: VC0 - UFCD 10796 - Gestão de informação (aula de 1 hora) às *21:00*.\nLink: https://meet.google.com/wna-ptha-efu",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1121,7 +1122,8 @@
       "metadata": {
         "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
         "sourceCourseCode": "CEGICD 4-2026 TEC",
-        "weekId": "2026-W42"
+        "weekId": "2026-W42",
+        "meetUrl": "https://meet.google.com/wna-ptha-efu"
       },
       "alerts": [
         {
@@ -1147,7 +1149,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC1 - UFCD 10796 - Gestão de informação (aula de 1 hora) às *19:00*.",
+          "text": "CET-DADOS - Daqui a 30 min: VC1 - UFCD 10796 - Gestão de informação (aula de 1 hora) às *19:00*.\nLink: https://meet.google.com/wna-ptha-efu",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1289,7 +1291,8 @@
       "metadata": {
         "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
         "sourceCourseCode": "CEGICD 4-2026 TEC",
-        "weekId": "2026-W43"
+        "weekId": "2026-W43",
+        "meetUrl": "https://meet.google.com/wna-ptha-efu"
       },
       "alerts": [
         {
@@ -1315,7 +1318,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC2 - UFCD 10796 - Gestão de informação (aula de 1 hora) às *19:00*.",
+          "text": "CET-DADOS - Daqui a 30 min: VC2 - UFCD 10796 - Gestão de informação (aula de 1 hora) às *19:00*.\nLink: https://meet.google.com/wna-ptha-efu",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
@@ -1483,7 +1486,8 @@
       "metadata": {
         "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
         "sourceCourseCode": "CEGICD 4-2026 TEC",
-        "weekId": "2026-W44"
+        "weekId": "2026-W44",
+        "meetUrl": "https://meet.google.com/wna-ptha-efu"
       },
       "alerts": [
         {
@@ -1509,7 +1513,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 30 min: VC3 - UFCD 10796 - Gestão de informação (aula de 1 hora) às *19:00*.",
+          "text": "CET-DADOS - Daqui a 30 min: VC3 - UFCD 10796 - Gestão de informação (aula de 1 hora) às *19:00*.\nLink: https://meet.google.com/wna-ptha-efu",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
