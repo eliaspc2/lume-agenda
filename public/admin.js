@@ -111,6 +111,9 @@ function renderWeeklyAgenda(agenda) {
           + '<time>' + escapeHtml(formatTime(event.startsAt) + (event.endsAt ? '–' + formatTime(event.endsAt) : '')) + '</time>'
           + '<strong>' + escapeHtml(event.label || event.title) + '</strong>'
           + '<span>' + escapeHtml((event.groupNames || []).join(', ')) + '</span>'
+          + (event.meetUrl ? '<a class="agenda-meet-link" href="' + escapeHtml(event.meetUrl)
+            + '" target="_blank" rel="noopener noreferrer" aria-label="' + escapeHtml('Entrar na VC: ' + event.title)
+            + '">' + escapeHtml(event.meetUrl.replace(/^https?:\/\//i, '')) + '</a>' : '')
           + '</div>').join('') + '</div>'
         : '<p class="agenda-empty">Sem eventos</p>')
       + '</article>';

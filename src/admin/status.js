@@ -1,5 +1,5 @@
 import { sameJid } from '../assistant/policy.js';
-import { buildEventLabel, loadCourseUnits } from '../calendar/alert-text.js';
+import { buildEventLabel, extractUnitCode, loadCourseUnits } from '../calendar/alert-text.js';
 
 export async function buildStatus(app, { now = new Date() } = {}) {
   const groups = await app.groupStore.listGroups();
@@ -77,6 +77,11 @@ export async function buildWeeklyAgenda(app, groups, courses, now = new Date()) 
 
       const key = event.eventId ?? `${event.startsAt}:${event.courseId ?? group.jid}:${event.title}`;
       const course = event.courseId ? courseById.get(event.courseId) : null;
+      const unitConfig = courseUnits.courses?.[event.courseId] ?? {};
+      const isVideoconference = /^\s*(?:VC|CV)\d+\b/iu.test(event.title);
+      const meetUrl = event.metadata?.meetUrl ?? (isVideoconference
+        ? unitConfig.meetUrlsByUnit?.[extractUnitCode(event.title)] ?? unitConfig.meetUrl
+        : null);
       const durationMinutes = event.metadata?.durationMinutes
         ?? (/^\s*(?:VC|CV)\d+\b/iu.test(event.title) ? 60 : null);
       const endsAt = Number.isFinite(durationMinutes) && durationMinutes > 0
@@ -86,6 +91,7 @@ export async function buildWeeklyAgenda(app, groups, courses, now = new Date()) 
         eventId: event.eventId ?? null,
         startsAt: event.startsAt,
         endsAt,
+        meetUrl: typeof meetUrl === 'string' && /^https?:\/\//iu.test(meetUrl) ? meetUrl : null,
         date,
         title: event.title,
         label: event.courseId
