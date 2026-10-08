@@ -20,6 +20,14 @@ const courseUnits = {
   },
 };
 
+test('all two-hour class alerts explicitly mention the duration', () => {
+  const event = { title: 'VC2 UC00602', startsAt: '2026-10-26T20:00:00.000Z', metadata: { durationMinutes: 120 } };
+  for (const rule of ['20:00 no dia anterior', '17:00 no proprio dia', '30 min antes', '24h depois']) {
+    const text = buildStandardAlertText({ courseId: 'CET', event, alert: { rule }, courseUnits });
+    assert.match(text, /aula de 2 horas/u);
+  }
+});
+
 test('standard EFA alerts include unit designation and Meet link for 30 min alert', () => {
   const event = {
     title: 'VC2 - 10795',

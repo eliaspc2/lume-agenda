@@ -4979,7 +4979,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Hoje, 26/10/2026, há VC0 - UC 00613 - Gerir políticas de segurança às 20:00.",
+          "text": "CET Cibersegurança - Hoje, 26/10/2026, há VC0 - UC 00613 - Gerir políticas de segurança (aula de 2 horas) às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "source": "Cronograma out a dez 2026 v3.pdf",
@@ -4998,7 +4998,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Daqui a 30 min: VC0 - UC 00613 - Gerir políticas de segurança às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET Cibersegurança - Daqui a 30 min: VC0 - UC 00613 - Gerir políticas de segurança (aula de 2 horas) às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma out a dez 2026 v3.pdf",
@@ -5515,7 +5515,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Hoje, 09/11/2026, há VC1 - UC 00613 - Gerir políticas de segurança às 20:00.",
+          "text": "CET Cibersegurança - Hoje, 09/11/2026, há VC1 - UC 00613 - Gerir políticas de segurança (aula de 2 horas) às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "source": "Cronograma out a dez 2026 v3.pdf",
@@ -5534,7 +5534,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Daqui a 30 min: VC1 - UC 00613 - Gerir políticas de segurança às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET Cibersegurança - Daqui a 30 min: VC1 - UC 00613 - Gerir políticas de segurança (aula de 2 horas) às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma out a dez 2026 v3.pdf",
@@ -5553,7 +5553,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC1 - UC 00613 - Gerir políticas de segurança. O teste já deveria estar feito.",
+          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC1 - UC 00613 - Gerir políticas de segurança (aula de 2 horas). O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "source": "Cronograma out a dez 2026 v3.pdf",
@@ -6234,7 +6234,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Hoje, 03/12/2026, há VC3 - UC 01486 - Gerir sistemas IDS às 20:00.",
+          "text": "CET Cibersegurança - Hoje, 03/12/2026, há VC3 - UC 01486 - Gerir sistemas IDS (aula de 2 horas) às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "source": "Cronograma out a dez 2026 v3.pdf",
@@ -6253,7 +6253,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Daqui a 30 min: VC3 - UC 01486 - Gerir sistemas IDS às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET Cibersegurança - Daqui a 30 min: VC3 - UC 01486 - Gerir sistemas IDS (aula de 2 horas) às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma out a dez 2026 v3.pdf",
@@ -6272,7 +6272,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC3 - UC 01486 - Gerir sistemas IDS. O teste já deveria estar feito.",
+          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC3 - UC 01486 - Gerir sistemas IDS (aula de 2 horas). O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "source": "Cronograma out a dez 2026 v3.pdf",
@@ -6398,7 +6398,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Hoje, 10/12/2026, há VC4 - UC 01486 - Gerir sistemas IDS às 20:00.",
+          "text": "CET Cibersegurança - Hoje, 10/12/2026, há VC4 - UC 01486 - Gerir sistemas IDS (aula de 2 horas) às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "source": "Cronograma out a dez 2026 v3.pdf",
@@ -6417,7 +6417,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Daqui a 30 min: VC4 - UC 01486 - Gerir sistemas IDS às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET Cibersegurança - Daqui a 30 min: VC4 - UC 01486 - Gerir sistemas IDS (aula de 2 horas) às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma out a dez 2026 v3.pdf",
@@ -6436,7 +6436,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC4 - UC 01486 - Gerir sistemas IDS. O teste já deveria estar feito.",
+          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC4 - UC 01486 - Gerir sistemas IDS (aula de 2 horas). O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "source": "Cronograma out a dez 2026 v3.pdf",
@@ -6480,7 +6480,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Hoje, 15/12/2026, há VC5 - UC 01486 - Gerir sistemas IDS às 20:00.",
+          "text": "CET Cibersegurança - Hoje, 15/12/2026, há VC5 - UC 01486 - Gerir sistemas IDS (aula de 2 horas) às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "source": "Cronograma out a dez 2026 v3.pdf",
@@ -6499,7 +6499,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Daqui a 30 min: VC5 - UC 01486 - Gerir sistemas IDS às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET Cibersegurança - Daqui a 30 min: VC5 - UC 01486 - Gerir sistemas IDS (aula de 2 horas) às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma out a dez 2026 v3.pdf",
@@ -6518,7 +6518,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC5 - UC 01486 - Gerir sistemas IDS. O teste já deveria estar feito.",
+          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC5 - UC 01486 - Gerir sistemas IDS (aula de 2 horas). O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "source": "Cronograma out a dez 2026 v3.pdf",
@@ -6644,7 +6644,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Hoje, 22/12/2026, há VC6 - UC 01486 - Gerir sistemas IDS às 20:00.",
+          "text": "CET Cibersegurança - Hoje, 22/12/2026, há VC6 - UC 01486 - Gerir sistemas IDS (aula de 2 horas) às 20:00.",
           "rule": "17:00 no proprio dia",
           "metadata": {
             "source": "Cronograma out a dez 2026 v3.pdf",
@@ -6663,7 +6663,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Daqui a 30 min: VC6 - UC 01486 - Gerir sistemas IDS às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET Cibersegurança - Daqui a 30 min: VC6 - UC 01486 - Gerir sistemas IDS (aula de 2 horas) às 20:00.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma out a dez 2026 v3.pdf",
@@ -6682,7 +6682,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC6 - UC 01486 - Gerir sistemas IDS. O teste já deveria estar feito.",
+          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC6 - UC 01486 - Gerir sistemas IDS (aula de 2 horas). O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "source": "Cronograma out a dez 2026 v3.pdf",

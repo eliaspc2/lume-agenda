@@ -14,6 +14,7 @@ Este ficheiro e a regra editorial para criar e normalizar os alertas seguintes d
 - Usar sempre: `<CURSO> - <mensagem>`.
 - Expandir o evento para: `<VCx> - <UFCD/UC> <codigo> - <designacao>`.
 - Incluir hora local de Lisboa no formato `HH:MM`.
+- Quando `metadata.durationMinutes` for `120`, todos os alertas devem mencionar `aula de 2 horas`.
 
 ## 1 dia antes
 

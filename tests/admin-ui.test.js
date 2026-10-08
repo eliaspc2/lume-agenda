@@ -20,6 +20,7 @@ test('admin UI serves status, activity log and direct Codex chat', async () => {
   const weeklyStatus = await buildStatus(app, { now: new Date('2026-05-20T10:00:00.000Z') });
   assert.equal(weeklyStatus.weeklyAgenda.startDate, '2026-05-18');
   assert.equal(weeklyStatus.weeklyAgenda.endDate, '2026-05-24');
+  assert.equal(weeklyStatus.weeklyAgenda.events[0].endsAt, '2026-05-20T12:00:00.000Z');
   assert.deepEqual(weeklyStatus.weeklyAgenda.events.map((event) => ({
     title: event.title,
     label: event.label,
@@ -272,6 +273,7 @@ async function createAdminUiFixture() {
       courseId: null,
       title: 'Sessão própria',
       startsAt: '2026-05-20T10:00:00.000Z',
+      metadata: { durationMinutes: 120 },
       status: 'active',
       alerts: [],
     }],

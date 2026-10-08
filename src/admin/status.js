@@ -77,9 +77,15 @@ export async function buildWeeklyAgenda(app, groups, courses, now = new Date()) 
 
       const key = event.eventId ?? `${event.startsAt}:${event.courseId ?? group.jid}:${event.title}`;
       const course = event.courseId ? courseById.get(event.courseId) : null;
+      const durationMinutes = event.metadata?.durationMinutes
+        ?? (/^\s*(?:VC|CV)\d+\b/iu.test(event.title) ? 60 : null);
+      const endsAt = Number.isFinite(durationMinutes) && durationMinutes > 0
+        ? new Date(Date.parse(event.startsAt) + durationMinutes * 60_000).toISOString()
+        : null;
       const existing = events.get(key) ?? {
         eventId: event.eventId ?? null,
         startsAt: event.startsAt,
+        endsAt,
         date,
         title: event.title,
         label: event.courseId

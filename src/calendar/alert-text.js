@@ -15,7 +15,8 @@ export function buildStandardAlertText({ courseId, event, alert, courseUnits, co
   const course = courseUnits.courses?.[courseId] ?? {};
   const courseName = courseInfo?.name || course.name || courseId;
   const startsAt = new Date(event.startsAt);
-  const eventLabel = buildEventLabel({ courseId, title: event.title, course });
+  const eventLabel = buildEventLabel({ courseId, title: event.title, course })
+    + (event.metadata?.durationMinutes === 120 ? ' (aula de 2 horas)' : '');
   const date = formatDate(startsAt);
   const time = formatTime(startsAt);
 

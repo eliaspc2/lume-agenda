@@ -108,7 +108,7 @@ function renderWeeklyAgenda(agenda) {
       + '<h3>' + escapeHtml(formatDay(date)) + '</h3>'
       + (events.length
         ? '<div class="agenda-events">' + events.map((event) => '<div class="agenda-event">'
-          + '<time>' + escapeHtml(formatTime(event.startsAt)) + '</time>'
+          + '<time>' + escapeHtml(formatTime(event.startsAt) + (event.endsAt ? '–' + formatTime(event.endsAt) : '')) + '</time>'
           + '<strong>' + escapeHtml(event.label || event.title) + '</strong>'
           + '<span>' + escapeHtml((event.groupNames || []).join(', ')) + '</span>'
           + '</div>').join('') + '</div>'
