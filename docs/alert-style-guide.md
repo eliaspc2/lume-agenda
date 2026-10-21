@@ -55,3 +55,11 @@ Nao exigir link Meet em eventos `AS`.
 ```text
 EFA - Acabou o prazo de AS - UFCD 10795 - Segurança no desenvolvimento de software. Tem de estar tudo feito HOJE.
 ```
+
+## Formadores
+
+As aulas incluem `(com Nome)` junto da designacao da UC/UFCD quando o nome
+esta confirmado em `data/courses/course-units.json`, em
+`courses.<curso>.trainersByUnit.<codigo>`. A mesma fonte e usada na agenda web,
+resumos semanais e consultas. Nao atribuir formadores a eventos que nao sejam
+VC/CV nem inventar nomes em falta. Preservar textos e estados ja enviados.

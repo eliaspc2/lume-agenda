@@ -80,7 +80,9 @@ export function buildEventLabel({ courseId, title, course }) {
     .replace(/\s*[-–—]\s*$/u, '')
     .trim();
   const sessionPrefix = session ? `${session} - ` : '';
-  return `${sessionPrefix}${prefix} ${code} - ${designation}`;
+  const trainer = /^\s*(?:VC|CV)\d+\b/iu.test(title) ? course.trainersByUnit?.[code] : null;
+  const trainerLabel = trainer ? ` (com ${trainer})` : '';
+  return `${sessionPrefix}${prefix} ${code} - ${designation}${trainerLabel}`;
 }
 
 export function extractUnitCode(title) {

@@ -1,7 +1,26 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 
-import { buildStandardAlertText, shouldHaveDayAfterAlert } from '../src/calendar/alert-text.js';
+import { buildEventLabel, buildStandardAlertText, shouldHaveDayAfterAlert } from '../src/calendar/alert-text.js';
+
+test('class labels and alerts use only the trainer configured for their course and unit', () => {
+  const courseUnits = { courses: {
+    'CET-CIBER': { units: { '01484': 'Redes' }, trainersByUnit: { '01484': 'Simão Ribeiro' } },
+    'CET-DADOS': { units: { '01484': 'Outra matéria' }, trainersByUnit: { '01484': 'Outro formador' } },
+  } };
+  for (const [courseId, trainer] of [['CET-CIBER', 'Simão Ribeiro'], ['CET-DADOS', 'Outro formador']]) {
+    const course = courseUnits.courses[courseId];
+    assert.ok(buildEventLabel({ courseId, course, title: 'VC5 UC01484' }).includes(`(com ${trainer})`));
+    for (const rule of ['20:00 no dia anterior', '17:00 no proprio dia', '30 min antes', '24h depois']) {
+      const text = buildStandardAlertText({ courseId, courseUnits, alert: { rule },
+        event: { title: 'VC5 UC01484', startsAt: '2026-10-21T20:00:00Z' } });
+      assert.ok(text.includes(`(com ${trainer})`));
+    }
+    assert.ok(!buildEventLabel({ courseId, course, title: 'AS UC01484' }).includes('(com '));
+    assert.ok(!buildEventLabel({ courseId, course, title: 'Abertura do módulo UC01484' }).includes('(com '));
+    assert.equal(buildEventLabel({ courseId, course, title: 'VC0 UC99999' }), 'VC0 UC99999');
+  }
+});
 
 const courseUnits = {
   courses: {
