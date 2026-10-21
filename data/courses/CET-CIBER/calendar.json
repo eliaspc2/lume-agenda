@@ -4950,40 +4950,40 @@
       ]
     },
     {
-      "eventId": "evt-dddcced8ebafc7b2cf8ba917ebde4588",
+      "eventId": "evt-262743427cae7220f5f72f93a1492aaa",
       "groupJid": null,
       "courseId": "CET-CIBER",
       "targetGroupJids": [
         "120363407086801381@g.us"
       ],
-      "title": "VC0 UC00613",
+      "title": "VC0 UC01487",
       "startsAt": "2026-10-26T20:00:00.000Z",
-      "message": "CET Cibersegurança - VC0 - UC 00613 - Gerir políticas de segurança em 26/10/2026 às 20:00.",
+      "message": "CET Cibersegurança - VC0 - UC 01487 - Simular cenários de ciberdefesa (aula de 2 horas) em 26/10/2026 às *20:00*.",
       "status": "active",
-      "createdAt": "2026-10-07T17:00:35.869Z",
-      "updatedAt": "2026-10-07T17:00:35.869Z",
+      "createdAt": "2026-10-21T11:31:57.759Z",
+      "updatedAt": "2026-10-21T11:31:57.759Z",
       "metadata": {
-        "source": "Cronograma out a dez 2026 v3.pdf",
+        "source": "Cronograma out. a dez. 2026_v7.pdf",
         "originalGroupJid": "120363407086801381@g.us",
         "originalGroupLabel": "CET Cibersegurança",
         "weekId": "2026-W44",
         "kind": "generic",
         "durationMinutes": 120,
-        "notes": "Extraído do Cronograma out a dez 2026 v3.pdf"
+        "notes": "Extraído do Cronograma out. a dez. 2026_v7.pdf"
       },
       "alerts": [
         {
-          "alertId": "job-evt-dddcced8ebafc7b2cf8ba917ebde4588-cet-same-day-17h",
+          "alertId": "job-evt-262743427cae7220f5f72f93a1492aaa-cet-same-day-17h",
           "sendAt": "2026-10-26T17:00:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Hoje, 26/10/2026, há VC0 - UC 00613 - Gerir políticas de segurança (aula de 2 horas) às *20:00*.",
+          "text": "CET Cibersegurança - Hoje, 26/10/2026, há VC0 - UC 01487 - Simular cenários de ciberdefesa (aula de 2 horas) às *20:00*.",
           "rule": "17:00 no proprio dia",
           "metadata": {
-            "source": "Cronograma out a dez 2026 v3.pdf",
+            "source": "Cronograma out. a dez. 2026_v7.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -4992,17 +4992,17 @@
           }
         },
         {
-          "alertId": "job-evt-dddcced8ebafc7b2cf8ba917ebde4588-cet-30-min-before",
+          "alertId": "job-evt-262743427cae7220f5f72f93a1492aaa-cet-30-min-before",
           "sendAt": "2026-10-26T19:30:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Daqui a 30 min: VC0 - UC 00613 - Gerir políticas de segurança (aula de 2 horas) às *20:00*.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET Cibersegurança - Daqui a 30 min: VC0 - UC 01487 - Simular cenários de ciberdefesa (aula de 2 horas) às *20:00*.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
-            "source": "Cronograma out a dez 2026 v3.pdf",
+            "source": "Cronograma out. a dez. 2026_v7.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5486,40 +5486,40 @@
       ]
     },
     {
-      "eventId": "evt-b8c4a86f933f10a8ac09bac299adce5e",
+      "eventId": "evt-3178d3790c87ef4a3244b3642c18a87c",
       "groupJid": null,
       "courseId": "CET-CIBER",
       "targetGroupJids": [
         "120363407086801381@g.us"
       ],
-      "title": "VC1 UC00613",
+      "title": "VC1 UC01487",
       "startsAt": "2026-11-09T20:00:00.000Z",
-      "message": "CET Cibersegurança - VC1 - UC 00613 - Gerir políticas de segurança em 09/11/2026 às 20:00.",
+      "message": "CET Cibersegurança - VC1 - UC 01487 - Simular cenários de ciberdefesa (aula de 2 horas) em 09/11/2026 às *20:00*.",
       "status": "active",
-      "createdAt": "2026-10-07T17:00:35.869Z",
-      "updatedAt": "2026-10-07T17:00:35.869Z",
+      "createdAt": "2026-10-21T11:31:57.759Z",
+      "updatedAt": "2026-10-21T11:31:57.759Z",
       "metadata": {
-        "source": "Cronograma out a dez 2026 v3.pdf",
+        "source": "Cronograma out. a dez. 2026_v7.pdf",
         "originalGroupJid": "120363407086801381@g.us",
         "originalGroupLabel": "CET Cibersegurança",
         "weekId": "2026-W46",
         "kind": "generic",
         "durationMinutes": 120,
-        "notes": "Extraído do Cronograma out a dez 2026 v3.pdf"
+        "notes": "Extraído do Cronograma out. a dez. 2026_v7.pdf"
       },
       "alerts": [
         {
-          "alertId": "job-evt-b8c4a86f933f10a8ac09bac299adce5e-cet-same-day-17h",
+          "alertId": "job-evt-3178d3790c87ef4a3244b3642c18a87c-cet-same-day-17h",
           "sendAt": "2026-11-09T17:00:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Hoje, 09/11/2026, há VC1 - UC 00613 - Gerir políticas de segurança (aula de 2 horas) às *20:00*.",
+          "text": "CET Cibersegurança - Hoje, 09/11/2026, há VC1 - UC 01487 - Simular cenários de ciberdefesa (aula de 2 horas) às *20:00*.",
           "rule": "17:00 no proprio dia",
           "metadata": {
-            "source": "Cronograma out a dez 2026 v3.pdf",
+            "source": "Cronograma out. a dez. 2026_v7.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5528,17 +5528,17 @@
           }
         },
         {
-          "alertId": "job-evt-b8c4a86f933f10a8ac09bac299adce5e-cet-30-min-before",
+          "alertId": "job-evt-3178d3790c87ef4a3244b3642c18a87c-cet-30-min-before",
           "sendAt": "2026-11-09T19:30:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Daqui a 30 min: VC1 - UC 00613 - Gerir políticas de segurança (aula de 2 horas) às *20:00*.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET Cibersegurança - Daqui a 30 min: VC1 - UC 01487 - Simular cenários de ciberdefesa (aula de 2 horas) às *20:00*.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "30 min antes",
           "metadata": {
-            "source": "Cronograma out a dez 2026 v3.pdf",
+            "source": "Cronograma out. a dez. 2026_v7.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -5547,17 +5547,17 @@
           }
         },
         {
-          "alertId": "job-evt-b8c4a86f933f10a8ac09bac299adce5e-cet-24h-after",
+          "alertId": "job-evt-3178d3790c87ef4a3244b3642c18a87c-cet-24h-after",
           "sendAt": "2026-11-10T22:00:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC1 - UC 00613 - Gerir políticas de segurança (aula de 2 horas). O teste já deveria estar feito.",
+          "text": "CET Cibersegurança - Já passaram 24h do final da aula VC1 - UC 01487 - Simular cenários de ciberdefesa (aula de 2 horas). O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
-            "source": "Cronograma out a dez 2026 v3.pdf",
+            "source": "Cronograma out. a dez. 2026_v7.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,

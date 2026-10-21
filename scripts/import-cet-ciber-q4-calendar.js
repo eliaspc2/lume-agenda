@@ -6,8 +6,8 @@ import { resolvePaths } from '../src/config/paths.js';
 import { readJson, writeJson } from '../src/storage/json-store.js';
 
 const COURSE_ID = 'CET-CIBER';
-const SOURCE = 'Cronograma out a dez 2026_v6.pdf';
-const REPLACED_SOURCES = new Set(['Cronograma out a dez 2026.pdf', 'Cronograma out a de 2026_v2.pdf', 'Cronograma out a dez 2026 v3.pdf', 'Cronograma out a dez 2026_v4.pdf', 'Cronograma out. a de. 2026_v5.pdf', SOURCE]);
+const SOURCE = 'Cronograma out. a dez. 2026_v7.pdf';
+const REPLACED_SOURCES = new Set(['Cronograma out a dez 2026.pdf', 'Cronograma out a de 2026_v2.pdf', 'Cronograma out a dez 2026 v3.pdf', 'Cronograma out a dez 2026_v4.pdf', 'Cronograma out. a de. 2026_v5.pdf', 'Cronograma out a dez 2026_v6.pdf', SOURCE]);
 const GROUP_JID = '120363407086801381@g.us';
 const SCHEDULE = `
 2026-10-06 20:00 VC3 00616
@@ -19,14 +19,14 @@ const SCHEDULE = `
 2026-10-19 21:00 VC2 01480
 2026-10-21 20:00 VC5 01482
 2026-10-21 21:00 VC5 01484
-2026-10-26 20:00 VC0 00613 120
+2026-10-26 20:00 VC0 01487 120
 2026-10-27 21:00 VC3 01480
 2026-10-28 20:00 VC1 01483
 2026-10-28 21:00 VC6 01484
 2026-11-03 21:00 VC4 01480
 2026-11-04 21:00 VC2 01483
 2026-11-06 21:00 VC0 01486
-2026-11-09 20:00 VC1 00613 120
+2026-11-09 20:00 VC1 01487 120
 2026-11-13 21:00 VC3 01483
 2026-11-20 21:00 VC4 01483
 2026-11-19 20:00 VC5 01480
