@@ -256,7 +256,8 @@ async function createAdminUiFixture() {
       maxGroupEvents: 5,
       llm: { enabled: false },
       messageHistory: {
-        maxContextMessages: 50,
+        contextHours: 24,
+        minFallbackMessages: 50,
         maxStoredMessages: 1000,
       },
     },

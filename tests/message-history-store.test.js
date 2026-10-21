@@ -7,32 +7,32 @@ import { join } from 'node:path';
 import { MessageHistoryStore } from '../src/assistant/message-history-store.js';
 import { resolvePaths } from '../src/config/paths.js';
 
-test('message history includes older messages, both directions and only the requested chat', async () => {
+test('message history includes only the last 24 hours, both directions and the requested chat', async () => {
   const root = await mkdtemp(join(tmpdir(), 'lume-history-'));
   try {
     const store = new MessageHistoryStore({
       paths: resolvePaths(root),
-      settings: { maxContextMessages: 50 },
+      settings: { contextHours: 24, minFallbackMessages: 50 },
     });
     await store.record({ direction: 'inbound', chatJid: 'chat', text: 'antiga', timestamp: '2026-05-16T10:00:00.000Z' });
     await store.record({ direction: 'inbound', chatJid: 'chat', text: 'recente 1', timestamp: '2026-05-17T20:00:00.000Z' });
     await store.record({ direction: 'outbound', chatJid: 'chat', text: 'recente 2', timestamp: '2026-05-18T04:00:00.000Z' });
 
     await store.record({ direction: 'inbound', chatJid: 'other', text: 'outro grupo', timestamp: '2026-05-18T04:01:00.000Z' });
-    const context = await store.contextForChat('chat');
+    const context = await store.contextForChat('chat', new Date('2026-05-18T05:00:00Z'));
 
-    assert.match(context, /antiga/u);
+    assert.doesNotMatch(context, /antiga/u);
     assert.match(context, /recente 1/u);
     assert.match(context, /Lume: recente 2/u);
     assert.doesNotMatch(context, /outro grupo/u);
-    assert.equal(context.split('\n').length, 3);
+    assert.equal(context.split('\n').length, 2);
     assert.equal(await store.contextForChat('empty'), '');
   } finally {
     await rm(root, { recursive: true, force: true });
   }
 });
 
-test('message history defaults to the latest 50 messages in chronological order', async () => {
+test('message history falls back to 50 only when no messages exist in the last 24 hours', async () => {
   const root = await mkdtemp(join(tmpdir(), 'lume-history-fallback-'));
   try {
     const store = new MessageHistoryStore({
@@ -47,15 +47,19 @@ test('message history defaults to the latest 50 messages in chronological order'
       });
     }
 
-    const context = await store.contextForChat('chat');
+    const context = await store.contextForChat('chat', new Date('2026-05-18T05:00:00Z'));
 
     assert.doesNotMatch(context, /msg 1\b/u);
     assert.doesNotMatch(context, /msg 10\b/u);
     assert.match(context.split('\n')[0], /msg 11$/u);
     assert.match(context.split('\n').at(-1), /msg 60$/u);
     assert.equal(context.split('\n').length, 50);
-    store.maxContextMessages = 2;
-    assert.equal((await store.contextForChat('chat')).split('\n').length, 2);
+    const recent = await store.contextForChat('chat', new Date('2026-05-10T02:00:00Z'));
+    assert.equal(recent.split('\n').length, 60);
+    await store.record({ direction: 'outbound', chatJid: 'small', text: 'uma resposta', timestamp: '2026-05-01T00:00:00Z' });
+    await store.record({ direction: 'inbound', chatJid: 'other', text: 'outro grupo', timestamp: '2026-05-18T04:00:00Z' });
+    assert.equal((await store.contextForChat('small', new Date('2026-05-18T05:00:00Z'))).split('\n').length, 1);
+    assert.doesNotMatch(await store.contextForChat('chat', new Date('2026-05-18T05:00:00Z')), /outro grupo/u);
   } finally {
     await rm(root, { recursive: true, force: true });
   }

@@ -9,7 +9,8 @@ export class MessageHistoryStore {
   constructor({ paths, settings = {} }) {
     this.path = `${paths.runtimeRoot}/message-history.json`;
     this.maxStoredMessages = settings.maxStoredMessages ?? 1000;
-    this.maxContextMessages = settings.maxContextMessages ?? 50;
+    this.contextHours = settings.contextHours ?? 24;
+    this.minFallbackMessages = settings.minFallbackMessages ?? 50;
   }
 
   async record(input) {
@@ -31,12 +32,14 @@ export class MessageHistoryStore {
     });
   }
 
-  async contextForChat(chatJid) {
+  async contextForChat(chatJid, now = new Date()) {
     const history = await this.read();
     const messages = history.messages
       .filter((message) => message.chatJid === chatJid)
       .sort((left, right) => left.timestamp.localeCompare(right.timestamp));
-    const selected = messages.slice(-this.maxContextMessages);
+    const cutoff = now.getTime() - this.contextHours * 60 * 60 * 1000;
+    const recent = messages.filter((message) => Date.parse(message.timestamp) >= cutoff);
+    const selected = recent.length > 0 ? recent : messages.slice(-this.minFallbackMessages);
 
     return selected.map(formatMessageForPaste).join('\n');
   }

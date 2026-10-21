@@ -195,7 +195,7 @@ Quando `assistant.llm.enabled` estiver ativo:
 
 - admin recebe instruções e calendários necessários para gestão;
 - grupos recebem apenas prompt/configuração/histórico/calendário pertinentes ao próprio grupo/curso;
-- histórico é só daquele chat: últimas 50 mensagens, recebidas e enviadas, independentemente da idade (ou as disponíveis se houver menos);
+- histórico é só daquele chat: todas as mensagens das últimas 24h, recebidas e enviadas; apenas se não houver nenhuma nesse período, usar as últimas 50 (ou as disponíveis se houver menos);
 - a LLM deve correr em modo cego ao filesystem, salvo pedido explícito em contrário;
 - respostas vazias, meta-respostas estranhas ou agenda genérica incoerente devem fazer retry e depois fallback.
 
