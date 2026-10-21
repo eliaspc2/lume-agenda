@@ -4887,7 +4887,8 @@
         "weekId": "2026-W43",
         "kind": "generic",
         "durationMinutes": 60,
-        "notes": "Extraído do Cronograma out. a de. 2026_v5.pdf"
+        "notes": "Extraído do Cronograma out. a de. 2026_v5.pdf",
+        "meetUrl": "https://meet.google.com/gvu-tkmw-tez"
       },
       "alerts": [
         {
@@ -4917,7 +4918,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Daqui a 30 min: VC5 - UC 01484 - Detetar e analisar vulnerabilidades em redes (aula de 1 hora) às *21:00*.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET Cibersegurança - Daqui a 30 min: VC5 - UC 01484 - Detetar e analisar vulnerabilidades em redes (aula de 1 hora) às *21:00*.\nLink: https://meet.google.com/gvu-tkmw-tez",
           "rule": "30 min antes",
           "metadata": {
             "source": "Cronograma out. a de. 2026_v5.pdf",
