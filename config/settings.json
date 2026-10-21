@@ -48,8 +48,7 @@
       "sandbox": "read-only"
     },
     "messageHistory": {
-      "contextHours": 24,
-      "minFallbackMessages": 25,
+      "maxContextMessages": 50,
       "maxStoredMessages": 1000
     },
     "relationshipMemory": {
