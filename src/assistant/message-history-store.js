@@ -41,7 +41,14 @@ export class MessageHistoryStore {
     const recent = messages.filter((message) => Date.parse(message.timestamp) >= cutoff);
     const selected = recent.length > 0 ? recent : messages.slice(-this.minFallbackMessages);
 
-    return selected.map(formatMessageForPaste).join('\n');
+    if (selected.length === 0) return '';
+    return [
+      `Hoje é ${formatLisbonTimestamp(now)} (Europe/Lisbon).`,
+      recent.length > 0
+        ? 'Histórico das últimas 24 horas. Cada mensagem indica a sua data; hoje/amanhã/ontem em mensagens antigas referem-se a essa data, não à data atual.'
+        : 'Histórico antigo: não há mensagens nas últimas 24 horas. Cada mensagem indica a sua data; hoje/amanhã/ontem referem-se à data dessa mensagem, não à data atual.',
+      ...selected.map(formatMessageForPaste),
+    ].join('\n');
   }
 
   async read() {
@@ -51,5 +58,9 @@ export class MessageHistoryStore {
 
 function formatMessageForPaste(message) {
   const who = message.direction === 'outbound' ? 'Lume' : message.participantJid ?? message.chatJid;
-  return `[${message.timestamp}] ${who}: ${message.text}`;
+  return `[Mensagem de ${formatLisbonTimestamp(new Date(message.timestamp))} (Europe/Lisbon)] ${who}: ${message.text}`;
+}
+
+function formatLisbonTimestamp(date) {
+  return date.toLocaleString('pt-PT', { timeZone: 'Europe/Lisbon' });
 }

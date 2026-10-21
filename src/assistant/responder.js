@@ -457,7 +457,7 @@ export class AssistantResponder {
       }
     }
 
-    const pasteContext = await this.messageHistoryStore?.contextForChat(message.chatJid);
+    const pasteContext = await this.messageHistoryStore?.contextForChat(message.chatJid, this.nowProvider());
     contextLines.push('Paste do contexto recente do chat:');
     contextLines.push(pasteContext?.trim() ? pasteContext : '(sem historico local ainda)');
 
