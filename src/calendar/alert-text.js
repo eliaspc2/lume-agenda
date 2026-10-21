@@ -50,7 +50,7 @@ export function buildClassDurationLabel(event) {
     ?? (/^\s*(?:VC|CV)\d+\b/iu.test(event.title) ? 60 : null);
   if (!Number.isFinite(minutes) || minutes <= 0) return '';
   const hours = minutes / 60;
-  return ` (aula de ${hours} ${hours === 1 ? 'hora' : 'horas'})`;
+  return ` · aula de ${hours} ${hours === 1 ? 'hora' : 'horas'}`;
 }
 
 export function shouldKeepAlertForEvent(event, alert) {
@@ -81,7 +81,7 @@ export function buildEventLabel({ courseId, title, course }) {
     .trim();
   const sessionPrefix = session ? `${session} - ` : '';
   const trainer = /^\s*(?:VC|CV)\d+\b/iu.test(title) ? course.trainersByUnit?.[code] : null;
-  const trainerLabel = trainer ? ` (com ${trainer})` : '';
+  const trainerLabel = trainer ? ` com ${trainer}` : '';
   return `${sessionPrefix}${prefix} ${code} - ${designation}${trainerLabel}`;
 }
 

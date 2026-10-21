@@ -10,14 +10,15 @@ test('class labels and alerts use only the trainer configured for their course a
   } };
   for (const [courseId, trainer] of [['CET-CIBER', 'Simão Ribeiro'], ['CET-DADOS', 'Outro formador']]) {
     const course = courseUnits.courses[courseId];
-    assert.ok(buildEventLabel({ courseId, course, title: 'VC5 UC01484' }).includes(`(com ${trainer})`));
+    assert.ok(buildEventLabel({ courseId, course, title: 'VC5 UC01484' }).includes(`com ${trainer}`));
     for (const rule of ['20:00 no dia anterior', '17:00 no proprio dia', '30 min antes', '24h depois']) {
       const text = buildStandardAlertText({ courseId, courseUnits, alert: { rule },
         event: { title: 'VC5 UC01484', startsAt: '2026-10-21T20:00:00Z' } });
-      assert.ok(text.includes(`(com ${trainer})`));
+      assert.ok(text.includes(`com ${trainer}`));
+      assert.ok(!/[()]/u.test(text));
     }
-    assert.ok(!buildEventLabel({ courseId, course, title: 'AS UC01484' }).includes('(com '));
-    assert.ok(!buildEventLabel({ courseId, course, title: 'Abertura do módulo UC01484' }).includes('(com '));
+    assert.ok(!buildEventLabel({ courseId, course, title: 'AS UC01484' }).includes('com '));
+    assert.ok(!buildEventLabel({ courseId, course, title: 'Abertura do módulo UC01484' }).includes('com '));
     assert.equal(buildEventLabel({ courseId, course, title: 'VC0 UC99999' }), 'VC0 UC99999');
   }
 });
@@ -62,7 +63,7 @@ test('standard EFA alerts include unit designation and Meet link for 30 min aler
       alert: { rule: '20:00 no dia anterior' },
       courseUnits,
     }),
-    'EFA - Amanhã, 22/05/2026, há VC2 - UFCD 10795 - Segurança no desenvolvimento de software (aula de 1 hora) às *11:00*.',
+    'EFA - Amanhã, 22/05/2026, há VC2 - UFCD 10795 - Segurança no desenvolvimento de software · aula de 1 hora às *11:00*.',
   );
   assert.equal(
     buildStandardAlertText({
@@ -71,7 +72,7 @@ test('standard EFA alerts include unit designation and Meet link for 30 min aler
       alert: { rule: '30 min antes' },
       courseUnits,
     }),
-    'EFA - Daqui a 30 min: VC2 - UFCD 10795 - Segurança no desenvolvimento de software (aula de 1 hora) às *11:00*.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1',
+    'EFA - Daqui a 30 min: VC2 - UFCD 10795 - Segurança no desenvolvimento de software · aula de 1 hora às *11:00*.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1',
   );
   assert.equal(
     buildStandardAlertText({
@@ -80,7 +81,7 @@ test('standard EFA alerts include unit designation and Meet link for 30 min aler
       alert: { rule: '24h depois' },
       courseUnits,
     }),
-    'EFA - Já passaram 24h do final da aula VC2 - UFCD 10795 - Segurança no desenvolvimento de software (aula de 1 hora). O teste já deveria estar feito.',
+    'EFA - Já passaram 24h do final da aula VC2 - UFCD 10795 - Segurança no desenvolvimento de software · aula de 1 hora. O teste já deveria estar feito.',
   );
 });
 
@@ -96,7 +97,7 @@ test('standard alerts use the configured course name when provided', () => {
       alert: { rule: '30 min antes' },
       courseUnits,
     }),
-    'EFA Programador/a de Informática - Daqui a 30 min: VC2 - UFCD 10795 - Segurança no desenvolvimento de software (aula de 1 hora) às *11:00*.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1',
+    'EFA Programador/a de Informática - Daqui a 30 min: VC2 - UFCD 10795 - Segurança no desenvolvimento de software · aula de 1 hora às *11:00*.\nLink: https://meet.google.com/zww-omaj-ihr?pli=1',
   );
 });
 
@@ -113,7 +114,7 @@ test('standard CET alerts preserve leading zero UC codes', () => {
       alert: { rule: '30 min antes' },
       courseUnits,
     }),
-    'CET - Daqui a 30 min: VC0 - UC 00602 - Modelar bases de dados relacionais (aula de 1 hora) às *21:00*.\nLink: https://meet.google.com/aep-ejqq-rbz',
+    'CET - Daqui a 30 min: VC0 - UC 00602 - Modelar bases de dados relacionais · aula de 1 hora às *21:00*.\nLink: https://meet.google.com/aep-ejqq-rbz',
   );
 });
 
@@ -152,7 +153,7 @@ test('event-specific Meet link overrides the course link', () => {
       alert: { rule: '30 min antes' },
       courseUnits,
     }),
-    'CET - Daqui a 30 min: VC0 - UC 00602 - Modelar bases de dados relacionais (aula de 1 hora) às *21:00*.\nLink: https://meet.google.com/rkp-rhfs-kcq',
+    'CET - Daqui a 30 min: VC0 - UC 00602 - Modelar bases de dados relacionais · aula de 1 hora às *21:00*.\nLink: https://meet.google.com/rkp-rhfs-kcq',
   );
 });
 
@@ -202,6 +203,6 @@ test('standard CET alerts avoid duplicating existing long titles', () => {
       alert: { rule: '17:00 no proprio dia' },
       courseUnits: units,
     }),
-    'CET - Hoje, 30/04/2026, há CV4 - UC 00631 - Planear e instalar a infraestrutura de redes locais (aula de 1 hora) às *21:00*.',
+    'CET - Hoje, 30/04/2026, há CV4 - UC 00631 - Planear e instalar a infraestrutura de redes locais · aula de 1 hora às *21:00*.',
   );
 });

@@ -58,8 +58,9 @@ EFA - Acabou o prazo de AS - UFCD 10795 - Segurança no desenvolvimento de softw
 
 ## Formadores
 
-As aulas incluem `(com Nome)` junto da designacao da UC/UFCD quando o nome
+As aulas incluem `com Nome`, sem parenteses, junto da designacao da UC/UFCD quando o nome
 esta confirmado em `data/courses/course-units.json`, em
 `courses.<curso>.trainersByUnit.<codigo>`. A mesma fonte e usada na agenda web,
 resumos semanais e consultas. Nao atribuir formadores a eventos que nao sejam
 VC/CV nem inventar nomes em falta. Preservar textos e estados ja enviados.
+Separar a duracao com ` · aula de 1 hora` ou ` · aula de 2 horas`, sem parenteses.

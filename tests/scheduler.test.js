@@ -491,7 +491,7 @@ test('weekly agenda sends a human friendly next-week summary once per group with
     assert.match(cetMessage.text, /^Boa noite, CET Cibersegurança\./u);
     assert.match(cetMessage.text, /Agenda da próxima semana \(29\/06 a 05\/07\): 2 eventos\./u);
     assert.match(cetMessage.text, /Atenção: segunda-feira, 29\/06 tem 2 eventos\./u);
-    assert.match(cetMessage.text, /segunda-feira, 29\/06:\n- \*20:00\* - VC1 - UC 00634 - Instalar, configurar e manter SO de cliente \(aula de 1 hora\)\n- \*21:00\* - VC2 - UC 00606 - Desenvolver programas em linguagem estruturada \(aula de 1 hora\)/u);
+    assert.match(cetMessage.text, /segunda-feira, 29\/06:\n- \*20:00\* - VC1 - UC 00634 - Instalar, configurar e manter SO de cliente · aula de 1 hora\n- \*21:00\* - VC2 - UC 00606 - Desenvolver programas em linguagem estruturada · aula de 1 hora/u);
     assert.doesNotMatch(cetMessage.text, /Fora da semana seguinte/u);
 
     assert.equal(gateway.sent.some((message) => message.chatJid === '120363familia@g.us'), false);
