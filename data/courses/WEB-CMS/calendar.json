@@ -134,23 +134,7 @@
         "deadlineTimeIsConvention": true,
         "weekId": "2026-W50"
       },
-      "alerts": [
-        {
-          "alertId": "job-evt-11df7310ba074e6af8be5e239f75894d-deadline-16h",
-          "sendAt": "2026-12-08T16:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "rule": "prazo no proprio dia",
-          "metadata": {
-            "useCustomText": true,
-            "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf"
-          },
-          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 1 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
-        }
-      ]
+      "alerts": []
     },
     {
       "eventId": "evt-42a77dd2f3ce0dfd85cf3c6b84c87f15",
@@ -235,23 +219,7 @@
         "deadlineTimeIsConvention": true,
         "weekId": "2026-W51"
       },
-      "alerts": [
-        {
-          "alertId": "job-evt-c41f2ba47ac7ef3a8d20792f910944df-deadline-16h",
-          "sendAt": "2026-12-17T16:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "rule": "prazo no proprio dia",
-          "metadata": {
-            "useCustomText": true,
-            "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf"
-          },
-          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 2 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
-        }
-      ]
+      "alerts": []
     },
     {
       "eventId": "evt-92aa569b406f8ed16b1db640efeb3903",
@@ -336,23 +304,7 @@
         "deadlineTimeIsConvention": true,
         "weekId": "2026-W52"
       },
-      "alerts": [
-        {
-          "alertId": "job-evt-535e77260aa74d29edb4abf038b69987-deadline-16h",
-          "sendAt": "2026-12-23T16:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "rule": "prazo no proprio dia",
-          "metadata": {
-            "useCustomText": true,
-            "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf"
-          },
-          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 3 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
-        }
-      ]
+      "alerts": []
     },
     {
       "eventId": "evt-cb1552a0ae58b02fa250d51136129cdd",
@@ -437,23 +389,7 @@
         "deadlineTimeIsConvention": true,
         "weekId": "2026-W53"
       },
-      "alerts": [
-        {
-          "alertId": "job-evt-c5eb9eecb7ad6d81b4d98d6e8e61ccd0-deadline-16h",
-          "sendAt": "2026-12-30T16:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "rule": "prazo no proprio dia",
-          "metadata": {
-            "useCustomText": true,
-            "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf"
-          },
-          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 4 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
-        }
-      ]
+      "alerts": []
     },
     {
       "eventId": "evt-759e4582d2416d72a79b3c2dfa4b1fe3",
@@ -538,23 +474,7 @@
         "deadlineTimeIsConvention": true,
         "weekId": "2027-W01"
       },
-      "alerts": [
-        {
-          "alertId": "job-evt-5ef1fdd0182f07306351cd8c6d8e64a0-deadline-16h",
-          "sendAt": "2027-01-07T16:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "rule": "prazo no proprio dia",
-          "metadata": {
-            "useCustomText": true,
-            "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf"
-          },
-          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 5 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
-        }
-      ]
+      "alerts": []
     },
     {
       "eventId": "evt-600a9572e7488fc40cde270879dd52aa",
@@ -689,23 +609,7 @@
         "deadlineTimeIsConvention": true,
         "weekId": "2027-W03"
       },
-      "alerts": [
-        {
-          "alertId": "job-evt-ef9090107a5d000420c050697d7a609d-deadline-16h",
-          "sendAt": "2027-01-20T16:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "rule": "prazo no proprio dia",
-          "metadata": {
-            "useCustomText": true,
-            "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf"
-          },
-          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 6 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
-        }
-      ]
+      "alerts": []
     },
     {
       "eventId": "evt-8b5f358c632b139663a5d9b0e30f9907",
@@ -790,23 +694,7 @@
         "deadlineTimeIsConvention": true,
         "weekId": "2027-W04"
       },
-      "alerts": [
-        {
-          "alertId": "job-evt-edb58af80eab7523ce6dc107cec8ce90-deadline-16h",
-          "sendAt": "2027-01-27T16:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "rule": "prazo no proprio dia",
-          "metadata": {
-            "useCustomText": true,
-            "source": "Cronograma UC00627 - Instalar e configurar servidores Web .xlsx - Sheet1.pdf"
-          },
-          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 1 - UC 00627 - Instalar e configurar servidores Web. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
-        }
-      ]
+      "alerts": []
     },
     {
       "eventId": "evt-6b40663f1d770fdc460dec57dfe3d881",
@@ -928,23 +816,7 @@
         "deadlineTimeIsConvention": true,
         "weekId": "2027-W05"
       },
-      "alerts": [
-        {
-          "alertId": "job-evt-84a8c95285e6839bb914eba71b4383ee-deadline-16h",
-          "sendAt": "2027-02-06T16:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "rule": "prazo no proprio dia",
-          "metadata": {
-            "useCustomText": true,
-            "source": "Cronograma UC00627 - Instalar e configurar servidores Web .xlsx - Sheet1.pdf"
-          },
-          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 2 - UC 00627 - Instalar e configurar servidores Web. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
-        }
-      ]
+      "alerts": []
     },
     {
       "eventId": "evt-445df81849e64e9db9b5ab4fc9c69d7c",
@@ -1079,23 +951,7 @@
         "deadlineTimeIsConvention": true,
         "weekId": "2027-W07"
       },
-      "alerts": [
-        {
-          "alertId": "job-evt-a83e349ae3324894a773cd40a91ce604-deadline-16h",
-          "sendAt": "2027-02-16T16:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "rule": "prazo no proprio dia",
-          "metadata": {
-            "useCustomText": true,
-            "source": "Cronograma UC00627 - Instalar e configurar servidores Web .xlsx - Sheet1.pdf"
-          },
-          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 3 - UC 00627 - Instalar e configurar servidores Web. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
-        }
-      ]
+      "alerts": []
     },
     {
       "eventId": "evt-66f8b5284869a18589dd2491729ec409",
@@ -1217,23 +1073,7 @@
         "deadlineTimeIsConvention": true,
         "weekId": "2027-W08"
       },
-      "alerts": [
-        {
-          "alertId": "job-evt-5d4e5e56e73603cc3df9712024d5273e-deadline-16h",
-          "sendAt": "2027-02-24T16:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "rule": "prazo no proprio dia",
-          "metadata": {
-            "useCustomText": true,
-            "source": "Cronograma UC02833 - Conceber aplicações para a web na vertente frontend.xlsx - 2833.pdf"
-          },
-          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 1 - UC 02833 - Conceber aplicações para a web na vertente frontend. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
-        }
-      ]
+      "alerts": []
     },
     {
       "eventId": "evt-67a1a26fdf8b58729c7b8902642319ce",
@@ -1318,23 +1158,7 @@
         "deadlineTimeIsConvention": true,
         "weekId": "2027-W09"
       },
-      "alerts": [
-        {
-          "alertId": "job-evt-41e6c8a7c5b8334fb4b20c40288e7704-deadline-16h",
-          "sendAt": "2027-03-03T16:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "rule": "prazo no proprio dia",
-          "metadata": {
-            "useCustomText": true,
-            "source": "Cronograma UC02833 - Conceber aplicações para a web na vertente frontend.xlsx - 2833.pdf"
-          },
-          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 2 - UC 02833 - Conceber aplicações para a web na vertente frontend. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
-        }
-      ]
+      "alerts": []
     },
     {
       "eventId": "evt-2e83e4f4e3f88bff68b1a9bd7aa33c12",
@@ -1419,23 +1243,7 @@
         "deadlineTimeIsConvention": true,
         "weekId": "2027-W10"
       },
-      "alerts": [
-        {
-          "alertId": "job-evt-1eb984a5610b96b4e5491571f1f3d49d-deadline-16h",
-          "sendAt": "2027-03-10T16:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "rule": "prazo no proprio dia",
-          "metadata": {
-            "useCustomText": true,
-            "source": "Cronograma UC02833 - Conceber aplicações para a web na vertente frontend.xlsx - 2833.pdf"
-          },
-          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 3 - UC 02833 - Conceber aplicações para a web na vertente frontend. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
-        }
-      ]
+      "alerts": []
     },
     {
       "eventId": "evt-9503625c774890573ead6dc708cee4be",
@@ -1570,23 +1378,7 @@
         "deadlineTimeIsConvention": true,
         "weekId": "2027-W12"
       },
-      "alerts": [
-        {
-          "alertId": "job-evt-be9def98cf3365a06e06d43e0489dd6a-deadline-16h",
-          "sendAt": "2027-03-24T16:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "rule": "prazo no proprio dia",
-          "metadata": {
-            "useCustomText": true,
-            "source": "Cronograma UC02833 - Conceber aplicações para a web na vertente frontend.xlsx - 2833.pdf"
-          },
-          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 4 - UC 02833 - Conceber aplicações para a web na vertente frontend. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
-        }
-      ]
+      "alerts": []
     },
     {
       "eventId": "evt-bf464a4bbb84ee51595c7d29d8143dd6",
@@ -1671,23 +1463,7 @@
         "deadlineTimeIsConvention": true,
         "weekId": "2027-W14"
       },
-      "alerts": [
-        {
-          "alertId": "job-evt-6edc83f8adafc04291addab1bf1db152-deadline-16h",
-          "sendAt": "2027-04-07T15:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "rule": "prazo no proprio dia",
-          "metadata": {
-            "useCustomText": true,
-            "source": "Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf"
-          },
-          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 1 - UC 02834 - Desenvolver programação para a web. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
-        }
-      ]
+      "alerts": []
     },
     {
       "eventId": "evt-aa33d3aafcea476a1da14c26d1ecd791",
@@ -1772,23 +1548,7 @@
         "deadlineTimeIsConvention": true,
         "weekId": "2027-W15"
       },
-      "alerts": [
-        {
-          "alertId": "job-evt-1b9ffef3194ee05839d282c52184691b-deadline-16h",
-          "sendAt": "2027-04-14T15:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "rule": "prazo no proprio dia",
-          "metadata": {
-            "useCustomText": true,
-            "source": "Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf"
-          },
-          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 2 - UC 02834 - Desenvolver programação para a web. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
-        }
-      ]
+      "alerts": []
     },
     {
       "eventId": "evt-1867c358edc44e84401528defa0e3fb4",
@@ -1873,23 +1633,7 @@
         "deadlineTimeIsConvention": true,
         "weekId": "2027-W16"
       },
-      "alerts": [
-        {
-          "alertId": "job-evt-de68a3363326b80b6ae6ce3475ec497e-deadline-16h",
-          "sendAt": "2027-04-21T15:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "rule": "prazo no proprio dia",
-          "metadata": {
-            "useCustomText": true,
-            "source": "Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf"
-          },
-          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 3 - UC 02834 - Desenvolver programação para a web. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
-        }
-      ]
+      "alerts": []
     },
     {
       "eventId": "evt-948a880c59877ec4535ae8c23b995b15",
@@ -1974,23 +1718,7 @@
         "deadlineTimeIsConvention": true,
         "weekId": "2027-W17"
       },
-      "alerts": [
-        {
-          "alertId": "job-evt-56b2d93ed4aa3816427f5ca7bf8de510-deadline-16h",
-          "sendAt": "2027-04-28T15:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "rule": "prazo no proprio dia",
-          "metadata": {
-            "useCustomText": true,
-            "source": "Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf"
-          },
-          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 4 - UC 02834 - Desenvolver programação para a web. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
-        }
-      ]
+      "alerts": []
     },
     {
       "eventId": "evt-c058767a6b2c1fe64283601350b5612a",
@@ -2075,23 +1803,7 @@
         "deadlineTimeIsConvention": true,
         "weekId": "2027-W18"
       },
-      "alerts": [
-        {
-          "alertId": "job-evt-4c71fbe18dc4ce1ea67105993fc84fee-deadline-16h",
-          "sendAt": "2027-05-05T15:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "rule": "prazo no proprio dia",
-          "metadata": {
-            "useCustomText": true,
-            "source": "Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf"
-          },
-          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 5 - UC 02834 - Desenvolver programação para a web. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
-        }
-      ]
+      "alerts": []
     }
   ]
 }

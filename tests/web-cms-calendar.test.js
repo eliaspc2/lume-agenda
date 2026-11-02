@@ -21,6 +21,9 @@ test('WEB-CMS imports 22 VCs and 20 deadlines, handles DST and preserves deliver
     const classes = calendar.events.filter((e) => e.metadata.kind === 'class');
     assert.equal(classes.length, 22);
     assert.equal(calendar.events.filter((e) => e.metadata.kind === 'deadline').length, 20);
+    const assessments = calendar.events.filter((e) => /^AS\b/u.test(e.title));
+    assert.equal(assessments.length, 18);
+    assert.ok(assessments.every((e) => e.alerts.length === 0));
     assert.equal(classes.find((e) => e.title === 'VC1 UC02834').startsAt, '2027-04-06T19:00:00.000Z');
     assert.equal(classes.find((e) => e.title === 'VC0 UC02834').startsAt, '2027-03-24T20:00:00.000Z');
     for (const event of classes) {

@@ -66,7 +66,9 @@ function makeEvent(unit, title, date, time, isClass) {
   const startsAt = lisbonDate(date, time).toISOString();
   const eventId = `evt-${createHash('sha256').update(`${COURSE}:${title}:${startsAt}`).digest('hex').slice(0, 32)}`;
   if (existing.has(eventId)) {
-    imported.push(existing.get(eventId));
+    const stored = existing.get(eventId);
+    if (/^AS\b/u.test(title)) stored.alerts = stored.alerts.filter((alert) => alert.status !== 'pending');
+    imported.push(stored);
     return;
   }
   const event = {
@@ -91,7 +93,7 @@ function makeEvent(unit, title, date, time, isClass) {
   } else {
     const label = buildEventLabel({ courseId: COURSE, title, course: courseUnits.courses[COURSE] });
     event.message = `${courseInfo.name} - Hoje é o último dia para ${label}. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata.`;
-    alert('deadline-16h', lisbonDate(date, '16:00'), 'prazo no proprio dia', event.message);
+    if (!/^AS\b/u.test(title)) alert('deadline-16h', lisbonDate(date, '16:00'), 'prazo no proprio dia', event.message);
   }
   imported.push(event);
 }
