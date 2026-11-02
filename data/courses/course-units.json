@@ -1,6 +1,22 @@
 {
   "schemaVersion": 1,
   "courses": {
+    "WEB-CMS": {
+      "meetUrl": null,
+      "unitLabel": "UC",
+      "units": {
+        "02832": "Planear, instalar e configurar um sistema de gestão de conteúdos",
+        "00627": "Instalar e configurar servidores Web",
+        "02833": "Conceber aplicações para a web na vertente frontend",
+        "02834": "Desenvolver programação para a web"
+      },
+      "trainersByUnit": {
+        "02832": "João Silva",
+        "00627": "Nuno Henriques",
+        "02833": "Carlos Sampaio",
+        "02834": "Carlos Sampaio"
+      }
+    },
     "EFA": {
       "meetUrl": "https://meet.google.com/zww-omaj-ihr?pli=1",
       "unitLabel": "UFCD",

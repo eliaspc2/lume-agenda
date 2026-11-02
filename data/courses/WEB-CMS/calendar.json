@@ -1,0 +1,2097 @@
+{
+  "schemaVersion": 1,
+  "events": [
+    {
+      "eventId": "evt-6e5810560c6a63f63eb81fb2500b64f5",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "VC0 UC02832",
+      "startsAt": "2026-11-30T20:00:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - VC0 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos com João Silva · aula de 1 hora em 30/11/2026 às *20:00*.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf",
+        "kind": "class",
+        "durationMinutes": 60,
+        "weekId": "2026-W49"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-6e5810560c6a63f63eb81fb2500b64f5-same-day-16h",
+          "sendAt": "2026-11-30T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "16:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje, 30/11/2026, há VC0 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos com João Silva · aula de 1 hora às *20:00*."
+        },
+        {
+          "alertId": "job-evt-6e5810560c6a63f63eb81fb2500b64f5-30-min-before",
+          "sendAt": "2026-11-30T19:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Daqui a 30 min: VC0 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos com João Silva · aula de 1 hora às *20:00*."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-6766fb528e50fa191a722af461af9230",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "VC1 UC02832",
+      "startsAt": "2026-12-07T19:00:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - VC1 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos com João Silva · aula de 1 hora em 07/12/2026 às *19:00*.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf",
+        "kind": "class",
+        "durationMinutes": 60,
+        "weekId": "2026-W50"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-6766fb528e50fa191a722af461af9230-same-day-16h",
+          "sendAt": "2026-12-07T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "16:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje, 07/12/2026, há VC1 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos com João Silva · aula de 1 hora às *19:00*."
+        },
+        {
+          "alertId": "job-evt-6766fb528e50fa191a722af461af9230-30-min-before",
+          "sendAt": "2026-12-07T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Daqui a 30 min: VC1 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos com João Silva · aula de 1 hora às *19:00*."
+        },
+        {
+          "alertId": "job-evt-6766fb528e50fa191a722af461af9230-24h-after",
+          "sendAt": "2026-12-08T20:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Já passaram 24h do final da aula VC1 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos com João Silva · aula de 1 hora. O teste já deveria estar feito."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-11df7310ba074e6af8be5e239f75894d",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "AS 1 - UC02832",
+      "startsAt": "2026-12-08T23:59:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 1 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf",
+        "kind": "deadline",
+        "deadlineTimeIsConvention": true,
+        "weekId": "2026-W50"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-11df7310ba074e6af8be5e239f75894d-deadline-16h",
+          "sendAt": "2026-12-08T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "prazo no proprio dia",
+          "metadata": {
+            "useCustomText": true,
+            "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 1 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-42a77dd2f3ce0dfd85cf3c6b84c87f15",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "VC2 UC02832",
+      "startsAt": "2026-12-16T21:00:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - VC2 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos com João Silva · aula de 1 hora em 16/12/2026 às *21:00*.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf",
+        "kind": "class",
+        "durationMinutes": 60,
+        "weekId": "2026-W51"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-42a77dd2f3ce0dfd85cf3c6b84c87f15-same-day-16h",
+          "sendAt": "2026-12-16T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "16:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje, 16/12/2026, há VC2 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos com João Silva · aula de 1 hora às *21:00*."
+        },
+        {
+          "alertId": "job-evt-42a77dd2f3ce0dfd85cf3c6b84c87f15-30-min-before",
+          "sendAt": "2026-12-16T20:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Daqui a 30 min: VC2 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos com João Silva · aula de 1 hora às *21:00*."
+        },
+        {
+          "alertId": "job-evt-42a77dd2f3ce0dfd85cf3c6b84c87f15-24h-after",
+          "sendAt": "2026-12-17T22:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Já passaram 24h do final da aula VC2 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos com João Silva · aula de 1 hora. O teste já deveria estar feito."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-c41f2ba47ac7ef3a8d20792f910944df",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "AS 2 - UC02832",
+      "startsAt": "2026-12-17T23:59:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 2 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf",
+        "kind": "deadline",
+        "deadlineTimeIsConvention": true,
+        "weekId": "2026-W51"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-c41f2ba47ac7ef3a8d20792f910944df-deadline-16h",
+          "sendAt": "2026-12-17T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "prazo no proprio dia",
+          "metadata": {
+            "useCustomText": true,
+            "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 2 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-92aa569b406f8ed16b1db640efeb3903",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "VC3 UC02832",
+      "startsAt": "2026-12-22T18:00:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - VC3 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos com João Silva · aula de 1 hora em 22/12/2026 às *18:00*.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf",
+        "kind": "class",
+        "durationMinutes": 60,
+        "weekId": "2026-W52"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-92aa569b406f8ed16b1db640efeb3903-same-day-16h",
+          "sendAt": "2026-12-22T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "16:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje, 22/12/2026, há VC3 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos com João Silva · aula de 1 hora às *18:00*."
+        },
+        {
+          "alertId": "job-evt-92aa569b406f8ed16b1db640efeb3903-30-min-before",
+          "sendAt": "2026-12-22T17:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Daqui a 30 min: VC3 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos com João Silva · aula de 1 hora às *18:00*."
+        },
+        {
+          "alertId": "job-evt-92aa569b406f8ed16b1db640efeb3903-24h-after",
+          "sendAt": "2026-12-23T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Já passaram 24h do final da aula VC3 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos com João Silva · aula de 1 hora. O teste já deveria estar feito."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-535e77260aa74d29edb4abf038b69987",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "AS 3 - UC02832",
+      "startsAt": "2026-12-23T23:59:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 3 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf",
+        "kind": "deadline",
+        "deadlineTimeIsConvention": true,
+        "weekId": "2026-W52"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-535e77260aa74d29edb4abf038b69987-deadline-16h",
+          "sendAt": "2026-12-23T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "prazo no proprio dia",
+          "metadata": {
+            "useCustomText": true,
+            "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 3 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-cb1552a0ae58b02fa250d51136129cdd",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "VC4 UC02832",
+      "startsAt": "2026-12-29T18:00:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - VC4 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos com João Silva · aula de 1 hora em 29/12/2026 às *18:00*.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf",
+        "kind": "class",
+        "durationMinutes": 60,
+        "weekId": "2026-W53"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-cb1552a0ae58b02fa250d51136129cdd-same-day-16h",
+          "sendAt": "2026-12-29T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "16:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje, 29/12/2026, há VC4 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos com João Silva · aula de 1 hora às *18:00*."
+        },
+        {
+          "alertId": "job-evt-cb1552a0ae58b02fa250d51136129cdd-30-min-before",
+          "sendAt": "2026-12-29T17:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Daqui a 30 min: VC4 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos com João Silva · aula de 1 hora às *18:00*."
+        },
+        {
+          "alertId": "job-evt-cb1552a0ae58b02fa250d51136129cdd-24h-after",
+          "sendAt": "2026-12-30T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Já passaram 24h do final da aula VC4 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos com João Silva · aula de 1 hora. O teste já deveria estar feito."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-c5eb9eecb7ad6d81b4d98d6e8e61ccd0",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "AS 4 - UC02832",
+      "startsAt": "2026-12-30T23:59:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 4 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf",
+        "kind": "deadline",
+        "deadlineTimeIsConvention": true,
+        "weekId": "2026-W53"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-c5eb9eecb7ad6d81b4d98d6e8e61ccd0-deadline-16h",
+          "sendAt": "2026-12-30T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "prazo no proprio dia",
+          "metadata": {
+            "useCustomText": true,
+            "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 4 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-759e4582d2416d72a79b3c2dfa4b1fe3",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "VC5 UC02832",
+      "startsAt": "2027-01-06T21:00:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - VC5 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos com João Silva · aula de 1 hora em 06/01/2027 às *21:00*.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf",
+        "kind": "class",
+        "durationMinutes": 60,
+        "weekId": "2027-W01"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-759e4582d2416d72a79b3c2dfa4b1fe3-same-day-16h",
+          "sendAt": "2027-01-06T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "16:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje, 06/01/2027, há VC5 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos com João Silva · aula de 1 hora às *21:00*."
+        },
+        {
+          "alertId": "job-evt-759e4582d2416d72a79b3c2dfa4b1fe3-30-min-before",
+          "sendAt": "2027-01-06T20:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Daqui a 30 min: VC5 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos com João Silva · aula de 1 hora às *21:00*."
+        },
+        {
+          "alertId": "job-evt-759e4582d2416d72a79b3c2dfa4b1fe3-24h-after",
+          "sendAt": "2027-01-07T22:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Já passaram 24h do final da aula VC5 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos com João Silva · aula de 1 hora. O teste já deveria estar feito."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-5ef1fdd0182f07306351cd8c6d8e64a0",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "AS 5 - UC02832",
+      "startsAt": "2027-01-07T23:59:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 5 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf",
+        "kind": "deadline",
+        "deadlineTimeIsConvention": true,
+        "weekId": "2027-W01"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-5ef1fdd0182f07306351cd8c6d8e64a0-deadline-16h",
+          "sendAt": "2027-01-07T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "prazo no proprio dia",
+          "metadata": {
+            "useCustomText": true,
+            "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 5 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-600a9572e7488fc40cde270879dd52aa",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "VC0 UC00627",
+      "startsAt": "2027-01-18T19:00:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - VC0 - UC 00627 - Instalar e configurar servidores Web com Nuno Henriques · aula de 1 hora em 18/01/2027 às *19:00*.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC00627 - Instalar e configurar servidores Web .xlsx - Sheet1.pdf",
+        "kind": "class",
+        "durationMinutes": 60,
+        "weekId": "2027-W03"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-600a9572e7488fc40cde270879dd52aa-same-day-16h",
+          "sendAt": "2027-01-18T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "16:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma UC00627 - Instalar e configurar servidores Web .xlsx - Sheet1.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje, 18/01/2027, há VC0 - UC 00627 - Instalar e configurar servidores Web com Nuno Henriques · aula de 1 hora às *19:00*."
+        },
+        {
+          "alertId": "job-evt-600a9572e7488fc40cde270879dd52aa-30-min-before",
+          "sendAt": "2027-01-18T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma UC00627 - Instalar e configurar servidores Web .xlsx - Sheet1.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Daqui a 30 min: VC0 - UC 00627 - Instalar e configurar servidores Web com Nuno Henriques · aula de 1 hora às *19:00*."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-cb7f36fa6e6502317c3000871168f88d",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "VC6 UC02832",
+      "startsAt": "2027-01-19T20:00:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - VC6 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos com João Silva · aula de 1 hora em 19/01/2027 às *20:00*.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf",
+        "kind": "class",
+        "durationMinutes": 60,
+        "weekId": "2027-W03"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-cb7f36fa6e6502317c3000871168f88d-same-day-16h",
+          "sendAt": "2027-01-19T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "16:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje, 19/01/2027, há VC6 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos com João Silva · aula de 1 hora às *20:00*."
+        },
+        {
+          "alertId": "job-evt-cb7f36fa6e6502317c3000871168f88d-30-min-before",
+          "sendAt": "2027-01-19T19:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Daqui a 30 min: VC6 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos com João Silva · aula de 1 hora às *20:00*."
+        },
+        {
+          "alertId": "job-evt-cb7f36fa6e6502317c3000871168f88d-24h-after",
+          "sendAt": "2027-01-20T21:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Já passaram 24h do final da aula VC6 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos com João Silva · aula de 1 hora. O teste já deveria estar feito."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-ef9090107a5d000420c050697d7a609d",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "AS 6 - UC02832",
+      "startsAt": "2027-01-20T23:59:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 6 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf",
+        "kind": "deadline",
+        "deadlineTimeIsConvention": true,
+        "weekId": "2027-W03"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-ef9090107a5d000420c050697d7a609d-deadline-16h",
+          "sendAt": "2027-01-20T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "prazo no proprio dia",
+          "metadata": {
+            "useCustomText": true,
+            "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 6 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-8b5f358c632b139663a5d9b0e30f9907",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "VC1 UC00627",
+      "startsAt": "2027-01-26T19:00:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - VC1 - UC 00627 - Instalar e configurar servidores Web com Nuno Henriques · aula de 1 hora em 26/01/2027 às *19:00*.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC00627 - Instalar e configurar servidores Web .xlsx - Sheet1.pdf",
+        "kind": "class",
+        "durationMinutes": 60,
+        "weekId": "2027-W04"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-8b5f358c632b139663a5d9b0e30f9907-same-day-16h",
+          "sendAt": "2027-01-26T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "16:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma UC00627 - Instalar e configurar servidores Web .xlsx - Sheet1.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje, 26/01/2027, há VC1 - UC 00627 - Instalar e configurar servidores Web com Nuno Henriques · aula de 1 hora às *19:00*."
+        },
+        {
+          "alertId": "job-evt-8b5f358c632b139663a5d9b0e30f9907-30-min-before",
+          "sendAt": "2027-01-26T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma UC00627 - Instalar e configurar servidores Web .xlsx - Sheet1.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Daqui a 30 min: VC1 - UC 00627 - Instalar e configurar servidores Web com Nuno Henriques · aula de 1 hora às *19:00*."
+        },
+        {
+          "alertId": "job-evt-8b5f358c632b139663a5d9b0e30f9907-24h-after",
+          "sendAt": "2027-01-27T20:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma UC00627 - Instalar e configurar servidores Web .xlsx - Sheet1.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Já passaram 24h do final da aula VC1 - UC 00627 - Instalar e configurar servidores Web com Nuno Henriques · aula de 1 hora. O teste já deveria estar feito."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-edb58af80eab7523ce6dc107cec8ce90",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "AS 1 - UC00627",
+      "startsAt": "2027-01-27T23:59:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 1 - UC 00627 - Instalar e configurar servidores Web. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC00627 - Instalar e configurar servidores Web .xlsx - Sheet1.pdf",
+        "kind": "deadline",
+        "deadlineTimeIsConvention": true,
+        "weekId": "2027-W04"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-edb58af80eab7523ce6dc107cec8ce90-deadline-16h",
+          "sendAt": "2027-01-27T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "prazo no proprio dia",
+          "metadata": {
+            "useCustomText": true,
+            "source": "Cronograma UC00627 - Instalar e configurar servidores Web .xlsx - Sheet1.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 1 - UC 00627 - Instalar e configurar servidores Web. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-6b40663f1d770fdc460dec57dfe3d881",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "Entrega de prova de competências - UC02832",
+      "startsAt": "2027-01-30T23:59:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para Entrega de prova de competências - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf",
+        "kind": "deadline",
+        "deadlineTimeIsConvention": true,
+        "weekId": "2027-W04"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-6b40663f1d770fdc460dec57dfe3d881-deadline-16h",
+          "sendAt": "2027-01-30T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "prazo no proprio dia",
+          "metadata": {
+            "useCustomText": true,
+            "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para Entrega de prova de competências - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-e96a99f4525dff00c85ca0c913792bc3",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "VC2 UC00627",
+      "startsAt": "2027-02-05T19:00:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - VC2 - UC 00627 - Instalar e configurar servidores Web com Nuno Henriques · aula de 1 hora em 05/02/2027 às *19:00*.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC00627 - Instalar e configurar servidores Web .xlsx - Sheet1.pdf",
+        "kind": "class",
+        "durationMinutes": 60,
+        "weekId": "2027-W05"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-e96a99f4525dff00c85ca0c913792bc3-same-day-16h",
+          "sendAt": "2027-02-05T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "16:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma UC00627 - Instalar e configurar servidores Web .xlsx - Sheet1.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje, 05/02/2027, há VC2 - UC 00627 - Instalar e configurar servidores Web com Nuno Henriques · aula de 1 hora às *19:00*."
+        },
+        {
+          "alertId": "job-evt-e96a99f4525dff00c85ca0c913792bc3-30-min-before",
+          "sendAt": "2027-02-05T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma UC00627 - Instalar e configurar servidores Web .xlsx - Sheet1.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Daqui a 30 min: VC2 - UC 00627 - Instalar e configurar servidores Web com Nuno Henriques · aula de 1 hora às *19:00*."
+        },
+        {
+          "alertId": "job-evt-e96a99f4525dff00c85ca0c913792bc3-24h-after",
+          "sendAt": "2027-02-06T20:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma UC00627 - Instalar e configurar servidores Web .xlsx - Sheet1.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Já passaram 24h do final da aula VC2 - UC 00627 - Instalar e configurar servidores Web com Nuno Henriques · aula de 1 hora. O teste já deveria estar feito."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-84a8c95285e6839bb914eba71b4383ee",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "AS 2 - UC00627",
+      "startsAt": "2027-02-06T23:59:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 2 - UC 00627 - Instalar e configurar servidores Web. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC00627 - Instalar e configurar servidores Web .xlsx - Sheet1.pdf",
+        "kind": "deadline",
+        "deadlineTimeIsConvention": true,
+        "weekId": "2027-W05"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-84a8c95285e6839bb914eba71b4383ee-deadline-16h",
+          "sendAt": "2027-02-06T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "prazo no proprio dia",
+          "metadata": {
+            "useCustomText": true,
+            "source": "Cronograma UC00627 - Instalar e configurar servidores Web .xlsx - Sheet1.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 2 - UC 00627 - Instalar e configurar servidores Web. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-445df81849e64e9db9b5ab4fc9c69d7c",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "VC3 UC00627",
+      "startsAt": "2027-02-15T19:00:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - VC3 - UC 00627 - Instalar e configurar servidores Web com Nuno Henriques · aula de 1 hora em 15/02/2027 às *19:00*.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC00627 - Instalar e configurar servidores Web .xlsx - Sheet1.pdf",
+        "kind": "class",
+        "durationMinutes": 60,
+        "weekId": "2027-W07"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-445df81849e64e9db9b5ab4fc9c69d7c-same-day-16h",
+          "sendAt": "2027-02-15T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "16:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma UC00627 - Instalar e configurar servidores Web .xlsx - Sheet1.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje, 15/02/2027, há VC3 - UC 00627 - Instalar e configurar servidores Web com Nuno Henriques · aula de 1 hora às *19:00*."
+        },
+        {
+          "alertId": "job-evt-445df81849e64e9db9b5ab4fc9c69d7c-30-min-before",
+          "sendAt": "2027-02-15T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma UC00627 - Instalar e configurar servidores Web .xlsx - Sheet1.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Daqui a 30 min: VC3 - UC 00627 - Instalar e configurar servidores Web com Nuno Henriques · aula de 1 hora às *19:00*."
+        },
+        {
+          "alertId": "job-evt-445df81849e64e9db9b5ab4fc9c69d7c-24h-after",
+          "sendAt": "2027-02-16T20:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma UC00627 - Instalar e configurar servidores Web .xlsx - Sheet1.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Já passaram 24h do final da aula VC3 - UC 00627 - Instalar e configurar servidores Web com Nuno Henriques · aula de 1 hora. O teste já deveria estar feito."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-b73b96232e24e5824a5d7bf6bea7533f",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "VC0 UC02833",
+      "startsAt": "2027-02-16T20:00:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - VC0 - UC 02833 - Conceber aplicações para a web na vertente frontend com Carlos Sampaio · aula de 1 hora em 16/02/2027 às *20:00*.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC02833 - Conceber aplicações para a web na vertente frontend.xlsx - 2833.pdf",
+        "kind": "class",
+        "durationMinutes": 60,
+        "weekId": "2027-W07"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-b73b96232e24e5824a5d7bf6bea7533f-same-day-16h",
+          "sendAt": "2027-02-16T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "16:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma UC02833 - Conceber aplicações para a web na vertente frontend.xlsx - 2833.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje, 16/02/2027, há VC0 - UC 02833 - Conceber aplicações para a web na vertente frontend com Carlos Sampaio · aula de 1 hora às *20:00*."
+        },
+        {
+          "alertId": "job-evt-b73b96232e24e5824a5d7bf6bea7533f-30-min-before",
+          "sendAt": "2027-02-16T19:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma UC02833 - Conceber aplicações para a web na vertente frontend.xlsx - 2833.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Daqui a 30 min: VC0 - UC 02833 - Conceber aplicações para a web na vertente frontend com Carlos Sampaio · aula de 1 hora às *20:00*."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-a83e349ae3324894a773cd40a91ce604",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "AS 3 - UC00627",
+      "startsAt": "2027-02-16T23:59:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 3 - UC 00627 - Instalar e configurar servidores Web. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC00627 - Instalar e configurar servidores Web .xlsx - Sheet1.pdf",
+        "kind": "deadline",
+        "deadlineTimeIsConvention": true,
+        "weekId": "2027-W07"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-a83e349ae3324894a773cd40a91ce604-deadline-16h",
+          "sendAt": "2027-02-16T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "prazo no proprio dia",
+          "metadata": {
+            "useCustomText": true,
+            "source": "Cronograma UC00627 - Instalar e configurar servidores Web .xlsx - Sheet1.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 3 - UC 00627 - Instalar e configurar servidores Web. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-66f8b5284869a18589dd2491729ec409",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "VC1 UC02833",
+      "startsAt": "2027-02-23T20:00:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - VC1 - UC 02833 - Conceber aplicações para a web na vertente frontend com Carlos Sampaio · aula de 1 hora em 23/02/2027 às *20:00*.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC02833 - Conceber aplicações para a web na vertente frontend.xlsx - 2833.pdf",
+        "kind": "class",
+        "durationMinutes": 60,
+        "weekId": "2027-W08"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-66f8b5284869a18589dd2491729ec409-same-day-16h",
+          "sendAt": "2027-02-23T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "16:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma UC02833 - Conceber aplicações para a web na vertente frontend.xlsx - 2833.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje, 23/02/2027, há VC1 - UC 02833 - Conceber aplicações para a web na vertente frontend com Carlos Sampaio · aula de 1 hora às *20:00*."
+        },
+        {
+          "alertId": "job-evt-66f8b5284869a18589dd2491729ec409-30-min-before",
+          "sendAt": "2027-02-23T19:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma UC02833 - Conceber aplicações para a web na vertente frontend.xlsx - 2833.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Daqui a 30 min: VC1 - UC 02833 - Conceber aplicações para a web na vertente frontend com Carlos Sampaio · aula de 1 hora às *20:00*."
+        },
+        {
+          "alertId": "job-evt-66f8b5284869a18589dd2491729ec409-24h-after",
+          "sendAt": "2027-02-24T21:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma UC02833 - Conceber aplicações para a web na vertente frontend.xlsx - 2833.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Já passaram 24h do final da aula VC1 - UC 02833 - Conceber aplicações para a web na vertente frontend com Carlos Sampaio · aula de 1 hora. O teste já deveria estar feito."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-d6bd07da1fca0f109e26a598f3e5c4f4",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "Entrega de prova de competências - UC00627",
+      "startsAt": "2027-02-24T23:59:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para Entrega de prova de competências - UC 00627 - Instalar e configurar servidores Web. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC00627 - Instalar e configurar servidores Web .xlsx - Sheet1.pdf",
+        "kind": "deadline",
+        "deadlineTimeIsConvention": true,
+        "weekId": "2027-W08"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-d6bd07da1fca0f109e26a598f3e5c4f4-deadline-16h",
+          "sendAt": "2027-02-24T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "prazo no proprio dia",
+          "metadata": {
+            "useCustomText": true,
+            "source": "Cronograma UC00627 - Instalar e configurar servidores Web .xlsx - Sheet1.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para Entrega de prova de competências - UC 00627 - Instalar e configurar servidores Web. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-5d4e5e56e73603cc3df9712024d5273e",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "AS 1 - UC02833",
+      "startsAt": "2027-02-24T23:59:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 1 - UC 02833 - Conceber aplicações para a web na vertente frontend. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC02833 - Conceber aplicações para a web na vertente frontend.xlsx - 2833.pdf",
+        "kind": "deadline",
+        "deadlineTimeIsConvention": true,
+        "weekId": "2027-W08"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-5d4e5e56e73603cc3df9712024d5273e-deadline-16h",
+          "sendAt": "2027-02-24T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "prazo no proprio dia",
+          "metadata": {
+            "useCustomText": true,
+            "source": "Cronograma UC02833 - Conceber aplicações para a web na vertente frontend.xlsx - 2833.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 1 - UC 02833 - Conceber aplicações para a web na vertente frontend. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-67a1a26fdf8b58729c7b8902642319ce",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "VC2 UC02833",
+      "startsAt": "2027-03-02T20:00:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - VC2 - UC 02833 - Conceber aplicações para a web na vertente frontend com Carlos Sampaio · aula de 1 hora em 02/03/2027 às *20:00*.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC02833 - Conceber aplicações para a web na vertente frontend.xlsx - 2833.pdf",
+        "kind": "class",
+        "durationMinutes": 60,
+        "weekId": "2027-W09"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-67a1a26fdf8b58729c7b8902642319ce-same-day-16h",
+          "sendAt": "2027-03-02T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "16:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma UC02833 - Conceber aplicações para a web na vertente frontend.xlsx - 2833.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje, 02/03/2027, há VC2 - UC 02833 - Conceber aplicações para a web na vertente frontend com Carlos Sampaio · aula de 1 hora às *20:00*."
+        },
+        {
+          "alertId": "job-evt-67a1a26fdf8b58729c7b8902642319ce-30-min-before",
+          "sendAt": "2027-03-02T19:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma UC02833 - Conceber aplicações para a web na vertente frontend.xlsx - 2833.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Daqui a 30 min: VC2 - UC 02833 - Conceber aplicações para a web na vertente frontend com Carlos Sampaio · aula de 1 hora às *20:00*."
+        },
+        {
+          "alertId": "job-evt-67a1a26fdf8b58729c7b8902642319ce-24h-after",
+          "sendAt": "2027-03-03T21:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma UC02833 - Conceber aplicações para a web na vertente frontend.xlsx - 2833.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Já passaram 24h do final da aula VC2 - UC 02833 - Conceber aplicações para a web na vertente frontend com Carlos Sampaio · aula de 1 hora. O teste já deveria estar feito."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-41e6c8a7c5b8334fb4b20c40288e7704",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "AS 2 - UC02833",
+      "startsAt": "2027-03-03T23:59:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 2 - UC 02833 - Conceber aplicações para a web na vertente frontend. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC02833 - Conceber aplicações para a web na vertente frontend.xlsx - 2833.pdf",
+        "kind": "deadline",
+        "deadlineTimeIsConvention": true,
+        "weekId": "2027-W09"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-41e6c8a7c5b8334fb4b20c40288e7704-deadline-16h",
+          "sendAt": "2027-03-03T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "prazo no proprio dia",
+          "metadata": {
+            "useCustomText": true,
+            "source": "Cronograma UC02833 - Conceber aplicações para a web na vertente frontend.xlsx - 2833.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 2 - UC 02833 - Conceber aplicações para a web na vertente frontend. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-2e83e4f4e3f88bff68b1a9bd7aa33c12",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "VC3 UC02833",
+      "startsAt": "2027-03-09T20:00:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - VC3 - UC 02833 - Conceber aplicações para a web na vertente frontend com Carlos Sampaio · aula de 1 hora em 09/03/2027 às *20:00*.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC02833 - Conceber aplicações para a web na vertente frontend.xlsx - 2833.pdf",
+        "kind": "class",
+        "durationMinutes": 60,
+        "weekId": "2027-W10"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-2e83e4f4e3f88bff68b1a9bd7aa33c12-same-day-16h",
+          "sendAt": "2027-03-09T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "16:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma UC02833 - Conceber aplicações para a web na vertente frontend.xlsx - 2833.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje, 09/03/2027, há VC3 - UC 02833 - Conceber aplicações para a web na vertente frontend com Carlos Sampaio · aula de 1 hora às *20:00*."
+        },
+        {
+          "alertId": "job-evt-2e83e4f4e3f88bff68b1a9bd7aa33c12-30-min-before",
+          "sendAt": "2027-03-09T19:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma UC02833 - Conceber aplicações para a web na vertente frontend.xlsx - 2833.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Daqui a 30 min: VC3 - UC 02833 - Conceber aplicações para a web na vertente frontend com Carlos Sampaio · aula de 1 hora às *20:00*."
+        },
+        {
+          "alertId": "job-evt-2e83e4f4e3f88bff68b1a9bd7aa33c12-24h-after",
+          "sendAt": "2027-03-10T21:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma UC02833 - Conceber aplicações para a web na vertente frontend.xlsx - 2833.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Já passaram 24h do final da aula VC3 - UC 02833 - Conceber aplicações para a web na vertente frontend com Carlos Sampaio · aula de 1 hora. O teste já deveria estar feito."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-1eb984a5610b96b4e5491571f1f3d49d",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "AS 3 - UC02833",
+      "startsAt": "2027-03-10T23:59:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 3 - UC 02833 - Conceber aplicações para a web na vertente frontend. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC02833 - Conceber aplicações para a web na vertente frontend.xlsx - 2833.pdf",
+        "kind": "deadline",
+        "deadlineTimeIsConvention": true,
+        "weekId": "2027-W10"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-1eb984a5610b96b4e5491571f1f3d49d-deadline-16h",
+          "sendAt": "2027-03-10T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "prazo no proprio dia",
+          "metadata": {
+            "useCustomText": true,
+            "source": "Cronograma UC02833 - Conceber aplicações para a web na vertente frontend.xlsx - 2833.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 3 - UC 02833 - Conceber aplicações para a web na vertente frontend. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-9503625c774890573ead6dc708cee4be",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "VC4 UC02833",
+      "startsAt": "2027-03-23T20:00:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - VC4 - UC 02833 - Conceber aplicações para a web na vertente frontend com Carlos Sampaio · aula de 1 hora em 23/03/2027 às *20:00*.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC02833 - Conceber aplicações para a web na vertente frontend.xlsx - 2833.pdf",
+        "kind": "class",
+        "durationMinutes": 60,
+        "weekId": "2027-W12"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-9503625c774890573ead6dc708cee4be-same-day-16h",
+          "sendAt": "2027-03-23T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "16:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma UC02833 - Conceber aplicações para a web na vertente frontend.xlsx - 2833.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje, 23/03/2027, há VC4 - UC 02833 - Conceber aplicações para a web na vertente frontend com Carlos Sampaio · aula de 1 hora às *20:00*."
+        },
+        {
+          "alertId": "job-evt-9503625c774890573ead6dc708cee4be-30-min-before",
+          "sendAt": "2027-03-23T19:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma UC02833 - Conceber aplicações para a web na vertente frontend.xlsx - 2833.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Daqui a 30 min: VC4 - UC 02833 - Conceber aplicações para a web na vertente frontend com Carlos Sampaio · aula de 1 hora às *20:00*."
+        },
+        {
+          "alertId": "job-evt-9503625c774890573ead6dc708cee4be-24h-after",
+          "sendAt": "2027-03-24T21:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma UC02833 - Conceber aplicações para a web na vertente frontend.xlsx - 2833.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Já passaram 24h do final da aula VC4 - UC 02833 - Conceber aplicações para a web na vertente frontend com Carlos Sampaio · aula de 1 hora. O teste já deveria estar feito."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-98e97ec3772fffbeac6d3e04bc7f1175",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "VC0 UC02834",
+      "startsAt": "2027-03-24T20:00:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - VC0 - UC 02834 - Desenvolver programação para a web com Carlos Sampaio · aula de 1 hora em 24/03/2027 às *20:00*.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf",
+        "kind": "class",
+        "durationMinutes": 60,
+        "weekId": "2027-W12"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-98e97ec3772fffbeac6d3e04bc7f1175-same-day-16h",
+          "sendAt": "2027-03-24T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "16:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje, 24/03/2027, há VC0 - UC 02834 - Desenvolver programação para a web com Carlos Sampaio · aula de 1 hora às *20:00*."
+        },
+        {
+          "alertId": "job-evt-98e97ec3772fffbeac6d3e04bc7f1175-30-min-before",
+          "sendAt": "2027-03-24T19:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Daqui a 30 min: VC0 - UC 02834 - Desenvolver programação para a web com Carlos Sampaio · aula de 1 hora às *20:00*."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-be9def98cf3365a06e06d43e0489dd6a",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "AS 4 - UC02833",
+      "startsAt": "2027-03-24T23:59:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 4 - UC 02833 - Conceber aplicações para a web na vertente frontend. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC02833 - Conceber aplicações para a web na vertente frontend.xlsx - 2833.pdf",
+        "kind": "deadline",
+        "deadlineTimeIsConvention": true,
+        "weekId": "2027-W12"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-be9def98cf3365a06e06d43e0489dd6a-deadline-16h",
+          "sendAt": "2027-03-24T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "prazo no proprio dia",
+          "metadata": {
+            "useCustomText": true,
+            "source": "Cronograma UC02833 - Conceber aplicações para a web na vertente frontend.xlsx - 2833.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 4 - UC 02833 - Conceber aplicações para a web na vertente frontend. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-bf464a4bbb84ee51595c7d29d8143dd6",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "VC1 UC02834",
+      "startsAt": "2027-04-06T19:00:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - VC1 - UC 02834 - Desenvolver programação para a web com Carlos Sampaio · aula de 1 hora em 06/04/2027 às *20:00*.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf",
+        "kind": "class",
+        "durationMinutes": 60,
+        "weekId": "2027-W14"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-bf464a4bbb84ee51595c7d29d8143dd6-same-day-16h",
+          "sendAt": "2027-04-06T15:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "16:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje, 06/04/2027, há VC1 - UC 02834 - Desenvolver programação para a web com Carlos Sampaio · aula de 1 hora às *20:00*."
+        },
+        {
+          "alertId": "job-evt-bf464a4bbb84ee51595c7d29d8143dd6-30-min-before",
+          "sendAt": "2027-04-06T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Daqui a 30 min: VC1 - UC 02834 - Desenvolver programação para a web com Carlos Sampaio · aula de 1 hora às *20:00*."
+        },
+        {
+          "alertId": "job-evt-bf464a4bbb84ee51595c7d29d8143dd6-24h-after",
+          "sendAt": "2027-04-07T20:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Já passaram 24h do final da aula VC1 - UC 02834 - Desenvolver programação para a web com Carlos Sampaio · aula de 1 hora. O teste já deveria estar feito."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-6edc83f8adafc04291addab1bf1db152",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "AS 1 - UC02834",
+      "startsAt": "2027-04-07T22:59:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 1 - UC 02834 - Desenvolver programação para a web. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf",
+        "kind": "deadline",
+        "deadlineTimeIsConvention": true,
+        "weekId": "2027-W14"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-6edc83f8adafc04291addab1bf1db152-deadline-16h",
+          "sendAt": "2027-04-07T15:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "prazo no proprio dia",
+          "metadata": {
+            "useCustomText": true,
+            "source": "Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 1 - UC 02834 - Desenvolver programação para a web. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-aa33d3aafcea476a1da14c26d1ecd791",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "VC2 UC02834",
+      "startsAt": "2027-04-13T19:00:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - VC2 - UC 02834 - Desenvolver programação para a web com Carlos Sampaio · aula de 1 hora em 13/04/2027 às *20:00*.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf",
+        "kind": "class",
+        "durationMinutes": 60,
+        "weekId": "2027-W15"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-aa33d3aafcea476a1da14c26d1ecd791-same-day-16h",
+          "sendAt": "2027-04-13T15:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "16:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje, 13/04/2027, há VC2 - UC 02834 - Desenvolver programação para a web com Carlos Sampaio · aula de 1 hora às *20:00*."
+        },
+        {
+          "alertId": "job-evt-aa33d3aafcea476a1da14c26d1ecd791-30-min-before",
+          "sendAt": "2027-04-13T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Daqui a 30 min: VC2 - UC 02834 - Desenvolver programação para a web com Carlos Sampaio · aula de 1 hora às *20:00*."
+        },
+        {
+          "alertId": "job-evt-aa33d3aafcea476a1da14c26d1ecd791-24h-after",
+          "sendAt": "2027-04-14T20:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Já passaram 24h do final da aula VC2 - UC 02834 - Desenvolver programação para a web com Carlos Sampaio · aula de 1 hora. O teste já deveria estar feito."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-1b9ffef3194ee05839d282c52184691b",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "AS 2 - UC02834",
+      "startsAt": "2027-04-14T22:59:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 2 - UC 02834 - Desenvolver programação para a web. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf",
+        "kind": "deadline",
+        "deadlineTimeIsConvention": true,
+        "weekId": "2027-W15"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-1b9ffef3194ee05839d282c52184691b-deadline-16h",
+          "sendAt": "2027-04-14T15:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "prazo no proprio dia",
+          "metadata": {
+            "useCustomText": true,
+            "source": "Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 2 - UC 02834 - Desenvolver programação para a web. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-1867c358edc44e84401528defa0e3fb4",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "VC3 UC02834",
+      "startsAt": "2027-04-20T19:00:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - VC3 - UC 02834 - Desenvolver programação para a web com Carlos Sampaio · aula de 1 hora em 20/04/2027 às *20:00*.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf",
+        "kind": "class",
+        "durationMinutes": 60,
+        "weekId": "2027-W16"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-1867c358edc44e84401528defa0e3fb4-same-day-16h",
+          "sendAt": "2027-04-20T15:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "16:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje, 20/04/2027, há VC3 - UC 02834 - Desenvolver programação para a web com Carlos Sampaio · aula de 1 hora às *20:00*."
+        },
+        {
+          "alertId": "job-evt-1867c358edc44e84401528defa0e3fb4-30-min-before",
+          "sendAt": "2027-04-20T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Daqui a 30 min: VC3 - UC 02834 - Desenvolver programação para a web com Carlos Sampaio · aula de 1 hora às *20:00*."
+        },
+        {
+          "alertId": "job-evt-1867c358edc44e84401528defa0e3fb4-24h-after",
+          "sendAt": "2027-04-21T20:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Já passaram 24h do final da aula VC3 - UC 02834 - Desenvolver programação para a web com Carlos Sampaio · aula de 1 hora. O teste já deveria estar feito."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-de68a3363326b80b6ae6ce3475ec497e",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "AS 3 - UC02834",
+      "startsAt": "2027-04-21T22:59:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 3 - UC 02834 - Desenvolver programação para a web. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf",
+        "kind": "deadline",
+        "deadlineTimeIsConvention": true,
+        "weekId": "2027-W16"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-de68a3363326b80b6ae6ce3475ec497e-deadline-16h",
+          "sendAt": "2027-04-21T15:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "prazo no proprio dia",
+          "metadata": {
+            "useCustomText": true,
+            "source": "Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 3 - UC 02834 - Desenvolver programação para a web. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-948a880c59877ec4535ae8c23b995b15",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "VC4 UC02834",
+      "startsAt": "2027-04-27T19:00:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - VC4 - UC 02834 - Desenvolver programação para a web com Carlos Sampaio · aula de 1 hora em 27/04/2027 às *20:00*.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf",
+        "kind": "class",
+        "durationMinutes": 60,
+        "weekId": "2027-W17"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-948a880c59877ec4535ae8c23b995b15-same-day-16h",
+          "sendAt": "2027-04-27T15:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "16:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje, 27/04/2027, há VC4 - UC 02834 - Desenvolver programação para a web com Carlos Sampaio · aula de 1 hora às *20:00*."
+        },
+        {
+          "alertId": "job-evt-948a880c59877ec4535ae8c23b995b15-30-min-before",
+          "sendAt": "2027-04-27T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Daqui a 30 min: VC4 - UC 02834 - Desenvolver programação para a web com Carlos Sampaio · aula de 1 hora às *20:00*."
+        },
+        {
+          "alertId": "job-evt-948a880c59877ec4535ae8c23b995b15-24h-after",
+          "sendAt": "2027-04-28T20:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Já passaram 24h do final da aula VC4 - UC 02834 - Desenvolver programação para a web com Carlos Sampaio · aula de 1 hora. O teste já deveria estar feito."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-56b2d93ed4aa3816427f5ca7bf8de510",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "AS 4 - UC02834",
+      "startsAt": "2027-04-28T22:59:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 4 - UC 02834 - Desenvolver programação para a web. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf",
+        "kind": "deadline",
+        "deadlineTimeIsConvention": true,
+        "weekId": "2027-W17"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-56b2d93ed4aa3816427f5ca7bf8de510-deadline-16h",
+          "sendAt": "2027-04-28T15:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "prazo no proprio dia",
+          "metadata": {
+            "useCustomText": true,
+            "source": "Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 4 - UC 02834 - Desenvolver programação para a web. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-c058767a6b2c1fe64283601350b5612a",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "VC5 UC02834",
+      "startsAt": "2027-05-04T19:00:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - VC5 - UC 02834 - Desenvolver programação para a web com Carlos Sampaio · aula de 1 hora em 04/05/2027 às *20:00*.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf",
+        "kind": "class",
+        "durationMinutes": 60,
+        "weekId": "2027-W18"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-c058767a6b2c1fe64283601350b5612a-same-day-16h",
+          "sendAt": "2027-05-04T15:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "16:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje, 04/05/2027, há VC5 - UC 02834 - Desenvolver programação para a web com Carlos Sampaio · aula de 1 hora às *20:00*."
+        },
+        {
+          "alertId": "job-evt-c058767a6b2c1fe64283601350b5612a-30-min-before",
+          "sendAt": "2027-05-04T18:30:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "30 min antes",
+          "metadata": {
+            "source": "Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Daqui a 30 min: VC5 - UC 02834 - Desenvolver programação para a web com Carlos Sampaio · aula de 1 hora às *20:00*."
+        },
+        {
+          "alertId": "job-evt-c058767a6b2c1fe64283601350b5612a-24h-after",
+          "sendAt": "2027-05-05T20:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Já passaram 24h do final da aula VC5 - UC 02834 - Desenvolver programação para a web com Carlos Sampaio · aula de 1 hora. O teste já deveria estar feito."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-4c71fbe18dc4ce1ea67105993fc84fee",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "AS 5 - UC02834",
+      "startsAt": "2027-05-05T22:59:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 5 - UC 02834 - Desenvolver programação para a web. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata.",
+      "status": "active",
+      "createdAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "metadata": {
+        "source": "Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf",
+        "kind": "deadline",
+        "deadlineTimeIsConvention": true,
+        "weekId": "2027-W18"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-4c71fbe18dc4ce1ea67105993fc84fee-deadline-16h",
+          "sendAt": "2027-05-05T15:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "prazo no proprio dia",
+          "metadata": {
+            "useCustomText": true,
+            "source": "Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para AS 5 - UC 02834 - Desenvolver programação para a web. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
+        }
+      ]
+    }
+  ]
+}

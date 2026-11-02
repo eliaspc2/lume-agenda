@@ -2,6 +2,16 @@
   "schemaVersion": 1,
   "courses": [
     {
+      "courseId": "WEB-CMS",
+      "name": "Desenvolvimento Web e Gestão de Conteúdos",
+      "enabled": true,
+      "defaultAlertPolicy": {
+        "kind": "same_day_time",
+        "time": "16:00",
+        "label": "Proprio dia as 16:00"
+      }
+    },
+    {
       "courseId": "EFA",
       "name": "Curso EFA",
       "enabled": true,
