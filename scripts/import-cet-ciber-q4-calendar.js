@@ -6,8 +6,8 @@ import { resolvePaths } from '../src/config/paths.js';
 import { readJson, writeJson } from '../src/storage/json-store.js';
 
 const COURSE_ID = 'CET-CIBER';
-const SOURCE = 'Cronograma out. a dez. 2026_v7.pdf';
-const REPLACED_SOURCES = new Set(['Cronograma out a dez 2026.pdf', 'Cronograma out a de 2026_v2.pdf', 'Cronograma out a dez 2026 v3.pdf', 'Cronograma out a dez 2026_v4.pdf', 'Cronograma out. a de. 2026_v5.pdf', 'Cronograma out a dez 2026_v6.pdf', SOURCE]);
+const SOURCE = 'Cronograma TEC3_VC_nov 26 a março 27.pdf';
+const REPLACED_SOURCES = new Set(['Cronograma out a dez 2026.pdf', 'Cronograma out a de 2026_v2.pdf', 'Cronograma out a dez 2026 v3.pdf', 'Cronograma out a dez 2026_v4.pdf', 'Cronograma out. a de. 2026_v5.pdf', 'Cronograma out a dez 2026_v6.pdf', 'Cronograma out. a dez. 2026_v7.pdf', SOURCE]);
 const GROUP_JID = '120363407086801381@g.us';
 const SCHEDULE = `
 2026-10-06 20:00 VC3 00616
@@ -24,14 +24,14 @@ const SCHEDULE = `
 2026-10-28 20:00 VC1 01483
 2026-10-28 21:00 VC6 01484
 2026-11-03 21:00 VC4 01480
-2026-11-04 21:00 VC2 01483
+2026-11-13 21:00 VC2 01483
 2026-11-06 21:00 VC0 01486
 2026-11-09 20:00 VC1 01487 120
-2026-11-13 21:00 VC3 01483
-2026-11-20 21:00 VC4 01483
+2026-11-20 21:00 VC3 01483
 2026-11-19 20:00 VC5 01480
 2026-11-19 21:00 VC1 01486
-2026-11-27 20:00 VC5 01483
+2026-11-27 20:00 VC4 01483
+2026-11-27 21:00 VC5 01483
 2026-11-24 21:00 VC2 01486
 2026-12-02 20:00 VC0 01485
 2026-12-03 20:00 VC3 01486 120
@@ -41,6 +41,30 @@ const SCHEDULE = `
 2026-12-16 20:00 VC2 01485
 2026-12-22 20:00 VC6 01486 120
 2026-12-23 20:00 VC3 01485
+2027-01-05 20:00 VC7 01486 120
+2027-01-06 20:00 VC4 01485
+2027-01-12 20:00 VC8 01486 120
+2027-01-13 20:00 VC5 01485
+2027-01-19 20:00 VC9 01486 120
+2027-01-22 20:00 VC2 01487 120
+2027-01-26 20:00 VC10 01486 120
+2027-01-27 20:00 VC3 01487 120
+2027-02-01 20:00 VC0 01488
+2027-02-02 20:00 VC11 01486 120
+2027-02-08 20:00 VC1 01488
+2027-02-09 20:00 VC4 01487 120
+2027-02-15 20:00 VC2 01488
+2027-02-16 20:00 VC5 01487 120
+2027-02-22 20:00 VC3 01488
+2027-02-23 20:00 VC6 01487 120
+2027-03-01 20:00 VC4 01488
+2027-03-02 20:00 VC7 01487 120
+2027-03-08 20:00 VC8 01487 120
+2027-03-11 20:00 VC9 01487 120
+2027-03-15 20:00 VC0 00613 120
+2027-03-19 20:00 VC1 00613 120
+2027-03-24 20:00 VC2 00613 120
+2027-03-30 20:00 VC3 00613 120
 `;
 
 const paths = resolvePaths(process.cwd());
@@ -167,8 +191,13 @@ function preserveDeliveryHistory(event, existing) {
 }
 
 function localDate(date, time) {
-  const offset = date < '2026-10-25' ? '+01:00' : '+00:00';
-  return new Date(`${date}T${time}:00${offset}`);
+  const wall = Date.parse(`${date}T${time}:00Z`);
+  const zone = new Intl.DateTimeFormat('en', {
+    timeZone: 'Europe/Lisbon', timeZoneName: 'longOffset',
+  }).formatToParts(new Date(wall)).find((part) => part.type === 'timeZoneName').value;
+  const match = /GMT([+-])(\d{2}):(\d{2})/u.exec(zone);
+  const minutes = match ? (Number(match[2]) * 60 + Number(match[3])) * (match[1] === '+' ? 1 : -1) : 0;
+  return new Date(wall - minutes * 60_000);
 }
 
 function atLocalTime(startsAt, hour, minute) {
