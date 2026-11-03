@@ -6,6 +6,34 @@ import { join } from 'node:path';
 
 import { AssistantResponder } from '../src/assistant/responder.js';
 
+test('next trainer query selects Simao classes, never the earlier IDS class by Jose', async () => {
+  const root = await mkdtemp(join(tmpdir(), 'lume-trainer-'));
+  const courseRoot = join(root, 'courses');
+  await mkdir(courseRoot);
+  await writeFile(join(courseRoot, 'course-units.json'), JSON.stringify({ courses: { 'CET-CIBER': {
+    trainersByUnit: { '01486': 'José Pereira', '01480': 'Simão Ribeiro' },
+    units: { '01486': 'Gerir sistemas IDS', '01480': 'Analisar evidências de ataques' },
+  } } }));
+  const group = { jid: 'ciber@g.us', courseId: 'CET-CIBER', name: 'Cibersegurança' };
+  const responder = new AssistantResponder({
+    config: { paths: { courseRoot }, settings: { assistant: {} } },
+    groupStore: { async findGroup() { return group; } },
+    calendarStore: { async nextEventsForGroup() { return [
+      { title: 'VC0 UC01486', startsAt: '2026-11-06T21:00:00Z' },
+      { title: 'VC5 UC01480', startsAt: '2026-11-19T20:00:00Z' },
+    ]; } },
+    nowProvider: () => new Date('2026-11-03T22:00:00Z'),
+    llm: { enabled: true, async generate() { throw new Error('Trainer selection must not be guessed by the LLM'); } },
+  });
+  const reply = await responder.buildGroupReply({ groupJid: group.jid, text: '@Lume quando é a próxima do simão?' });
+  assert.match(reply, /Simão Ribeiro/u);
+  assert.match(reply, /01480/u);
+  assert.doesNotMatch(reply, /01486|IDS/u);
+  const jose = await responder.buildGroupReply({ groupJid: group.jid, text: 'qual é a próxima do José?' });
+  assert.match(jose, /01486/u);
+  assert.doesNotMatch(jose, /01480/u);
+});
+
 test('admin fallback uses configured LLM when available', async () => {
   const calls = [];
   const responder = new AssistantResponder({

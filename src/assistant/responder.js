@@ -1,6 +1,6 @@
 import { readFile } from 'node:fs/promises';
 
-import { buildEventLabel, loadCourseUnits } from '../calendar/alert-text.js';
+import { buildEventLabel, extractUnitCode, loadCourseUnits } from '../calendar/alert-text.js';
 import { isEditRequest, parseApprovalCommand } from './approval-request-store.js';
 import {
   buildAdminFallbackReply,
@@ -131,6 +131,9 @@ export class AssistantResponder {
       return null;
     }
 
+    const trainerReply = await this.buildNextTrainerReply(message, group);
+    if (trainerReply) return trainerReply;
+
     if (!isAgendaRequest(message.text)) {
       if (isEditRequest(message.text)) {
         return this.createGroupEditApprovalRequest(message, group);
@@ -257,6 +260,29 @@ export class AssistantResponder {
       'Ficou registado para o Codex aplicar as edicoes na pasta lume-agenda.',
       `Pedido original: ${approved.text}`,
     ].join('\n');
+  }
+
+  async buildNextTrainerReply(message, group) {
+    if (!group.courseId || !this.config.paths || isEditRequest(message.text)) return null;
+    const normalize = (text) => text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+    const text = normalize(message.text);
+    if (!/\bproxim[ao]\b/u.test(text)) return null;
+    if (/\b(?:semanas?|mes|meses|hoje|amanha|ontem)\b|\d{1,2}[/-]\d{1,2}/u.test(text)) return null;
+    const courseUnits = await loadCourseUnits(this.config.paths);
+    const course = courseUnits.courses?.[group.courseId] ?? {};
+    const names = [...new Set(Object.values(course.trainersByUnit ?? {}))];
+    const words = new Set(text.match(/[a-z]+/gu) ?? []);
+    const matches = names.filter((name) => normalize(name).split(/\s+/u)
+      .filter((part) => part.length > 2).some((part) => words.has(part)));
+    if (matches.length === 0) return null;
+    if (matches.length > 1) return 'A que formador te referes? Diz-me o nome completo para não trocar as aulas.';
+    const [trainer] = matches;
+    const events = await this.calendarStore.nextEventsForGroup(group.jid, this.nowProvider(), 1000);
+    const event = events.filter((candidate) => /^\s*(?:VC|CV)\d+\b/iu.test(candidate.title))
+      .filter((candidate) => course.trainersByUnit?.[extractUnitCode(candidate.title)] === trainer)
+      .sort((a, b) => a.startsAt.localeCompare(b.startsAt))[0];
+    if (!event) return `Não tenho mais aulas futuras de ${trainer} registadas neste grupo.`;
+    return `A próxima aula de ${trainer} é ${relativeDayLabel(event.startsAt, this.nowProvider())}:\n${await this.formatFallbackEventLine(event, group)}`;
   }
 
   async buildGroupAgendaFallback({ group, window, events }) {
@@ -409,6 +435,7 @@ export class AssistantResponder {
       'Se a última mensagem corrigir ou restringir um pedido anterior, obedece à restrição mais recente.',
       'Não transformes agradecimentos, confirmações ou pedidos tipo "quando acabar avisa" em listas de agenda.',
       'Para pedidos de agenda, respeita exatamente a janela pedida: amanhã é só amanhã, hoje é só hoje, próxima aula é só uma aula.',
+      'Se perguntarem por um formador, filtra primeiro as aulas pelo nome em trainersByUnit do curso atual e só depois escolhe a próxima. Não atribuas ao formador a próxima aula genérica do grupo. Esta tabela prevalece sobre respostas antigas erradas no histórico.',
       'Não inventes datas, grupos, eventos, links, permissões nem ações executadas.',
       'Não digas "neste contexto", "não tenho acesso", "envia-me a lista dos grupos", "o Codex tem de confirmar" ou frases parecidas quando a informação está abaixo.',
       'Não peças nomes de grupos/turmas quando os grupos configurados já estão no contexto.',
