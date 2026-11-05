@@ -106,18 +106,29 @@ async function handleRequest({ app, request, response }) {
     const body = await readJsonBody(request);
     const model = typeof body.model === 'string' ? body.model.trim() : '';
     const models = await listCodexModels(app.llm.model);
-    if (!models.some((candidate) => candidate.id === model)) {
+    const selectedModel = models.find((candidate) => candidate.id === model);
+    if (!selectedModel) {
       sendJson(response, 400, { error: 'unknown_model', message: 'Modelo ausente do catálogo local do Codex.' });
+      return;
+    }
+    const reasoningEffort = Object.hasOwn(body, 'reasoningEffort')
+      ? body.reasoningEffort
+      : (selectedModel.reasoningLevels?.includes(app.llm.reasoningEffort) ? app.llm.reasoningEffort : null);
+    if (reasoningEffort !== null && !selectedModel.reasoningLevels?.includes(reasoningEffort)) {
+      sendJson(response, 400, { error: 'unsupported_reasoning', message: 'Nível de raciocínio não suportado por este modelo.' });
       return;
     }
     await updateSettings(app, (settings) => {
       settings.assistant ??= {};
       settings.assistant.llm ??= {};
       settings.assistant.llm.model = model;
+      settings.assistant.llm.reasoningEffort = reasoningEffort;
     });
     app.config.settings.assistant.llm.model = model;
+    app.config.settings.assistant.llm.reasoningEffort = reasoningEffort;
     app.llm.model = model;
-    app.activityLog?.append('llm.model_changed', { model });
+    app.llm.reasoningEffort = reasoningEffort;
+    app.activityLog?.append('llm.model_changed', { model, reasoningEffort });
     sendJson(response, 200, await buildStatus(app));
     return;
   }

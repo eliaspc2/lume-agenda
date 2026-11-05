@@ -51,6 +51,16 @@ function renderChromeStatus(status) {
   }
   $('llmModel').title = 'Modelo ativo: ' + (status.assistant.model || 'predefinido do Codex');
   $('llmModel').dataset.savedModel = status.assistant.model || '';
+  const model = (status.assistant.models || []).find((model) => model.id === status.assistant.model);
+  const labels = { none: 'Sem raciocínio', minimal: 'Mínimo', low: 'Baixo', medium: 'Médio', high: 'Alto', xhigh: 'Muito alto', max: 'Máximo', ultra: 'Ultra' };
+  if (document.activeElement !== $('llmReasoning')) {
+    $('llmReasoning').innerHTML = '<option value="">Predefinido</option>' + (model?.reasoningLevels || []).map((level) => '<option value="' + escapeHtml(level) + '"'
+      + (level === status.assistant.reasoningEffort ? ' selected' : '') + '>' + escapeHtml(labels[level] || level) + '</option>').join('');
+  }
+  $('llmReasoning').dataset.savedEffort = status.assistant.reasoningEffort || '';
+  $('llmReasoning').title = status.assistant.reasoningEffort
+    ? 'Raciocínio ativo: ' + (labels[status.assistant.reasoningEffort] || status.assistant.reasoningEffort)
+    : 'Predefinido do Codex; padrão do modelo: ' + (labels[model?.defaultReasoning] || model?.defaultReasoning || 'não indicado');
 }
 
 function renderStatusBox(status) {
@@ -569,21 +579,29 @@ $('logOrderBtn').addEventListener('click', () => {
     refreshLogs();
   }
 });
-$('llmModel').addEventListener('change', async () => {
+async function saveLlmSettings(includeReasoning) {
   const select = $('llmModel');
+  const reasoning = $('llmReasoning');
   select.disabled = true;
+  reasoning.disabled = true;
   $('modelState').textContent = 'A guardar...';
   try {
-    const status = await json('/api/llm-model', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ model: select.value }) });
+    const body = { model: select.value };
+    if (includeReasoning) body.reasoningEffort = reasoning.value || null;
+    const status = await json('/api/llm-model', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
     renderChromeStatus(status);
     $('modelState').textContent = 'Guardado';
   } catch (error) {
     $('modelState').textContent = 'Não foi possível guardar';
     select.value = select.dataset.savedModel || '';
+    reasoning.value = reasoning.dataset.savedEffort || '';
   } finally {
     select.disabled = false;
+    reasoning.disabled = false;
   }
-});
+}
+$('llmModel').addEventListener('change', () => saveLlmSettings(false));
+$('llmReasoning').addEventListener('change', () => saveLlmSettings(true));
 $('sendBtn').addEventListener('click', sendChat);
 $('saveAdminBtn').addEventListener('click', saveAdmin);
 $('fileInput').addEventListener('change', handleFiles);

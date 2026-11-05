@@ -10,7 +10,11 @@ export async function listCodexModels(currentModel = null) {
     const cache = JSON.parse(await readFile(join(process.env.CODEX_HOME || join(homedir(), '.codex'), 'models_cache.json'), 'utf8'));
     for (const model of cache.models ?? []) {
       if (model.visibility !== 'list' || !/^[a-zA-Z0-9][a-zA-Z0-9._-]{0,127}$/u.test(model.slug ?? '')) continue;
-      models.set(model.slug, { id: model.slug, name: model.display_name || model.slug });
+      const reasoningLevels = (model.supported_reasoning_levels ?? [])
+        .map((level) => level.effort)
+        .filter((level) => /^(none|minimal|low|medium|high|xhigh|max|ultra)$/u.test(level));
+      models.set(model.slug, { id: model.slug, name: model.display_name || model.slug,
+        reasoningLevels, defaultReasoning: model.default_reasoning_level ?? null });
     }
   } catch { /* The current configured model remains usable without a local catalog. */ }
   if (currentModel && !models.has(currentModel)) models.set(currentModel, { id: currentModel, name: currentModel });
@@ -24,6 +28,7 @@ export class CodexLlm {
     this.enabled = settings.enabled === true;
     this.codexPath = settings.codexPath ?? '/usr/local/bin/codex';
     this.model = settings.model?.trim() || null;
+    this.reasoningEffort = settings.reasoningEffort ?? null;
     this.timeoutMs = settings.timeoutMs ?? 60_000;
     this.sandbox = settings.sandbox ?? 'read-only';
   }
@@ -51,6 +56,9 @@ export class CodexLlm {
     ];
     if (this.model) {
       args.splice(1, 0, '--model', this.model);
+    }
+    if (this.reasoningEffort) {
+      args.splice(1, 0, '-c', `model_reasoning_effort=${JSON.stringify(this.reasoningEffort)}`);
     }
 
     try {

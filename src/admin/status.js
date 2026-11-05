@@ -38,6 +38,7 @@ export async function buildStatus(app, { now = new Date() } = {}) {
     assistant: {
       llmEnabled: app.llm.enabled,
       model: app.llm.model ?? null,
+      reasoningEffort: app.llm.reasoningEffort ?? null,
       models: await listCodexModels(app.llm.model),
       nameTags: app.config.settings.assistant.nameTags,
     },

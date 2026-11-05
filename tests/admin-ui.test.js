@@ -100,6 +100,22 @@ test('admin UI serves status, activity log and direct Codex chat', async () => {
     assert.equal((await modelResponse.json()).assistant.model, selectedModel);
     assert.equal(app.llm.model, selectedModel);
     assert.equal(JSON.parse(await readFile(join(root, 'config/settings.json'), 'utf8')).assistant.llm.model, selectedModel);
+    assert.match(html, /id="llmReasoning"/u);
+    const reasoningEffort = status.assistant.models[0].reasoningLevels?.[0] ?? null;
+    const reasoningResponse = await fetch(`${baseUrl}/api/llm-model`, {
+      method: 'POST', headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ model: selectedModel, reasoningEffort }),
+    });
+    assert.equal(reasoningResponse.status, 200);
+    assert.equal((await reasoningResponse.json()).assistant.reasoningEffort, reasoningEffort);
+    assert.equal(app.llm.reasoningEffort, reasoningEffort);
+    assert.equal(JSON.parse(await readFile(join(root, 'config/settings.json'), 'utf8')).assistant.llm.reasoningEffort, reasoningEffort);
+    const invalidEffort = await fetch(`${baseUrl}/api/llm-model`, {
+      method: 'POST', headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ model: selectedModel, reasoningEffort: 'inventado' }),
+    });
+    assert.equal(invalidEffort.status, 400);
+    assert.equal(app.llm.reasoningEffort, reasoningEffort);
     const invalidModel = await fetch(`${baseUrl}/api/llm-model`, {
       method: 'POST', headers: { 'content-type': 'application/json' },
       body: JSON.stringify({ model: '--sandbox=danger-full-access' }),
