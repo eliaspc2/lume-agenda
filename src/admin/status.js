@@ -1,4 +1,5 @@
 import { sameJid } from '../assistant/policy.js';
+import { listCodexModels } from '../assistant/codex-llm.js';
 import { buildEventLabel, extractUnitCode, loadCourseUnits } from '../calendar/alert-text.js';
 
 export async function buildStatus(app, { now = new Date() } = {}) {
@@ -36,6 +37,8 @@ export async function buildStatus(app, { now = new Date() } = {}) {
     },
     assistant: {
       llmEnabled: app.llm.enabled,
+      model: app.llm.model ?? null,
+      models: await listCodexModels(app.llm.model),
       nameTags: app.config.settings.assistant.nameTags,
     },
     admin: {

@@ -94,6 +94,11 @@ test('LLM prompt tells the assistant to avoid meta replies and answer the latest
   assert.match(calls[0], /Exemplos proibidos/u);
   assert.match(calls[0], /O Codex tem de confirmar isso no código/u);
   assert.match(calls[0], /mestre André Elias/u);
+  assert.match(calls[0], /pedido ainda pendente/u);
+  assert.match(calls[0], /participantes diferentes/u);
+  assert.match(calls[0], /As tuas respostas anteriores podem estar erradas/u);
+  assert.match(calls[0], /Não exponhas esta revisão nem raciocínio interno/u);
+  assert.match(calls[0], /faz uma única pergunta específica/u);
 });
 
 test('admin prompt identifies the Lume creator and final authority', async () => {

@@ -87,3 +87,5 @@ button.secondary { background:white; color:var(--text); border-color:var(--line)
 input[type=file] { width:100%; border:1px dashed var(--line); border-radius:6px; padding:8px; background:#fbfcfd; }
 .topline { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
 @media (max-width: 1180px) { main { grid-template-columns:1fr; padding:14px; } header { align-items:flex-start; flex-direction:column; } .weekly-agenda { margin:14px 14px 0; } .page-nav { padding-left:14px; padding-right:14px; } }
+.model-control { display:flex; align-items:center; gap:6px; font-size:12px; }
+.model-control select { width:180px; max-width:45vw; }

@@ -1,8 +1,21 @@
 import { spawn } from 'node:child_process';
 import { randomUUID } from 'node:crypto';
 import { mkdtemp, readFile, rm } from 'node:fs/promises';
-import { tmpdir } from 'node:os';
+import { homedir, tmpdir } from 'node:os';
 import { join } from 'node:path';
+
+export async function listCodexModels(currentModel = null) {
+  const models = new Map();
+  try {
+    const cache = JSON.parse(await readFile(join(process.env.CODEX_HOME || join(homedir(), '.codex'), 'models_cache.json'), 'utf8'));
+    for (const model of cache.models ?? []) {
+      if (model.visibility !== 'list' || !/^[a-zA-Z0-9][a-zA-Z0-9._-]{0,127}$/u.test(model.slug ?? '')) continue;
+      models.set(model.slug, { id: model.slug, name: model.display_name || model.slug });
+    }
+  } catch { /* The current configured model remains usable without a local catalog. */ }
+  if (currentModel && !models.has(currentModel)) models.set(currentModel, { id: currentModel, name: currentModel });
+  return [...models.values()];
+}
 
 export class CodexLlm {
   constructor({ rootPath, settings = {}, logger = console }) {

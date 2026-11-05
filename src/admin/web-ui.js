@@ -6,6 +6,7 @@ import { readJson, writeJson, writeText } from '../storage/json-store.js';
 import { normaliseAdminIdentifiers } from '../config/config.js';
 import { renderPage } from './page.js';
 import { buildStatus, buildWeeklyAgenda } from './status.js';
+import { listCodexModels } from '../assistant/codex-llm.js';
 
 const MAX_JSON_BODY_BYTES = 12 * 1024 * 1024;
 
@@ -98,6 +99,26 @@ async function handleRequest({ app, request, response }) {
       added: added.map((group) => ({ jid: group.jid, name: group.name })),
     });
     sendJson(response, 200, { status: await buildStatus(app), added });
+    return;
+  }
+
+  if (request.method === 'POST' && url.pathname === '/api/llm-model') {
+    const body = await readJsonBody(request);
+    const model = typeof body.model === 'string' ? body.model.trim() : '';
+    const models = await listCodexModels(app.llm.model);
+    if (!models.some((candidate) => candidate.id === model)) {
+      sendJson(response, 400, { error: 'unknown_model', message: 'Modelo ausente do catálogo local do Codex.' });
+      return;
+    }
+    await updateSettings(app, (settings) => {
+      settings.assistant ??= {};
+      settings.assistant.llm ??= {};
+      settings.assistant.llm.model = model;
+    });
+    app.config.settings.assistant.llm.model = model;
+    app.llm.model = model;
+    app.activityLog?.append('llm.model_changed', { model });
+    sendJson(response, 200, await buildStatus(app));
     return;
   }
 

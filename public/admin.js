@@ -45,6 +45,12 @@ function renderChromeStatus(status) {
     status.whatsapp.connected ? 'WhatsApp ligado e configurado como ativo' : 'WhatsApp configurado como desligado ou ainda sem ligação'
   );
   switchButton($('llmState'), status.assistant.llmEnabled, 'LLM', 'Liga/desliga respostas geradas pelo Codex');
+  if (document.activeElement !== $('llmModel')) {
+    $('llmModel').innerHTML = (status.assistant.models || []).map((model) => '<option value="' + escapeHtml(model.id) + '"'
+      + (model.id === status.assistant.model ? ' selected' : '') + '>' + escapeHtml(model.name) + '</option>').join('');
+  }
+  $('llmModel').title = 'Modelo ativo: ' + (status.assistant.model || 'predefinido do Codex');
+  $('llmModel').dataset.savedModel = status.assistant.model || '';
 }
 
 function renderStatusBox(status) {
@@ -561,6 +567,21 @@ $('logOrderBtn').addEventListener('click', () => {
     renderLogs(latestLogs);
   } else {
     refreshLogs();
+  }
+});
+$('llmModel').addEventListener('change', async () => {
+  const select = $('llmModel');
+  select.disabled = true;
+  $('modelState').textContent = 'A guardar...';
+  try {
+    const status = await json('/api/llm-model', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ model: select.value }) });
+    renderChromeStatus(status);
+    $('modelState').textContent = 'Guardado';
+  } catch (error) {
+    $('modelState').textContent = 'Não foi possível guardar';
+    select.value = select.dataset.savedModel || '';
+  } finally {
+    select.disabled = false;
   }
 });
 $('sendBtn').addEventListener('click', sendChat);

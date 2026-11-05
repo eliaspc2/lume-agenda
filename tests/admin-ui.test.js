@@ -88,6 +88,24 @@ test('admin UI serves status, activity log and direct Codex chat', async () => {
     assert.equal(status.groups[0].groupCalendarEventCount, 1);
     assert.equal(status.groups[0].authorized, true);
     assert.equal(status.assistant.llmEnabled, false);
+    assert.equal(status.assistant.model, 'fixture-model');
+    assert.ok(status.assistant.models.some((model) => model.id === 'fixture-model'));
+    assert.match(html, /id="llmModel"/u);
+    const selectedModel = status.assistant.models[0].id;
+    const modelResponse = await fetch(`${baseUrl}/api/llm-model`, {
+      method: 'POST', headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ model: selectedModel }),
+    });
+    assert.equal(modelResponse.status, 200);
+    assert.equal((await modelResponse.json()).assistant.model, selectedModel);
+    assert.equal(app.llm.model, selectedModel);
+    assert.equal(JSON.parse(await readFile(join(root, 'config/settings.json'), 'utf8')).assistant.llm.model, selectedModel);
+    const invalidModel = await fetch(`${baseUrl}/api/llm-model`, {
+      method: 'POST', headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ model: '--sandbox=danger-full-access' }),
+    });
+    assert.equal(invalidModel.status, 400);
+    assert.equal(app.llm.model, selectedModel);
     assert.equal(status.whatsapp.connection.state, 'open');
     assert.match(status.weeklyAgenda.startDate, /^\d{4}-\d{2}-\d{2}$/u);
     assert.match(status.weeklyAgenda.endDate, /^\d{4}-\d{2}-\d{2}$/u);
@@ -254,7 +272,7 @@ async function createAdminUiFixture() {
       nameTags: ['lume'],
       authorizedGroupJids: ['120363@g.us', '999@g.us'],
       maxGroupEvents: 5,
-      llm: { enabled: false },
+      llm: { enabled: false, model: 'fixture-model' },
       messageHistory: {
         contextHours: 24,
         minFallbackMessages: 50,
