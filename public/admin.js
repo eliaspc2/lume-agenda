@@ -46,7 +46,8 @@ function renderChromeStatus(status) {
   );
   switchButton($('llmState'), status.assistant.llmEnabled, 'LLM', 'Liga/desliga respostas geradas pelo Codex');
   if (document.activeElement !== $('llmModel')) {
-    $('llmModel').innerHTML = (status.assistant.models || []).map((model) => '<option value="' + escapeHtml(model.id) + '"'
+    const available = status.assistant.models || [];
+    $('llmModel').innerHTML = (available.some((model) => model.id === status.assistant.model) ? '' : '<option value="" disabled selected>Modelo indisponível</option>') + available.map((model) => '<option value="' + escapeHtml(model.id) + '"'
       + (model.id === status.assistant.model ? ' selected' : '') + '>' + escapeHtml(model.name) + '</option>').join('');
   }
   $('llmModel').title = 'Modelo ativo: ' + (status.assistant.model || 'predefinido do Codex');
@@ -602,6 +603,18 @@ async function saveLlmSettings(includeReasoning) {
 }
 $('llmModel').addEventListener('change', () => saveLlmSettings(false));
 $('llmReasoning').addEventListener('change', () => saveLlmSettings(true));
+$('refreshModelsBtn').addEventListener('click', async () => {
+  const button = $('refreshModelsBtn');
+  button.disabled = true;
+  $('modelState').textContent = 'A verificar modelos...';
+  try {
+    const status = await json('/api/llm-models/refresh', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{}' });
+    renderChromeStatus(status);
+    $('modelState').textContent = 'Modelos verificados';
+  } catch {
+    $('modelState').textContent = 'Não foi possível verificar modelos';
+  } finally { button.disabled = false; }
+});
 $('sendBtn').addEventListener('click', sendChat);
 $('saveAdminBtn').addEventListener('click', saveAdmin);
 $('fileInput').addEventListener('change', handleFiles);

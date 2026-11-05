@@ -24,6 +24,7 @@ export function renderPage() {
       <button id="llmState" class="switch" type="button" aria-pressed="false">LLM</button>
       <label class="model-control">Modelo <select id="llmModel" aria-label="Modelo do Lume"></select></label>
       <label class="model-control">Raciocínio <select id="llmReasoning" aria-label="Nível de raciocínio do Lume"></select></label>
+      <button class="secondary" id="refreshModelsBtn" type="button" title="Verificar modelos disponíveis nesta conta" aria-label="Verificar modelos">↻</button>
       <span id="modelState" class="row-muted" role="status" aria-live="polite"></span>
       <button class="secondary" id="refreshBtn">Atualizar</button>
     </div>

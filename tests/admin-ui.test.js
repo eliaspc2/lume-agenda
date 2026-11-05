@@ -8,6 +8,7 @@ import { startAdminUi } from '../src/admin/web-ui.js';
 import { buildStatus } from '../src/admin/status.js';
 import { createApp } from '../src/runtime/app.js';
 import { MockWhatsAppGateway } from '../src/whatsapp/mock-gateway.js';
+import { modelAccessScope } from '../src/assistant/codex-llm.js';
 
 test('admin UI serves status, activity log and direct Codex chat', async () => {
   const root = await createAdminUiFixture();
@@ -17,6 +18,13 @@ test('admin UI serves status, activity log and direct Codex chat', async () => {
   ];
   const app = await createApp({ rootPath: root, gateway, logger: silentLogger() });
   await app.start();
+  await writeFile(join(root, 'data/runtime/codex-model-access.json'), JSON.stringify({
+    scope: await modelAccessScope(app.llm.codexPath), checkedAt: new Date().toISOString(),
+    models: [
+      { id: 'fixture-model', name: 'Fixture', reasoningLevels: ['low', 'high'] },
+      { id: 'fixture-alternative', name: 'Alternative', reasoningLevels: ['low'] },
+    ],
+  }));
   const weeklyStatus = await buildStatus(app, { now: new Date('2026-05-20T10:00:00.000Z') });
   assert.equal(weeklyStatus.weeklyAgenda.startDate, '2026-05-18');
   assert.equal(weeklyStatus.weeklyAgenda.endDate, '2026-05-24');
@@ -91,7 +99,7 @@ test('admin UI serves status, activity log and direct Codex chat', async () => {
     assert.equal(status.assistant.model, 'fixture-model');
     assert.ok(status.assistant.models.some((model) => model.id === 'fixture-model'));
     assert.match(html, /id="llmModel"/u);
-    const selectedModel = status.assistant.models[0].id;
+    const selectedModel = status.assistant.models[1].id;
     const modelResponse = await fetch(`${baseUrl}/api/llm-model`, {
       method: 'POST', headers: { 'content-type': 'application/json' },
       body: JSON.stringify({ model: selectedModel }),
@@ -101,7 +109,7 @@ test('admin UI serves status, activity log and direct Codex chat', async () => {
     assert.equal(app.llm.model, selectedModel);
     assert.equal(JSON.parse(await readFile(join(root, 'config/settings.json'), 'utf8')).assistant.llm.model, selectedModel);
     assert.match(html, /id="llmReasoning"/u);
-    const reasoningEffort = status.assistant.models[0].reasoningLevels?.[0] ?? null;
+    const reasoningEffort = status.assistant.models[1].reasoningLevels?.[0] ?? null;
     const reasoningResponse = await fetch(`${baseUrl}/api/llm-model`, {
       method: 'POST', headers: { 'content-type': 'application/json' },
       body: JSON.stringify({ model: selectedModel, reasoningEffort }),
@@ -180,6 +188,7 @@ test('admin UI serves status, activity log and direct Codex chat', async () => {
 
     let directPrompt = '';
     app.llm = {
+      ...app.llm,
       enabled: true,
       sandbox: 'read-only',
       async generate(prompt) {

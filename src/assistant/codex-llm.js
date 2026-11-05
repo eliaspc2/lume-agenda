@@ -1,8 +1,63 @@
 import { spawn } from 'node:child_process';
-import { randomUUID } from 'node:crypto';
+import { createHash, randomUUID } from 'node:crypto';
 import { mkdtemp, readFile, rm } from 'node:fs/promises';
 import { homedir, tmpdir } from 'node:os';
 import { join } from 'node:path';
+import { readJson, writeJson } from '../storage/json-store.js';
+
+const MODEL_REFRESH_MS = 6 * 60 * 60 * 1000;
+const modelRefreshes = new Map();
+
+export async function modelAccessScope(codexPath) {
+  const home = process.env.CODEX_HOME || join(homedir(), '.codex');
+  const auth = await readOptionalFile(join(home, 'auth.json')) ?? '';
+  return createHash('sha256').update(codexPath + '\n' + home + '\n' + auth).digest('hex');
+}
+
+export async function verifiedCodexModels(llm) {
+  const path = join(llm.rootPath, 'data/runtime/codex-model-access.json');
+  let access;
+  try { access = await readJson(path, {}); } catch { access = {}; }
+  const scope = await modelAccessScope(llm.codexPath);
+  const sameAccount = access.scope === scope;
+  const checkedAt = Date.parse(access.checkedAt ?? '');
+  if (!sameAccount || !Number.isFinite(checkedAt) || Date.now() - checkedAt >= MODEL_REFRESH_MS) {
+    void refreshCodexModels(llm).catch((error) => llm.logger.warn?.('[llm] model refresh failed', error.message));
+  }
+  return sameAccount ? access.models ?? [] : [];
+}
+
+export async function refreshCodexModels(llm) {
+  if (modelRefreshes.has(llm.rootPath)) return modelRefreshes.get(llm.rootPath);
+  const refresh = (async () => {
+    const scope = await modelAccessScope(llm.codexPath);
+    const checked = new Map();
+    async function probe(model) {
+      try {
+        const output = await runProcess(llm.codexPath, ['exec', '--model', model.id,
+          '-c', 'model_reasoning_effort="low"',
+          '--ephemeral', '--sandbox', 'read-only', '--skip-git-repo-check', '--color', 'never', '-',
+        ], { cwd: llm.rootPath, env: process.env, timeout: Math.min(llm.timeoutMs, 30_000),
+          input: 'Teste de disponibilidade. Nao uses ferramentas nem consultes ficheiros. Responde apenas LUME_OK.' });
+        if (output.stdout.trim() === 'LUME_OK') checked.set(model.id, model);
+      } catch { /* An advertised model is not selectable until this account can run it. */ }
+    }
+    // Starting the CLI refreshes its account-specific model cache before discovery.
+    if (llm.model) await probe({ id: llm.model, name: llm.model });
+    for (const model of await listCodexModels()) {
+      if (!checked.has(model.id)) await probe(model);
+      if (checked.has(model.id)) checked.set(model.id, model);
+    }
+    if (scope !== await modelAccessScope(llm.codexPath)) throw new Error('Codex account changed during validation');
+    const models = [...checked.values()];
+    await writeJson(join(llm.rootPath, 'data/runtime/codex-model-access.json'), {
+      scope, checkedAt: new Date().toISOString(), models,
+    });
+    return models;
+  })();
+  modelRefreshes.set(llm.rootPath, refresh);
+  try { return await refresh; } finally { modelRefreshes.delete(llm.rootPath); }
+}
 
 export async function listCodexModels(currentModel = null) {
   const models = new Map();

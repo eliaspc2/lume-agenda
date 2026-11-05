@@ -1,5 +1,5 @@
 import { sameJid } from '../assistant/policy.js';
-import { listCodexModels } from '../assistant/codex-llm.js';
+import { verifiedCodexModels } from '../assistant/codex-llm.js';
 import { buildEventLabel, extractUnitCode, loadCourseUnits } from '../calendar/alert-text.js';
 
 export async function buildStatus(app, { now = new Date() } = {}) {
@@ -39,7 +39,7 @@ export async function buildStatus(app, { now = new Date() } = {}) {
       llmEnabled: app.llm.enabled,
       model: app.llm.model ?? null,
       reasoningEffort: app.llm.reasoningEffort ?? null,
-      models: await listCodexModels(app.llm.model),
+      models: await verifiedCodexModels(app.llm),
       nameTags: app.config.settings.assistant.nameTags,
     },
     admin: {
