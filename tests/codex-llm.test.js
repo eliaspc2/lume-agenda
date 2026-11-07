@@ -30,6 +30,9 @@ test('model catalog exposes only account-tested models and discovers newly avail
     assert.notEqual(await modelAccessScope(cli), firstScope);
     assert.deepEqual(await verifiedCodexModels(llm), []);
     await refreshCodexModels(llm);
+    const beforeUpgrade = await modelAccessScope(cli);
+    await writeFile(cli, `#!${process.execPath}\nconsole.log('new CLI version');\n`, { mode: 0o700 });
+    assert.notEqual(await modelAccessScope(cli), beforeUpgrade);
   } finally {
     if (previousHome === undefined) delete process.env.CODEX_HOME;
     else process.env.CODEX_HOME = previousHome;

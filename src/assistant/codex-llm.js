@@ -1,6 +1,6 @@
 import { spawn } from 'node:child_process';
 import { createHash, randomUUID } from 'node:crypto';
-import { mkdtemp, readFile, rm } from 'node:fs/promises';
+import { mkdtemp, readFile, realpath, rm, stat } from 'node:fs/promises';
 import { homedir, tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { readJson, writeJson } from '../storage/json-store.js';
@@ -11,7 +11,13 @@ const modelRefreshes = new Map();
 export async function modelAccessScope(codexPath) {
   const home = process.env.CODEX_HOME || join(homedir(), '.codex');
   const auth = await readOptionalFile(join(home, 'auth.json')) ?? '';
-  return createHash('sha256').update(codexPath + '\n' + home + '\n' + auth).digest('hex');
+  let executable = codexPath;
+  try {
+    const target = await realpath(codexPath);
+    const info = await stat(target);
+    executable = `${target}:${info.size}:${info.mtimeMs}`;
+  } catch { /* Missing executables are rejected by the availability probe. */ }
+  return createHash('sha256').update(executable + '\n' + home + '\n' + auth).digest('hex');
 }
 
 export async function verifiedCodexModels(llm) {

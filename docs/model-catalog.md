@@ -4,7 +4,8 @@ O seletor usa apenas modelos confirmados por uma chamada real do Codex CLI
 com a conta do servico. O catalogo generico, por si so, nao autoriza um modelo.
 
 - Validacao local em `data/runtime/codex-model-access.json`, ignorada pelo Git.
-- A validacao fica vinculada por hash ao auth e caminho do CLI; nao guarda tokens.
+- A validacao fica vinculada por hash ao auth e ao executavel do CLI; nao guarda tokens.
+- Uma atualizacao do executavel invalida os resultados anteriores e exige nova verificacao.
 - Nova conta exige nova validacao. Modelos configurados mas nao validados nao
   sao acrescentados automaticamente ao seletor.
 - O servico verifica a validade do catalogo e atualiza-o a cada seis horas.
