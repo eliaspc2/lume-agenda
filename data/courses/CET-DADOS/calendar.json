@@ -2078,6 +2078,44 @@
       ]
     },
     {
+      "eventId": "evt-2ff8cb944cf3cbbb643fa17330f1fb0a",
+      "groupJid": null,
+      "courseId": "CET-DADOS",
+      "targetGroupJids": [
+        "120363430138897302@g.us"
+      ],
+      "title": "Abertura do módulo 2 - Modelos Relacionais - UFCD10797",
+      "startsAt": "2026-11-12T09:00:00.000Z",
+      "message": "CET Ciência de Dados - Hoje, 12/11/2026, às *09:00*, abre o módulo 2 - Modelos Relacionais da UFCD 10797 - Gestão e armazenamento de dados.",
+      "status": "active",
+      "createdAt": "2026-11-10T18:05:08.520Z",
+      "updatedAt": "2026-11-10T18:05:08.520Z",
+      "metadata": {
+        "kind": "module_opening",
+        "unitCode": "10797",
+        "moduleNumber": 2,
+        "moduleName": "Modelos Relacionais",
+        "weekId": "2026-W46",
+        "source": "Capturas de ecrã fornecidas pelo admin em 10/11/2026"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-2ff8cb944cf3cbbb643fa17330f1fb0a-module-opening",
+          "sendAt": "2026-11-12T09:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Hoje, 12/11/2026, às *09:00*, abre o módulo 2 - Modelos Relacionais da UFCD 10797 - Gestão e armazenamento de dados.",
+          "rule": "Na abertura do módulo",
+          "metadata": {
+            "useCustomText": true
+          }
+        }
+      ]
+    },
+    {
       "eventId": "evt-ce494dae-7a4d-1b5a-db2a-7b83514a65b5",
       "groupJid": null,
       "courseId": "CET-DADOS",
@@ -2138,6 +2176,44 @@
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-24h-after"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-422a73aba7f50600b9bb4c568cc7df0c",
+      "groupJid": null,
+      "courseId": "CET-DADOS",
+      "targetGroupJids": [
+        "120363430138897302@g.us"
+      ],
+      "title": "Abertura do módulo 3 - Normalização - UFCD10797",
+      "startsAt": "2026-11-18T09:00:00.000Z",
+      "message": "CET Ciência de Dados - Hoje, 18/11/2026, às *09:00*, abre o módulo 3 - Normalização da UFCD 10797 - Gestão e armazenamento de dados.",
+      "status": "active",
+      "createdAt": "2026-11-10T18:05:08.520Z",
+      "updatedAt": "2026-11-10T18:05:08.520Z",
+      "metadata": {
+        "kind": "module_opening",
+        "unitCode": "10797",
+        "moduleNumber": 3,
+        "moduleName": "Normalização",
+        "weekId": "2026-W47",
+        "source": "Capturas de ecrã fornecidas pelo admin em 10/11/2026"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-422a73aba7f50600b9bb4c568cc7df0c-module-opening",
+          "sendAt": "2026-11-18T09:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Hoje, 18/11/2026, às *09:00*, abre o módulo 3 - Normalização da UFCD 10797 - Gestão e armazenamento de dados.",
+          "rule": "Na abertura do módulo",
+          "metadata": {
+            "useCustomText": true
           }
         }
       ]
@@ -2338,6 +2414,44 @@
       ]
     },
     {
+      "eventId": "evt-42ddf72171df6164db9187bcda931d1e",
+      "groupJid": null,
+      "courseId": "CET-DADOS",
+      "targetGroupJids": [
+        "120363430138897302@g.us"
+      ],
+      "title": "Abertura do módulo 4 - Interação com a base de dados - UFCD10797",
+      "startsAt": "2026-11-22T09:00:00.000Z",
+      "message": "CET Ciência de Dados - Hoje, 22/11/2026, às *09:00*, abre o módulo 4 - Interação com a base de dados da UFCD 10797 - Gestão e armazenamento de dados.",
+      "status": "active",
+      "createdAt": "2026-11-10T18:05:08.520Z",
+      "updatedAt": "2026-11-10T18:05:08.520Z",
+      "metadata": {
+        "kind": "module_opening",
+        "unitCode": "10797",
+        "moduleNumber": 4,
+        "moduleName": "Interação com a base de dados",
+        "weekId": "2026-W47",
+        "source": "Capturas de ecrã fornecidas pelo admin em 10/11/2026"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-42ddf72171df6164db9187bcda931d1e-module-opening",
+          "sendAt": "2026-11-22T09:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Hoje, 22/11/2026, às *09:00*, abre o módulo 4 - Interação com a base de dados da UFCD 10797 - Gestão e armazenamento de dados.",
+          "rule": "Na abertura do módulo",
+          "metadata": {
+            "useCustomText": true
+          }
+        }
+      ]
+    },
+    {
       "eventId": "evt-f9eb1c9f-7724-028c-2640-a2fbe5d9daf8",
       "groupJid": null,
       "courseId": "CET-DADOS",
@@ -2533,6 +2647,44 @@
       ]
     },
     {
+      "eventId": "evt-76a2232216768a82b4dd9afa79fdaad9",
+      "groupJid": null,
+      "courseId": "CET-DADOS",
+      "targetGroupJids": [
+        "120363430138897302@g.us"
+      ],
+      "title": "Abertura do módulo 5 - Vistas - UFCD10797",
+      "startsAt": "2026-11-27T09:00:00.000Z",
+      "message": "CET Ciência de Dados - Hoje, 27/11/2026, às *09:00*, abre o módulo 5 - Vistas da UFCD 10797 - Gestão e armazenamento de dados.",
+      "status": "active",
+      "createdAt": "2026-11-10T18:05:08.520Z",
+      "updatedAt": "2026-11-10T18:05:08.520Z",
+      "metadata": {
+        "kind": "module_opening",
+        "unitCode": "10797",
+        "moduleNumber": 5,
+        "moduleName": "Vistas",
+        "weekId": "2026-W48",
+        "source": "Capturas de ecrã fornecidas pelo admin em 10/11/2026"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-76a2232216768a82b4dd9afa79fdaad9-module-opening",
+          "sendAt": "2026-11-27T09:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Hoje, 27/11/2026, às *09:00*, abre o módulo 5 - Vistas da UFCD 10797 - Gestão e armazenamento de dados.",
+          "rule": "Na abertura do módulo",
+          "metadata": {
+            "useCustomText": true
+          }
+        }
+      ]
+    },
+    {
       "eventId": "evt-879df736-0df0-a7b5-cbd3-8f9b1e2c6542",
       "groupJid": null,
       "courseId": "CET-DADOS",
@@ -2691,6 +2843,44 @@
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-24h-after"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-f46f8f48a21b44426d150d292e0f0ecf",
+      "groupJid": null,
+      "courseId": "CET-DADOS",
+      "targetGroupJids": [
+        "120363430138897302@g.us"
+      ],
+      "title": "Abertura do módulo 6 - Índices - UFCD10797",
+      "startsAt": "2026-12-04T09:00:00.000Z",
+      "message": "CET Ciência de Dados - Hoje, 04/12/2026, às *09:00*, abre o módulo 6 - Índices da UFCD 10797 - Gestão e armazenamento de dados.",
+      "status": "active",
+      "createdAt": "2026-11-10T18:05:08.520Z",
+      "updatedAt": "2026-11-10T18:05:08.520Z",
+      "metadata": {
+        "kind": "module_opening",
+        "unitCode": "10797",
+        "moduleNumber": 6,
+        "moduleName": "Índices",
+        "weekId": "2026-W49",
+        "source": "Capturas de ecrã fornecidas pelo admin em 10/11/2026"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-f46f8f48a21b44426d150d292e0f0ecf-module-opening",
+          "sendAt": "2026-12-04T09:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Hoje, 04/12/2026, às *09:00*, abre o módulo 6 - Índices da UFCD 10797 - Gestão e armazenamento de dados.",
+          "rule": "Na abertura do módulo",
+          "metadata": {
+            "useCustomText": true
           }
         }
       ]
@@ -2884,6 +3074,44 @@
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-24h-after"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-0edded801656f1393b7b883144ef0f62",
+      "groupJid": null,
+      "courseId": "CET-DADOS",
+      "targetGroupJids": [
+        "120363430138897302@g.us"
+      ],
+      "title": "Abertura do módulo 7 - Triggers - UFCD10797",
+      "startsAt": "2026-12-11T09:00:00.000Z",
+      "message": "CET Ciência de Dados - Hoje, 11/12/2026, às *09:00*, abre o módulo 7 - Triggers da UFCD 10797 - Gestão e armazenamento de dados.",
+      "status": "active",
+      "createdAt": "2026-11-10T18:05:08.520Z",
+      "updatedAt": "2026-11-10T18:05:08.520Z",
+      "metadata": {
+        "kind": "module_opening",
+        "unitCode": "10797",
+        "moduleNumber": 7,
+        "moduleName": "Triggers",
+        "weekId": "2026-W50",
+        "source": "Capturas de ecrã fornecidas pelo admin em 10/11/2026"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-0edded801656f1393b7b883144ef0f62-module-opening",
+          "sendAt": "2026-12-11T09:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Hoje, 11/12/2026, às *09:00*, abre o módulo 7 - Triggers da UFCD 10797 - Gestão e armazenamento de dados.",
+          "rule": "Na abertura do módulo",
+          "metadata": {
+            "useCustomText": true
           }
         }
       ]
