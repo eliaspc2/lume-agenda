@@ -87,7 +87,7 @@ function makeEvent(unit, title, date, time, isClass) {
   }
   if (isClass) {
     alert('same-day-16h', lisbonDate(date, '16:00'), '16:00 no proprio dia');
-    alert('30-min-before', new Date(Date.parse(startsAt) - 30 * 60_000), '30 min antes');
+    alert('25-min-before', new Date(Date.parse(startsAt) - 25 * 60_000), '25 min antes');
     if (!title.startsWith('VC0 ')) alert('24h-after', new Date(Date.parse(startsAt) + 25 * 3_600_000), '24h depois');
     event.message = buildStandardAlertText({ courseId: COURSE, event, alert: { rule: 'evento' }, courseUnits, courseInfo });
   } else {

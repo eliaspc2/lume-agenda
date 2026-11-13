@@ -101,7 +101,7 @@ function help() {
       'group add --jid <jid> --name <name> [--course EFA|CET-CIBER|...]',
       'group prompt --jid <jid> --file <prompt.md>',
       'event add --course <course-id> --title <title> --at <iso> --message <text>',
-      'event add --group <jid> --title <title> --at <iso> --message <text> --alerts 24h,30m',
+      'event add --group <jid> --title <title> --at <iso> --message <text> --alerts 24h,25m',
       'event list --group <jid>',
       'event list --course <course-id>',
       'tick',

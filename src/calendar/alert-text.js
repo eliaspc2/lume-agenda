@@ -32,10 +32,11 @@ export function buildStandardAlertText({ courseId, event, alert, courseUnits, co
     return `${courseName} - Hoje, ${date}, há ${eventLabel} às ${time}.`;
   }
 
-  if (isThirtyMinuteAlert(alert)) {
+  const reminderMinutes = shortReminderMinutes(alert);
+  if (reminderMinutes !== null) {
     const meetUrl = event.metadata?.meetUrl ?? course.meetUrl;
     const linkLine = meetUrl ? `\nLink: ${meetUrl}` : '';
-    return `${courseName} - Daqui a 30 min: ${eventLabel} às ${time}.${linkLine}`;
+    return `${courseName} - Daqui a ${reminderMinutes} min: ${eventLabel} às ${time}.${linkLine}`;
   }
 
   if (isDayAfterAlert(alert)) {
@@ -114,8 +115,9 @@ export function isDayBeforeAlert(alert) {
   return /dia anterior|1 dia\(s\) antes|24h antes/iu.test(alert.rule ?? '');
 }
 
-export function isThirtyMinuteAlert(alert) {
-  return /30\s*min/iu.test(alert.rule ?? '');
+function shortReminderMinutes(alert) {
+  const match = /\b(25|30)\s*(?:min|m\b)/iu.exec(alert.rule ?? '');
+  return match ? Number(match[1]) : null;
 }
 
 export function isSameDayAlert(alert) {

@@ -134,7 +134,7 @@ function buildEvent({ date, time, visit, unitCode, durationMinutes }, courseUnit
   const visitNumber = Number.parseInt(visit.slice(2), 10);
   event.alerts = [
     buildAlert(event, 'same-day-17h', atLocalTime(startsAt, 17, 0), '17:00 no proprio dia', courseUnits, courseInfo),
-    buildAlert(event, '30-min-before', new Date(startsAt.getTime() - 30 * 60_000), '30 min antes', courseUnits, courseInfo),
+    buildAlert(event, '25-min-before', new Date(startsAt.getTime() - 25 * 60_000), '25 min antes', courseUnits, courseInfo),
     ...(visitNumber > 0
       ? [buildAlert(event, '24h-after', new Date(startsAt.getTime() + (24 * 60 + durationMinutes) * 60_000), '24h depois', courseUnits, courseInfo)]
       : []),

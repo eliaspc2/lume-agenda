@@ -32,8 +32,8 @@ test('WEB-CMS imports 22 VCs and 20 deadlines, handles DST and preserves deliver
       assert.match(event.metadata.weekId, /^202[67]-W\d{2}$/u);
       assert.equal(event.alerts.length, event.title.startsWith('VC0 ') ? 2 : 3);
       assert.ok(event.alerts.every((a) => !a.text.includes('Link:')));
-      const reminder = event.alerts.find((a) => a.rule === '30 min antes');
-      assert.equal(Date.parse(event.startsAt) - Date.parse(reminder.sendAt), 1_800_000);
+      const reminder = event.alerts.find((a) => a.rule === '25 min antes');
+      assert.equal(Date.parse(event.startsAt) - Date.parse(reminder.sendAt), 1_500_000);
       assert.match(reminder.text, /com (João Silva|Nuno Henriques|Carlos Sampaio)/u);
     }
     const sent = classes[0].alerts[0];
