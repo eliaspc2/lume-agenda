@@ -2338,6 +2338,75 @@
       ]
     },
     {
+      "eventId": "evt-f412c654-266c-c76a-8dad-6adde3004b16",
+      "groupJid": null,
+      "courseId": "CET-DADOS",
+      "targetGroupJids": [],
+      "title": "VC4 UFCD10797",
+      "startsAt": "2026-11-25T18:00:00.000Z",
+      "message": "CET Ciência de Dados - VC4 - UFCD 10797 - Gestão e armazenamento de dados com João Silva · aula de 1 hora em 25/11/2026 às *18:00*.",
+      "status": "active",
+      "createdAt": "2026-11-18T11:31:54.029Z",
+      "updatedAt": "2026-11-18T11:31:54.029Z",
+      "metadata": {
+        "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+        "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
+        "sourceCourseCode": "CEGICD 4-2026 TEC",
+        "weekId": "2026-W48",
+        "meetUrl": "https://meet.google.com/rau-nkos-hav"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-f412c654-266c-c76a-8dad-6adde3004b16-same-day-16h",
+          "sendAt": "2026-11-25T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Hoje, 25/11/2026, há VC4 - UFCD 10797 - Gestão e armazenamento de dados com João Silva · aula de 1 hora às *18:00*.",
+          "rule": "16:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
+            "ruleId": "cet-dados-same-day-16h"
+          }
+        },
+        {
+          "alertId": "job-evt-f412c654-266c-c76a-8dad-6adde3004b16-25-min-before",
+          "sendAt": "2026-11-25T17:35:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Daqui a 25 min: VC4 - UFCD 10797 - Gestão e armazenamento de dados com João Silva · aula de 1 hora às *18:00*.\nLink: https://meet.google.com/rau-nkos-hav",
+          "rule": "25 min antes",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
+            "ruleId": "cet-dados-25-min-before"
+          }
+        },
+        {
+          "alertId": "job-evt-f412c654-266c-c76a-8dad-6adde3004b16-24h-after",
+          "sendAt": "2026-11-26T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Já passaram 24h do final da aula VC4 - UFCD 10797 - Gestão e armazenamento de dados com João Silva · aula de 1 hora. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
+            "ruleId": "cet-dados-24h-after"
+          }
+        }
+      ]
+    },
+    {
       "eventId": "evt-f9eb1c9f-7724-028c-2640-a2fbe5d9daf8",
       "groupJid": null,
       "courseId": "CET-DADOS",
@@ -2394,71 +2463,6 @@
           "error": null,
           "whatsAppMessageId": null,
           "text": "CET Ciência de Dados - Já passaram 24h do final da aula VC3 - UFCD 10795 - Segurança no desenvolvimento de software com Luís Cavaleiro · aula de 1 hora. O teste já deveria estar feito.",
-          "rule": "24h depois",
-          "metadata": {
-            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
-            "ruleId": "cet-dados-24h-after"
-          }
-        }
-      ]
-    },
-    {
-      "eventId": "evt-a600a3b4-bf6e-ddf2-cba2-5b8619cae0dc",
-      "groupJid": null,
-      "courseId": "CET-DADOS",
-      "targetGroupJids": [],
-      "title": "VC4 UFCD10797",
-      "startsAt": "2026-11-25T21:00:00.000Z",
-      "message": "CET Ciência de Dados - VC4 - UFCD 10797 - Gestão e armazenamento de dados em 25/11/2026 às 21:00.",
-      "status": "active",
-      "createdAt": "2026-09-04T11:55:12.770Z",
-      "updatedAt": "2026-09-04T11:55:12.770Z",
-      "metadata": {
-        "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
-        "sourceCourseCode": "CEGICD 4-2026 TEC",
-        "weekId": "2026-W48",
-        "meetUrl": "https://meet.google.com/rau-nkos-hav"
-      },
-      "alerts": [
-        {
-          "alertId": "job-evt-a600a3b4-bf6e-ddf2-cba2-5b8619cae0dc-same-day-16h",
-          "sendAt": "2026-11-25T16:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 25/11/2026, há VC4 - UFCD 10797 - Gestão e armazenamento de dados com João Silva · aula de 1 hora às *21:00*.",
-          "rule": "16:00 no proprio dia",
-          "metadata": {
-            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
-            "ruleId": "cet-dados-same-day-16h"
-          }
-        },
-        {
-          "alertId": "job-evt-a600a3b4-bf6e-ddf2-cba2-5b8619cae0dc-30-min-before",
-          "sendAt": "2026-11-25T20:35:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC4 - UFCD 10797 - Gestão e armazenamento de dados com João Silva · aula de 1 hora às *21:00*.\nLink: https://meet.google.com/rau-nkos-hav",
-          "rule": "25 min antes",
-          "metadata": {
-            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
-            "ruleId": "cet-dados-30-min-before"
-          }
-        },
-        {
-          "alertId": "job-evt-a600a3b4-bf6e-ddf2-cba2-5b8619cae0dc-24h-after",
-          "sendAt": "2026-11-26T21:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Já passaram 24h do final da aula VC4 - UFCD 10797 - Gestão e armazenamento de dados com João Silva · aula de 1 hora. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
