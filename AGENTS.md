@@ -92,7 +92,7 @@ Para integrações em lote, é aceitável editar `data/courses/<CURSO>/calendar.
 ### EFA
 
 - Aulas normais: alerta no dia anterior às 20:00.
-- Todas as aulas normais: alerta 25 minutos antes com link Meet do EFA.
+- Todas as aulas normais: alerta 20 minutos antes com link Meet do EFA.
 - Alerta 24h depois apenas para `VCx` em que `x > 0`.
 - `VC0`, `PRA` e `AS` não levam alerta 24h depois.
 - `AS` é prazo final, não aula: usar mensagem de prazo no próprio dia.
@@ -100,7 +100,7 @@ Para integrações em lote, é aceitável editar `data/courses/<CURSO>/calendar.
 ### CET / CET-CIBER
 
 - Aulas normais: alerta no próprio dia às 17:00.
-- Todas as aulas normais: alerta 25 minutos antes com link Meet do CET.
+- Todas as aulas normais: alerta 20 minutos antes com link Meet do CET.
 - Alerta 24h depois apenas para `VCx` em que `x > 0`.
 - `VC0` não leva alerta 24h depois.
 

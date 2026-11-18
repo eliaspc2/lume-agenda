@@ -2242,14 +2242,14 @@
         },
         {
           "alertId": "job-evt-dcb5cf12-ff7e-6cc6-7dfa-3758663e24f2-30-min-before",
-          "sendAt": "2026-11-18T19:35:00.000Z",
+          "sendAt": "2026-11-18T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC2 - UFCD 9188 - Fundamentos de cibersegurança com Luís Cavaleiro · aula de 1 hora às *20:00*.\nLink: https://meet.google.com/hme-urhv-ayk",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC2 - UFCD 9188 - Fundamentos de cibersegurança com Luís Cavaleiro · aula de 1 hora às *20:00*.\nLink: https://meet.google.com/hme-urhv-ayk",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -2307,14 +2307,14 @@
         },
         {
           "alertId": "job-evt-8fd3a103-ce44-8c61-dc3d-5ca95216c06f-30-min-before",
-          "sendAt": "2026-11-20T20:35:00.000Z",
+          "sendAt": "2026-11-20T20:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC3 - UFCD 10797 - Gestão e armazenamento de dados com João Silva · aula de 1 hora às *21:00*.\nLink: https://meet.google.com/rau-nkos-hav",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC3 - UFCD 10797 - Gestão e armazenamento de dados com João Silva · aula de 1 hora às *21:00*.\nLink: https://meet.google.com/rau-nkos-hav",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -2374,14 +2374,14 @@
         },
         {
           "alertId": "job-evt-f412c654-266c-c76a-8dad-6adde3004b16-25-min-before",
-          "sendAt": "2026-11-25T17:35:00.000Z",
+          "sendAt": "2026-11-25T17:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC4 - UFCD 10797 - Gestão e armazenamento de dados com João Silva · aula de 1 hora às *18:00*.\nLink: https://meet.google.com/rau-nkos-hav",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC4 - UFCD 10797 - Gestão e armazenamento de dados com João Silva · aula de 1 hora às *18:00*.\nLink: https://meet.google.com/rau-nkos-hav",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
@@ -2441,14 +2441,14 @@
         },
         {
           "alertId": "job-evt-f9eb1c9f-7724-028c-2640-a2fbe5d9daf8-30-min-before",
-          "sendAt": "2026-11-25T18:35:00.000Z",
+          "sendAt": "2026-11-25T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC3 - UFCD 10795 - Segurança no desenvolvimento de software com Luís Cavaleiro · aula de 1 hora às *19:00*.\nLink: https://meet.google.com/woh-iueu-exz",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC3 - UFCD 10795 - Segurança no desenvolvimento de software com Luís Cavaleiro · aula de 1 hora às *19:00*.\nLink: https://meet.google.com/woh-iueu-exz",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -2506,14 +2506,14 @@
         },
         {
           "alertId": "job-evt-87754ebb-8b12-1e98-4457-9d4c20f47b61-30-min-before",
-          "sendAt": "2026-11-26T20:35:00.000Z",
+          "sendAt": "2026-11-26T20:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC3 - UFCD 9188 - Fundamentos de cibersegurança com Luís Cavaleiro · aula de 1 hora às *21:00*.\nLink: https://meet.google.com/hme-urhv-ayk",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC3 - UFCD 9188 - Fundamentos de cibersegurança com Luís Cavaleiro · aula de 1 hora às *21:00*.\nLink: https://meet.google.com/hme-urhv-ayk",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -2570,14 +2570,14 @@
         },
         {
           "alertId": "job-evt-879df736-0df0-a7b5-cbd3-8f9b1e2c6542-30-min-before",
-          "sendAt": "2026-11-30T18:35:00.000Z",
+          "sendAt": "2026-11-30T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC0 - UFCD 5144 - Língua inglesa no quotidiano com Tiago Silva · aula de 1 hora às *19:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC0 - UFCD 5144 - Língua inglesa no quotidiano com Tiago Silva · aula de 1 hora às *19:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -2619,14 +2619,14 @@
         },
         {
           "alertId": "job-evt-3ad07adc-6c9d-69f0-0846-6d232c3083ea-30-min-before",
-          "sendAt": "2026-11-30T19:35:00.000Z",
+          "sendAt": "2026-11-30T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC0 - UFCD 10805 - Programação em Python com João Leal · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC0 - UFCD 10805 - Programação em Python com João Leal · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -2669,14 +2669,14 @@
         },
         {
           "alertId": "job-evt-74be8405-05e0-8b92-b1f5-fb71de3ccbcc-30-min-before",
-          "sendAt": "2026-12-02T20:35:00.000Z",
+          "sendAt": "2026-12-02T20:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC5 - UFCD 10797 - Gestão e armazenamento de dados com João Silva · aula de 1 hora às *21:00*.\nLink: https://meet.google.com/rau-nkos-hav",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC5 - UFCD 10797 - Gestão e armazenamento de dados com João Silva · aula de 1 hora às *21:00*.\nLink: https://meet.google.com/rau-nkos-hav",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -2733,14 +2733,14 @@
         },
         {
           "alertId": "job-evt-5be31bc9-9f87-8cf2-c856-a67915bbd508-30-min-before",
-          "sendAt": "2026-12-07T18:35:00.000Z",
+          "sendAt": "2026-12-07T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC1 - UFCD 5144 - Língua inglesa no quotidiano com Tiago Silva · aula de 1 hora às *19:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC1 - UFCD 5144 - Língua inglesa no quotidiano com Tiago Silva · aula de 1 hora às *19:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -2797,14 +2797,14 @@
         },
         {
           "alertId": "job-evt-f228694d-b0c1-7572-1071-484261310750-30-min-before",
-          "sendAt": "2026-12-07T19:35:00.000Z",
+          "sendAt": "2026-12-07T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC1 - UFCD 10805 - Programação em Python com João Leal · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC1 - UFCD 10805 - Programação em Python com João Leal · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -2862,14 +2862,14 @@
         },
         {
           "alertId": "job-evt-e434285e-2dec-09bc-62ac-c00517b9aca3-30-min-before",
-          "sendAt": "2026-12-09T20:35:00.000Z",
+          "sendAt": "2026-12-09T20:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC6 - UFCD 10797 - Gestão e armazenamento de dados com João Silva · aula de 1 hora às *21:00*.\nLink: https://meet.google.com/rau-nkos-hav",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC6 - UFCD 10797 - Gestão e armazenamento de dados com João Silva · aula de 1 hora às *21:00*.\nLink: https://meet.google.com/rau-nkos-hav",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -2926,14 +2926,14 @@
         },
         {
           "alertId": "job-evt-cde83a5d-14c9-0745-e9bf-ba260aad7532-30-min-before",
-          "sendAt": "2026-12-14T19:35:00.000Z",
+          "sendAt": "2026-12-14T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC2 - UFCD 10805 - Programação em Python com João Leal · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC2 - UFCD 10805 - Programação em Python com João Leal · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -2991,14 +2991,14 @@
         },
         {
           "alertId": "job-evt-05d7c8db-6b18-8892-91ca-715002fcb0f2-30-min-before",
-          "sendAt": "2026-12-15T20:35:00.000Z",
+          "sendAt": "2026-12-15T20:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC7 - UFCD 10797 - Gestão e armazenamento de dados com João Silva · aula de 1 hora às *21:00*.\nLink: https://meet.google.com/rau-nkos-hav",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC7 - UFCD 10797 - Gestão e armazenamento de dados com João Silva · aula de 1 hora às *21:00*.\nLink: https://meet.google.com/rau-nkos-hav",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -3055,14 +3055,14 @@
         },
         {
           "alertId": "job-evt-552fa1d6-67d0-d6ac-4c37-b976b613b49b-30-min-before",
-          "sendAt": "2026-12-21T18:35:00.000Z",
+          "sendAt": "2026-12-21T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC2 - UFCD 5144 - Língua inglesa no quotidiano com Tiago Silva · aula de 1 hora às *19:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC2 - UFCD 5144 - Língua inglesa no quotidiano com Tiago Silva · aula de 1 hora às *19:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -3119,14 +3119,14 @@
         },
         {
           "alertId": "job-evt-68bb2bfd-8759-0037-f2f8-7c69be19e600-30-min-before",
-          "sendAt": "2026-12-21T19:35:00.000Z",
+          "sendAt": "2026-12-21T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC3 - UFCD 10805 - Programação em Python com João Leal · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC3 - UFCD 10805 - Programação em Python com João Leal · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -3183,14 +3183,14 @@
         },
         {
           "alertId": "job-evt-6b92d1d2-897c-3012-5ebb-f5ce46b40684-30-min-before",
-          "sendAt": "2026-12-28T18:35:00.000Z",
+          "sendAt": "2026-12-28T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC3 - UFCD 5144 - Língua inglesa no quotidiano com Tiago Silva · aula de 1 hora às *19:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC3 - UFCD 5144 - Língua inglesa no quotidiano com Tiago Silva · aula de 1 hora às *19:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -3247,14 +3247,14 @@
         },
         {
           "alertId": "job-evt-d461739d-255d-7aa2-fb64-7022ab225962-30-min-before",
-          "sendAt": "2026-12-28T19:35:00.000Z",
+          "sendAt": "2026-12-28T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC4 - UFCD 10805 - Programação em Python com João Leal · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC4 - UFCD 10805 - Programação em Python com João Leal · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -3311,14 +3311,14 @@
         },
         {
           "alertId": "job-evt-2e20e8a3-4ac6-841c-2959-28c620841e06-30-min-before",
-          "sendAt": "2027-01-04T19:35:00.000Z",
+          "sendAt": "2027-01-04T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC5 - UFCD 10805 - Programação em Python com João Leal · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC5 - UFCD 10805 - Programação em Python com João Leal · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -3375,14 +3375,14 @@
         },
         {
           "alertId": "job-evt-6683e44c-7c06-d863-d257-8ecc99026b1c-30-min-before",
-          "sendAt": "2027-01-05T19:35:00.000Z",
+          "sendAt": "2027-01-05T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC0 - UFCD 10798 - Ingestão de dados com Ana Barbosa · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC0 - UFCD 10798 - Ingestão de dados com Ana Barbosa · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -3424,14 +3424,14 @@
         },
         {
           "alertId": "job-evt-19119f9f-b6f9-756f-6f0b-a0419852eff9-30-min-before",
-          "sendAt": "2027-01-06T19:35:00.000Z",
+          "sendAt": "2027-01-06T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC0 - UFCD 10799 - Modelação de dados com Ana Barbosa · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC0 - UFCD 10799 - Modelação de dados com Ana Barbosa · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -3473,14 +3473,14 @@
         },
         {
           "alertId": "job-evt-ce558781-ffcf-49d2-ef39-412f7a9567d8-30-min-before",
-          "sendAt": "2027-01-11T19:35:00.000Z",
+          "sendAt": "2027-01-11T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC6 - UFCD 10805 - Programação em Python com João Leal · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC6 - UFCD 10805 - Programação em Python com João Leal · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -3537,14 +3537,14 @@
         },
         {
           "alertId": "job-evt-b1717188-d213-7c63-5ad7-ef24456d76f7-30-min-before",
-          "sendAt": "2027-01-12T19:35:00.000Z",
+          "sendAt": "2027-01-12T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC1 - UFCD 10798 - Ingestão de dados com Ana Barbosa · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC1 - UFCD 10798 - Ingestão de dados com Ana Barbosa · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -3601,14 +3601,14 @@
         },
         {
           "alertId": "job-evt-49e3bbc7-944a-bc7b-8e52-86be74f5afda-30-min-before",
-          "sendAt": "2027-01-14T19:35:00.000Z",
+          "sendAt": "2027-01-14T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC1 - UFCD 10799 - Modelação de dados com Ana Barbosa · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC1 - UFCD 10799 - Modelação de dados com Ana Barbosa · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -3665,14 +3665,14 @@
         },
         {
           "alertId": "job-evt-75ff463a-c4d4-2a51-23b2-d70fce4ef745-30-min-before",
-          "sendAt": "2027-01-18T19:35:00.000Z",
+          "sendAt": "2027-01-18T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC7 - UFCD 10805 - Programação em Python com João Leal · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC7 - UFCD 10805 - Programação em Python com João Leal · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -3729,14 +3729,14 @@
         },
         {
           "alertId": "job-evt-6730a19b-6d0b-db73-bb62-4a3789f455dd-30-min-before",
-          "sendAt": "2027-01-20T19:35:00.000Z",
+          "sendAt": "2027-01-20T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC2 - UFCD 10798 - Ingestão de dados com Ana Barbosa · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC2 - UFCD 10798 - Ingestão de dados com Ana Barbosa · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -3793,14 +3793,14 @@
         },
         {
           "alertId": "job-evt-861ae0b3-6fda-28d0-0601-20daf415618b-30-min-before",
-          "sendAt": "2027-01-21T19:35:00.000Z",
+          "sendAt": "2027-01-21T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC2 - UFCD 10799 - Modelação de dados com Ana Barbosa · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC2 - UFCD 10799 - Modelação de dados com Ana Barbosa · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -3859,14 +3859,14 @@
         },
         {
           "alertId": "job-evt-3027b80d-1260-7bd7-74a3-8f448845ebe8-30-min-before",
-          "sendAt": "2027-01-25T18:35:00.000Z",
+          "sendAt": "2027-01-25T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC0 - UFCD 5745 - Inglês técnico com Tiago Silva · aula de 1 hora às *19:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC0 - UFCD 5745 - Inglês técnico com Tiago Silva · aula de 1 hora às *19:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before",
@@ -3909,14 +3909,14 @@
         },
         {
           "alertId": "job-evt-b95b42bf-83d9-46fc-9e7e-5d18ede96efb-30-min-before",
-          "sendAt": "2027-01-27T19:35:00.000Z",
+          "sendAt": "2027-01-27T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC3 - UFCD 10798 - Ingestão de dados com Ana Barbosa · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC3 - UFCD 10798 - Ingestão de dados com Ana Barbosa · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -3973,14 +3973,14 @@
         },
         {
           "alertId": "job-evt-fec9611e-d6d1-1ae1-84ca-e2e125e8a153-30-min-before",
-          "sendAt": "2027-01-28T19:35:00.000Z",
+          "sendAt": "2027-01-28T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC3 - UFCD 10799 - Modelação de dados com Ana Barbosa · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC3 - UFCD 10799 - Modelação de dados com Ana Barbosa · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -4037,14 +4037,14 @@
         },
         {
           "alertId": "job-evt-22384506-dec2-10e7-774b-8753ac323e7a-30-min-before",
-          "sendAt": "2027-02-01T18:35:00.000Z",
+          "sendAt": "2027-02-01T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC0 - UFCD 9187 - Legislação, segurança e privacidade com Sofia Gonçalves · aula de 1 hora às *19:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC0 - UFCD 9187 - Legislação, segurança e privacidade com Sofia Gonçalves · aula de 1 hora às *19:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -4088,14 +4088,14 @@
         },
         {
           "alertId": "job-evt-3a46c6c2-f790-342c-99c2-4d65d7b6be10-30-min-before",
-          "sendAt": "2027-02-02T18:35:00.000Z",
+          "sendAt": "2027-02-02T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC1 - UFCD 5745 - Inglês técnico com Tiago Silva · aula de 1 hora às *19:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC1 - UFCD 5745 - Inglês técnico com Tiago Silva · aula de 1 hora às *19:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before",
@@ -4154,14 +4154,14 @@
         },
         {
           "alertId": "job-evt-04f32a2c-e205-55e1-77e1-c1f31651ec1e-30-min-before",
-          "sendAt": "2027-02-03T18:35:00.000Z",
+          "sendAt": "2027-02-03T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC0 - UFCD 11003 - Governança de dados com Carlos Sampaio · aula de 1 hora às *19:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC0 - UFCD 11003 - Governança de dados com Carlos Sampaio · aula de 1 hora às *19:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -4203,14 +4203,14 @@
         },
         {
           "alertId": "job-evt-f0b537ce-288d-3b22-4d26-c56ed379dc64-30-min-before",
-          "sendAt": "2027-02-12T18:35:00.000Z",
+          "sendAt": "2027-02-12T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC1 - UFCD 9187 - Legislação, segurança e privacidade com Sofia Gonçalves · aula de 1 hora às *19:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC1 - UFCD 9187 - Legislação, segurança e privacidade com Sofia Gonçalves · aula de 1 hora às *19:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -4267,14 +4267,14 @@
         },
         {
           "alertId": "job-evt-2a916fd4-6f42-bcec-a1de-494aa2806b83-30-min-before",
-          "sendAt": "2027-02-12T19:35:00.000Z",
+          "sendAt": "2027-02-12T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC1 - UFCD 11003 - Governança de dados com Carlos Sampaio · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC1 - UFCD 11003 - Governança de dados com Carlos Sampaio · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -4333,14 +4333,14 @@
         },
         {
           "alertId": "job-evt-1540725e-8502-2d27-37ef-6ac72ab74bc9-30-min-before",
-          "sendAt": "2027-02-15T18:35:00.000Z",
+          "sendAt": "2027-02-15T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC2 - UFCD 5745 - Inglês técnico com Tiago Silva · aula de 1 hora às *19:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC2 - UFCD 5745 - Inglês técnico com Tiago Silva · aula de 1 hora às *19:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before",
@@ -4399,14 +4399,14 @@
         },
         {
           "alertId": "job-evt-db1a541c-0b1e-b272-cf1b-215d6f498153-30-min-before",
-          "sendAt": "2027-02-19T18:35:00.000Z",
+          "sendAt": "2027-02-19T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC2 - UFCD 11003 - Governança de dados com Carlos Sampaio · aula de 1 hora às *19:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC2 - UFCD 11003 - Governança de dados com Carlos Sampaio · aula de 1 hora às *19:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -4463,14 +4463,14 @@
         },
         {
           "alertId": "job-evt-43af49b8-fd60-bfec-89cc-925843a6187a-30-min-before",
-          "sendAt": "2027-02-22T18:35:00.000Z",
+          "sendAt": "2027-02-22T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC2 - UFCD 9187 - Legislação, segurança e privacidade com Sofia Gonçalves · aula de 1 hora às *19:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC2 - UFCD 9187 - Legislação, segurança e privacidade com Sofia Gonçalves · aula de 1 hora às *19:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -4529,14 +4529,14 @@
         },
         {
           "alertId": "job-evt-b09a1c06-c239-3040-dc22-f4df2afe5f14-30-min-before",
-          "sendAt": "2027-02-23T19:35:00.000Z",
+          "sendAt": "2027-02-23T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC3 - UFCD 5745 - Inglês técnico com Tiago Silva · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC3 - UFCD 5745 - Inglês técnico com Tiago Silva · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before",
@@ -4595,14 +4595,14 @@
         },
         {
           "alertId": "job-evt-9327674c-601c-fe76-80ac-1f4db329e8b4-30-min-before",
-          "sendAt": "2027-02-26T18:35:00.000Z",
+          "sendAt": "2027-02-26T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC3 - UFCD 11003 - Governança de dados com Carlos Sampaio · aula de 1 hora às *19:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC3 - UFCD 11003 - Governança de dados com Carlos Sampaio · aula de 1 hora às *19:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -4661,14 +4661,14 @@
         },
         {
           "alertId": "job-evt-167ac39a-b4f2-a514-2b11-fbac2cede7e3-30-min-before",
-          "sendAt": "2027-03-01T18:35:00.000Z",
+          "sendAt": "2027-03-01T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC4 - UFCD 5745 - Inglês técnico com Tiago Silva · aula de 1 hora às *19:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC4 - UFCD 5745 - Inglês técnico com Tiago Silva · aula de 1 hora às *19:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before",
@@ -4727,14 +4727,14 @@
         },
         {
           "alertId": "job-evt-137b6014-aca6-bd1b-b7cb-dbfe27f46a89-30-min-before",
-          "sendAt": "2027-03-01T20:35:00.000Z",
+          "sendAt": "2027-03-01T20:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC0 - UFCD 10800 - Transformação de dados com Ana Barbosa · aula de 1 hora às *21:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC0 - UFCD 10800 - Transformação de dados com Ana Barbosa · aula de 1 hora às *21:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -4776,14 +4776,14 @@
         },
         {
           "alertId": "job-evt-00f593eb-6906-3dba-5ef1-c8b508ee6909-30-min-before",
-          "sendAt": "2027-03-03T18:35:00.000Z",
+          "sendAt": "2027-03-03T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC0 - UFCD 10806 - Linguagens de scripting e linha de comandos com Nuno Henriques · aula de 1 hora às *19:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC0 - UFCD 10806 - Linguagens de scripting e linha de comandos com Nuno Henriques · aula de 1 hora às *19:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -4825,14 +4825,14 @@
         },
         {
           "alertId": "job-evt-f4423bb7-bdaa-6abd-da8f-2a78173a3cf8-30-min-before",
-          "sendAt": "2027-03-08T20:35:00.000Z",
+          "sendAt": "2027-03-08T20:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC1 - UFCD 10800 - Transformação de dados com Ana Barbosa · aula de 1 hora às *21:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC1 - UFCD 10800 - Transformação de dados com Ana Barbosa · aula de 1 hora às *21:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -4889,14 +4889,14 @@
         },
         {
           "alertId": "job-evt-8bb6b656-c28c-7f67-31ed-71e3b5e3daf8-30-min-before",
-          "sendAt": "2027-03-11T18:35:00.000Z",
+          "sendAt": "2027-03-11T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC1 - UFCD 10806 - Linguagens de scripting e linha de comandos com Nuno Henriques · aula de 1 hora às *19:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC1 - UFCD 10806 - Linguagens de scripting e linha de comandos com Nuno Henriques · aula de 1 hora às *19:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -4955,14 +4955,14 @@
         },
         {
           "alertId": "job-evt-60829112-7436-2208-751e-958800729d33-30-min-before",
-          "sendAt": "2027-03-15T18:35:00.000Z",
+          "sendAt": "2027-03-15T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC5 - UFCD 5745 - Inglês técnico com Tiago Silva · aula de 1 hora às *19:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC5 - UFCD 5745 - Inglês técnico com Tiago Silva · aula de 1 hora às *19:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before",
@@ -5021,14 +5021,14 @@
         },
         {
           "alertId": "job-evt-1bb986af-ba6b-fbcc-8a44-486b820b9303-30-min-before",
-          "sendAt": "2027-03-18T20:35:00.000Z",
+          "sendAt": "2027-03-18T20:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC2 - UFCD 10800 - Transformação de dados com Ana Barbosa · aula de 1 hora às *21:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC2 - UFCD 10800 - Transformação de dados com Ana Barbosa · aula de 1 hora às *21:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -5085,14 +5085,14 @@
         },
         {
           "alertId": "job-evt-309cc232-0dc7-19fe-51cb-460b2d703845-30-min-before",
-          "sendAt": "2027-03-19T18:35:00.000Z",
+          "sendAt": "2027-03-19T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC2 - UFCD 10806 - Linguagens de scripting e linha de comandos com Nuno Henriques · aula de 1 hora às *19:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC2 - UFCD 10806 - Linguagens de scripting e linha de comandos com Nuno Henriques · aula de 1 hora às *19:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -5149,14 +5149,14 @@
         },
         {
           "alertId": "job-evt-fa0e28cc-9734-e2a5-45e2-6f2159d52982-30-min-before",
-          "sendAt": "2027-03-22T20:35:00.000Z",
+          "sendAt": "2027-03-22T20:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC0 - UFCD 10807 - Princípios básicos da análise exploratória de dados com Luís Cavaleiro · aula de 1 hora às *21:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC0 - UFCD 10807 - Princípios básicos da análise exploratória de dados com Luís Cavaleiro · aula de 1 hora às *21:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -5198,14 +5198,14 @@
         },
         {
           "alertId": "job-evt-1d8d4866-454f-39a3-fce6-0e1674293965-30-min-before",
-          "sendAt": "2027-03-25T18:35:00.000Z",
+          "sendAt": "2027-03-25T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC3 - UFCD 10806 - Linguagens de scripting e linha de comandos com Nuno Henriques · aula de 1 hora às *19:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC3 - UFCD 10806 - Linguagens de scripting e linha de comandos com Nuno Henriques · aula de 1 hora às *19:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -5262,14 +5262,14 @@
         },
         {
           "alertId": "job-evt-f8a04e7a-e39b-3422-f48c-20c79c64b9e9-30-min-before",
-          "sendAt": "2027-03-25T20:35:00.000Z",
+          "sendAt": "2027-03-25T20:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC3 - UFCD 10800 - Transformação de dados com Ana Barbosa · aula de 1 hora às *21:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC3 - UFCD 10800 - Transformação de dados com Ana Barbosa · aula de 1 hora às *21:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -5326,14 +5326,14 @@
         },
         {
           "alertId": "job-evt-2aec0f97-b86b-4c1c-156d-de5a7f59765f-30-min-before",
-          "sendAt": "2027-03-31T18:35:00.000Z",
+          "sendAt": "2027-03-31T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC0 - UFCD 0683 - Ética e deontologia profissionais com Raquel Lapela · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC0 - UFCD 0683 - Ética e deontologia profissionais com Raquel Lapela · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -5375,14 +5375,14 @@
         },
         {
           "alertId": "job-evt-50590c65-0e45-294b-53e0-c17705fbd84c-30-min-before",
-          "sendAt": "2027-04-01T17:35:00.000Z",
+          "sendAt": "2027-04-01T17:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC0 - UFCD 10808 - Limpeza e transformação de dados em Python com Luís Cavaleiro · aula de 1 hora às *19:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC0 - UFCD 10808 - Limpeza e transformação de dados em Python com Luís Cavaleiro · aula de 1 hora às *19:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -5424,14 +5424,14 @@
         },
         {
           "alertId": "job-evt-33a7cf36-791c-4936-85b9-c68a6f2616f4-30-min-before",
-          "sendAt": "2027-04-01T18:35:00.000Z",
+          "sendAt": "2027-04-01T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC1 - UFCD 10807 - Princípios básicos da análise exploratória de dados com Luís Cavaleiro · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC1 - UFCD 10807 - Princípios básicos da análise exploratória de dados com Luís Cavaleiro · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -5488,14 +5488,14 @@
         },
         {
           "alertId": "job-evt-7efce9c3-9238-72d5-02cf-e853b73e2249-30-min-before",
-          "sendAt": "2027-04-08T17:35:00.000Z",
+          "sendAt": "2027-04-08T17:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC1 - UFCD 10808 - Limpeza e transformação de dados em Python com Luís Cavaleiro · aula de 1 hora às *19:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC1 - UFCD 10808 - Limpeza e transformação de dados em Python com Luís Cavaleiro · aula de 1 hora às *19:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -5552,14 +5552,14 @@
         },
         {
           "alertId": "job-evt-8df5a8ae-9760-56d0-9751-2eac7e64b683-30-min-before",
-          "sendAt": "2027-04-08T18:35:00.000Z",
+          "sendAt": "2027-04-08T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC2 - UFCD 10807 - Princípios básicos da análise exploratória de dados com Luís Cavaleiro · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC2 - UFCD 10807 - Princípios básicos da análise exploratória de dados com Luís Cavaleiro · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -5616,14 +5616,14 @@
         },
         {
           "alertId": "job-evt-d9dd6b3d-6c6c-a173-d91c-bdc50ac31d81-30-min-before",
-          "sendAt": "2027-04-12T18:35:00.000Z",
+          "sendAt": "2027-04-12T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC1 - UFCD 0683 - Ética e deontologia profissionais com Raquel Lapela · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC1 - UFCD 0683 - Ética e deontologia profissionais com Raquel Lapela · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -5680,14 +5680,14 @@
         },
         {
           "alertId": "job-evt-718555c9-f7ea-9737-35f7-5d6a165c7d4c-30-min-before",
-          "sendAt": "2027-04-15T17:35:00.000Z",
+          "sendAt": "2027-04-15T17:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC2 - UFCD 10808 - Limpeza e transformação de dados em Python com Luís Cavaleiro · aula de 1 hora às *19:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC2 - UFCD 10808 - Limpeza e transformação de dados em Python com Luís Cavaleiro · aula de 1 hora às *19:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -5744,14 +5744,14 @@
         },
         {
           "alertId": "job-evt-eff973a9-955f-4b3e-f68b-6c3e28052072-30-min-before",
-          "sendAt": "2027-04-15T18:35:00.000Z",
+          "sendAt": "2027-04-15T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC3 - UFCD 10807 - Princípios básicos da análise exploratória de dados com Luís Cavaleiro · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC3 - UFCD 10807 - Princípios básicos da análise exploratória de dados com Luís Cavaleiro · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -5808,14 +5808,14 @@
         },
         {
           "alertId": "job-evt-ff0094af-a820-5643-ee92-deef933bcb9e-30-min-before",
-          "sendAt": "2027-04-19T18:35:00.000Z",
+          "sendAt": "2027-04-19T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC0 - UFCD 10801 - Visualização de dados com Ana Barbosa · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC0 - UFCD 10801 - Visualização de dados com Ana Barbosa · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -5857,14 +5857,14 @@
         },
         {
           "alertId": "job-evt-d3ebbc49-f726-2d6c-6a50-cdf1bfa2bef7-30-min-before",
-          "sendAt": "2027-04-22T17:35:00.000Z",
+          "sendAt": "2027-04-22T17:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC3 - UFCD 10808 - Limpeza e transformação de dados em Python com Luís Cavaleiro · aula de 1 hora às *19:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC3 - UFCD 10808 - Limpeza e transformação de dados em Python com Luís Cavaleiro · aula de 1 hora às *19:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -5921,14 +5921,14 @@
         },
         {
           "alertId": "job-evt-6709efe0-fff9-a781-e464-462120b163d3-30-min-before",
-          "sendAt": "2027-04-23T18:35:00.000Z",
+          "sendAt": "2027-04-23T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC2 - UFCD 0683 - Ética e deontologia profissionais com Raquel Lapela · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC2 - UFCD 0683 - Ética e deontologia profissionais com Raquel Lapela · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -5985,14 +5985,14 @@
         },
         {
           "alertId": "job-evt-0e06cbdf-e5db-5d13-7eec-48bb8e27a328-30-min-before",
-          "sendAt": "2027-04-26T18:35:00.000Z",
+          "sendAt": "2027-04-26T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC1 - UFCD 10801 - Visualização de dados com Ana Barbosa · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC1 - UFCD 10801 - Visualização de dados com Ana Barbosa · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -6049,14 +6049,14 @@
         },
         {
           "alertId": "job-evt-ac36dfbc-eaab-d1cc-288b-71b7cc009ddc-30-min-before",
-          "sendAt": "2027-04-28T18:35:00.000Z",
+          "sendAt": "2027-04-28T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC0 - UFCD 7825 - Empresa - estrutura organizacional com Raquel Lapela · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC0 - UFCD 7825 - Empresa - estrutura organizacional com Raquel Lapela · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -6098,14 +6098,14 @@
         },
         {
           "alertId": "job-evt-d078d765-4969-381a-c822-094f06621065-30-min-before",
-          "sendAt": "2027-04-28T19:35:00.000Z",
+          "sendAt": "2027-04-28T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC0 - UFCD 10802 - Storytelling com dados com Ana Barbosa · aula de 1 hora às *21:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC0 - UFCD 10802 - Storytelling com dados com Ana Barbosa · aula de 1 hora às *21:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -6147,14 +6147,14 @@
         },
         {
           "alertId": "job-evt-a5061209-4aa5-3ce6-6aec-b5812ae812b1-30-min-before",
-          "sendAt": "2027-05-03T18:35:00.000Z",
+          "sendAt": "2027-05-03T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC2 - UFCD 10801 - Visualização de dados com Ana Barbosa · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC2 - UFCD 10801 - Visualização de dados com Ana Barbosa · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -6211,14 +6211,14 @@
         },
         {
           "alertId": "job-evt-70255024-e0e8-068a-4f0f-afa7d7b1ece0-30-min-before",
-          "sendAt": "2027-05-05T19:35:00.000Z",
+          "sendAt": "2027-05-05T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC1 - UFCD 10802 - Storytelling com dados com Ana Barbosa · aula de 1 hora às *21:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC1 - UFCD 10802 - Storytelling com dados com Ana Barbosa · aula de 1 hora às *21:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -6275,14 +6275,14 @@
         },
         {
           "alertId": "job-evt-c49e4018-bf08-a27e-79d9-e1f3cd659f1c-30-min-before",
-          "sendAt": "2027-05-06T18:35:00.000Z",
+          "sendAt": "2027-05-06T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC1 - UFCD 7825 - Empresa - estrutura organizacional com Raquel Lapela · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC1 - UFCD 7825 - Empresa - estrutura organizacional com Raquel Lapela · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -6339,14 +6339,14 @@
         },
         {
           "alertId": "job-evt-4b2be81f-bec0-57e3-5648-f72cbb213c89-30-min-before",
-          "sendAt": "2027-05-12T19:35:00.000Z",
+          "sendAt": "2027-05-12T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC2 - UFCD 10802 - Storytelling com dados com Ana Barbosa · aula de 1 hora às *21:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC2 - UFCD 10802 - Storytelling com dados com Ana Barbosa · aula de 1 hora às *21:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -6403,14 +6403,14 @@
         },
         {
           "alertId": "job-evt-5a7f8c7a-ca87-d586-e917-67880389334a-30-min-before",
-          "sendAt": "2027-05-13T18:35:00.000Z",
+          "sendAt": "2027-05-13T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC2 - UFCD 7825 - Empresa - estrutura organizacional com Raquel Lapela · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC2 - UFCD 7825 - Empresa - estrutura organizacional com Raquel Lapela · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -6467,14 +6467,14 @@
         },
         {
           "alertId": "job-evt-1c58795c-535c-81d6-f5b1-2fcdd332315b-30-min-before",
-          "sendAt": "2027-05-13T19:35:00.000Z",
+          "sendAt": "2027-05-13T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC3 - UFCD 10801 - Visualização de dados com Ana Barbosa · aula de 1 hora às *21:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC3 - UFCD 10801 - Visualização de dados com Ana Barbosa · aula de 1 hora às *21:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -6531,14 +6531,14 @@
         },
         {
           "alertId": "job-evt-3f118f37-5532-ee8f-9eaa-5abc0499dacd-30-min-before",
-          "sendAt": "2027-05-19T18:35:00.000Z",
+          "sendAt": "2027-05-19T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC0 - UFCD 10809 - Visualização de dados em Python com Luís Cavaleiro · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC0 - UFCD 10809 - Visualização de dados em Python com Luís Cavaleiro · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -6580,14 +6580,14 @@
         },
         {
           "alertId": "job-evt-86f4311c-afb9-ba0c-1498-c28610626cf1-30-min-before",
-          "sendAt": "2027-05-19T19:35:00.000Z",
+          "sendAt": "2027-05-19T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC3 - UFCD 10802 - Storytelling com dados com Ana Barbosa · aula de 1 hora às *21:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC3 - UFCD 10802 - Storytelling com dados com Ana Barbosa · aula de 1 hora às *21:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -6644,14 +6644,14 @@
         },
         {
           "alertId": "job-evt-04779206-79e1-034c-a448-bfd28cfde06e-30-min-before",
-          "sendAt": "2027-05-20T18:35:00.000Z",
+          "sendAt": "2027-05-20T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC3 - UFCD 7825 - Empresa - estrutura organizacional com Raquel Lapela · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC3 - UFCD 7825 - Empresa - estrutura organizacional com Raquel Lapela · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -6708,14 +6708,14 @@
         },
         {
           "alertId": "job-evt-f538650d-1433-9dc9-e332-3702fcebed7e-30-min-before",
-          "sendAt": "2027-05-25T18:35:00.000Z",
+          "sendAt": "2027-05-25T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC1 - UFCD 10809 - Visualização de dados em Python com Luís Cavaleiro · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC1 - UFCD 10809 - Visualização de dados em Python com Luís Cavaleiro · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -6772,14 +6772,14 @@
         },
         {
           "alertId": "job-evt-cce76c81-6581-64be-4c27-1afdcd28947a-30-min-before",
-          "sendAt": "2027-05-25T19:35:00.000Z",
+          "sendAt": "2027-05-25T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC0 - UFCD 10810 - Fundamentos do desenvolvimento de modelos analíticos em Python com Luís Cavaleiro · aula de 1 hora às *21:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC0 - UFCD 10810 - Fundamentos do desenvolvimento de modelos analíticos em Python com Luís Cavaleiro · aula de 1 hora às *21:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -6821,14 +6821,14 @@
         },
         {
           "alertId": "job-evt-e96cff25-dc37-3103-9f8c-270617cbe859-30-min-before",
-          "sendAt": "2027-06-02T18:35:00.000Z",
+          "sendAt": "2027-06-02T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC2 - UFCD 10809 - Visualização de dados em Python com Luís Cavaleiro · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC2 - UFCD 10809 - Visualização de dados em Python com Luís Cavaleiro · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -6885,14 +6885,14 @@
         },
         {
           "alertId": "job-evt-9529ea0d-a4d6-86ca-f8fd-f4f8ddfff260-30-min-before",
-          "sendAt": "2027-06-02T19:35:00.000Z",
+          "sendAt": "2027-06-02T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC1 - UFCD 10810 - Fundamentos do desenvolvimento de modelos analíticos em Python com Luís Cavaleiro · aula de 1 hora às *21:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC1 - UFCD 10810 - Fundamentos do desenvolvimento de modelos analíticos em Python com Luís Cavaleiro · aula de 1 hora às *21:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -6951,14 +6951,14 @@
         },
         {
           "alertId": "job-evt-2a763c0d-86c4-4871-a742-82c3cff78452-25-min-before",
-          "sendAt": "2027-06-04T18:35:00.000Z",
+          "sendAt": "2027-06-04T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC4 - UFCD 10802 - Storytelling com dados com Ana Barbosa · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC4 - UFCD 10802 - Storytelling com dados com Ana Barbosa · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
@@ -7017,14 +7017,14 @@
         },
         {
           "alertId": "job-evt-d193e56a-c38c-ffef-e9b3-127111a374a0-30-min-before",
-          "sendAt": "2027-06-08T18:35:00.000Z",
+          "sendAt": "2027-06-08T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC3 - UFCD 10809 - Visualização de dados em Python com Luís Cavaleiro · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC3 - UFCD 10809 - Visualização de dados em Python com Luís Cavaleiro · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -7081,14 +7081,14 @@
         },
         {
           "alertId": "job-evt-21bbc443-977c-2221-f287-976c2d3fc6d5-30-min-before",
-          "sendAt": "2027-06-08T19:35:00.000Z",
+          "sendAt": "2027-06-08T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC2 - UFCD 10810 - Fundamentos do desenvolvimento de modelos analíticos em Python com Luís Cavaleiro · aula de 1 hora às *21:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC2 - UFCD 10810 - Fundamentos do desenvolvimento de modelos analíticos em Python com Luís Cavaleiro · aula de 1 hora às *21:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -7145,14 +7145,14 @@
         },
         {
           "alertId": "job-evt-a5f3ddad-66d8-aeeb-eb5d-a6b2cfb4e683-30-min-before",
-          "sendAt": "2027-06-09T19:35:00.000Z",
+          "sendAt": "2027-06-09T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC5 - UFCD 10802 - Storytelling com dados com Ana Barbosa · aula de 1 hora às *21:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC5 - UFCD 10802 - Storytelling com dados com Ana Barbosa · aula de 1 hora às *21:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -7209,14 +7209,14 @@
         },
         {
           "alertId": "job-evt-cfaeadfa-6220-5306-7458-f183b5a22716-30-min-before",
-          "sendAt": "2027-06-15T19:35:00.000Z",
+          "sendAt": "2027-06-15T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC0 - UFCD 10803 - Análise avançada de dados com Ana Barbosa · aula de 1 hora às *21:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC0 - UFCD 10803 - Análise avançada de dados com Ana Barbosa · aula de 1 hora às *21:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -7258,14 +7258,14 @@
         },
         {
           "alertId": "job-evt-c30ade99-0e6b-598c-da4f-666d00f05e3f-30-min-before",
-          "sendAt": "2027-06-16T19:35:00.000Z",
+          "sendAt": "2027-06-16T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC6 - UFCD 10802 - Storytelling com dados com Ana Barbosa · aula de 1 hora às *21:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC6 - UFCD 10802 - Storytelling com dados com Ana Barbosa · aula de 1 hora às *21:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -7322,14 +7322,14 @@
         },
         {
           "alertId": "job-evt-e8b81e09-a122-8ca9-182b-9a331e0d7f7c-30-min-before",
-          "sendAt": "2027-06-21T18:35:00.000Z",
+          "sendAt": "2027-06-21T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC0 - UFCD 2166 - Estatística aplicada à gestão com Raquel Lapela · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC0 - UFCD 2166 - Estatística aplicada à gestão com Raquel Lapela · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -7371,14 +7371,14 @@
         },
         {
           "alertId": "job-evt-40e647b5-d028-2d7b-f2a2-1ed8142bacb6-30-min-before",
-          "sendAt": "2027-06-21T19:35:00.000Z",
+          "sendAt": "2027-06-21T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC1 - UFCD 10803 - Análise avançada de dados com Ana Barbosa · aula de 1 hora às *21:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC1 - UFCD 10803 - Análise avançada de dados com Ana Barbosa · aula de 1 hora às *21:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -7437,14 +7437,14 @@
         },
         {
           "alertId": "job-evt-6e718694-213d-acef-6f11-d6603bfcc24f-25-min-before",
-          "sendAt": "2027-06-22T18:35:00.000Z",
+          "sendAt": "2027-06-22T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC0 - UFCD 10811 - Projeto de análise de dados com Carlos Sampaio · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC0 - UFCD 10811 - Projeto de análise de dados com Carlos Sampaio · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
@@ -7489,14 +7489,14 @@
         },
         {
           "alertId": "job-evt-83cacc8a-7f28-a7fe-6c43-41e147d1ad52-25-min-before",
-          "sendAt": "2027-06-28T18:35:00.000Z",
+          "sendAt": "2027-06-28T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC2 - UFCD 10803 - Análise avançada de dados com Ana Barbosa · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC2 - UFCD 10803 - Análise avançada de dados com Ana Barbosa · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
@@ -7557,14 +7557,14 @@
         },
         {
           "alertId": "job-evt-fa523f85-4cca-e6df-bb57-a6a2862e8d75-25-min-before",
-          "sendAt": "2027-06-29T18:35:00.000Z",
+          "sendAt": "2027-06-29T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC1 - UFCD 10811 - Projeto de análise de dados com Carlos Sampaio · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC1 - UFCD 10811 - Projeto de análise de dados com Carlos Sampaio · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
@@ -7623,14 +7623,14 @@
         },
         {
           "alertId": "job-evt-894c90d6-e13b-73e7-49ed-f865448b23a2-30-min-before",
-          "sendAt": "2027-06-30T18:35:00.000Z",
+          "sendAt": "2027-06-30T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC1 - UFCD 2166 - Estatística aplicada à gestão com Raquel Lapela · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC1 - UFCD 2166 - Estatística aplicada à gestão com Raquel Lapela · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -7689,14 +7689,14 @@
         },
         {
           "alertId": "job-evt-ebd194d2-758f-1df9-deb8-34c29d4a8fdf-25-min-before",
-          "sendAt": "2027-07-08T18:35:00.000Z",
+          "sendAt": "2027-07-08T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC2 - UFCD 10811 - Projeto de análise de dados com Carlos Sampaio · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC2 - UFCD 10811 - Projeto de análise de dados com Carlos Sampaio · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
@@ -7755,14 +7755,14 @@
         },
         {
           "alertId": "job-evt-a5dd9d4f-2783-1c84-1ddf-87416c0df90d-30-min-before",
-          "sendAt": "2027-07-08T19:35:00.000Z",
+          "sendAt": "2027-07-08T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC3 - UFCD 10803 - Análise avançada de dados com Ana Barbosa · aula de 1 hora às *21:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC3 - UFCD 10803 - Análise avançada de dados com Ana Barbosa · aula de 1 hora às *21:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -7819,14 +7819,14 @@
         },
         {
           "alertId": "job-evt-b28ea195-209e-2ee7-502f-25bf15bfdf05-30-min-before",
-          "sendAt": "2027-07-12T17:35:00.000Z",
+          "sendAt": "2027-07-12T17:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC0 - UFCD 5064 - Matemática com João Leal · aula de 1 hora às *19:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC0 - UFCD 5064 - Matemática com João Leal · aula de 1 hora às *19:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -7868,14 +7868,14 @@
         },
         {
           "alertId": "job-evt-51adf060-279c-a28a-89eb-6ac7dfbfa3be-30-min-before",
-          "sendAt": "2027-07-12T18:35:00.000Z",
+          "sendAt": "2027-07-12T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC2 - UFCD 2166 - Estatística aplicada à gestão com Raquel Lapela · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC2 - UFCD 2166 - Estatística aplicada à gestão com Raquel Lapela · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -7932,14 +7932,14 @@
         },
         {
           "alertId": "job-evt-d9f99494-7990-c684-db95-7d1bd7604162-30-min-before",
-          "sendAt": "2027-07-19T17:35:00.000Z",
+          "sendAt": "2027-07-19T17:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC1 - UFCD 5064 - Matemática com João Leal · aula de 1 hora às *19:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC1 - UFCD 5064 - Matemática com João Leal · aula de 1 hora às *19:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -7998,14 +7998,14 @@
         },
         {
           "alertId": "job-evt-d10ac3c4-7584-2b92-395f-653b85dfc6b3-25-min-before",
-          "sendAt": "2027-07-21T17:35:00.000Z",
+          "sendAt": "2027-07-21T17:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC3 - UFCD 10811 - Projeto de análise de dados com Carlos Sampaio · aula de 1 hora às *19:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC3 - UFCD 10811 - Projeto de análise de dados com Carlos Sampaio · aula de 1 hora às *19:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
@@ -8064,14 +8064,14 @@
         },
         {
           "alertId": "job-evt-cb5fa254-e9c7-78b5-8ba0-72fc39dfa4ae-30-min-before",
-          "sendAt": "2027-07-21T18:35:00.000Z",
+          "sendAt": "2027-07-21T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC3 - UFCD 2166 - Estatística aplicada à gestão com Raquel Lapela · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC3 - UFCD 2166 - Estatística aplicada à gestão com Raquel Lapela · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -8128,14 +8128,14 @@
         },
         {
           "alertId": "job-evt-a251f372-028c-cde4-3989-6c00d36ee7e9-30-min-before",
-          "sendAt": "2027-07-26T17:35:00.000Z",
+          "sendAt": "2027-07-26T17:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC2 - UFCD 5064 - Matemática com João Leal · aula de 1 hora às *19:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC2 - UFCD 5064 - Matemática com João Leal · aula de 1 hora às *19:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -8192,14 +8192,14 @@
         },
         {
           "alertId": "job-evt-f0c96162-d4a9-a455-67b2-a466a4ad860c-30-min-before",
-          "sendAt": "2027-08-02T18:35:00.000Z",
+          "sendAt": "2027-08-02T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC4 - UFCD 2166 - Estatística aplicada à gestão com Raquel Lapela · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC4 - UFCD 2166 - Estatística aplicada à gestão com Raquel Lapela · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -8258,14 +8258,14 @@
         },
         {
           "alertId": "job-evt-0a2ed55b-58ab-bcbd-6838-bbaf5deffe25-25-min-before",
-          "sendAt": "2027-08-03T18:35:00.000Z",
+          "sendAt": "2027-08-03T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC4 - UFCD 10811 - Projeto de análise de dados com Carlos Sampaio · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC4 - UFCD 10811 - Projeto de análise de dados com Carlos Sampaio · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
@@ -8324,14 +8324,14 @@
         },
         {
           "alertId": "job-evt-887d650c-91c6-e06d-8abb-b01a4f91bdfb-30-min-before",
-          "sendAt": "2027-08-11T18:35:00.000Z",
+          "sendAt": "2027-08-11T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC5 - UFCD 2166 - Estatística aplicada à gestão com Raquel Lapela · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC5 - UFCD 2166 - Estatística aplicada à gestão com Raquel Lapela · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -8390,14 +8390,14 @@
         },
         {
           "alertId": "job-evt-0942a59a-8dae-6452-1fbc-dd4edd66d791-25-min-before",
-          "sendAt": "2027-08-13T18:35:00.000Z",
+          "sendAt": "2027-08-13T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC5 - UFCD 10811 - Projeto de análise de dados com Carlos Sampaio · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC5 - UFCD 10811 - Projeto de análise de dados com Carlos Sampaio · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
@@ -8456,14 +8456,14 @@
         },
         {
           "alertId": "job-evt-832ad4a1-6ac8-caaf-6ed4-ee865c614830-30-min-before",
-          "sendAt": "2027-08-16T17:35:00.000Z",
+          "sendAt": "2027-08-16T17:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC3 - UFCD 5064 - Matemática com João Leal · aula de 1 hora às *19:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC3 - UFCD 5064 - Matemática com João Leal · aula de 1 hora às *19:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -8520,14 +8520,14 @@
         },
         {
           "alertId": "job-evt-ee420fbb-4d59-75b5-22de-a246893dfa0d-30-min-before",
-          "sendAt": "2027-08-23T17:35:00.000Z",
+          "sendAt": "2027-08-23T17:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC4 - UFCD 5064 - Matemática com João Leal · aula de 1 hora às *19:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC4 - UFCD 5064 - Matemática com João Leal · aula de 1 hora às *19:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -8584,14 +8584,14 @@
         },
         {
           "alertId": "job-evt-99233d5a-5b94-14eb-a00d-0f6d881e4855-30-min-before",
-          "sendAt": "2027-08-30T17:35:00.000Z",
+          "sendAt": "2027-08-30T17:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC5 - UFCD 5064 - Matemática com João Leal · aula de 1 hora às *19:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC5 - UFCD 5064 - Matemática com João Leal · aula de 1 hora às *19:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -8648,14 +8648,14 @@
         },
         {
           "alertId": "job-evt-af598b8f-0bb8-bf79-b21a-4f2da524368c-30-min-before",
-          "sendAt": "2027-09-01T19:35:00.000Z",
+          "sendAt": "2027-09-01T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC0 - UFCD 10804 - Projeto de business intelligence com Ana Barbosa · aula de 1 hora às *21:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC0 - UFCD 10804 - Projeto de business intelligence com Ana Barbosa · aula de 1 hora às *21:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -8697,14 +8697,14 @@
         },
         {
           "alertId": "job-evt-cf29b36f-eab8-1406-2035-70cae486f07b-30-min-before",
-          "sendAt": "2027-09-02T17:35:00.000Z",
+          "sendAt": "2027-09-02T17:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC0 - UFCD 5143 - Língua portuguesa - escrita de textos com Paula Gonçalves · aula de 1 hora às *19:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC0 - UFCD 5143 - Língua portuguesa - escrita de textos com Paula Gonçalves · aula de 1 hora às *19:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -8746,14 +8746,14 @@
         },
         {
           "alertId": "job-evt-219ffb00-bf76-7231-ee50-e904bac4451b-30-min-before",
-          "sendAt": "2027-09-08T18:35:00.000Z",
+          "sendAt": "2027-09-08T18:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC1 - UFCD 5143 - Língua portuguesa - escrita de textos com Paula Gonçalves · aula de 1 hora às *20:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC1 - UFCD 5143 - Língua portuguesa - escrita de textos com Paula Gonçalves · aula de 1 hora às *20:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -8810,14 +8810,14 @@
         },
         {
           "alertId": "job-evt-b3e0faaa-bf90-bd14-df5b-7b76fa96f87d-30-min-before",
-          "sendAt": "2027-09-08T19:35:00.000Z",
+          "sendAt": "2027-09-08T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC1 - UFCD 10804 - Projeto de business intelligence com Ana Barbosa · aula de 1 hora às *21:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC1 - UFCD 10804 - Projeto de business intelligence com Ana Barbosa · aula de 1 hora às *21:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -8874,14 +8874,14 @@
         },
         {
           "alertId": "job-evt-b8a46cb8-4dc6-cd02-56ef-768ecbb47c8b-30-min-before",
-          "sendAt": "2027-09-15T19:35:00.000Z",
+          "sendAt": "2027-09-15T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC2 - UFCD 10804 - Projeto de business intelligence com Ana Barbosa · aula de 1 hora às *21:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC2 - UFCD 10804 - Projeto de business intelligence com Ana Barbosa · aula de 1 hora às *21:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -8938,14 +8938,14 @@
         },
         {
           "alertId": "job-evt-08a3b077-7d42-9f10-de60-a98805044338-30-min-before",
-          "sendAt": "2027-09-16T19:35:00.000Z",
+          "sendAt": "2027-09-16T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC2 - UFCD 5143 - Língua portuguesa - escrita de textos com Paula Gonçalves · aula de 1 hora às *21:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC2 - UFCD 5143 - Língua portuguesa - escrita de textos com Paula Gonçalves · aula de 1 hora às *21:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -9002,14 +9002,14 @@
         },
         {
           "alertId": "job-evt-9eee451c-ca4e-f95c-f6c9-5ab7588b0aee-30-min-before",
-          "sendAt": "2027-09-21T19:35:00.000Z",
+          "sendAt": "2027-09-21T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC3 - UFCD 10804 - Projeto de business intelligence com Ana Barbosa · aula de 1 hora às *21:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC3 - UFCD 10804 - Projeto de business intelligence com Ana Barbosa · aula de 1 hora às *21:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -9066,14 +9066,14 @@
         },
         {
           "alertId": "job-evt-4103e949-6891-9a93-0df3-30e8ad329827-30-min-before",
-          "sendAt": "2027-09-23T19:35:00.000Z",
+          "sendAt": "2027-09-23T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC3 - UFCD 5143 - Língua portuguesa - escrita de textos com Paula Gonçalves · aula de 1 hora às *21:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC3 - UFCD 5143 - Língua portuguesa - escrita de textos com Paula Gonçalves · aula de 1 hora às *21:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -9130,14 +9130,14 @@
         },
         {
           "alertId": "job-evt-dbaeaa72-8b3e-112f-86d2-afb66e3850b6-30-min-before",
-          "sendAt": "2027-09-29T19:35:00.000Z",
+          "sendAt": "2027-09-29T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC4 - UFCD 10804 - Projeto de business intelligence com Ana Barbosa · aula de 1 hora às *21:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC4 - UFCD 10804 - Projeto de business intelligence com Ana Barbosa · aula de 1 hora às *21:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -9194,14 +9194,14 @@
         },
         {
           "alertId": "job-evt-1ad915c0-1002-ae5b-214e-b6504339a2c1-30-min-before",
-          "sendAt": "2027-10-13T19:35:00.000Z",
+          "sendAt": "2027-10-13T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC5 - UFCD 10804 - Projeto de business intelligence com Ana Barbosa · aula de 1 hora às *21:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC5 - UFCD 10804 - Projeto de business intelligence com Ana Barbosa · aula de 1 hora às *21:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"
@@ -9258,14 +9258,14 @@
         },
         {
           "alertId": "job-evt-b3189bbd-f167-ab2b-fed6-b9ba1b00b017-30-min-before",
-          "sendAt": "2027-10-20T19:35:00.000Z",
+          "sendAt": "2027-10-20T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC6 - UFCD 10804 - Projeto de business intelligence com Ana Barbosa · aula de 1 hora às *21:00*.",
-          "rule": "25 min antes",
+          "text": "CET Ciência de Dados - Daqui a 20 min: VC6 - UFCD 10804 - Projeto de business intelligence com Ana Barbosa · aula de 1 hora às *21:00*.",
+          "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-30-min-before"

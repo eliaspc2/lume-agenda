@@ -3,14 +3,14 @@ export function migrateShortReminders(calendar) {
   for (const event of calendar.events ?? []) {
     for (const alert of event.alerts ?? []) {
       if (alert.status !== 'pending') continue;
-      const isThirtyMinutes = /\b30\s*(?:min|m\b)/iu.test(alert.rule ?? '')
-        || (!alert.rule && Date.parse(event.startsAt) - Date.parse(alert.sendAt) === 30 * 60_000);
-      if (!isThirtyMinutes) continue;
       const startsAt = Date.parse(event.startsAt);
       if (!Number.isFinite(startsAt)) continue;
-      alert.sendAt = new Date(startsAt - 25 * 60_000).toISOString();
-      alert.rule = (alert.rule ?? '30 min antes').replace(/\b30(?=\s*(?:min|m\b))/giu, '25');
-      alert.text = alert.text?.replace(/\b30(?=\s*min)/giu, '25') ?? alert.text;
+      const leadMinutes = (startsAt - Date.parse(alert.sendAt)) / 60_000;
+      const oldReminder = /\b(?:25|30)(?=\s*(?:min|m\b))/iu;
+      if (!oldReminder.test(alert.rule ?? '') && !(!alert.rule && [25, 30].includes(leadMinutes))) continue;
+      alert.sendAt = new Date(startsAt - 20 * 60_000).toISOString();
+      alert.rule = alert.rule ? alert.rule.replace(oldReminder, '20') : '20 min antes';
+      alert.text = alert.text?.replace(/\b(?:25|30)(?=\s*min)/giu, '20') ?? alert.text;
       updated += 1;
     }
   }

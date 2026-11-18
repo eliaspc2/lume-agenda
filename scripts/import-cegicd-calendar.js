@@ -238,7 +238,7 @@ function buildEvent({ local, unitCode, visit, generatedAt, courseUnits, courseIn
 
   event.alerts = [
     buildAlert(event, 'same-day-16h', atLocalTime(startsAt, 16, 0), '16:00 no proprio dia', courseUnits, courseInfo),
-    buildAlert(event, '25-min-before', new Date(startsAt.getTime() - 25 * 60_000), '25 min antes', courseUnits, courseInfo),
+    buildAlert(event, '20-min-before', new Date(startsAt.getTime() - 20 * 60_000), '20 min antes', courseUnits, courseInfo),
     ...(visit > 0
       ? [buildAlert(event, '24h-after', new Date(startsAt.getTime() + 25 * 60 * 60_000), '24h depois', courseUnits, courseInfo)]
       : []),

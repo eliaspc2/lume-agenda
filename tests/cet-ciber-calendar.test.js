@@ -31,7 +31,7 @@ test('Ciber timetable preserves sent alerts, November changes, two-hour classes 
     const march = result.events.find((e) => e.title === 'VC3 UC00613');
     assert.equal(march.metadata.durationMinutes, 120);
     assert.equal(march.alerts.find((a) => a.rule === '17:00 no proprio dia').sendAt, '2027-03-30T16:00:00.000Z');
-    assert.equal(march.alerts.find((a) => a.rule === '25 min antes').sendAt, '2027-03-30T18:35:00.000Z');
+    assert.equal(march.alerts.find((a) => a.rule === '20 min antes').sendAt, '2027-03-30T18:40:00.000Z');
     assert.equal(march.alerts.find((a) => a.rule === '24h depois').sendAt, '2027-03-31T21:00:00.000Z');
     assert.ok(result.events.filter((e) => e.startsAt.startsWith('2027-') && /UC0148[67]$/u.test(e.title)).every((e) => e.metadata.durationMinutes === 120));
     run();

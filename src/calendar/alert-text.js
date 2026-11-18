@@ -116,7 +116,7 @@ export function isDayBeforeAlert(alert) {
 }
 
 function shortReminderMinutes(alert) {
-  const match = /\b(25|30)\s*(?:min|m\b)/iu.exec(alert.rule ?? '');
+  const match = /\b(20|25|30)\s*(?:min|m\b)/iu.exec(alert.rule ?? '');
   return match ? Number(match[1]) : null;
 }
 

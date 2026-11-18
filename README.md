@@ -67,7 +67,7 @@ npm run cli -- group prompt --jid "120363xxx@g.us" --file /caminho/prompt.md
 Adicionar evento com alertas:
 
 ```bash
-npm run cli -- event add --group "120363xxx@g.us" --title "Aula" --at "2026-05-20T09:00:00+01:00" --message "Lembrete da aula." --alerts "24h,25m"
+npm run cli -- event add --group "120363xxx@g.us" --title "Aula" --at "2026-05-20T09:00:00+01:00" --message "Lembrete da aula." --alerts "24h,20m"
 ```
 
 Adicionar evento ao calendario principal do curso:
