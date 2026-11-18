@@ -9,8 +9,8 @@ process.env.TZ = 'Europe/Lisbon';
 
 const COURSE_ID = 'CET-DADOS';
 const SOURCE = 'Cronograma geral CEGICD 4-2026 TEC.pdf';
-const SOURCE_REVISION = 'Cronograma geral CEGICD 4-2026 TEC 30-09-2026.pdf';
-const EXPECTED_EVENT_COUNT = 143;
+const SOURCE_REVISION = 'Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf';
+const EXPECTED_EVENT_COUNT = 149;
 const SCHEDULE = `
 2026-09-08 20:00 10672
 2026-09-10 20:00 10788
@@ -121,7 +121,7 @@ const SCHEDULE = `
 2027-05-20 20:00 7825
 2027-05-25 20:00 10809
 2027-05-25 21:00 10810
-2027-06-01 21:00 10802
+2027-06-04 20:00 10802
 2027-06-02 20:00 10809
 2027-06-02 21:00 10810
 2027-06-08 20:00 10809
@@ -131,9 +131,15 @@ const SCHEDULE = `
 2027-06-16 21:00 10802
 2027-06-21 20:00 2166
 2027-06-21 21:00 10803
-2027-06-28 21:00 10803
+2027-06-22 20:00 10811
+2027-06-28 20:00 10803
+2027-06-29 20:00 10811
 2027-06-30 20:00 2166
 2027-07-08 21:00 10803
+2027-07-08 20:00 10811
+2027-07-21 19:00 10811
+2027-08-03 20:00 10811
+2027-08-13 20:00 10811
 2027-07-12 19:00 5064
 2027-07-12 20:00 2166
 2027-07-19 19:00 5064
@@ -234,7 +240,7 @@ function buildEvent({ local, unitCode, visit, generatedAt, courseUnits, courseIn
     buildAlert(event, 'same-day-16h', atLocalTime(startsAt, 16, 0), '16:00 no proprio dia', courseUnits, courseInfo),
     buildAlert(event, '25-min-before', new Date(startsAt.getTime() - 25 * 60_000), '25 min antes', courseUnits, courseInfo),
     ...(visit > 0
-      ? [buildAlert(event, '24h-after', new Date(startsAt.getTime() + 24 * 60 * 60_000), '24h depois', courseUnits, courseInfo)]
+      ? [buildAlert(event, '24h-after', new Date(startsAt.getTime() + 25 * 60 * 60_000), '24h depois', courseUnits, courseInfo)]
       : []),
   ];
   event.message = buildStandardAlertText({

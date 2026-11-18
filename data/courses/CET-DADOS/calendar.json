@@ -6784,70 +6784,6 @@
       ]
     },
     {
-      "eventId": "evt-e9ab78c9-d0d3-320d-24b1-5cc6677b3048",
-      "groupJid": null,
-      "courseId": "CET-DADOS",
-      "targetGroupJids": [],
-      "title": "VC4 UFCD10802",
-      "startsAt": "2027-06-01T20:00:00.000Z",
-      "message": "CET Ciência de Dados - VC4 - UFCD 10802 - Storytelling com dados em 01/06/2027 às 21:00.",
-      "status": "active",
-      "createdAt": "2026-09-04T11:55:12.770Z",
-      "updatedAt": "2026-09-04T11:55:12.770Z",
-      "metadata": {
-        "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
-        "sourceCourseCode": "CEGICD 4-2026 TEC",
-        "weekId": "2027-W22"
-      },
-      "alerts": [
-        {
-          "alertId": "job-evt-e9ab78c9-d0d3-320d-24b1-5cc6677b3048-same-day-16h",
-          "sendAt": "2027-06-01T15:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 01/06/2027, há VC4 - UFCD 10802 - Storytelling com dados com Ana Barbosa · aula de 1 hora às *21:00*.",
-          "rule": "16:00 no proprio dia",
-          "metadata": {
-            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
-            "ruleId": "cet-dados-same-day-16h"
-          }
-        },
-        {
-          "alertId": "job-evt-e9ab78c9-d0d3-320d-24b1-5cc6677b3048-30-min-before",
-          "sendAt": "2027-06-01T19:35:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC4 - UFCD 10802 - Storytelling com dados com Ana Barbosa · aula de 1 hora às *21:00*.",
-          "rule": "25 min antes",
-          "metadata": {
-            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
-            "ruleId": "cet-dados-30-min-before"
-          }
-        },
-        {
-          "alertId": "job-evt-e9ab78c9-d0d3-320d-24b1-5cc6677b3048-24h-after",
-          "sendAt": "2027-06-02T20:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Já passaram 24h do final da aula VC4 - UFCD 10802 - Storytelling com dados com Ana Barbosa · aula de 1 hora. O teste já deveria estar feito.",
-          "rule": "24h depois",
-          "metadata": {
-            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
-            "ruleId": "cet-dados-24h-after"
-          }
-        }
-      ]
-    },
-    {
       "eventId": "evt-e96cff25-dc37-3103-9f8c-270617cbe859",
       "groupJid": null,
       "courseId": "CET-DADOS",
@@ -6970,6 +6906,74 @@
           "rule": "24h depois",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "ruleId": "cet-dados-24h-after"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-2a763c0d-86c4-4871-a742-82c3cff78452",
+      "groupJid": null,
+      "courseId": "CET-DADOS",
+      "targetGroupJids": [],
+      "title": "VC4 UFCD10802",
+      "startsAt": "2027-06-04T19:00:00.000Z",
+      "message": "CET Ciência de Dados - VC4 - UFCD 10802 - Storytelling com dados com Ana Barbosa · aula de 1 hora em 04/06/2027 às *20:00*.",
+      "status": "active",
+      "createdAt": "2026-11-18T11:05:57.803Z",
+      "updatedAt": "2026-11-18T11:05:57.803Z",
+      "metadata": {
+        "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+        "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
+        "sourceCourseCode": "CEGICD 4-2026 TEC",
+        "weekId": "2027-W22"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-2a763c0d-86c4-4871-a742-82c3cff78452-same-day-16h",
+          "sendAt": "2027-06-04T15:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Hoje, 04/06/2027, há VC4 - UFCD 10802 - Storytelling com dados com Ana Barbosa · aula de 1 hora às *20:00*.",
+          "rule": "16:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
+            "ruleId": "cet-dados-same-day-16h"
+          }
+        },
+        {
+          "alertId": "job-evt-2a763c0d-86c4-4871-a742-82c3cff78452-25-min-before",
+          "sendAt": "2027-06-04T18:35:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Daqui a 25 min: VC4 - UFCD 10802 - Storytelling com dados com Ana Barbosa · aula de 1 hora às *20:00*.",
+          "rule": "25 min antes",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
+            "ruleId": "cet-dados-25-min-before"
+          }
+        },
+        {
+          "alertId": "job-evt-2a763c0d-86c4-4871-a742-82c3cff78452-24h-after",
+          "sendAt": "2027-06-05T20:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Já passaram 24h do final da aula VC4 - UFCD 10802 - Storytelling com dados com Ana Barbosa · aula de 1 hora. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
             "ruleId": "cet-dados-24h-after"
           }
         }
@@ -7394,54 +7398,109 @@
       ]
     },
     {
-      "eventId": "evt-5f431ecc-6046-5e0c-28a7-14e531eaabd9",
+      "eventId": "evt-6e718694-213d-acef-6f11-d6603bfcc24f",
+      "groupJid": null,
+      "courseId": "CET-DADOS",
+      "targetGroupJids": [],
+      "title": "VC0 UFCD10811",
+      "startsAt": "2027-06-22T19:00:00.000Z",
+      "message": "CET Ciência de Dados - VC0 - UFCD 10811 - Projeto de análise de dados com Carlos Sampaio · aula de 1 hora em 22/06/2027 às *20:00*.",
+      "status": "active",
+      "createdAt": "2026-11-18T11:05:57.803Z",
+      "updatedAt": "2026-11-18T11:05:57.803Z",
+      "metadata": {
+        "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+        "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
+        "sourceCourseCode": "CEGICD 4-2026 TEC",
+        "weekId": "2027-W25"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-6e718694-213d-acef-6f11-d6603bfcc24f-same-day-16h",
+          "sendAt": "2027-06-22T15:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Hoje, 22/06/2027, há VC0 - UFCD 10811 - Projeto de análise de dados com Carlos Sampaio · aula de 1 hora às *20:00*.",
+          "rule": "16:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
+            "ruleId": "cet-dados-same-day-16h"
+          }
+        },
+        {
+          "alertId": "job-evt-6e718694-213d-acef-6f11-d6603bfcc24f-25-min-before",
+          "sendAt": "2027-06-22T18:35:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Daqui a 25 min: VC0 - UFCD 10811 - Projeto de análise de dados com Carlos Sampaio · aula de 1 hora às *20:00*.",
+          "rule": "25 min antes",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
+            "ruleId": "cet-dados-25-min-before"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-83cacc8a-7f28-a7fe-6c43-41e147d1ad52",
       "groupJid": null,
       "courseId": "CET-DADOS",
       "targetGroupJids": [],
       "title": "VC2 UFCD10803",
-      "startsAt": "2027-06-28T20:00:00.000Z",
-      "message": "CET Ciência de Dados - VC2 - UFCD 10803 - Análise avançada de dados em 28/06/2027 às 21:00.",
+      "startsAt": "2027-06-28T19:00:00.000Z",
+      "message": "CET Ciência de Dados - VC2 - UFCD 10803 - Análise avançada de dados com Ana Barbosa · aula de 1 hora em 28/06/2027 às *20:00*.",
       "status": "active",
-      "createdAt": "2026-09-04T11:55:12.770Z",
-      "updatedAt": "2026-09-04T11:55:12.770Z",
+      "createdAt": "2026-11-18T11:05:57.803Z",
+      "updatedAt": "2026-11-18T11:05:57.803Z",
       "metadata": {
         "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+        "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
         "sourceCourseCode": "CEGICD 4-2026 TEC",
         "weekId": "2027-W26"
       },
       "alerts": [
         {
-          "alertId": "job-evt-5f431ecc-6046-5e0c-28a7-14e531eaabd9-same-day-16h",
+          "alertId": "job-evt-83cacc8a-7f28-a7fe-6c43-41e147d1ad52-same-day-16h",
           "sendAt": "2027-06-28T15:00:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Hoje, 28/06/2027, há VC2 - UFCD 10803 - Análise avançada de dados com Ana Barbosa · aula de 1 hora às *21:00*.",
+          "text": "CET Ciência de Dados - Hoje, 28/06/2027, há VC2 - UFCD 10803 - Análise avançada de dados com Ana Barbosa · aula de 1 hora às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
             "ruleId": "cet-dados-same-day-16h"
           }
         },
         {
-          "alertId": "job-evt-5f431ecc-6046-5e0c-28a7-14e531eaabd9-30-min-before",
-          "sendAt": "2027-06-28T19:35:00.000Z",
+          "alertId": "job-evt-83cacc8a-7f28-a7fe-6c43-41e147d1ad52-25-min-before",
+          "sendAt": "2027-06-28T18:35:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Ciência de Dados - Daqui a 25 min: VC2 - UFCD 10803 - Análise avançada de dados com Ana Barbosa · aula de 1 hora às *21:00*.",
+          "text": "CET Ciência de Dados - Daqui a 25 min: VC2 - UFCD 10803 - Análise avançada de dados com Ana Barbosa · aula de 1 hora às *20:00*.",
           "rule": "25 min antes",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
-            "ruleId": "cet-dados-30-min-before"
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
+            "ruleId": "cet-dados-25-min-before"
           }
         },
         {
-          "alertId": "job-evt-5f431ecc-6046-5e0c-28a7-14e531eaabd9-24h-after",
+          "alertId": "job-evt-83cacc8a-7f28-a7fe-6c43-41e147d1ad52-24h-after",
           "sendAt": "2027-06-29T20:00:00.000Z",
           "status": "pending",
           "sentAt": null,
@@ -7452,6 +7511,75 @@
           "rule": "24h depois",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
+            "ruleId": "cet-dados-24h-after"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-fa523f85-4cca-e6df-bb57-a6a2862e8d75",
+      "groupJid": null,
+      "courseId": "CET-DADOS",
+      "targetGroupJids": [],
+      "title": "VC1 UFCD10811",
+      "startsAt": "2027-06-29T19:00:00.000Z",
+      "message": "CET Ciência de Dados - VC1 - UFCD 10811 - Projeto de análise de dados com Carlos Sampaio · aula de 1 hora em 29/06/2027 às *20:00*.",
+      "status": "active",
+      "createdAt": "2026-11-18T11:05:57.803Z",
+      "updatedAt": "2026-11-18T11:05:57.803Z",
+      "metadata": {
+        "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+        "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
+        "sourceCourseCode": "CEGICD 4-2026 TEC",
+        "weekId": "2027-W26"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-fa523f85-4cca-e6df-bb57-a6a2862e8d75-same-day-16h",
+          "sendAt": "2027-06-29T15:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Hoje, 29/06/2027, há VC1 - UFCD 10811 - Projeto de análise de dados com Carlos Sampaio · aula de 1 hora às *20:00*.",
+          "rule": "16:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
+            "ruleId": "cet-dados-same-day-16h"
+          }
+        },
+        {
+          "alertId": "job-evt-fa523f85-4cca-e6df-bb57-a6a2862e8d75-25-min-before",
+          "sendAt": "2027-06-29T18:35:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Daqui a 25 min: VC1 - UFCD 10811 - Projeto de análise de dados com Carlos Sampaio · aula de 1 hora às *20:00*.",
+          "rule": "25 min antes",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
+            "ruleId": "cet-dados-25-min-before"
+          }
+        },
+        {
+          "alertId": "job-evt-fa523f85-4cca-e6df-bb57-a6a2862e8d75-24h-after",
+          "sendAt": "2027-06-30T20:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Já passaram 24h do final da aula VC1 - UFCD 10811 - Projeto de análise de dados com Carlos Sampaio · aula de 1 hora. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
             "ruleId": "cet-dados-24h-after"
           }
         }
@@ -7516,6 +7644,74 @@
           "rule": "24h depois",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "ruleId": "cet-dados-24h-after"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-ebd194d2-758f-1df9-deb8-34c29d4a8fdf",
+      "groupJid": null,
+      "courseId": "CET-DADOS",
+      "targetGroupJids": [],
+      "title": "VC2 UFCD10811",
+      "startsAt": "2027-07-08T19:00:00.000Z",
+      "message": "CET Ciência de Dados - VC2 - UFCD 10811 - Projeto de análise de dados com Carlos Sampaio · aula de 1 hora em 08/07/2027 às *20:00*.",
+      "status": "active",
+      "createdAt": "2026-11-18T11:05:57.803Z",
+      "updatedAt": "2026-11-18T11:05:57.803Z",
+      "metadata": {
+        "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+        "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
+        "sourceCourseCode": "CEGICD 4-2026 TEC",
+        "weekId": "2027-W27"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-ebd194d2-758f-1df9-deb8-34c29d4a8fdf-same-day-16h",
+          "sendAt": "2027-07-08T15:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Hoje, 08/07/2027, há VC2 - UFCD 10811 - Projeto de análise de dados com Carlos Sampaio · aula de 1 hora às *20:00*.",
+          "rule": "16:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
+            "ruleId": "cet-dados-same-day-16h"
+          }
+        },
+        {
+          "alertId": "job-evt-ebd194d2-758f-1df9-deb8-34c29d4a8fdf-25-min-before",
+          "sendAt": "2027-07-08T18:35:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Daqui a 25 min: VC2 - UFCD 10811 - Projeto de análise de dados com Carlos Sampaio · aula de 1 hora às *20:00*.",
+          "rule": "25 min antes",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
+            "ruleId": "cet-dados-25-min-before"
+          }
+        },
+        {
+          "alertId": "job-evt-ebd194d2-758f-1df9-deb8-34c29d4a8fdf-24h-after",
+          "sendAt": "2027-07-09T20:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Já passaram 24h do final da aula VC2 - UFCD 10811 - Projeto de análise de dados com Carlos Sampaio · aula de 1 hora. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
             "ruleId": "cet-dados-24h-after"
           }
         }
@@ -7763,6 +7959,74 @@
       ]
     },
     {
+      "eventId": "evt-d10ac3c4-7584-2b92-395f-653b85dfc6b3",
+      "groupJid": null,
+      "courseId": "CET-DADOS",
+      "targetGroupJids": [],
+      "title": "VC3 UFCD10811",
+      "startsAt": "2027-07-21T18:00:00.000Z",
+      "message": "CET Ciência de Dados - VC3 - UFCD 10811 - Projeto de análise de dados com Carlos Sampaio · aula de 1 hora em 21/07/2027 às *19:00*.",
+      "status": "active",
+      "createdAt": "2026-11-18T11:05:57.803Z",
+      "updatedAt": "2026-11-18T11:05:57.803Z",
+      "metadata": {
+        "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+        "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
+        "sourceCourseCode": "CEGICD 4-2026 TEC",
+        "weekId": "2027-W29"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-d10ac3c4-7584-2b92-395f-653b85dfc6b3-same-day-16h",
+          "sendAt": "2027-07-21T15:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Hoje, 21/07/2027, há VC3 - UFCD 10811 - Projeto de análise de dados com Carlos Sampaio · aula de 1 hora às *19:00*.",
+          "rule": "16:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
+            "ruleId": "cet-dados-same-day-16h"
+          }
+        },
+        {
+          "alertId": "job-evt-d10ac3c4-7584-2b92-395f-653b85dfc6b3-25-min-before",
+          "sendAt": "2027-07-21T17:35:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Daqui a 25 min: VC3 - UFCD 10811 - Projeto de análise de dados com Carlos Sampaio · aula de 1 hora às *19:00*.",
+          "rule": "25 min antes",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
+            "ruleId": "cet-dados-25-min-before"
+          }
+        },
+        {
+          "alertId": "job-evt-d10ac3c4-7584-2b92-395f-653b85dfc6b3-24h-after",
+          "sendAt": "2027-07-22T19:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Já passaram 24h do final da aula VC3 - UFCD 10811 - Projeto de análise de dados com Carlos Sampaio · aula de 1 hora. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
+            "ruleId": "cet-dados-24h-after"
+          }
+        }
+      ]
+    },
+    {
       "eventId": "evt-cb5fa254-e9c7-78b5-8ba0-72fc39dfa4ae",
       "groupJid": null,
       "courseId": "CET-DADOS",
@@ -7955,6 +8219,74 @@
       ]
     },
     {
+      "eventId": "evt-0a2ed55b-58ab-bcbd-6838-bbaf5deffe25",
+      "groupJid": null,
+      "courseId": "CET-DADOS",
+      "targetGroupJids": [],
+      "title": "VC4 UFCD10811",
+      "startsAt": "2027-08-03T19:00:00.000Z",
+      "message": "CET Ciência de Dados - VC4 - UFCD 10811 - Projeto de análise de dados com Carlos Sampaio · aula de 1 hora em 03/08/2027 às *20:00*.",
+      "status": "active",
+      "createdAt": "2026-11-18T11:05:57.803Z",
+      "updatedAt": "2026-11-18T11:05:57.803Z",
+      "metadata": {
+        "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+        "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
+        "sourceCourseCode": "CEGICD 4-2026 TEC",
+        "weekId": "2027-W31"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-0a2ed55b-58ab-bcbd-6838-bbaf5deffe25-same-day-16h",
+          "sendAt": "2027-08-03T15:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Hoje, 03/08/2027, há VC4 - UFCD 10811 - Projeto de análise de dados com Carlos Sampaio · aula de 1 hora às *20:00*.",
+          "rule": "16:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
+            "ruleId": "cet-dados-same-day-16h"
+          }
+        },
+        {
+          "alertId": "job-evt-0a2ed55b-58ab-bcbd-6838-bbaf5deffe25-25-min-before",
+          "sendAt": "2027-08-03T18:35:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Daqui a 25 min: VC4 - UFCD 10811 - Projeto de análise de dados com Carlos Sampaio · aula de 1 hora às *20:00*.",
+          "rule": "25 min antes",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
+            "ruleId": "cet-dados-25-min-before"
+          }
+        },
+        {
+          "alertId": "job-evt-0a2ed55b-58ab-bcbd-6838-bbaf5deffe25-24h-after",
+          "sendAt": "2027-08-04T20:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Já passaram 24h do final da aula VC4 - UFCD 10811 - Projeto de análise de dados com Carlos Sampaio · aula de 1 hora. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
+            "ruleId": "cet-dados-24h-after"
+          }
+        }
+      ]
+    },
+    {
       "eventId": "evt-887d650c-91c6-e06d-8abb-b01a4f91bdfb",
       "groupJid": null,
       "courseId": "CET-DADOS",
@@ -8013,6 +8345,74 @@
           "rule": "24h depois",
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "ruleId": "cet-dados-24h-after"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-0942a59a-8dae-6452-1fbc-dd4edd66d791",
+      "groupJid": null,
+      "courseId": "CET-DADOS",
+      "targetGroupJids": [],
+      "title": "VC5 UFCD10811",
+      "startsAt": "2027-08-13T19:00:00.000Z",
+      "message": "CET Ciência de Dados - VC5 - UFCD 10811 - Projeto de análise de dados com Carlos Sampaio · aula de 1 hora em 13/08/2027 às *20:00*.",
+      "status": "active",
+      "createdAt": "2026-11-18T11:05:57.803Z",
+      "updatedAt": "2026-11-18T11:05:57.803Z",
+      "metadata": {
+        "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+        "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
+        "sourceCourseCode": "CEGICD 4-2026 TEC",
+        "weekId": "2027-W32"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-0942a59a-8dae-6452-1fbc-dd4edd66d791-same-day-16h",
+          "sendAt": "2027-08-13T15:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Hoje, 13/08/2027, há VC5 - UFCD 10811 - Projeto de análise de dados com Carlos Sampaio · aula de 1 hora às *20:00*.",
+          "rule": "16:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
+            "ruleId": "cet-dados-same-day-16h"
+          }
+        },
+        {
+          "alertId": "job-evt-0942a59a-8dae-6452-1fbc-dd4edd66d791-25-min-before",
+          "sendAt": "2027-08-13T18:35:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Daqui a 25 min: VC5 - UFCD 10811 - Projeto de análise de dados com Carlos Sampaio · aula de 1 hora às *20:00*.",
+          "rule": "25 min antes",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
+            "ruleId": "cet-dados-25-min-before"
+          }
+        },
+        {
+          "alertId": "job-evt-0942a59a-8dae-6452-1fbc-dd4edd66d791-24h-after",
+          "sendAt": "2027-08-14T20:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Ciência de Dados - Já passaram 24h do final da aula VC5 - UFCD 10811 - Projeto de análise de dados com Carlos Sampaio · aula de 1 hora. O teste já deveria estar feito.",
+          "rule": "24h depois",
+          "metadata": {
+            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
+            "sourceRevision": "Cronograma geral CEGICD 4-2026 TEC 18-11-2026.pdf",
             "ruleId": "cet-dados-24h-after"
           }
         }
