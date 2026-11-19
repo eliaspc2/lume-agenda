@@ -5671,7 +5671,8 @@
         "weekId": "2026-W47",
         "kind": "generic",
         "durationMinutes": 60,
-        "notes": "Extraído do Cronograma out a de 2026_v2.pdf"
+        "notes": "Extraído do Cronograma out a de 2026_v2.pdf",
+        "meetUrl": "https://meet.google.com/uzz-hvfk-iaq"
       },
       "alerts": [
         {
@@ -5701,7 +5702,7 @@
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Daqui a 20 min: VC1 - UC 01486 - Gerir sistemas IDS com José Pereira · aula de 1 hora às *21:00*.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "text": "CET Cibersegurança - Daqui a 20 min: VC1 - UC 01486 - Gerir sistemas IDS com José Pereira · aula de 1 hora às *21:00*.\nLink: https://meet.google.com/uzz-hvfk-iaq",
           "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma out a de 2026_v2.pdf",
