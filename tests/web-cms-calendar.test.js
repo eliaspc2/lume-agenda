@@ -6,7 +6,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
 
-test('WEB-CMS imports 22 VCs and 2 proof deadlines without AS, handles DST and preserves deliveries on rerun', async () => {
+test('WEB-CMS imports 22 VCs and 4 proof deadlines without AS, handles DST and preserves deliveries on rerun', async () => {
   const root = await mkdtemp(join(tmpdir(), 'lume-web-cms-'));
   try {
     const courseRoot = join(root, 'data/courses');
@@ -20,10 +20,16 @@ test('WEB-CMS imports 22 VCs and 2 proof deadlines without AS, handles DST and p
     const path = join(courseRoot, 'WEB-CMS/calendar.json');
     run();
     const calendar = JSON.parse(await readFile(path, 'utf8'));
-    assert.equal(calendar.events.length, 24);
+    assert.equal(calendar.events.length, 26);
     const classes = calendar.events.filter((e) => e.metadata.kind === 'class');
     assert.equal(classes.length, 22);
-    assert.equal(calendar.events.filter((e) => e.metadata.kind === 'deadline').length, 2);
+    const proofs = calendar.events.filter((e) => e.metadata.kind === 'deadline');
+    assert.deepEqual(proofs.map((e) => [e.title.split(' - ')[1], e.startsAt, e.alerts.map((a) => a.sendAt)]), [
+      ['UC02832', '2027-01-30T23:59:00.000Z', ['2027-01-30T16:00:00.000Z']],
+      ['UC00627', '2027-03-04T23:59:00.000Z', ['2027-03-04T16:00:00.000Z']],
+      ['UC02833', '2027-04-08T22:59:00.000Z', ['2027-04-08T15:00:00.000Z']],
+      ['UC02834', '2027-05-20T22:59:00.000Z', ['2027-05-20T15:00:00.000Z']],
+    ]);
     assert.ok(calendar.events.every((e) => !/^AS\b/u.test(e.title)));
     assert.equal(classes.find((e) => e.title === 'VC1 UC02834').startsAt, '2027-04-06T19:00:00.000Z');
     assert.equal(classes.find((e) => e.title === 'VC0 UC02834').startsAt, '2027-03-24T20:00:00.000Z');
@@ -40,7 +46,13 @@ test('WEB-CMS imports 22 VCs and 2 proof deadlines without AS, handles DST and p
     }
     const sent = classes[0].alerts[0];
     Object.assign(sent, { status: 'sent', sentAt: '2026-11-30T16:00:00Z', whatsAppMessageId: 'preserve-me' });
-    await writeFile(path, JSON.stringify(calendar));
+    const obsoleteProof = {
+      ...proofs[1],
+      eventId: 'evt-d6bd07da1fca0f109e26a598f3e5c4f4',
+      startsAt: '2027-02-24T23:59:00.000Z',
+      alerts: [{ ...proofs[1].alerts[0], sendAt: '2027-02-24T16:00:00.000Z' }],
+    };
+    await writeFile(path, JSON.stringify({ ...calendar, events: [...calendar.events, obsoleteProof] }));
     run();
     assert.deepEqual(JSON.parse(await readFile(path, 'utf8')), calendar);
   } finally {

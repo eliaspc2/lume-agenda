@@ -5,6 +5,7 @@ import { resolvePaths } from '../src/config/paths.js';
 
 const COURSE = 'WEB-CMS';
 const GROUP = '120363433059145669@g.us';
+const PROOF_SOURCE = 'Cronograma_Geral_Percurso_CMS.pdf';
 const units = [
   {
     code: '02832',
@@ -16,17 +17,19 @@ const units = [
     code: '00627',
     source: 'Cronograma UC00627 - Instalar e configurar servidores Web .xlsx - Sheet1.pdf',
     classes: ['2027-01-18 19:00', '2027-01-26 19:00', '2027-02-05 19:00', '2027-02-15 19:00'],
-    proof: '2027-02-24',
+    proof: '2027-03-04',
   },
   {
     code: '02833',
     source: 'Cronograma UC02833 - Conceber aplicações para a web na vertente frontend.xlsx - 2833.pdf',
     classes: ['2027-02-16 20:00', '2027-02-23 20:00', '2027-03-02 20:00', '2027-03-09 20:00', '2027-03-23 20:00'],
+    proof: '2027-04-08',
   },
   {
     code: '02834',
     source: 'Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf',
     classes: ['2027-03-24 20:00', '2027-04-06 20:00', '2027-04-13 20:00', '2027-04-20 20:00', '2027-04-27 20:00', '2027-05-04 20:00'],
+    proof: '2027-05-20',
   },
 ];
 
@@ -65,17 +68,18 @@ function makeEvent(unit, title, date, time, isClass) {
     imported.push(existing.get(eventId));
     return;
   }
+  const source = isClass ? unit.source : PROOF_SOURCE;
   const event = {
     eventId, groupJid: null, courseId: COURSE, targetGroupJids: [GROUP],
     title, startsAt, message: '', status: 'active', createdAt: now, updatedAt: now,
-    metadata: { source: unit.source, weekId: weekId(date), kind: isClass ? 'class' : 'deadline',
+    metadata: { source, weekId: weekId(date), kind: isClass ? 'class' : 'deadline',
       ...(isClass ? { durationMinutes: 60 } : { deadlineTimeIsConvention: true }) },
     alerts: [],
   };
   function alert(suffix, sendAt, rule, customText = null) {
     const value = { alertId: `job-${eventId}-${suffix}`, sendAt: sendAt.toISOString(),
       status: 'pending', sentAt: null, failedAt: null, error: null, whatsAppMessageId: null,
-      rule, metadata: { ...(customText ? { useCustomText: true } : {}), source: unit.source } };
+      rule, metadata: { ...(customText ? { useCustomText: true } : {}), source } };
     value.text = customText ?? buildStandardAlertText({ courseId: COURSE, event, alert: value, courseUnits, courseInfo });
     event.alerts.push(value);
   }
@@ -100,7 +104,11 @@ for (const unit of units) {
   if (unit.proof) makeEvent(unit, `Entrega de prova de competências - UC${unit.code}`, unit.proof, '23:59', false);
 }
 const ids = new Set(imported.map((event) => event.eventId));
-calendar.events = [...calendar.events.filter((event) => !ids.has(event.eventId)), ...imported]
+// The previous UC00627 import included only the February part of the delivery window.
+const obsoleteProofId = 'evt-d6bd07da1fca0f109e26a598f3e5c4f4';
+const retained = calendar.events.filter((event) => !ids.has(event.eventId)
+  && !(event.eventId === obsoleteProofId && event.alerts.every((alert) => alert.status === 'pending')));
+calendar.events = [...retained, ...imported]
   .sort((a, b) => a.startsAt.localeCompare(b.startsAt));
 await writeJson(path, calendar);
 console.log(`WEB-CMS: ${imported.length} eventos integrados, sem recriar envios existentes.`);

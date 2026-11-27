@@ -829,43 +829,6 @@
       ]
     },
     {
-      "eventId": "evt-d6bd07da1fca0f109e26a598f3e5c4f4",
-      "groupJid": null,
-      "courseId": "WEB-CMS",
-      "targetGroupJids": [
-        "120363433059145669@g.us"
-      ],
-      "title": "Entrega de prova de competências - UC00627",
-      "startsAt": "2027-02-24T23:59:00.000Z",
-      "message": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para Entrega de prova de competências - UC 00627 - Instalar e configurar servidores Web. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata.",
-      "status": "active",
-      "createdAt": "2026-11-02T13:32:56.488Z",
-      "updatedAt": "2026-11-02T13:32:56.488Z",
-      "metadata": {
-        "source": "Cronograma UC00627 - Instalar e configurar servidores Web .xlsx - Sheet1.pdf",
-        "kind": "deadline",
-        "deadlineTimeIsConvention": true,
-        "weekId": "2027-W08"
-      },
-      "alerts": [
-        {
-          "alertId": "job-evt-d6bd07da1fca0f109e26a598f3e5c4f4-deadline-16h",
-          "sendAt": "2027-02-24T16:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "rule": "prazo no proprio dia",
-          "metadata": {
-            "useCustomText": true,
-            "source": "Cronograma UC00627 - Instalar e configurar servidores Web .xlsx - Sheet1.pdf"
-          },
-          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para Entrega de prova de competências - UC 00627 - Instalar e configurar servidores Web. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
-        }
-      ]
-    },
-    {
       "eventId": "evt-67a1a26fdf8b58729c7b8902642319ce",
       "groupJid": null,
       "courseId": "WEB-CMS",
@@ -926,6 +889,43 @@
             "source": "Cronograma UC02833 - Conceber aplicações para a web na vertente frontend.xlsx - 2833.pdf"
           },
           "text": "Desenvolvimento Web e Gestão de Conteúdos - Já passaram 24h do final da aula VC2 - UC 02833 - Conceber aplicações para a web na vertente frontend com Carlos Sampaio · aula de 1 hora. O teste já deveria estar feito."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-80e7840c290936b4d402ecf1a1a18a4b",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "Entrega de prova de competências - UC00627",
+      "startsAt": "2027-03-04T23:59:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para Entrega de prova de competências - UC 00627 - Instalar e configurar servidores Web. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata.",
+      "status": "active",
+      "createdAt": "2026-11-27T15:25:17.028Z",
+      "updatedAt": "2026-11-27T15:25:17.028Z",
+      "metadata": {
+        "source": "Cronograma_Geral_Percurso_CMS.pdf",
+        "weekId": "2027-W09",
+        "kind": "deadline",
+        "deadlineTimeIsConvention": true
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-80e7840c290936b4d402ecf1a1a18a4b-deadline-16h",
+          "sendAt": "2027-03-04T16:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "prazo no proprio dia",
+          "metadata": {
+            "useCustomText": true,
+            "source": "Cronograma_Geral_Percurso_CMS.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para Entrega de prova de competências - UC 00627 - Instalar e configurar servidores Web. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
         }
       ]
     },
@@ -1168,6 +1168,43 @@
             "source": "Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf"
           },
           "text": "Desenvolvimento Web e Gestão de Conteúdos - Já passaram 24h do final da aula VC1 - UC 02834 - Desenvolver programação para a web com Carlos Sampaio · aula de 1 hora. O teste já deveria estar feito."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-ed5cc941e71830602632f720eaa00ba1",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "Entrega de prova de competências - UC02833",
+      "startsAt": "2027-04-08T22:59:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para Entrega de prova de competências - UC 02833 - Conceber aplicações para a web na vertente frontend. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata.",
+      "status": "active",
+      "createdAt": "2026-11-27T15:25:17.028Z",
+      "updatedAt": "2026-11-27T15:25:17.028Z",
+      "metadata": {
+        "source": "Cronograma_Geral_Percurso_CMS.pdf",
+        "weekId": "2027-W14",
+        "kind": "deadline",
+        "deadlineTimeIsConvention": true
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-ed5cc941e71830602632f720eaa00ba1-deadline-16h",
+          "sendAt": "2027-04-08T15:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "prazo no proprio dia",
+          "metadata": {
+            "useCustomText": true,
+            "source": "Cronograma_Geral_Percurso_CMS.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para Entrega de prova de competências - UC 02833 - Conceber aplicações para a web na vertente frontend. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
         }
       ]
     },
@@ -1424,6 +1461,43 @@
             "source": "Cronograma UC02834 - Desenvolver programação para a web.xlsx - 2834.pdf"
           },
           "text": "Desenvolvimento Web e Gestão de Conteúdos - Já passaram 24h do final da aula VC5 - UC 02834 - Desenvolver programação para a web com Carlos Sampaio · aula de 1 hora. O teste já deveria estar feito."
+        }
+      ]
+    },
+    {
+      "eventId": "evt-4c6eb0b2e0293e284dd882573c7c0d78",
+      "groupJid": null,
+      "courseId": "WEB-CMS",
+      "targetGroupJids": [
+        "120363433059145669@g.us"
+      ],
+      "title": "Entrega de prova de competências - UC02834",
+      "startsAt": "2027-05-20T22:59:00.000Z",
+      "message": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para Entrega de prova de competências - UC 02834 - Desenvolver programação para a web. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata.",
+      "status": "active",
+      "createdAt": "2026-11-27T15:25:17.028Z",
+      "updatedAt": "2026-11-27T15:25:17.028Z",
+      "metadata": {
+        "source": "Cronograma_Geral_Percurso_CMS.pdf",
+        "weekId": "2027-W20",
+        "kind": "deadline",
+        "deadlineTimeIsConvention": true
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-4c6eb0b2e0293e284dd882573c7c0d78-deadline-16h",
+          "sendAt": "2027-05-20T15:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "rule": "prazo no proprio dia",
+          "metadata": {
+            "useCustomText": true,
+            "source": "Cronograma_Geral_Percurso_CMS.pdf"
+          },
+          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje é o último dia para Entrega de prova de competências - UC 02834 - Desenvolver programação para a web. Confirma que está tudo entregue. O cronograma não indica uma hora-limite exata."
         }
       ]
     }
