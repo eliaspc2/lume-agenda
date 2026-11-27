@@ -11,7 +11,10 @@ test('WEB-CMS imports 22 VCs and 2 proof deadlines without AS, handles DST and p
   try {
     const courseRoot = join(root, 'data/courses');
     await mkdir(courseRoot, { recursive: true });
-    await writeFile(join(courseRoot, 'course-units.json'), await readFile(new URL('../data/courses/course-units.json', import.meta.url)));
+    const courseUnits = await readFile(new URL('../data/courses/course-units.json', import.meta.url), 'utf8');
+    const { meetUrl } = JSON.parse(courseUnits).courses['WEB-CMS'];
+    assert.match(meetUrl, /^https:\/\/meet\.google\.com\//u);
+    await writeFile(join(courseRoot, 'course-units.json'), courseUnits);
     const script = fileURLToPath(new URL('../scripts/import-web-cms-calendar.js', import.meta.url));
     const run = () => execFileSync(process.execPath, [script], { cwd: root });
     const path = join(courseRoot, 'WEB-CMS/calendar.json');
@@ -29,9 +32,10 @@ test('WEB-CMS imports 22 VCs and 2 proof deadlines without AS, handles DST and p
       assert.equal(event.metadata.durationMinutes, 60);
       assert.match(event.metadata.weekId, /^202[67]-W\d{2}$/u);
       assert.equal(event.alerts.length, event.title.startsWith('VC0 ') ? 2 : 3);
-      assert.ok(event.alerts.every((a) => !a.text.includes('Link:')));
       const reminder = event.alerts.find((a) => a.rule === '20 min antes');
       assert.equal(Date.parse(event.startsAt) - Date.parse(reminder.sendAt), 1_200_000);
+      assert.ok(reminder.text.endsWith(`\nLink: ${meetUrl}`));
+      assert.ok(event.alerts.filter((a) => a !== reminder).every((a) => !a.text.includes('Link:')));
       assert.match(reminder.text, /com (João Silva|Nuno Henriques|Carlos Sampaio)/u);
     }
     const sent = classes[0].alerts[0];
