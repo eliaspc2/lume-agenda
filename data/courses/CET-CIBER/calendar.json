@@ -6063,103 +6063,40 @@
       ]
     },
     {
-      "eventId": "evt-64a5df428289761a9b03cfb9f8eb4818",
-      "groupJid": null,
-      "courseId": "CET-CIBER",
-      "targetGroupJids": [
-        "120363407086801381@g.us"
-      ],
-      "title": "VC0 UC01485",
-      "startsAt": "2026-12-02T20:00:00.000Z",
-      "message": "CET Cibersegurança - VC0 - UC 01485 - Ferramentas de análise e recolha de logs em 02/12/2026 às 20:00.",
-      "status": "active",
-      "createdAt": "2026-09-15T11:59:11.583Z",
-      "updatedAt": "2026-09-15T11:59:11.583Z",
-      "metadata": {
-        "source": "Cronograma out a de 2026_v2.pdf",
-        "originalGroupJid": "120363407086801381@g.us",
-        "originalGroupLabel": "CET Cibersegurança",
-        "weekId": "2026-W49",
-        "kind": "generic",
-        "durationMinutes": 60,
-        "notes": "Extraído do Cronograma out a de 2026_v2.pdf"
-      },
-      "alerts": [
-        {
-          "alertId": "job-evt-64a5df428289761a9b03cfb9f8eb4818-cet-same-day-17h",
-          "sendAt": "2026-12-02T17:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Hoje, 02/12/2026, há VC0 - UC 01485 - Ferramentas de análise e recolha de logs com Miguel Frias · aula de 1 hora às *20:00*.",
-          "rule": "17:00 no proprio dia",
-          "metadata": {
-            "source": "Cronograma out a de 2026_v2.pdf",
-            "originalStatus": "pending",
-            "preparedAt": null,
-            "attempts": 0,
-            "ruleId": "cet-same-day-17h",
-            "ruleType": "fixed_local_time"
-          }
-        },
-        {
-          "alertId": "job-evt-64a5df428289761a9b03cfb9f8eb4818-cet-30-min-before",
-          "sendAt": "2026-12-02T19:40:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Daqui a 20 min: VC0 - UC 01485 - Ferramentas de análise e recolha de logs com Miguel Frias · aula de 1 hora às *20:00*.\nLink: https://meet.google.com/aep-ejqq-rbz",
-          "rule": "20 min antes",
-          "metadata": {
-            "source": "Cronograma out a de 2026_v2.pdf",
-            "originalStatus": "pending",
-            "preparedAt": null,
-            "attempts": 0,
-            "ruleId": "cet-30-min-before",
-            "ruleType": "relative_to_event"
-          }
-        }
-      ]
-    },
-    {
-      "eventId": "evt-34106b2289ff6a9798047c246f529f27",
+      "eventId": "evt-3342fbb878f492fe8841154c047e05aa",
       "groupJid": null,
       "courseId": "CET-CIBER",
       "targetGroupJids": [
         "120363407086801381@g.us"
       ],
       "title": "VC3 UC01486",
-      "startsAt": "2026-12-03T20:00:00.000Z",
-      "message": "CET Cibersegurança - VC3 - UC 01486 - Gerir sistemas IDS em 03/12/2026 às 20:00.",
+      "startsAt": "2026-12-02T20:00:00.000Z",
+      "message": "CET Cibersegurança - VC3 - UC 01486 - Gerir sistemas IDS com José Pereira · aula de 2 horas em 02/12/2026 às *20:00*.",
       "status": "active",
-      "createdAt": "2026-09-15T11:59:11.583Z",
-      "updatedAt": "2026-09-15T11:59:11.583Z",
+      "createdAt": "2026-11-30T12:02:50.833Z",
+      "updatedAt": "2026-11-30T12:02:50.833Z",
       "metadata": {
-        "source": "Cronograma out a dez 2026 v3.pdf",
+        "source": "Cronograma TEC3_VC_nov 26 a março 27_v2.pdf",
         "originalGroupJid": "120363407086801381@g.us",
         "originalGroupLabel": "CET Cibersegurança",
         "weekId": "2026-W49",
         "kind": "generic",
         "durationMinutes": 120,
-        "notes": "Extraído do Cronograma out a dez 2026 v3.pdf"
+        "notes": "Extraído do Cronograma TEC3_VC_nov 26 a março 27_v2.pdf"
       },
       "alerts": [
         {
-          "alertId": "job-evt-34106b2289ff6a9798047c246f529f27-cet-same-day-17h",
-          "sendAt": "2026-12-03T17:00:00.000Z",
+          "alertId": "job-evt-3342fbb878f492fe8841154c047e05aa-cet-same-day-17h",
+          "sendAt": "2026-12-02T17:00:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Hoje, 03/12/2026, há VC3 - UC 01486 - Gerir sistemas IDS com José Pereira · aula de 2 horas às *20:00*.",
+          "text": "CET Cibersegurança - Hoje, 02/12/2026, há VC3 - UC 01486 - Gerir sistemas IDS com José Pereira · aula de 2 horas às *20:00*.",
           "rule": "17:00 no proprio dia",
           "metadata": {
-            "source": "Cronograma out a dez 2026 v3.pdf",
+            "source": "Cronograma TEC3_VC_nov 26 a março 27_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -6168,8 +6105,8 @@
           }
         },
         {
-          "alertId": "job-evt-34106b2289ff6a9798047c246f529f27-cet-30-min-before",
-          "sendAt": "2026-12-03T19:40:00.000Z",
+          "alertId": "job-evt-3342fbb878f492fe8841154c047e05aa-cet-20-min-before",
+          "sendAt": "2026-12-02T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
@@ -6178,17 +6115,17 @@
           "text": "CET Cibersegurança - Daqui a 20 min: VC3 - UC 01486 - Gerir sistemas IDS com José Pereira · aula de 2 horas às *20:00*.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "20 min antes",
           "metadata": {
-            "source": "Cronograma out a dez 2026 v3.pdf",
+            "source": "Cronograma TEC3_VC_nov 26 a março 27_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
-            "ruleId": "cet-30-min-before",
+            "ruleId": "cet-20-min-before",
             "ruleType": "relative_to_event"
           }
         },
         {
-          "alertId": "job-evt-34106b2289ff6a9798047c246f529f27-cet-24h-after",
-          "sendAt": "2026-12-04T22:00:00.000Z",
+          "alertId": "job-evt-3342fbb878f492fe8841154c047e05aa-cet-24h-after",
+          "sendAt": "2026-12-03T22:00:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
@@ -6197,11 +6134,74 @@
           "text": "CET Cibersegurança - Já passaram 24h do final da aula VC3 - UC 01486 - Gerir sistemas IDS com José Pereira · aula de 2 horas. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
-            "source": "Cronograma out a dez 2026 v3.pdf",
+            "source": "Cronograma TEC3_VC_nov 26 a março 27_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
             "ruleId": "cet-24h-after",
+            "ruleType": "relative_to_event"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-60cacf4bed41b4edb7cbe0e40c25d6ce",
+      "groupJid": null,
+      "courseId": "CET-CIBER",
+      "targetGroupJids": [
+        "120363407086801381@g.us"
+      ],
+      "title": "VC0 UC01485",
+      "startsAt": "2026-12-03T21:00:00.000Z",
+      "message": "CET Cibersegurança - VC0 - UC 01485 - Ferramentas de análise e recolha de logs com Miguel Frias · aula de 1 hora em 03/12/2026 às *21:00*.",
+      "status": "active",
+      "createdAt": "2026-11-30T12:02:50.833Z",
+      "updatedAt": "2026-11-30T12:02:50.833Z",
+      "metadata": {
+        "source": "Cronograma TEC3_VC_nov 26 a março 27_v2.pdf",
+        "originalGroupJid": "120363407086801381@g.us",
+        "originalGroupLabel": "CET Cibersegurança",
+        "weekId": "2026-W49",
+        "kind": "generic",
+        "durationMinutes": 60,
+        "notes": "Extraído do Cronograma TEC3_VC_nov 26 a março 27_v2.pdf"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-60cacf4bed41b4edb7cbe0e40c25d6ce-cet-same-day-17h",
+          "sendAt": "2026-12-03T17:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Cibersegurança - Hoje, 03/12/2026, há VC0 - UC 01485 - Ferramentas de análise e recolha de logs com Miguel Frias · aula de 1 hora às *21:00*.",
+          "rule": "17:00 no proprio dia",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_nov 26 a março 27_v2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-same-day-17h",
+            "ruleType": "fixed_local_time"
+          }
+        },
+        {
+          "alertId": "job-evt-60cacf4bed41b4edb7cbe0e40c25d6ce-cet-20-min-before",
+          "sendAt": "2026-12-03T20:40:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "CET Cibersegurança - Daqui a 20 min: VC0 - UC 01485 - Ferramentas de análise e recolha de logs com Miguel Frias · aula de 1 hora às *21:00*.\nLink: https://meet.google.com/aep-ejqq-rbz",
+          "rule": "20 min antes",
+          "metadata": {
+            "source": "Cronograma TEC3_VC_nov 26 a março 27_v2.pdf",
+            "originalStatus": "pending",
+            "preparedAt": null,
+            "attempts": 0,
+            "ruleId": "cet-20-min-before",
             "ruleType": "relative_to_event"
           }
         }
@@ -8466,40 +8466,40 @@
       ]
     },
     {
-      "eventId": "evt-e03d292b6ad817ec952cbf338fb69a49",
+      "eventId": "evt-7795e1363e5e3293e485190e047ccf16",
       "groupJid": null,
       "courseId": "CET-CIBER",
       "targetGroupJids": [
         "120363407086801381@g.us"
       ],
       "title": "VC2 UC00613",
-      "startsAt": "2027-03-24T20:00:00.000Z",
-      "message": "CET Cibersegurança - VC2 - UC 00613 - Gerir políticas de segurança · aula de 2 horas em 24/03/2027 às *20:00*.",
+      "startsAt": "2027-03-25T20:00:00.000Z",
+      "message": "CET Cibersegurança - VC2 - UC 00613 - Gerir políticas de segurança · aula de 2 horas em 25/03/2027 às *20:00*.",
       "status": "active",
-      "createdAt": "2026-11-03T13:57:18.511Z",
-      "updatedAt": "2026-11-03T13:57:18.511Z",
+      "createdAt": "2026-11-30T12:02:50.833Z",
+      "updatedAt": "2026-11-30T12:02:50.833Z",
       "metadata": {
-        "source": "Cronograma TEC3_VC_nov 26 a março 27.pdf",
+        "source": "Cronograma TEC3_VC_nov 26 a março 27_v2.pdf",
         "originalGroupJid": "120363407086801381@g.us",
         "originalGroupLabel": "CET Cibersegurança",
         "weekId": "2027-W13",
         "kind": "generic",
         "durationMinutes": 120,
-        "notes": "Extraído do Cronograma TEC3_VC_nov 26 a março 27.pdf"
+        "notes": "Extraído do Cronograma TEC3_VC_nov 26 a março 27_v2.pdf"
       },
       "alerts": [
         {
-          "alertId": "job-evt-e03d292b6ad817ec952cbf338fb69a49-cet-same-day-17h",
-          "sendAt": "2027-03-24T17:00:00.000Z",
+          "alertId": "job-evt-7795e1363e5e3293e485190e047ccf16-cet-same-day-17h",
+          "sendAt": "2027-03-25T17:00:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
           "error": null,
           "whatsAppMessageId": null,
-          "text": "CET Cibersegurança - Hoje, 24/03/2027, há VC2 - UC 00613 - Gerir políticas de segurança · aula de 2 horas às *20:00*.",
+          "text": "CET Cibersegurança - Hoje, 25/03/2027, há VC2 - UC 00613 - Gerir políticas de segurança · aula de 2 horas às *20:00*.",
           "rule": "17:00 no proprio dia",
           "metadata": {
-            "source": "Cronograma TEC3_VC_nov 26 a março 27.pdf",
+            "source": "Cronograma TEC3_VC_nov 26 a março 27_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
@@ -8508,8 +8508,8 @@
           }
         },
         {
-          "alertId": "job-evt-e03d292b6ad817ec952cbf338fb69a49-cet-30-min-before",
-          "sendAt": "2027-03-24T19:40:00.000Z",
+          "alertId": "job-evt-7795e1363e5e3293e485190e047ccf16-cet-20-min-before",
+          "sendAt": "2027-03-25T19:40:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
@@ -8518,17 +8518,17 @@
           "text": "CET Cibersegurança - Daqui a 20 min: VC2 - UC 00613 - Gerir políticas de segurança · aula de 2 horas às *20:00*.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "20 min antes",
           "metadata": {
-            "source": "Cronograma TEC3_VC_nov 26 a março 27.pdf",
+            "source": "Cronograma TEC3_VC_nov 26 a março 27_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
-            "ruleId": "cet-30-min-before",
+            "ruleId": "cet-20-min-before",
             "ruleType": "relative_to_event"
           }
         },
         {
-          "alertId": "job-evt-e03d292b6ad817ec952cbf338fb69a49-cet-24h-after",
-          "sendAt": "2027-03-25T22:00:00.000Z",
+          "alertId": "job-evt-7795e1363e5e3293e485190e047ccf16-cet-24h-after",
+          "sendAt": "2027-03-26T22:00:00.000Z",
           "status": "pending",
           "sentAt": null,
           "failedAt": null,
@@ -8537,7 +8537,7 @@
           "text": "CET Cibersegurança - Já passaram 24h do final da aula VC2 - UC 00613 - Gerir políticas de segurança · aula de 2 horas. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
-            "source": "Cronograma TEC3_VC_nov 26 a março 27.pdf",
+            "source": "Cronograma TEC3_VC_nov 26 a março 27_v2.pdf",
             "originalStatus": "pending",
             "preparedAt": null,
             "attempts": 0,
