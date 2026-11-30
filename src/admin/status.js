@@ -1,6 +1,6 @@
 import { sameJid } from '../assistant/policy.js';
 import { verifiedCodexModels } from '../assistant/codex-llm.js';
-import { buildEventLabel, extractUnitCode, loadCourseUnits } from '../calendar/alert-text.js';
+import { buildEventLabel, loadCourseUnits, resolveEventMeetUrl } from '../calendar/alert-text.js';
 
 export async function buildStatus(app, { now = new Date() } = {}) {
   const groups = await app.groupStore.listGroups();
@@ -83,9 +83,7 @@ export async function buildWeeklyAgenda(app, groups, courses, now = new Date()) 
       const course = event.courseId ? courseById.get(event.courseId) : null;
       const unitConfig = courseUnits.courses?.[event.courseId] ?? {};
       const isVideoconference = /^\s*(?:VC|CV)\d+\b/iu.test(event.title);
-      const meetUrl = event.metadata?.meetUrl ?? (isVideoconference
-        ? unitConfig.meetUrlsByUnit?.[extractUnitCode(event.title)] ?? unitConfig.meetUrl
-        : null);
+      const meetUrl = isVideoconference ? resolveEventMeetUrl(event, unitConfig) : event.metadata?.meetUrl;
       const durationMinutes = event.metadata?.durationMinutes
         ?? (/^\s*(?:VC|CV)\d+\b/iu.test(event.title) ? 60 : null);
       const endsAt = Number.isFinite(durationMinutes) && durationMinutes > 0

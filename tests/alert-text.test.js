@@ -137,7 +137,7 @@ test('standard alerts respect a course-specific unit label', () => {
   assert.match(text, /VC0 - UFCD 10672 - Introdução/u);
 });
 
-test('event-specific Meet link overrides the course link', () => {
+test('short reminders prefer the event Meet link, then the unit link, then the course link', () => {
   const event = {
     title: 'VC0 UC00602',
     startsAt: '2026-05-20T20:00:00.000Z',
@@ -146,15 +146,21 @@ test('event-specific Meet link overrides the course link', () => {
     },
   };
 
-  assert.equal(
-    buildStandardAlertText({
-      courseId: 'CET',
-      event,
-      alert: { rule: '20 min antes' },
-      courseUnits,
-    }),
+  const catalog = { courses: { CET: {
+    ...courseUnits.courses.CET,
+    meetUrlsByUnit: { '00602': 'https://meet.google.com/unit-meet' },
+  } } };
+  const reminder = (candidate) => buildStandardAlertText({
+    courseId: 'CET',
+    event: candidate,
+    alert: { rule: '20 min antes' },
+    courseUnits: catalog,
+  });
+  assert.equal(reminder(event),
     'CET - Daqui a 20 min: VC0 - UC 00602 - Modelar bases de dados relacionais · aula de 1 hora às *21:00*.\nLink: https://meet.google.com/rkp-rhfs-kcq',
   );
+  assert.ok(reminder({ ...event, metadata: {} }).endsWith('\nLink: https://meet.google.com/unit-meet'));
+  assert.ok(reminder({ ...event, title: 'VC0 UC01478', metadata: {} }).endsWith('\nLink: https://meet.google.com/aep-ejqq-rbz'));
 });
 
 test('24h after alerts are only for VC numbers above zero', () => {

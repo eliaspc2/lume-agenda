@@ -34,7 +34,7 @@ export function buildStandardAlertText({ courseId, event, alert, courseUnits, co
 
   const reminderMinutes = shortReminderMinutes(alert);
   if (reminderMinutes !== null) {
-    const meetUrl = event.metadata?.meetUrl ?? course.meetUrl;
+    const meetUrl = resolveEventMeetUrl(event, course);
     const linkLine = meetUrl ? `\nLink: ${meetUrl}` : '';
     return `${courseName} - Daqui a ${reminderMinutes} min: ${eventLabel} às ${time}.${linkLine}`;
   }
@@ -44,6 +44,13 @@ export function buildStandardAlertText({ courseId, event, alert, courseUnits, co
   }
 
   return `${courseName} - ${eventLabel} em ${date} às ${time}.`;
+}
+
+export function resolveEventMeetUrl(event, course) {
+  const unitLink = /^\s*(?:VC|CV)\d+\b/iu.test(event.title)
+    ? course.meetUrlsByUnit?.[extractUnitCode(event.title)]
+    : undefined;
+  return event.metadata?.meetUrl ?? unitLink ?? course.meetUrl;
 }
 
 export function buildClassDurationLabel(event) {

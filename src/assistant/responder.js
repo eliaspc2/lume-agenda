@@ -1,6 +1,6 @@
 import { readFile } from 'node:fs/promises';
 
-import { buildEventLabel, extractUnitCode, loadCourseUnits } from '../calendar/alert-text.js';
+import { buildEventLabel, extractUnitCode, loadCourseUnits, resolveEventMeetUrl } from '../calendar/alert-text.js';
 import { isEditRequest, parseApprovalCommand } from './approval-request-store.js';
 import {
   buildAdminFallbackReply,
@@ -354,7 +354,7 @@ export class AssistantResponder {
     const courseUnits = await loadCourseUnits(this.config.paths);
     const course = courseUnits.courses?.[group.courseId] ?? {};
     const title = buildEventLabel({ courseId: group.courseId, title: event.title, course });
-    const meetUrl = event.metadata?.meetUrl ?? course.meetUrl;
+    const meetUrl = resolveEventMeetUrl(event, course);
     const link = meetUrl ? `\n  Link: ${meetUrl}` : '';
     return `${formatEventLine({ ...event, title })}${link}`;
   }
