@@ -2957,6 +2957,40 @@
       ]
     },
     {
+      "eventId": "evt-cet-dados-5144-module-3-2026-12-15",
+      "groupJid": null,
+      "courseId": "CET-DADOS",
+      "targetGroupJids": [
+        "120363430138897302@g.us"
+      ],
+      "title": "Abertura do módulo 3 – Print Press · UFCD 5144",
+      "startsAt": "2026-12-15T09:00:00.000Z",
+      "message": "Já está disponível na plataforma o *Módulo 3 – Print Press* da UFCD 5144, Língua inglesa no quotidiano.",
+      "status": "active",
+      "createdAt": "2026-11-30T19:14:52.565Z",
+      "updatedAt": "2026-11-30T19:14:52.565Z",
+      "metadata": {
+        "weekId": "2026-W51",
+        "kind": "generic"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-cet-dados-5144-module-3-2026-12-15-opening",
+          "sendAt": "2026-12-15T09:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Já está disponível na plataforma o *Módulo 3 – Print Press* da UFCD 5144, Língua inglesa no quotidiano.",
+          "rule": "abertura do módulo",
+          "metadata": {
+            "useCustomText": true
+          }
+        }
+      ]
+    },
+    {
       "eventId": "evt-05d7c8db-6b18-8892-91ca-715002fcb0f2",
       "groupJid": null,
       "courseId": "CET-DADOS",
@@ -3145,6 +3179,40 @@
           "metadata": {
             "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
             "ruleId": "cet-dados-24h-after"
+          }
+        }
+      ]
+    },
+    {
+      "eventId": "evt-cet-dados-5144-module-5-2026-12-26",
+      "groupJid": null,
+      "courseId": "CET-DADOS",
+      "targetGroupJids": [
+        "120363430138897302@g.us"
+      ],
+      "title": "Abertura do módulo 5 – Writing for Media Platforms · UFCD 5144",
+      "startsAt": "2026-12-26T09:00:00.000Z",
+      "message": "Já está disponível na plataforma o *Módulo 5 – Writing for Media Platforms* da UFCD 5144, Língua inglesa no quotidiano.",
+      "status": "active",
+      "createdAt": "2026-11-30T19:14:52.565Z",
+      "updatedAt": "2026-11-30T19:14:52.565Z",
+      "metadata": {
+        "weekId": "2026-W52",
+        "kind": "generic"
+      },
+      "alerts": [
+        {
+          "alertId": "job-evt-cet-dados-5144-module-5-2026-12-26-opening",
+          "sendAt": "2026-12-26T09:00:00.000Z",
+          "status": "pending",
+          "sentAt": null,
+          "failedAt": null,
+          "error": null,
+          "whatsAppMessageId": null,
+          "text": "Já está disponível na plataforma o *Módulo 5 – Writing for Media Platforms* da UFCD 5144, Língua inglesa no quotidiano.",
+          "rule": "abertura do módulo",
+          "metadata": {
+            "useCustomText": true
           }
         }
       ]
