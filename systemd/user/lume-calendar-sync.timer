@@ -1,8 +1,8 @@
 [Unit]
-Description=Check Lume Agenda calendars for changes every five minutes
+Description=Check Lume Agenda calendars for changes daily at 22:00 Lisbon time
 
 [Timer]
-OnCalendar=*:0/5
+OnCalendar=*-*-* 22:00:00 Europe/Lisbon
 Persistent=true
 
 [Install]

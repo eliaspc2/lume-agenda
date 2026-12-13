@@ -310,8 +310,8 @@ https://github.com/eliaspc2/lume-agenda.git
 
 Se o remote ou visibilidade não baterem certo, parar e avisar o utilizador.
 
-Neste PC, `lume-calendar-sync.timer` verifica a agenda de cinco em cinco
-minutos. O serviço envia apenas os ficheiros `calendar.json` dos cursos e
+Neste PC, `lume-calendar-sync.timer` verifica a agenda diariamente às 22:00
+(hora de Lisboa). O serviço envia apenas os ficheiros `calendar.json` dos cursos e
 grupos, incluindo atualizações de estado e limpeza automática. Não envia
 configuração, lista de grupos, sessões nem logs. Se houver alterações
 preparadas no Git, outra operação Git, commits locais alheios à agenda ou
