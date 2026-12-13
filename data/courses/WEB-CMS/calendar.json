@@ -2,56 +2,6 @@
   "schemaVersion": 1,
   "events": [
     {
-      "eventId": "evt-6e5810560c6a63f63eb81fb2500b64f5",
-      "groupJid": null,
-      "courseId": "WEB-CMS",
-      "targetGroupJids": [
-        "120363433059145669@g.us"
-      ],
-      "title": "VC0 UC02832",
-      "startsAt": "2026-11-30T20:00:00.000Z",
-      "message": "Desenvolvimento Web e Gestão de Conteúdos - VC0 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos com João Silva · aula de 1 hora em 30/11/2026 às *20:00*.",
-      "status": "active",
-      "createdAt": "2026-11-02T13:32:56.488Z",
-      "updatedAt": "2026-11-02T13:32:56.488Z",
-      "metadata": {
-        "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf",
-        "kind": "class",
-        "durationMinutes": 60,
-        "weekId": "2026-W49"
-      },
-      "alerts": [
-        {
-          "alertId": "job-evt-6e5810560c6a63f63eb81fb2500b64f5-same-day-16h",
-          "sendAt": "2026-11-30T16:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "rule": "16:00 no proprio dia",
-          "metadata": {
-            "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf"
-          },
-          "text": "Desenvolvimento Web e Gestão de Conteúdos - Hoje, 30/11/2026, há VC0 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos com João Silva · aula de 1 hora às *20:00*."
-        },
-        {
-          "alertId": "job-evt-6e5810560c6a63f63eb81fb2500b64f5-30-min-before",
-          "sendAt": "2026-11-30T19:40:00.000Z",
-          "status": "pending",
-          "sentAt": null,
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": null,
-          "rule": "20 min antes",
-          "metadata": {
-            "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf"
-          },
-          "text": "Desenvolvimento Web e Gestão de Conteúdos - Daqui a 20 min: VC0 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos com João Silva · aula de 1 hora às *20:00*."
-        }
-      ]
-    },
-    {
       "eventId": "evt-6766fb528e50fa191a722af461af9230",
       "groupJid": null,
       "courseId": "WEB-CMS",
@@ -63,7 +13,7 @@
       "message": "Desenvolvimento Web e Gestão de Conteúdos - VC1 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos com João Silva · aula de 1 hora em 07/12/2026 às *19:00*.",
       "status": "active",
       "createdAt": "2026-11-02T13:32:56.488Z",
-      "updatedAt": "2026-11-02T13:32:56.488Z",
+      "updatedAt": "2026-12-08T20:00:01.796Z",
       "metadata": {
         "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf",
         "kind": "class",
@@ -74,11 +24,11 @@
         {
           "alertId": "job-evt-6766fb528e50fa191a722af461af9230-same-day-16h",
           "sendAt": "2026-12-07T16:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
+          "status": "sent",
+          "sentAt": "2026-12-07T16:00:53.450Z",
           "failedAt": null,
           "error": null,
-          "whatsAppMessageId": null,
+          "whatsAppMessageId": "3EB039EF2FA693E362CF0FC52C782C9D8B3DC31E",
           "rule": "16:00 no proprio dia",
           "metadata": {
             "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf"
@@ -88,11 +38,11 @@
         {
           "alertId": "job-evt-6766fb528e50fa191a722af461af9230-30-min-before",
           "sendAt": "2026-12-07T18:40:00.000Z",
-          "status": "pending",
-          "sentAt": null,
+          "status": "sent",
+          "sentAt": "2026-12-07T18:40:53.995Z",
           "failedAt": null,
           "error": null,
-          "whatsAppMessageId": null,
+          "whatsAppMessageId": "3EB0836C14F2B6DBC64BFCB7CE2679DADFA94B69",
           "rule": "20 min antes",
           "metadata": {
             "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf"
@@ -102,11 +52,11 @@
         {
           "alertId": "job-evt-6766fb528e50fa191a722af461af9230-24h-after",
           "sendAt": "2026-12-08T20:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
+          "status": "sent",
+          "sentAt": "2026-12-08T20:00:01.213Z",
           "failedAt": null,
           "error": null,
-          "whatsAppMessageId": null,
+          "whatsAppMessageId": "3EB0490DD8AC4FCA04A2B9BB7953DC72C4420E15",
           "rule": "24h depois",
           "metadata": {
             "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf"

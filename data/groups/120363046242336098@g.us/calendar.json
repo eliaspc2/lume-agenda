@@ -1,34 +1,4 @@
 {
   "schemaVersion": 1,
-  "events": [
-    {
-      "eventId": "test_5f95c959-0d3c-4c25-a360-a77f4ff0a6fa",
-      "groupJid": "120363046242336098@g.us",
-      "courseId": null,
-      "targetGroupJids": [],
-      "title": "Teste de envio WhatsApp",
-      "startsAt": "2026-05-17T17:23:01.812Z",
-      "message": "Teste da Lume Agenda no grupo Família GPC. Se isto apareceu, o cron e o WhatsApp estão vivos.",
-      "status": "active",
-      "createdAt": "2026-05-17T17:18:01.812Z",
-      "updatedAt": "2026-05-17T17:23:16.455Z",
-      "metadata": {
-        "createdBy": "codex",
-        "purpose": "manual_whatsapp_test"
-      },
-      "alerts": [
-        {
-          "alertId": "alert_1eb66ad3-94fa-4719-847b-3fedd0db5d0f",
-          "sendAt": "2026-05-17T17:23:01.812Z",
-          "status": "sent",
-          "sentAt": "2026-05-17T17:23:15.469Z",
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": "3EB0BCA5549CD5D067B4B6",
-          "text": "Teste da Lume Agenda no grupo Família GPC. Se isto apareceu, o cron e o WhatsApp estão vivos.",
-          "rule": "teste manual em 5 min"
-        }
-      ]
-    }
-  ]
+  "events": []
 }
