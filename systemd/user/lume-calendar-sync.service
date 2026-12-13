@@ -1,0 +1,8 @@
+[Unit]
+Description=Sync Lume Agenda calendars to GitHub
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/Documentos/Git/lume-agenda
+ExecStart=/usr/bin/bash scripts/sync-calendars.sh
+TimeoutStartSec=2min
