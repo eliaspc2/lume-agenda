@@ -2,134 +2,6 @@
   "schemaVersion": 1,
   "events": [
     {
-      "eventId": "evt-5be31bc9-9f87-8cf2-c856-a67915bbd508",
-      "groupJid": null,
-      "courseId": "CET-DADOS",
-      "targetGroupJids": [],
-      "title": "VC1 UFCD5144",
-      "startsAt": "2026-12-07T19:00:00.000Z",
-      "message": "CET Ciência de Dados - VC1 - UFCD 5144 - Língua inglesa no quotidiano em 07/12/2026 às 19:00.",
-      "status": "active",
-      "createdAt": "2026-09-04T11:55:12.770Z",
-      "updatedAt": "2026-12-08T19:00:01.574Z",
-      "metadata": {
-        "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
-        "sourceCourseCode": "CEGICD 4-2026 TEC",
-        "weekId": "2026-W50"
-      },
-      "alerts": [
-        {
-          "alertId": "job-evt-5be31bc9-9f87-8cf2-c856-a67915bbd508-same-day-16h",
-          "sendAt": "2026-12-07T16:00:00.000Z",
-          "status": "sent",
-          "sentAt": "2026-12-07T16:00:53.450Z",
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": "3EB0921E220DB00AED01BACA44F7212311E6713A",
-          "text": "CET Ciência de Dados - Hoje, 07/12/2026, há VC1 - UFCD 5144 - Língua inglesa no quotidiano com Tiago Silva · aula de 1 hora às *19:00*.",
-          "rule": "16:00 no proprio dia",
-          "metadata": {
-            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
-            "ruleId": "cet-dados-same-day-16h"
-          }
-        },
-        {
-          "alertId": "job-evt-5be31bc9-9f87-8cf2-c856-a67915bbd508-30-min-before",
-          "sendAt": "2026-12-07T18:40:00.000Z",
-          "status": "sent",
-          "sentAt": "2026-12-07T18:40:53.995Z",
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": "3EB0FAB53165A4A17CE2097BCED1BC2A12189CDC",
-          "text": "CET Ciência de Dados - Daqui a 20 min: VC1 - UFCD 5144 - Língua inglesa no quotidiano com Tiago Silva · aula de 1 hora às *19:00*.",
-          "rule": "20 min antes",
-          "metadata": {
-            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
-            "ruleId": "cet-dados-30-min-before"
-          }
-        },
-        {
-          "alertId": "job-evt-5be31bc9-9f87-8cf2-c856-a67915bbd508-24h-after",
-          "sendAt": "2026-12-08T19:00:00.000Z",
-          "status": "sent",
-          "sentAt": "2026-12-08T19:00:00.804Z",
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": "3EB0117BA05FB5CEEF73FB619B2E41BC51F77A99",
-          "text": "CET Ciência de Dados - Já passaram 24h do final da aula VC1 - UFCD 5144 - Língua inglesa no quotidiano com Tiago Silva · aula de 1 hora. O teste já deveria estar feito.",
-          "rule": "24h depois",
-          "metadata": {
-            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
-            "ruleId": "cet-dados-24h-after"
-          }
-        }
-      ]
-    },
-    {
-      "eventId": "evt-f228694d-b0c1-7572-1071-484261310750",
-      "groupJid": null,
-      "courseId": "CET-DADOS",
-      "targetGroupJids": [],
-      "title": "VC1 UFCD10805",
-      "startsAt": "2026-12-07T20:00:00.000Z",
-      "message": "CET Ciência de Dados - VC1 - UFCD 10805 - Programação em Python em 07/12/2026 às 20:00.",
-      "status": "active",
-      "createdAt": "2026-09-04T11:55:12.770Z",
-      "updatedAt": "2026-12-08T20:00:02.384Z",
-      "metadata": {
-        "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
-        "sourceCourseCode": "CEGICD 4-2026 TEC",
-        "weekId": "2026-W50"
-      },
-      "alerts": [
-        {
-          "alertId": "job-evt-f228694d-b0c1-7572-1071-484261310750-same-day-16h",
-          "sendAt": "2026-12-07T16:00:00.000Z",
-          "status": "sent",
-          "sentAt": "2026-12-07T16:00:53.450Z",
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": "3EB041436908AC653B0642CCD543D323D492CBDD",
-          "text": "CET Ciência de Dados - Hoje, 07/12/2026, há VC1 - UFCD 10805 - Programação em Python com João Leal · aula de 1 hora às *20:00*.",
-          "rule": "16:00 no proprio dia",
-          "metadata": {
-            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
-            "ruleId": "cet-dados-same-day-16h"
-          }
-        },
-        {
-          "alertId": "job-evt-f228694d-b0c1-7572-1071-484261310750-30-min-before",
-          "sendAt": "2026-12-07T19:40:00.000Z",
-          "status": "sent",
-          "sentAt": "2026-12-07T19:40:54.269Z",
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": "3EB09D1091DB408FAE5A152F4689F1EBCA9A7441",
-          "text": "CET Ciência de Dados - Daqui a 20 min: VC1 - UFCD 10805 - Programação em Python com João Leal · aula de 1 hora às *20:00*.",
-          "rule": "20 min antes",
-          "metadata": {
-            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
-            "ruleId": "cet-dados-30-min-before"
-          }
-        },
-        {
-          "alertId": "job-evt-f228694d-b0c1-7572-1071-484261310750-24h-after",
-          "sendAt": "2026-12-08T20:00:00.000Z",
-          "status": "sent",
-          "sentAt": "2026-12-08T20:00:01.213Z",
-          "failedAt": null,
-          "error": null,
-          "whatsAppMessageId": "3EB0208A422A5B1D78068268C3C6BA5B75F7F3A6",
-          "text": "CET Ciência de Dados - Já passaram 24h do final da aula VC1 - UFCD 10805 - Programação em Python com João Leal · aula de 1 hora. O teste já deveria estar feito.",
-          "rule": "24h depois",
-          "metadata": {
-            "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
-            "ruleId": "cet-dados-24h-after"
-          }
-        }
-      ]
-    },
-    {
       "eventId": "evt-e434285e-2dec-09bc-62ac-c00517b9aca3",
       "groupJid": null,
       "courseId": "CET-DADOS",
@@ -204,7 +76,7 @@
       "message": "CET Ciência de Dados - VC2 - UFCD 10805 - Programação em Python em 14/12/2026 às 20:00.",
       "status": "active",
       "createdAt": "2026-09-04T11:55:12.770Z",
-      "updatedAt": "2026-09-04T11:55:12.770Z",
+      "updatedAt": "2026-12-14T19:40:17.960Z",
       "metadata": {
         "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
         "sourceCourseCode": "CEGICD 4-2026 TEC",
@@ -214,11 +86,11 @@
         {
           "alertId": "job-evt-cde83a5d-14c9-0745-e9bf-ba260aad7532-same-day-16h",
           "sendAt": "2026-12-14T16:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
+          "status": "sent",
+          "sentAt": "2026-12-14T16:00:16.847Z",
           "failedAt": null,
           "error": null,
-          "whatsAppMessageId": null,
+          "whatsAppMessageId": "3EB0615848624F88DA4C7C816A12E513762E98BF",
           "text": "CET Ciência de Dados - Hoje, 14/12/2026, há VC2 - UFCD 10805 - Programação em Python com João Leal · aula de 1 hora às *20:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
@@ -229,11 +101,11 @@
         {
           "alertId": "job-evt-cde83a5d-14c9-0745-e9bf-ba260aad7532-30-min-before",
           "sendAt": "2026-12-14T19:40:00.000Z",
-          "status": "pending",
-          "sentAt": null,
+          "status": "sent",
+          "sentAt": "2026-12-14T19:40:17.520Z",
           "failedAt": null,
           "error": null,
-          "whatsAppMessageId": null,
+          "whatsAppMessageId": "3EB0F502621A6D36F1B32B8F06362E1C417E179E",
           "text": "CET Ciência de Dados - Daqui a 20 min: VC2 - UFCD 10805 - Programação em Python com João Leal · aula de 1 hora às *20:00*.",
           "rule": "20 min antes",
           "metadata": {
