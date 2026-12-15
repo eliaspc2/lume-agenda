@@ -76,7 +76,7 @@
       "message": "CET Ciência de Dados - VC2 - UFCD 10805 - Programação em Python em 14/12/2026 às 20:00.",
       "status": "active",
       "createdAt": "2026-09-04T11:55:12.770Z",
-      "updatedAt": "2026-12-14T19:40:17.960Z",
+      "updatedAt": "2026-12-15T20:00:23.093Z",
       "metadata": {
         "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
         "sourceCourseCode": "CEGICD 4-2026 TEC",
@@ -116,11 +116,11 @@
         {
           "alertId": "job-evt-cde83a5d-14c9-0745-e9bf-ba260aad7532-24h-after",
           "sendAt": "2026-12-15T20:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
+          "status": "sent",
+          "sentAt": "2026-12-15T20:00:22.699Z",
           "failedAt": null,
           "error": null,
-          "whatsAppMessageId": null,
+          "whatsAppMessageId": "3EB02519D63B9B89A61B36820EDECBC83C4C38FD",
           "text": "CET Ciência de Dados - Já passaram 24h do final da aula VC2 - UFCD 10805 - Programação em Python com João Leal · aula de 1 hora. O teste já deveria estar feito.",
           "rule": "24h depois",
           "metadata": {
@@ -142,7 +142,7 @@
       "message": "Já está disponível na plataforma o *Módulo 3 – Print Press* da UFCD 5144, Língua inglesa no quotidiano.",
       "status": "active",
       "createdAt": "2026-11-30T19:14:52.565Z",
-      "updatedAt": "2026-11-30T19:14:52.565Z",
+      "updatedAt": "2026-12-15T09:00:21.490Z",
       "metadata": {
         "weekId": "2026-W51",
         "kind": "generic"
@@ -151,11 +151,11 @@
         {
           "alertId": "job-evt-cet-dados-5144-module-3-2026-12-15-opening",
           "sendAt": "2026-12-15T09:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
+          "status": "sent",
+          "sentAt": "2026-12-15T09:00:21.081Z",
           "failedAt": null,
           "error": null,
-          "whatsAppMessageId": null,
+          "whatsAppMessageId": "3EB03EC48D7FAECCEEC6D884170D86784B13E613",
           "text": "Já está disponível na plataforma o *Módulo 3 – Print Press* da UFCD 5144, Língua inglesa no quotidiano.",
           "rule": "abertura do módulo",
           "metadata": {
@@ -174,7 +174,7 @@
       "message": "CET Ciência de Dados - VC7 - UFCD 10797 - Gestão e armazenamento de dados em 15/12/2026 às 21:00.",
       "status": "active",
       "createdAt": "2026-09-04T11:55:12.770Z",
-      "updatedAt": "2026-09-04T11:55:12.770Z",
+      "updatedAt": "2026-12-15T20:40:23.098Z",
       "metadata": {
         "source": "Cronograma geral CEGICD 4-2026 TEC.pdf",
         "sourceCourseCode": "CEGICD 4-2026 TEC",
@@ -185,11 +185,11 @@
         {
           "alertId": "job-evt-05d7c8db-6b18-8892-91ca-715002fcb0f2-same-day-16h",
           "sendAt": "2026-12-15T16:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
+          "status": "sent",
+          "sentAt": "2026-12-15T16:00:22.622Z",
           "failedAt": null,
           "error": null,
-          "whatsAppMessageId": null,
+          "whatsAppMessageId": "3EB044BECFC276A0A9EE4E486238C7C9D88BA7F6",
           "text": "CET Ciência de Dados - Hoje, 15/12/2026, há VC7 - UFCD 10797 - Gestão e armazenamento de dados com João Silva · aula de 1 hora às *21:00*.",
           "rule": "16:00 no proprio dia",
           "metadata": {
@@ -200,11 +200,11 @@
         {
           "alertId": "job-evt-05d7c8db-6b18-8892-91ca-715002fcb0f2-30-min-before",
           "sendAt": "2026-12-15T20:40:00.000Z",
-          "status": "pending",
-          "sentAt": null,
+          "status": "sent",
+          "sentAt": "2026-12-15T20:40:22.709Z",
           "failedAt": null,
           "error": null,
-          "whatsAppMessageId": null,
+          "whatsAppMessageId": "3EB083BB3E91B3AF0F496640C9C6014A6A3D74C4",
           "text": "CET Ciência de Dados - Daqui a 20 min: VC7 - UFCD 10797 - Gestão e armazenamento de dados com João Silva · aula de 1 hora às *21:00*.\nLink: https://meet.google.com/rau-nkos-hav",
           "rule": "20 min antes",
           "metadata": {

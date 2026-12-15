@@ -177,7 +177,7 @@
       "message": "CET Cibersegurança - VC5 - UC 01486 - Gerir sistemas IDS em 15/12/2026 às 20:00.",
       "status": "active",
       "createdAt": "2026-09-15T11:59:11.583Z",
-      "updatedAt": "2026-09-15T11:59:11.583Z",
+      "updatedAt": "2026-12-15T19:40:23.052Z",
       "metadata": {
         "source": "Cronograma out a dez 2026 v3.pdf",
         "originalGroupJid": "120363407086801381@g.us",
@@ -191,11 +191,11 @@
         {
           "alertId": "job-evt-bb192a708681c7b152a7894d403bcca6-cet-same-day-17h",
           "sendAt": "2026-12-15T17:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
+          "status": "sent",
+          "sentAt": "2026-12-15T17:00:22.636Z",
           "failedAt": null,
           "error": null,
-          "whatsAppMessageId": null,
+          "whatsAppMessageId": "3EB0F959CB797D5958FE87EB43FF36CC5E1BF49D",
           "text": "CET Cibersegurança - Hoje, 15/12/2026, há VC5 - UC 01486 - Gerir sistemas IDS com José Pereira · aula de 2 horas às *20:00*.",
           "rule": "17:00 no proprio dia",
           "metadata": {
@@ -210,11 +210,11 @@
         {
           "alertId": "job-evt-bb192a708681c7b152a7894d403bcca6-cet-30-min-before",
           "sendAt": "2026-12-15T19:40:00.000Z",
-          "status": "pending",
-          "sentAt": null,
+          "status": "sent",
+          "sentAt": "2026-12-15T19:40:22.692Z",
           "failedAt": null,
           "error": null,
-          "whatsAppMessageId": null,
+          "whatsAppMessageId": "3EB08D7BCAEDA8F01771FA7F13E89CB16B87D743",
           "text": "CET Cibersegurança - Daqui a 20 min: VC5 - UC 01486 - Gerir sistemas IDS com José Pereira · aula de 2 horas às *20:00*.\nLink: https://meet.google.com/aep-ejqq-rbz",
           "rule": "20 min antes",
           "metadata": {
