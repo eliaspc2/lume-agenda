@@ -41,13 +41,13 @@ test('Ciber timetable replaces moved classes, preserves sent alerts and handles 
       const [changed] = matches;
       assert.equal(changed.startsAt, newStart);
       assert.equal(changed.metadata.durationMinutes, minutes);
-      assert.equal(Date.parse(newStart) - Date.parse(changed.alerts.find((a) => a.rule === '20 min antes').sendAt), 20 * 60_000);
+      assert.equal(Date.parse(newStart) - Date.parse(changed.alerts.find((a) => a.rule === '15 min antes').sendAt), 15 * 60_000);
     }
     const march = result.events.find((e) => e.title === 'VC3 UC00613');
     assert.equal(march.startsAt, '2027-03-30T19:00:00.000Z');
     assert.equal(march.metadata.durationMinutes, 120);
     assert.equal(march.alerts.find((a) => a.rule === '17:00 no proprio dia').sendAt, '2027-03-30T16:00:00.000Z');
-    assert.equal(march.alerts.find((a) => a.rule === '20 min antes').sendAt, '2027-03-30T18:40:00.000Z');
+    assert.equal(march.alerts.find((a) => a.rule === '15 min antes').sendAt, '2027-03-30T18:45:00.000Z');
     assert.equal(march.alerts.find((a) => a.rule === '24h depois').sendAt, '2027-03-31T21:00:00.000Z');
     assert.ok(result.events.filter((e) => e.startsAt.startsWith('2027-') && /UC0148[67]$/u.test(e.title)).every((e) => e.metadata.durationMinutes === 120));
     run();

@@ -6,7 +6,7 @@
 - Fontes: quatro cronogramas UC02832, UC00627, UC02833 e UC02834 fornecidos
   em 02/11/2026; os nomes exatos constam no importador e em cada evento.
 - 22 VCs de uma hora, de 30/11/2026 a 04/05/2027.
-- Avisos das VCs: 16h no proprio dia, 20 minutos antes e 24h apos o fim
+- Avisos das VCs: 16h no proprio dia, 15 minutos antes e 24h apos o fim
   apenas para VC1 e seguintes. VC0 nao recebe aviso posterior.
 - Resumo semanal: politica global, sexta-feira 22h, apenas com eventos.
 - Ultimos dias de entrega de provas, segundo o `Cronograma_Geral_Percurso_CMS.pdf`:

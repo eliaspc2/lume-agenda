@@ -23,17 +23,17 @@ Este ficheiro e a regra editorial para criar e normalizar os alertas seguintes d
 EFA - Amanhã, 18/05/2026, há VC0 - UFCD 3933 - Administração de bases de dados para programadores às 13:00.
 ```
 
-## 20 minutos antes
+## 15 minutos antes
 
-O alerta de 20 minutos inclui sempre o link Meet do curso, exceto eventos `AS`, que seguem a regra propria de prazo final.
+O alerta de 15 minutos inclui sempre o link Meet do curso, exceto eventos `AS`, que seguem a regra propria de prazo final.
 
 ```text
-EFA - Daqui a 20 min: VC0 - UFCD 3933 - Administração de bases de dados para programadores às 13:00.
+EFA - Daqui a 15 min: VC0 - UFCD 3933 - Administração de bases de dados para programadores às 13:00.
 Link: https://meet.google.com/zww-omaj-ihr?pli=1
 ```
 
 ```text
-CET - Daqui a 20 min: VC1 - UC 00245 - Desenvolver algoritmos às 20:00.
+CET - Daqui a 15 min: VC1 - UC 00245 - Desenvolver algoritmos às 20:00.
 Link: https://meet.google.com/aep-ejqq-rbz
 ```
 

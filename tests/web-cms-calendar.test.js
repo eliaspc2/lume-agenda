@@ -38,8 +38,8 @@ test('WEB-CMS imports 22 VCs and 4 proof deadlines without AS, handles DST and p
       assert.equal(event.metadata.durationMinutes, 60);
       assert.match(event.metadata.weekId, /^202[67]-W\d{2}$/u);
       assert.equal(event.alerts.length, event.title.startsWith('VC0 ') ? 2 : 3);
-      const reminder = event.alerts.find((a) => a.rule === '20 min antes');
-      assert.equal(Date.parse(event.startsAt) - Date.parse(reminder.sendAt), 1_200_000);
+      const reminder = event.alerts.find((a) => a.rule === '15 min antes');
+      assert.equal(Date.parse(event.startsAt) - Date.parse(reminder.sendAt), 900_000);
       assert.ok(reminder.text.endsWith(`\nLink: ${meetUrl}`));
       assert.ok(event.alerts.filter((a) => a !== reminder).every((a) => !a.text.includes('Link:')));
       assert.match(reminder.text, /com (João Silva|Nuno Henriques|Carlos Sampaio)/u);

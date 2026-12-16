@@ -2,6 +2,7 @@ import { createHash } from 'node:crypto';
 import { readJson, writeJson } from '../src/storage/json-store.js';
 import { buildStandardAlertText, buildEventLabel } from '../src/calendar/alert-text.js';
 import { resolvePaths } from '../src/config/paths.js';
+import { SHORT_REMINDER_MINUTES } from '../src/calendar/time.js';
 
 const COURSE = 'WEB-CMS';
 const GROUP = '120363433059145669@g.us';
@@ -85,7 +86,7 @@ function makeEvent(unit, title, date, time, isClass) {
   }
   if (isClass) {
     alert('same-day-16h', lisbonDate(date, '16:00'), '16:00 no proprio dia');
-    alert('20-min-before', new Date(Date.parse(startsAt) - 20 * 60_000), '20 min antes');
+    alert('20-min-before', new Date(Date.parse(startsAt) - SHORT_REMINDER_MINUTES * 60_000), `${SHORT_REMINDER_MINUTES} min antes`);
     if (!title.startsWith('VC0 ')) alert('24h-after', new Date(Date.parse(startsAt) + 25 * 3_600_000), '24h depois');
     event.message = buildStandardAlertText({ courseId: COURSE, event, alert: { rule: 'evento' }, courseUnits, courseInfo });
   } else {

@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto';
 
 import { buildStandardAlertText } from '../src/calendar/alert-text.js';
 import { resolvePaths } from '../src/config/paths.js';
+import { SHORT_REMINDER_MINUTES } from '../src/calendar/time.js';
 import { readJson, writeJson } from '../src/storage/json-store.js';
 
 const COURSE_ID = 'CET-CIBER';
@@ -134,7 +135,7 @@ function buildEvent({ date, time, visit, unitCode, durationMinutes }, courseUnit
   const visitNumber = Number.parseInt(visit.slice(2), 10);
   event.alerts = [
     buildAlert(event, 'same-day-17h', atLocalTime(startsAt, 17, 0), '17:00 no proprio dia', courseUnits, courseInfo),
-    buildAlert(event, '20-min-before', new Date(startsAt.getTime() - 20 * 60_000), '20 min antes', courseUnits, courseInfo),
+    buildAlert(event, '20-min-before', new Date(startsAt.getTime() - SHORT_REMINDER_MINUTES * 60_000), `${SHORT_REMINDER_MINUTES} min antes`, courseUnits, courseInfo),
     ...(visitNumber > 0
       ? [buildAlert(event, '24h-after', new Date(startsAt.getTime() + (24 * 60 + durationMinutes) * 60_000), '24h depois', courseUnits, courseInfo)]
       : []),

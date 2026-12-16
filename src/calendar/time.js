@@ -1,9 +1,10 @@
 const RELATIVE_ALERT_PATTERN = /^(\d+)(m|h|d)$/u;
+export const SHORT_REMINDER_MINUTES = 15;
 
 export function buildAlertSendAt(eventAt, token) {
   const match = RELATIVE_ALERT_PATTERN.exec(token.trim());
   if (!match) {
-    throw new Error(`Invalid alert token "${token}". Use values like 20m, 2h or 1d.`);
+    throw new Error(`Invalid alert token "${token}". Use values like ${SHORT_REMINDER_MINUTES}m, 2h or 1d.`);
   }
 
   const amount = Number.parseInt(match[1], 10);
@@ -30,7 +31,7 @@ export function buildPolicyAlertSendAt(eventAt, policy) {
 }
 
 export function parseAlertTokens(value) {
-  return String(value ?? '24h,20m')
+  return String(value ?? `24h,${SHORT_REMINDER_MINUTES}m`)
     .split(',')
     .map((item) => item.trim())
     .filter(Boolean);
