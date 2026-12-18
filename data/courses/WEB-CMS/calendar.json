@@ -13,7 +13,7 @@
       "message": "Desenvolvimento Web e Gestão de Conteúdos - VC2 - UC 02832 - Planear, instalar e configurar um sistema de gestão de conteúdos com João Silva · aula de 1 hora em 16/12/2026 às *21:00*.",
       "status": "active",
       "createdAt": "2026-11-02T13:32:56.488Z",
-      "updatedAt": "2026-12-16T20:45:50.882Z",
+      "updatedAt": "2026-12-17T22:00:58.285Z",
       "metadata": {
         "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf",
         "kind": "class",
@@ -52,11 +52,11 @@
         {
           "alertId": "job-evt-42a77dd2f3ce0dfd85cf3c6b84c87f15-24h-after",
           "sendAt": "2026-12-17T22:00:00.000Z",
-          "status": "pending",
-          "sentAt": null,
+          "status": "sent",
+          "sentAt": "2026-12-17T22:00:57.622Z",
           "failedAt": null,
           "error": null,
-          "whatsAppMessageId": null,
+          "whatsAppMessageId": "3EB0CE5FF7AEC2EC1C94316868FD6D16E6D8C681",
           "rule": "24h depois",
           "metadata": {
             "source": "Cronograma UC02832 - Planear, instalar e configurar um sistema de gestão de conteúdos.pdf"
